@@ -283,7 +283,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/rizap": "2026-11-26",
     "/articles/brand/247workout": "2026-11-26",
     "/articles/brand/curves": "2026-11-25",
-    "/articles/brand/b-concept": "2026-11-14",
+    "/articles/brand/b-concept": "2026-11-29",
     // 2026-11-27: 0:00受け皿強化（ELEMENT：規約・メニュー・店舗数・口コミの出典件数／ASPI：マンスリー料金と入会金条件を公式店舗ページどおりに是正）
     "/articles/brand/element": "2026-11-27",
     "/articles/brand/aspi": "2026-11-27",
@@ -291,6 +291,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/undeux": "2026-11-28",
     "/articles/brand/miyazaki-gym": "2026-11-28",
     "/articles/brand/katagirijuku": "2026-11-28",
+    // 2026-11-29: 0:00受け皿強化（OUTLINE：店舗数10・75分の記載の削除・クラブメンバー単価・通常/ミニマムコース・口コミを公式店舗ページ30件と比較サイトの件数つきに／GOODLIFE・ReXeR：公式どおりに是正／B-CONCEPT：FAQの店舗数を19店に是正）
+    "/articles/brand/outline": "2026-11-29",
+    "/articles/brand/rexer": "2026-11-29",
+    "/articles/brand/goodlife": "2026-11-29",
     // 2026-11-28: 11/27 提携の複数店舗ブランドの受け皿記事を新設（公式確認）
     "/articles/brand/applegym": "2026-11-28",
     "/articles/brand/t-balance": "2026-11-28",
