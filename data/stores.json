@@ -571258,7 +571258,7 @@
     "telephoneNumber": null,
     "access": "豊洲駅（東京メトロ有楽町線）4番出口から徒歩約1分\n豊洲駅（ゆりかもめ）から徒歩約3分",
     "openingHours": "07:00~23:00\n最終受付22:00",
-    "url": null,
+    "url": "https://the-personal-gym.com/studio/toyosu/",
     "affiliateLink": "https://px.a8.net/svt/ejp?a8mat=45E3Q1+1PBO36+5I98+5YJRM",
     "affiliateLinkCvTag": "<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www17.a8.net/0.gif?a8mat=45E3Q1+1PBO36+5I98+5YJRM\" alt=\"\">",
     "catchcopy": "豊洲駅4番出口から徒歩約1分、朝7時から夜23時まで営業のパーソナルジム",
@@ -571587,6 +571587,7 @@
       "017",
       "014",
       "009"
-    ]
+    ],
+    "showOfficialUrl": true
   }
 }

@@ -355,7 +355,8 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
                 ["営業時間", s.openingHours, <IcoClock key="i" className="text-sm" />],
                 ["電話番号", s.telephoneNumber, <IcoPhone key="i" className="text-sm" />],
                 // アフィリエイトリンクの無い掲載店(相互リンクで無料掲載)は公式サイトへのリンクを出す(2026-10-27)
-                ["公式サイト", s.url && !s.affiliateLink ? <a href={s.url} target="_blank" rel="nofollow noopener noreferrer" className="hover:underline break-all" style={{ color: "var(--bf-primary)" }}>{s.url}</a> : null, <IcoStore key="i" className="text-sm" />],
+                // showOfficialUrl=true の店は A8 ボタンと別に店舗ページのリンクも出す(2026-11-29 TPG豊洲 店舗依頼・MediaXAI「Aですすめよう」)
+                ["公式サイト", s.url && (!s.affiliateLink || (s as any).showOfficialUrl) ? <a href={s.url} target="_blank" rel="nofollow noopener noreferrer" className="hover:underline break-all" style={{ color: "var(--bf-primary)" }}>{s.url}</a> : null, <IcoStore key="i" className="text-sm" />],
               ] as [string, React.ReactNode, React.ReactNode][])
                 .filter(([, v]) => v)
                 .map(([k, v, ico]) => (
