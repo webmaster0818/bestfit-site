@@ -291,6 +291,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/undeux": "2026-11-28",
     "/articles/brand/miyazaki-gym": "2026-11-28",
     "/articles/brand/katagirijuku": "2026-11-28",
+    // 2026-11-30: 0:00受け皿強化（RITA-STYLE：運営会社・店舗4・入会金と返金制度の対象を是正／Rat：店舗32・営業時間・料金水準・アフターサポートを是正／メルメイク：停止中の店舗・返金条件・口コミをHPB 30件の件数つきに／NEXUS：運営会社・店舗68・現行料金・保証制度・同名の別ジム。4本とも出典の無い口コミ傾向を削除）
+    "/articles/brand/ritastyle": "2026-11-30",
+    "/articles/brand/rat": "2026-11-30",
+    "/articles/brand/mermake": "2026-11-30",
+    "/articles/brand/nexus": "2026-11-30",
     // 2026-11-29: 0:00受け皿強化（OUTLINE：店舗数10・75分の記載の削除・クラブメンバー単価・通常/ミニマムコース・口コミを公式店舗ページ30件と比較サイトの件数つきに／GOODLIFE・ReXeR：公式どおりに是正／B-CONCEPT：FAQの店舗数を19店に是正）
     "/articles/brand/outline": "2026-11-29",
     "/articles/brand/rexer": "2026-11-29",
