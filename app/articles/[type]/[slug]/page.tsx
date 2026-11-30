@@ -291,6 +291,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/undeux": "2026-11-28",
     "/articles/brand/miyazaki-gym": "2026-11-28",
     "/articles/brand/katagirijuku": "2026-11-28",
+    // 2026-12-01: 0:00受け皿強化（HABIT：店舗19・日曜営業時間・分割払いの対象・体験料を是正し出典の無い口コミ傾向を削除（10日ルール中のため是正のみ）／1to1：設備・ウェアの扱い・18回の注記・店舗18・出典の無い口コミ傾向を公式の確認点に／MMM：表示されなくなった体験1,100円の記載を是正／Lastyle：公式に無い12回191,400円・分割月々4,700円を16回コースの公式値に是正し返金規定・キャッシュバック条件を追記）
+    "/articles/brand/habit": "2026-12-01",
+    "/articles/brand/1to1": "2026-12-01",
+    "/articles/brand/mmm": "2026-12-01",
+    "/articles/brand/lastyle": "2026-12-01",
     // 2026-11-30: 0:00受け皿強化（RITA-STYLE：運営会社・店舗4・入会金と返金制度の対象を是正／Rat：店舗32・営業時間・料金水準・アフターサポートを是正／メルメイク：停止中の店舗・返金条件・口コミをHPB 30件の件数つきに／NEXUS：運営会社・店舗68・現行料金・保証制度・同名の別ジム。4本とも出典の無い口コミ傾向を削除）
     "/articles/brand/ritastyle": "2026-11-30",
     "/articles/brand/rat": "2026-11-30",
