@@ -20,6 +20,8 @@ const EXTRA_BRAND_ARTICLES = [
   { slug: "workoutholic", name: "WORKOUTHOLIC" },
   { slug: "exe", name: "EXE" },
   { slug: "calorie-trade-japan", name: "CALORIE TRADE JAPAN" },
+  // 2026-12-01: ブランド名の検索が店舗ページに分散していたための受け皿（16:00 遅れ挽回）
+  { slug: "fit-place24", name: "FIT PLACE24" },
 ];
 import PageHero from "@/components/PageHero";
 import ArticleEnhancer from "@/components/ArticleEnhancer";
@@ -313,6 +315,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/workoutholic": "2026-11-28",
     "/articles/brand/exe": "2026-11-28",
     "/articles/brand/calorie-trade-japan": "2026-11-28",
+    // 2026-12-01: FIT PLACE24 の受け皿記事を新設（公式確認）
+    "/articles/brand/fit-place24": "2026-12-01",
   };
   const canonicalUrl = `https://fit-best.com${m?.canonical || p}`;
   const articleLd = {

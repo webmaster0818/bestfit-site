@@ -210,6 +210,8 @@ const BRAND_ARTICLE_BY_NAME: [RegExp, string, string][] = [
   [/^T-BALANCE/i, "/articles/brand/t-balance", "T-BALANCE（ティーバランス）"],
   [/^eviGym/i, "/articles/brand/evigym", "eviGym（エビジム）"],
   [/^CALORIE TRADE JAPAN/i, "/articles/brand/calorie-trade-japan", "CALORIE TRADE JAPAN（カロリートレードジャパン）"],
+  // 2026-12-01: FIT PLACE24 の受け皿記事（掲載ジムの名前で照合）
+  [/^FIT ?PLACE ?24/i, "/articles/brand/fit-place24", "FIT PLACE24（フィットプレイス24）"],
 ];
 export function brandArticleForGymName(name: string): { href: string; name: string } | null {
   const n = (name || "").trim();
