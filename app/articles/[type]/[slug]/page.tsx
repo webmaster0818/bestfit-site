@@ -298,6 +298,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/1to1": "2026-12-01",
     "/articles/brand/mmm": "2026-12-01",
     "/articles/brand/lastyle": "2026-12-01",
+    // 2026-12-02: 0:00受け皿強化（NINE：非表示の割引額を削除・ダイエットコースの回数・大平台店の日曜営業・支払い方法／ハコジム：34店舗・パーソナル全店共通・栄養の相談・シャワーなし・入会金の当日無料・退会休会／ARISAN FIT：通常価格50,000円とキャンペーン価格44,000円の取り違えを是正・返金休会キャンセル規定／ACCEPT：営業時間8:00〜23:00・公式に無い「30分単価7,678円〜」を当サイト計算の1回単価に・12月キャンペーン。4本とも出典の無い推測を削除）
+    "/articles/brand/nine": "2026-12-02",
+    "/articles/brand/hacogym": "2026-12-02",
+    "/articles/brand/arisan-fit": "2026-12-02",
+    "/articles/brand/accept": "2026-12-02",
     // 2026-11-30: 0:00受け皿強化（RITA-STYLE：運営会社・店舗4・入会金と返金制度の対象を是正／Rat：店舗32・営業時間・料金水準・アフターサポートを是正／メルメイク：停止中の店舗・返金条件・口コミをHPB 30件の件数つきに／NEXUS：運営会社・店舗68・現行料金・保証制度・同名の別ジム。4本とも出典の無い口コミ傾向を削除）
     "/articles/brand/ritastyle": "2026-11-30",
     "/articles/brand/rat": "2026-11-30",
