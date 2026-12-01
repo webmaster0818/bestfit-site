@@ -18,3 +18,4 @@
 - 2026-11-27 /gyms/tryve/sendai → /gyms/tryve/jozenji 301（TRYVE 仙台駅前店は公式一覧に無し・施主承認の切り替え）
 - 2026-11-29: /gyms/gasy/yoyogiuehara・nogizaka・shibuya・hacchobori・kyodo → 各市区一覧、/gyms/ritastyle/nagasaki → 長崎県一覧へ 301（公式の店舗一覧に無い・11/28 宣言の既定案）
 - 2026-11-29: /gyms/listed/haku → /articles/station/koriyama 301（郡山記事から外した・公式サイト閉鎖の表示）
+- 2026-12-01: /gyms/gymcube/shibuya・ebisu → 渋谷区一覧へ 301（公式の表示は五反田・六本木・表参道の3店のみ・11/29 宣言の既定案）

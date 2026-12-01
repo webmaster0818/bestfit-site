@@ -6499,3 +6499,5 @@
 /gyms/list/pref-040002/feature-Zv2NMCiMcVmi004t
 /gyms/list/pref-040002/feature-owcdygZEPEGSEvOQ
 /gyms/list/pref-040002/feature-rRtmQaAfI4BBCk09
+# 2026-12-01 GYM CUBE 渋谷・恵比寿の掲載終了で掲載4件以下になり sitemap から外れた一覧（本番 sitemap との差分で確認）
+/gyms/list/pref-130001/city-131130/feature-BqZK5B9M6HOYg36x
