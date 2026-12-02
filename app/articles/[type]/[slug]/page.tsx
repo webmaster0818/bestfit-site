@@ -156,14 +156,16 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
   // FIT24専用: 全118店舗の料金実査サプリメント(2026-08-02・公式が一覧を出していない情報の一次集約)
   const isFit24 = isBrand && prm.slug === "fit24";
   const f24 = isFit24 ? fit24Stores() : null;
-  const f24Prefs: Record<string, { name: string; regular: string; golf: boolean }[]> = {};
-  if (f24) for (const s of f24.stores) (f24Prefs[s.pref] ||= []).push({ name: s.name, regular: s.regular, golf: s.golf });
+  const f24Prefs: Record<string, { name: string; regular: string; golf: boolean; opening?: string }[]> = {};
+  if (f24) for (const s of f24.stores as any[]) (f24Prefs[s.pref] ||= []).push({ name: s.name, regular: s.regular, golf: s.golf, opening: s.opening });
   const f24Faqs = f24
     ? [
-        { q: "FIT24の月会費は店舗によって違いますか？", a: "全118店舗を公式ページで実査した結果(2026年8月2日)、通常プランは111店舗が月6,980円(税込7,678円)、7店舗(BiVi仙台駅東口・長野若槻・長野南バイパス・長野昭和通り・千曲屋代・西宮丸橋・夙川)のみ7,480円(税込8,228円)の2パターンです。家族プラン3,980円・U22プラン4,980円は全店一律です。" },
+        { q: "FIT24の月会費は店舗によって違いますか？", a: "公式の店舗データに掲載された124店舗(うち3店舗はオープン予定)の店舗ページを2026年12月3日にすべて確認した結果、通常プランは117店舗が月6,980円(税込7,678円)、7店舗(BiVi仙台駅東口・長野若槻・長野南バイパス・長野昭和通り・千曲屋代・西宮丸橋・夙川)のみ7,480円(税込8,228円)の2パターンです。家族プラン3,980円・U22プラン4,980円は124店舗とも同じでした。" },
+        { q: "FIT24は何店舗ありますか？", a: "2026年12月3日時点で、公式の店舗データには124店舗が掲載されています。このうち羽村店・大阪千里店は2026年12月31日、新潟寺尾店は2027年1月31日のオープン予定です。2026年8月2日の確認時は118店舗でした。" },
+        { q: "FIT24の満足度は第三者の調査でどう評価されていますか？", a: "オリコン顧客満足度調査(2026年・24時間ジム)では、調査対象9社のうち総合3位・72.0点でした(回答者3,438人)。項目別では通いやすさ79.3点・コストパフォーマンス73.8点で、施設の充実さは65.6点(第4位)です。継続意向は88.2%、推奨意向は76.4%と公表されています(2026年12月3日閲覧)。" },
         { q: "FIT24に入会金はかかりますか？", a: "入会金の徴収は公式に記載がなく、初期費用は事務手数料2,000円(税込2,200円)のみです。新規契約時は事務手数料+月会費2ヶ月分(初月は日割り)をまとめて決済します。支払いはクレジットカードのみで現金は使えません。" },
         { q: "高校生は月0円で通えますか？", a: "親権者がFIT24会員(休会・高校生プラン以外)であれば高校生プランの月会費は0円です(事務手数料2,200円は必要)。高校生だけで契約する場合は月2,980円(税込3,278円)。利用可能時間は7時〜20時(19時以降入館不可)で、手続きは店頭のみ・親権者同伴です。" },
-        { q: "FIT24の退会・休会はどのように手続きしますか？", a: "退会はマイページの『契約管理』→『退会』から手続きでき、店頭に行く必要はありません。休会もマイページから休会プランへ変更する方式で、毎月10日までの手続きで翌月から適用、休会中は管理費として月1,100円(税込)がかかります(利用開始2ヶ月以内やキャンペーン在籍条件中は休会不可)。" },
+        { q: "FIT24の退会・休会はどのように手続きしますか？", a: "退会はマイページの『契約管理』→『退会』から手続きでき、店頭に行く必要はありません。休会もマイページから休会プランへ変更する方式で、毎月10日までの手続きで翌月から適用、休会中は管理費として月1,100円(税込)がかかります(利用開始2ヶ月以内やキャンペーン在籍条件中は休会不可。2026年12月3日に公式のよくある質問で再確認)。" },
         { q: "FIT24の割引にはどんなものがありますか？", a: "家族プラン(2人目以降3,980円)・U22プラン(4,980円)・高校生プラン(親権者会員なら0円)のほか、紹介割、店舗限定の乗りかえ割、契約ロッカー最大2ヶ月無料キャンペーン(一部店舗)があります。なお退会後6ヶ月間は入会キャンペーン特典が適用されません(いずれも2026年8月2日公式確認)。" },
       ]
     : [];
@@ -174,7 +176,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
   const isChoco = isBrand && prm.slug === "chocozap";
   const chocoFaqs = isChoco
     ? [
-        { q: "チョコザップの入会金・事務手数料はいくらですか？", a: "2025年4月1日から入会金・事務手数料は無料です(公式FAQで日付まで確認・2026年8月2日時点)。初回は初月会費の日割り分+翌月会費3,278円(税込)を入会時に決済します。" },
+        { q: "チョコザップの入会金・事務手数料はいくらですか？", a: "2025年4月1日から入会金・事務手数料は無料です(公式FAQで日付まで確認・2026年8月2日時点)。初回は初月会費の日割り分+翌月会費3,278円(税込)を入会時に決済します。2026年12月3日の公式料金ページでも「入会金・事務手数料不要(初回入会に限る)」と記載されており、再入会の場合は再入会金3,000円(税込)がかかります。" },
+        { q: "チョコザップのスターターキットには何が入っていますか？", a: "公式のスターターキットのページでは、chocoZAP専用の体組成計とスターターガイドを店頭で受け取れると案内されています(初回入会時のみ・おひとり1セット。2026年12月3日確認)。アプリへのデータ連携は有料会員のみ利用できます。" },
+        { q: "チョコザップの満足度は第三者の調査でどう評価されていますか？", a: "オリコン顧客満足度調査(2026年・24時間ジム)では、調査対象9社のうち総合5位・68.0点でした(回答者3,438人)。項目別では通いやすさ76.1点・コストパフォーマンス74.7点、施設の充実さは57.6点です。継続意向は88.2%、推奨意向は72.3%と公表されています(2026年12月3日閲覧)。" },
         { q: "チョコザップの年額プランのメリットと注意点は何ですか？", a: "年額一括32,780円(税込)で、月額プラン12ヶ月分(39,336円)より2ヶ月分お得です。なお、①プラン適用中の休会は不可、②途中解約は返金がありますが手数料1,100円が控除され、10ヶ月目以降の解約は返金なし、③解約後の再入会には再入会金3,000円がかかる、④友達紹介・フレンドリー会員などの割引と併用不可、という公式規定があります(2026年8月2日公式FAQ・利用規約確認)。" },
         { q: "チョコザップの料金を安くする方法はありますか？", a: "店舗の清掃に協力する「フレンドリー会員」制度があり、月4回の清掃で1,000円引き、月8回で2,000円引きになります(公式FAQ確認)。なお2026年8月2日時点で、会費割引系のキャンペーンは公式サイトに掲出されていません。" },
         { q: "月の途中で入会した場合は日割りになりますか？", a: "初月会費は日割り計算です(1日利用開始の場合は満額)。入会時に「初月の日割り分+翌月会費1ヶ月分」をまとめて決済します。一方、退会時の日割り返金は月額・年額ともありません(公式FAQ確認)。" },
@@ -286,7 +290,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/ekimaego-go": "2026-10-15",
     "/articles/brand/bbb": "2026-10-15",
     "/articles/brand/tokiel": "2026-10-15",
-    "/articles/brand/dee-gym": "2026-10-15",
+    "/articles/brand/dee-gym": "2026-12-03",
     "/articles/brand/hper": "2026-10-15",
     "/articles/brand/mybodylabo": "2026-10-15",
     // 2026-10-17: 口コミ・評判の上位記事と比較し、料金総額・返金/退会の規約・口コミ集計の出典を追加（公式確認）
@@ -311,6 +315,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/hacogym": "2026-12-02",
     "/articles/brand/arisan-fit": "2026-12-02",
     "/articles/brand/accept": "2026-12-02",
+    // 2026-12-03: 0:00受け皿強化（Fit24：公式掲載124店舗の月会費を再実査・店舗数の不一致と入会金FAQの矛盾を是正・出典のない口コミ傾向の断定を削除・オリコン顧客満足度と公式QAの節を追加／chocoZAP：スターターキットの中身・「全店舗共通」・再入会時の費用・出典のない総評を是正し、オリコン調査・App Store評価・支払い時期を追加／Dee GYM：店舗数表記・30回40回チケット・パフォーマンスプラン・入会金の記載状況・口コミ件数（ジムセレ3件）を更新）
+    "/articles/brand/fit24": "2026-12-03",
+    "/articles/brand/chocozap": "2026-12-03",
     // 2026-11-30: 0:00受け皿強化（RITA-STYLE：運営会社・店舗4・入会金と返金制度の対象を是正／Rat：店舗32・営業時間・料金水準・アフターサポートを是正／メルメイク：停止中の店舗・返金条件・口コミをHPB 30件の件数つきに／NEXUS：運営会社・店舗68・現行料金・保証制度・同名の別ジム。4本とも出典の無い口コミ傾向を削除）
     "/articles/brand/ritastyle": "2026-11-30",
     "/articles/brand/rat": "2026-11-30",
@@ -585,6 +592,36 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
                   <li>・支払い済み契約期間中の解約や、未納がある場合のアプリ退会手続きは不可</li>
                 </ul>
               </section>
+              <section className="mb-10">
+                <h2 className="bf-h2 mb-4">第三者の満足度調査とアプリの評価(2026年12月3日閲覧)</h2>
+                <p className="text-sm leading-8" style={{ color: "var(--bf-muted)" }}>オリコン顧客満足度調査(2026年・24時間ジム)で、chocoZAPは調査対象9社のうち<strong>総合5位・68.0点</strong>でした(1位 FIT-EASY 73.1点・2位 エニタイムフィットネス 72.4点・3位 FiT24 72.0点・4位 ジョイフィット24 70.7点)。回答者は過去3年以内に24時間ジムを利用し料金を把握している3,438人で、調査期間は2025/10/20〜11/07(ほか2024年・2023年の調査分を含む)と公表されています。</p>
+                <div className="overflow-x-auto my-3">
+                  <table className="bf-table w-full text-sm">
+                    <thead><tr><th className="px-3 py-2.5 text-left">評価項目</th><th className="px-3 py-2.5 text-left">chocoZAPの得点</th></tr></thead>
+                    <tbody>
+                      <tr><td className="px-3 py-2.5">通いやすさ</td><td className="px-3 py-2.5">76.1点(第5位)</td></tr>
+                      <tr><td className="px-3 py-2.5">コストパフォーマンス</td><td className="px-3 py-2.5">74.7点</td></tr>
+                      <tr><td className="px-3 py-2.5">入会手続き</td><td className="px-3 py-2.5">70.2点(第5位)</td></tr>
+                      <tr><td className="px-3 py-2.5">衛生管理</td><td className="px-3 py-2.5">66.4点(第5位)</td></tr>
+                      <tr><td className="px-3 py-2.5">セキュリティ体制</td><td className="px-3 py-2.5">66.2点(第5位)</td></tr>
+                      <tr><td className="px-3 py-2.5">施設の充実さ</td><td className="px-3 py-2.5">57.6点(第5位)</td></tr>
+                      <tr><td className="px-3 py-2.5">継続意向／推奨意向</td><td className="px-3 py-2.5">88.2%／72.3%</td></tr>
+                      <tr><td className="px-3 py-2.5">年代別(10・20代)</td><td className="px-3 py-2.5">71.3点(第2位)</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p className="text-sm leading-8" style={{ color: "var(--bf-muted)" }}>公式アプリ「チョコザップ」のApp Storeでの評価は<strong>★4.2(138,239件)</strong>です。ジムそのものではなく、アプリに対する評価です。</p>
+                <p className="text-[11px]" style={{ color: "var(--bf-muted)" }}>出典:<a href="https://life.oricon.co.jp/rank_fitness/24hours/company/chocozap/" target="_blank" rel="nofollow noopener" className="underline">オリコン顧客満足度 chocoZAPの評判・口コミ</a>(ランキング更新日 2026/02/02)・App Store(iTunes Search APIの表示値)。いずれも2026年12月3日に閲覧。本記事上部のGoogleマップの口コミ3件は当サイトが選んで引用したもので、件数を集計したものではありません。</p>
+              </section>
+              <section className="mb-10">
+                <h2 className="bf-h2 mb-4">支払いの時期と方法(公式料金ページ・2026年12月3日確認)</h2>
+                <ul className="text-sm leading-8" style={{ color: "var(--bf-muted)" }}>
+                  <li>・月額プランは<strong>毎月11日に自動更新</strong>され、20日までの間に翌月分の会費3,278円(税込)が決済されます</li>
+                  <li>・年額プランは入会手続き完了と同時に<strong>年会費32,780円(税込)</strong>を決済(月あたり約2,731円)。12か月ごとの自動更新です</li>
+                  <li>・決済はクレジットカード(VISA・Mastercard・JCB・American Express・Diners Club)。都度払いができる店舗では、クレジットカードに加えPayPay・LINE Payも使えます</li>
+                  <li>・解約金はかかりません。毎月10日までの解約手続きで当月末解約、11日以降は翌月末解約です</li>
+                </ul>
+              </section>
               <section className="mb-8">
                 <h2 className="bf-h2 mb-3">チョコザップの料金でよくある質問</h2>
                 <div className="space-y-2">
@@ -604,11 +641,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
           {f24 && (
             <div className="mt-12">
               <section className="mb-10">
-                <h2 className="bf-h2 mb-4">FIT24の店舗別の料金【全118店舗を実査・{f24.surveyedAt.replace(/-/g, "/")}】</h2>
+                <h2 className="bf-h2 mb-4">FIT24の店舗別の料金【公式掲載の全{f24.stores.length}店舗を実査・{f24.surveyedAt.replace(/-/g, "/")}】</h2>
                 <div className="bf-card p-5 mb-5" style={{ borderLeft: "4px solid var(--bf-primary)" }}>
                   <p className="font-bold mb-2">月会費は実質2パターンです</p>
                   <ul className="text-sm leading-7 space-y-1" style={{ color: "var(--bf-muted)" }}>
-                    <li>・<strong>111店舗 = 月6,980円(税込7,678円)</strong>/<strong>7店舗のみ 月7,480円(税込8,228円)</strong></li>
+                    <li>・<strong>{f24.stores.filter((s) => s.regular === "6,980").length}店舗 = 月6,980円(税込7,678円)</strong>/<strong>{f24.stores.filter((s) => s.regular === "7,480").length}店舗のみ 月7,480円(税込8,228円)</strong></li>
+                    <li>・前回(2026/08/02)の実査時は118店舗でした。その後、茂原店・いずみ中央店・春日井店(公式の開店日 2026/11/30)が加わり、羽村店・大阪千里店(2026/12/31)・新潟寺尾店(2027/01/31)がオープン予定として掲載されています。新しい6店舗の通常プランはいずれも6,980円です</li>
                     <li>・家族プラン3,980円(税込4,378円)・U22プラン4,980円(税込5,478円)・高校生プラン(親権者が会員なら<strong>0円</strong>)は<strong>全店一律</strong></li>
                     <li>・公式店舗ページの大きな価格表示は<strong>税抜</strong>(税込=×1.1)</li>
                   </ul>
@@ -625,14 +663,14 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
                   </table>
                 </div>
                 <details className="bf-card">
-                  <summary className="cursor-pointer px-4 py-3 font-bold text-sm">全118店舗の月会費一覧を開く(都道府県別・公式店舗ページ全数実査)</summary>
+                  <summary className="cursor-pointer px-4 py-3 font-bold text-sm">全{f24.stores.length}店舗の月会費一覧を開く(都道府県別・公式店舗ページ全数実査)</summary>
                   <div className="px-4 pb-4">
                     {Object.entries(f24Prefs).map(([pref, list]) => (
                       <div key={pref} className="mt-3">
                         <p className="font-bold text-sm mb-1">{pref}({list.length}店)</p>
                         <ul className="flex flex-wrap gap-x-4 gap-y-1 text-xs" style={{ color: "var(--bf-muted)" }}>
                           {list.map((s) => (
-                            <li key={s.name}>{s.name} {s.regular}円{s.golf ? "・ゴルフ併設" : ""}</li>
+                            <li key={s.name}>{s.name} {s.regular}円{s.golf ? "・ゴルフ併設" : ""}{s.opening ? `(${s.opening}オープン予定)` : ""}</li>
                           ))}
                         </ul>
                       </div>
@@ -650,7 +688,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
                 </ul>
               </section>
               <section className="mb-10">
-                <h2 className="bf-h2 mb-4">割引・お得なプラン(公式確認{f24.surveyedAt.replace(/-/g, "/")})</h2>
+                <h2 className="bf-h2 mb-4">割引・お得なプラン(公式確認2026/08/02)</h2>
                 <ul className="text-sm leading-8" style={{ color: "var(--bf-muted)" }}>
                   <li>・<strong>高校生プラン: 親権者が会員なら月0円</strong>(単独契約は2,980円。利用は7時〜20時・手続きは店頭で親権者同伴)</li>
                   <li>・<strong>家族プラン3,980円</strong>: 2人目以降は人数の上限なし。家族1名が通常等のプラン契約を維持していることが条件(同居/家族の証明書類が必要)</li>
@@ -668,6 +706,37 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
                   <li>・解約金・違約金の記載なし(キャンペーン利用時は在籍条件あり)</li>
                 </ul>
               </section>
+              <section className="mb-10">
+                <h2 className="bf-h2 mb-4">第三者の満足度調査:オリコン顧客満足度(2026年・24時間ジム)</h2>
+                <p className="text-sm leading-8" style={{ color: "var(--bf-muted)" }}>FiT24は、調査対象9社のうち<strong>総合3位・72.0点</strong>でした(1位 FIT-EASY 73.1点・2位 エニタイムフィットネス 72.4点・4位 ジョイフィット24 70.7点・5位 chocoZAP 68.0点)。回答者は過去3年以内に24時間ジムを利用し料金を把握している3,438人で、調査期間は2025/10/20〜11/07(ほか2024年・2023年の調査分を含む)と公表されています。</p>
+                <div className="overflow-x-auto my-3">
+                  <table className="bf-table w-full text-sm">
+                    <thead><tr><th className="px-3 py-2.5 text-left">評価項目</th><th className="px-3 py-2.5 text-left">FiT24の得点</th></tr></thead>
+                    <tbody>
+                      <tr><td className="px-3 py-2.5">通いやすさ</td><td className="px-3 py-2.5">79.3点</td></tr>
+                      <tr><td className="px-3 py-2.5">コストパフォーマンス</td><td className="px-3 py-2.5">73.8点</td></tr>
+                      <tr><td className="px-3 py-2.5">入会手続き</td><td className="px-3 py-2.5">73.7点</td></tr>
+                      <tr><td className="px-3 py-2.5">衛生管理</td><td className="px-3 py-2.5">72.4点</td></tr>
+                      <tr><td className="px-3 py-2.5">セキュリティ体制</td><td className="px-3 py-2.5">71.7点</td></tr>
+                      <tr><td className="px-3 py-2.5">施設の充実さ</td><td className="px-3 py-2.5">65.6点(第4位)</td></tr>
+                      <tr><td className="px-3 py-2.5">継続意向／推奨意向</td><td className="px-3 py-2.5">88.2%／76.4%</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p className="text-[11px]" style={{ color: "var(--bf-muted)" }}>出典:<a href="https://life.oricon.co.jp/rank_fitness/24hours/company/fit24/" target="_blank" rel="nofollow noopener" className="underline">オリコン顧客満足度 FiT24の評判・口コミ</a>・<a href="https://life.oricon.co.jp/rank_fitness/24hours/" target="_blank" rel="nofollow noopener" className="underline">24時間ジムランキング</a>(2026年12月3日閲覧・ランキング更新日 2026/02/02)。本記事上部のGoogleマップの口コミは当サイトが内容ごとに選んで引用したもので、件数を集計したものではありません。満足度を数で比べる場合は、こちらの調査結果をご参照ください。</p>
+              </section>
+              <section className="mb-10">
+                <h2 className="bf-h2 mb-4">公式のよくある質問で確認できること(2026/12/03)</h2>
+                <ul className="text-sm leading-8" style={{ color: "var(--bf-muted)" }}>
+                  <li>・<strong>無料体験会</strong>:全店舗で実施(事前予約制・マイページの予約スケジュールから)。スタッフ対応時間内は予約なしで見学もできます</li>
+                  <li>・<strong>スタッフ不在の時間帯</strong>も24時間利用できます。マシンの使い方はスタッフ対応時間内に案内があり、個人別のトレーニングメニューの作成は行っていません</li>
+                  <li>・<strong>シャワー</strong>:店舗により4〜6室、追加料金なしで24時間利用可。1回15〜20分が目安。リンスインシャンプー・ボディソープあり、タオルなし</li>
+                  <li>・<strong>ロッカー</strong>:無料ロッカーはなく、扉・鍵のない荷物置き場(防犯カメラあり)。鍵付きは有料の契約ロッカー(所属店舗のみ)</li>
+                  <li>・<strong>1dayチケット</strong>:利用日の0:00〜23:59、当日は出入り自由。18歳未満・高校生は利用不可。休会中の会員も利用可</li>
+                  <li>・<strong>休会</strong>中も永久割引・長期在籍特典などの権利は保持されます。退会後6か月間は入会キャンペーン特典の対象外です</li>
+                </ul>
+                <p className="text-[11px] mt-2" style={{ color: "var(--bf-muted)" }}>出典:<a href="https://www.fit24.jp/qa/" target="_blank" rel="nofollow noopener" className="underline">FiT24公式 よくある質問</a>(2026年12月3日確認)</p>
+              </section>
               <section className="mb-8">
                 <h2 className="bf-h2 mb-3">FIT24の料金でよくある質問</h2>
                 <div className="space-y-2">
@@ -680,7 +749,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
                     </details>
                   ))}
                 </div>
-                <p className="text-[11px] mt-3" style={{ color: "var(--bf-muted)" }}>※本セクションの料金・規定はすべて当サイトがFIT24公式サイト(全店舗ページ・プランページ・公式QA)で{f24.surveyedAt.replace(/-/g, "/")}に確認した情報です。変更される場合があるため、申込前に公式サイトでご確認ください。</p>
+                <p className="text-[11px] mt-3" style={{ color: "var(--bf-muted)" }}>※店舗数・店舗別の月会費は{f24.surveyedAt.replace(/-/g, "/")}に公式の全店舗ページで、支払い・退会・休会は同日に公式のよくある質問で確認しました。事務手数料の金額・割引制度は2026/08/02に公式サイトで確認した情報です。変更される場合があるため、申込前に公式サイトでご確認ください。</p>
               </section>
             </div>
           )}
