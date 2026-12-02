@@ -212,6 +212,9 @@ const BRAND_ARTICLE_BY_NAME: [RegExp, string, string][] = [
   [/^CALORIE TRADE JAPAN/i, "/articles/brand/calorie-trade-japan", "CALORIE TRADE JAPAN（カロリートレードジャパン）"],
   // 2026-12-01: FIT PLACE24 の受け皿記事（掲載ジムの名前で照合）
   [/^FIT ?PLACE ?24/i, "/articles/brand/fit-place24", "FIT PLACE24（フィットプレイス24）"],
+  // 2026-12-02: ライノジム・SPACE GYM の受け皿記事（掲載ジムの名前で照合）
+  [/^(ライノジム|RHINO ?GYM)/i, "/articles/brand/rhino-gym", "ライノジム（RHINO GYM）"],
+  [/^(SPACE ?GYM|スペースジム)/i, "/articles/brand/space-gym", "SPACE GYM（スペースジム）"],
 ];
 export function brandArticleForGymName(name: string): { href: string; name: string } | null {
   const n = (name || "").trim();
