@@ -1203,5 +1203,35 @@
   "brandId": "PdfipaN2uzr4QaPb",
   "slug": "fitjaemi",
   "name": "FIT JAEMI"
+ },
+ "gymgym": {
+  "brandId": "kNtaU4i5GpIpatEJ",
+  "slug": "gymgym",
+  "name": "Gym gym"
+ },
+ "deatworkout": {
+  "brandId": "c2vPjjeJeRvtQRxF",
+  "slug": "deatworkout",
+  "name": "Deat-workout"
+ },
+ "runway": {
+  "brandId": "AoCRIsBhyIRPK2iy",
+  "slug": "runway",
+  "name": "Runway"
+ },
+ "repupgym": {
+  "brandId": "ElwmrYEE8mBvo8fg",
+  "slug": "repupgym",
+  "name": "REP UP GYM"
+ },
+ "estretch": {
+  "brandId": "2TrrBwyMZDrXqDjr",
+  "slug": "estretch",
+  "name": "E-STRETCH GYM"
+ },
+ "dandyhouse": {
+  "brandId": "DYazmDtlRyIS4YUh",
+  "slug": "dandyhouse",
+  "name": "ダンディハウス PERSONAL GYM"
  }
 }

@@ -25,6 +25,11 @@ const EXTRA_BRAND_ARTICLES = [
   // 2026-12-02: ブランド名の検索が店舗ページに分散していたための受け皿（16:00 遅れ挽回）
   { slug: "rhino-gym", name: "ライノジム" },
   { slug: "space-gym", name: "SPACE GYM" },
+  // 2026-12-02: ASP② 新規掲載（ASP 承認後にリンク設置）
+  { slug: "runway", name: "Runway" },
+  { slug: "repupgym", name: "REP UP GYM" },
+  { slug: "estretch", name: "E-STRETCH GYM" },
+  { slug: "dandyhouse", name: "ダンディハウス PERSONAL GYM" },
 ];
 import PageHero from "@/components/PageHero";
 import ArticleEnhancer from "@/components/ArticleEnhancer";
@@ -328,6 +333,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     // 2026-12-02: ライノジム・SPACE GYM の受け皿記事を新設（公式確認）
     "/articles/brand/rhino-gym": "2026-12-02",
     "/articles/brand/space-gym": "2026-12-02",
+    // 2026-12-02: ASP② 新規掲載のブランド記事（公式確認）
+    "/articles/brand/runway": "2026-12-02",
+    "/articles/brand/repupgym": "2026-12-02",
+    "/articles/brand/estretch": "2026-12-02",
+    "/articles/brand/dandyhouse": "2026-12-02",
   };
   const canonicalUrl = `https://fit-best.com${m?.canonical || p}`;
   const articleLd = {

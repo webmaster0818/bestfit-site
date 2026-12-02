@@ -570745,5 +570745,4836 @@
       "009"
     ],
     "showOfficialUrl": true
+  },
+  "/gyms/gymgym/roppongi": {
+    "id": "4NrlZJO1n4Ss1Uov",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "kNtaU4i5GpIpatEJ",
+    "slug": "roppongi",
+    "name": "六本木",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "0",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "無料体験あり。無料体験当日の入会で遺伝子検査（15,400円相当）が無料です（2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都港区六本木5丁目18-1 PURE 六本木 1F",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "x9klJ69odfNKcYFN",
+    "wardId": null,
+    "telephoneNumber": "03-6820-9259",
+    "access": "六本木駅から徒歩7分・六本木一丁目駅から徒歩6分",
+    "openingHours": "月〜日 9:00〜21:00（年中無休）\nスタンダードトレーナーの予約は水曜・土曜を除く週5日です",
+    "url": "https://gymgym.net/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: A8 s00000027464001 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "sGSCtxosyziST0Qi",
+        "name": "月額制"
+      },
+      {
+        "id": "hSvoqkFkXCCDRqDt",
+        "name": "入会金不要"
+      },
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "M7GgfIjNaIXXbU1i",
+        "name": "パウダールーム"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "wY89aXviG7QpF4cf",
+        "name": "フリーウエイト"
+      },
+      {
+        "id": "josLUtWiR7R3bD0u",
+        "name": "マシン"
+      },
+      {
+        "id": "EbA0UL3DYHKbdxV7",
+        "name": "キックボクシング"
+      },
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "2QXooMFohdFJsYK1",
+        "name": "ダイエット"
+      },
+      {
+        "id": "9vXTMYlGLAhlxdYf",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      },
+      {
+        "id": "403vA5xN3ljygtXt",
+        "name": "姿勢改善"
+      },
+      {
+        "id": "YaZpHT0bvjTrrmI8",
+        "name": "健康・体型維持"
+      },
+      {
+        "id": "XiHMVM7pVpJdyt0e",
+        "name": "ストレス発散"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "eUzwTT2vNJBoPC4a",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "7Wk7cRvgmlN9AJ1b",
+        "itemId": "6yWXeMc7LMI1deai",
+        "type": "free"
+      },
+      {
+        "id": "XgJHkC3zntqffNdm",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "009",
+        "name": "月額制"
+      },
+      {
+        "key": "003",
+        "name": "入会金不要"
+      },
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "013",
+        "name": "パウダールーム"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "035",
+        "name": "フリーウエイト"
+      },
+      {
+        "key": "037",
+        "name": "マシン"
+      },
+      {
+        "key": "041",
+        "name": "キックボクシング"
+      },
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "023",
+        "name": "ダイエット"
+      },
+      {
+        "key": "024",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      },
+      {
+        "key": "028",
+        "name": "姿勢改善"
+      },
+      {
+        "key": "031",
+        "name": "健康・体型維持"
+      },
+      {
+        "key": "033",
+        "name": "ストレス発散"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "kNtaU4i5GpIpatEJ",
+        "name": "チケット16回＋特典1回（スタンダード）",
+        "membershipFee": 0,
+        "price": 176000,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 150,
+        "note": "表示は通常価格です（税込・入会金0円・1回60分）。2026年11月1日〜12月31日の初回契約は1周年キャンペーンで10%OFF（チケットは初回購入分、月額は最低継続期間中が対象。例：16回スタンダード158,400円）。新規入会時はチケットプランに無料トレーニングチケット（16回＝1枚・32回＝2枚・48回＝3枚）が付き、無料体験当日の入会で遺伝子検査（15,400円相当）が無料です。エグゼクティブは全トレーナー、スタンダードはスタンダードトレーナーを指名できます。チケットの有効期限は16回150日・32回270日・48回390日です（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "c2vPjjeJeRvtQRxF",
+        "name": "チケット16回＋特典1回（エグゼクティブ）",
+        "membershipFee": 0,
+        "price": 211200,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 150,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "AoCRIsBhyIRPK2iy",
+        "name": "チケット32回＋特典2回（スタンダード）",
+        "membershipFee": 0,
+        "price": 334400,
+        "sessionCount": "32",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 270,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "ElwmrYEE8mBvo8fg",
+        "name": "チケット32回＋特典2回（エグゼクティブ）",
+        "membershipFee": 0,
+        "price": 404800,
+        "sessionCount": "32",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 270,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "2TrrBwyMZDrXqDjr",
+        "name": "チケット48回＋特典3回（スタンダード）",
+        "membershipFee": 0,
+        "price": 475200,
+        "sessionCount": "48",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 390,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "DYazmDtlRyIS4YUh",
+        "name": "チケット48回＋特典3回（エグゼクティブ）",
+        "membershipFee": 0,
+        "price": 580800,
+        "sessionCount": "48",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 390,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "h3eIukIJeU75OCKZ",
+        "name": "月額 月4回（スタンダード）",
+        "membershipFee": 0,
+        "price": 48400,
+        "sessionCount": "4",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": "月額プランの最低継続期間は月4回＝4ヶ月・月6回＝3ヶ月・月8回＝2ヶ月です。毎月15日に自動引き落としで、解約・変更は前月10日までの申し出が必要です。スタンダードトレーナーの予約は水曜・土曜を除く週5日です。",
+        "isRecommended": false
+      },
+      {
+        "id": "poQzvfZi4BOClH53",
+        "name": "月額 月4回（エグゼクティブ）",
+        "membershipFee": 0,
+        "price": 57200,
+        "sessionCount": "4",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "mAueyN14AQzGehKs",
+        "name": "月額 月6回（スタンダード）",
+        "membershipFee": 0,
+        "price": 66000,
+        "sessionCount": "6",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "5qjnVeAcECkbgoEY",
+        "name": "月額 月6回（エグゼクティブ）",
+        "membershipFee": 0,
+        "price": 79200,
+        "sessionCount": "6",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "uAlBrt5zG4naKZrN",
+        "name": "月額 月8回（スタンダード）",
+        "membershipFee": 0,
+        "price": 79200,
+        "sessionCount": "8",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "OUwcLN1rbsOzzPTA",
+        "name": "月額 月8回（エグゼクティブ）",
+        "membershipFee": 0,
+        "price": 96800,
+        "sessionCount": "8",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131032",
+      "type": "city",
+      "name": "東京都港区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131032",
+      "cityName": "港区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131032",
+    "_cityName": "港区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "009",
+      "003",
+      "010",
+      "012",
+      "013",
+      "014",
+      "035",
+      "037",
+      "041",
+      "002",
+      "023",
+      "024",
+      "025",
+      "028",
+      "031",
+      "033"
+    ]
+  },
+  "/gyms/deatworkout/umeda": {
+    "id": "gU92He9sh1bzEjHU",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "c2vPjjeJeRvtQRxF",
+    "slug": "umeda",
+    "name": "梅田店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "2980",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "無料カウンセリング（30分）あり。3回トライアル体験9,980円・初心者パーソナルトレーニング体験2,980円（いずれも60分・税込・2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "大阪府大阪市北区堂山町15-4 梅田シティビラアクトⅢ 302号",
+    "prefectureId": "UptLMDM8jjHNX7lf",
+    "cityId": "8k2rlRCQRzIyxI9t",
+    "wardId": "TsPrYdikSp58ZNM7",
+    "telephoneNumber": "080-2367-1627",
+    "access": "梅田駅から徒歩8分・中崎町駅から徒歩5分",
+    "openingHours": "11:00〜21:00（完全予約制）\n定休日：不定休",
+    "url": "https://deatworkout.com/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: もしも 3745 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "4JsEjXzikuOX5CIA",
+        "name": "女性専用"
+      },
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "M7GgfIjNaIXXbU1i",
+        "name": "パウダールーム"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "t2WmLnGQV2bmveyJ",
+        "name": "厳しい制限無し"
+      },
+      {
+        "id": "2QXooMFohdFJsYK1",
+        "name": "ダイエット"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      },
+      {
+        "id": "403vA5xN3ljygtXt",
+        "name": "姿勢改善"
+      },
+      {
+        "id": "bQwY8HlcHG0GMlZK",
+        "name": "運動不足解消"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "SNEva12GcAOEFAtZ",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "vGG02I2TcW5xmpkR",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "001",
+        "name": "女性専用"
+      },
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "013",
+        "name": "パウダールーム"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "055",
+        "name": "厳しい制限無し"
+      },
+      {
+        "key": "023",
+        "name": "ダイエット"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      },
+      {
+        "key": "028",
+        "name": "姿勢改善"
+      },
+      {
+        "key": "032",
+        "name": "運動不足解消"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "4MZ32h8vE6vZHhwp",
+        "name": "パーソナルトレーニングコース（16回・約2ヶ月〜）",
+        "membershipFee": null,
+        "price": null,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": "コース料金は公式サイトに掲載がありません（2026年12月2日 公式確認）。公式FAQでは16回（約2ヶ月）以上のプランのみと案内されており、短期プラン（2〜3ヶ月が目安）と長期プラン（半年〜1年が目安）から、無料カウンセリングで相談して選ぶ形式です。コース料金以外に追加費用はかからないと公式に記載があります。支払いは現金・クレジットカード（一括、または2〜20回の分割）です。\n体験メニュー（税込）：無料カウンセリング30分（新規・期間限定）0円／3回トライアル体験（60分×3回）9,980円（通常36,000円）／初心者パーソナルトレーニング体験（60分）2,980円（通常6,000円）。",
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "271004",
+      "type": "city",
+      "name": "大阪府大阪市",
+      "prefCode": "270008",
+      "prefName": "大阪府",
+      "cityCode": "271004",
+      "cityName": "大阪市",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "UptLMDM8jjHNX7lf",
+      "updatedAt": "2025-10-23T06:06:17.996Z",
+      "createdAt": "2025-10-23T06:06:17.996Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.993Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "270008",
+      "type": "pref",
+      "name": "大阪府",
+      "kana": "ｵｵｻｶﾌ",
+      "prefCode": "270008",
+      "prefKana": "ｵｵｻｶﾌ",
+      "prefName": "大阪府",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": {
+      "id": "TsPrYdikSp58ZNM7",
+      "updatedAt": "2025-10-23T06:09:12.125Z",
+      "createdAt": "2025-10-23T06:09:12.125Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:09:12.121Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "271276",
+      "type": "ward",
+      "name": "大阪府大阪市北区",
+      "kana": "ｵｵｻｶﾌｵｵｻｶｼｷﾀｸ",
+      "prefCode": "270008",
+      "prefKana": "ｵｵｻｶﾌ",
+      "prefName": "大阪府",
+      "cityCode": "271004",
+      "cityName": "大阪市",
+      "cityKana": "ｵｵｻｶｼ",
+      "wardName": "北区",
+      "wardKana": "ｷﾀｸ"
+    },
+    "_prefCode": "270008",
+    "_prefName": "大阪府",
+    "_cityCode": "271004",
+    "_cityName": "大阪市",
+    "_wardCode": "271276",
+    "_wardName": "北区",
+    "_tagKeys": [
+      "001",
+      "010",
+      "012",
+      "013",
+      "014",
+      "002",
+      "055",
+      "023",
+      "025",
+      "028",
+      "032"
+    ]
+  },
+  "/gyms/runway/ebisu": {
+    "id": "0eF1bfXAkLhwnZpd",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "AoCRIsBhyIRPK2iy",
+    "slug": "ebisu",
+    "name": "恵比寿店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "0",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "体験トレーニング（60分）・体験ストレッチ（30分）は無料です（2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都渋谷区恵比寿2-6-15 SatVernaEBISU D",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "Zah5tXFxnzZrEb9a",
+    "wardId": null,
+    "telephoneNumber": "",
+    "access": "最寄り駅：恵比寿駅・広尾駅（徒歩分数は公式サイトに記載がありません）",
+    "openingHours": "公式サイトに記載がありません（土日の予約は埋まりやすいと公式に記載があります）",
+    "url": "https://fsrunway.com/ebisu/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 13079 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "hSvoqkFkXCCDRqDt",
+        "name": "入会金不要"
+      },
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "BFC4ZaxemKF5aWTo",
+        "name": "子連れOK"
+      },
+      {
+        "id": "Zv2NMCiMcVmi004t",
+        "name": "トレーナー担当制"
+      },
+      {
+        "id": "UVLIEY5LG6OxUfpI",
+        "name": "ウォーターサーバー"
+      },
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "lUFxdRPqHpyQ2nTN",
+        "name": "LINE"
+      },
+      {
+        "id": "2QXooMFohdFJsYK1",
+        "name": "ダイエット"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      },
+      {
+        "id": "403vA5xN3ljygtXt",
+        "name": "姿勢改善"
+      },
+      {
+        "id": "bQwY8HlcHG0GMlZK",
+        "name": "運動不足解消"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "vUekQYmQG2CcWDqf",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "oJHDMc8EXrVqpTYM",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "003",
+        "name": "入会金不要"
+      },
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "017",
+        "name": "子連れOK"
+      },
+      {
+        "key": "020",
+        "name": "トレーナー担当制"
+      },
+      {
+        "key": "005",
+        "name": "ウォーターサーバー"
+      },
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "050",
+        "name": "LINE"
+      },
+      {
+        "key": "023",
+        "name": "ダイエット"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      },
+      {
+        "key": "028",
+        "name": "姿勢改善"
+      },
+      {
+        "key": "032",
+        "name": "運動不足解消"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "4NrlZJO1n4Ss1Uov",
+        "name": "パーソナル 都度利用",
+        "membershipFee": 0,
+        "price": 9900,
+        "sessionCount": null,
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": "入会金・初期費用は0円です。回数券に有効期限はなく、最低契約期間もありません。ご夫婦・友人などペアで通っても料金は1人分です（税込・2026年12月2日 公式確認）。体験トレーニング（60分）は無料です。",
+        "isRecommended": false
+      },
+      {
+        "id": "xEhMonrC3RgrUbVY",
+        "name": "パーソナル 2回チケット",
+        "membershipFee": 0,
+        "price": 17600,
+        "sessionCount": "2",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "Txaxu19gxOJ7DmZc",
+        "name": "パーソナル 4回チケット",
+        "membershipFee": 0,
+        "price": 33440,
+        "sessionCount": "4",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "5EPuTBh5HprpqHEp",
+        "name": "パーソナル 8回チケット",
+        "membershipFee": 0,
+        "price": 63360,
+        "sessionCount": "8",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "Tm7KqzcriWPnG4H1",
+        "name": "ストレッチ 都度利用",
+        "membershipFee": 0,
+        "price": 4500,
+        "sessionCount": null,
+        "numberOfTimes": null,
+        "minutes": 30,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "gU92He9sh1bzEjHU",
+        "name": "ストレッチ 2回チケット",
+        "membershipFee": 0,
+        "price": 8800,
+        "sessionCount": "2",
+        "numberOfTimes": null,
+        "minutes": 30,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "lmOsfRgB9AcbcT2C",
+        "name": "ストレッチ 4回チケット",
+        "membershipFee": 0,
+        "price": 16720,
+        "sessionCount": "4",
+        "numberOfTimes": null,
+        "minutes": 30,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "4UadTKGXOr7Nfy6m",
+        "name": "ストレッチ 8回チケット",
+        "membershipFee": 0,
+        "price": 31680,
+        "sessionCount": "8",
+        "numberOfTimes": null,
+        "minutes": 30,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "jkBCXeJbSA8WWHdO",
+        "name": "食事管理サポート（月額）",
+        "membershipFee": 0,
+        "price": 9900,
+        "sessionCount": null,
+        "numberOfTimes": null,
+        "minutes": null,
+        "days": null,
+        "note": "食事・栄養カウンセリングと目標設定、LINEやメールによる毎食のフィードバックです。すべてのコースに追加でき、食事管理サポートのみの利用もできます。",
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131130",
+      "type": "city",
+      "name": "東京都渋谷区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131130",
+      "cityName": "渋谷区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131130",
+    "_cityName": "渋谷区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "003",
+      "010",
+      "012",
+      "014",
+      "017",
+      "020",
+      "005",
+      "002",
+      "050",
+      "023",
+      "025",
+      "028",
+      "032"
+    ]
+  },
+  "/gyms/runway/akasaka": {
+    "id": "BC1AXJpVLfMdQsXy",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "AoCRIsBhyIRPK2iy",
+    "slug": "akasaka",
+    "name": "赤坂店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "0",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "体験トレーニング（60分）・体験ストレッチ（30分）は無料です（2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都港区赤坂8-9-5 アプリーレ赤坂404",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "x9klJ69odfNKcYFN",
+    "wardId": null,
+    "telephoneNumber": "",
+    "access": "最寄り駅：赤坂駅（青山一丁目駅・乃木坂駅から徒歩9分）",
+    "openingHours": "公式サイトに記載がありません（土日の予約は取りづらくなっていると公式に記載があります）",
+    "url": "https://fsrunway.com/akasaka/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 13079 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "hSvoqkFkXCCDRqDt",
+        "name": "入会金不要"
+      },
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "BFC4ZaxemKF5aWTo",
+        "name": "子連れOK"
+      },
+      {
+        "id": "Zv2NMCiMcVmi004t",
+        "name": "トレーナー担当制"
+      },
+      {
+        "id": "UVLIEY5LG6OxUfpI",
+        "name": "ウォーターサーバー"
+      },
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "lUFxdRPqHpyQ2nTN",
+        "name": "LINE"
+      },
+      {
+        "id": "2QXooMFohdFJsYK1",
+        "name": "ダイエット"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      },
+      {
+        "id": "403vA5xN3ljygtXt",
+        "name": "姿勢改善"
+      },
+      {
+        "id": "bQwY8HlcHG0GMlZK",
+        "name": "運動不足解消"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "UI0hGB56FCnZIyFe",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "5PMKDEOrMzZd5QWO",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "003",
+        "name": "入会金不要"
+      },
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "017",
+        "name": "子連れOK"
+      },
+      {
+        "key": "020",
+        "name": "トレーナー担当制"
+      },
+      {
+        "key": "005",
+        "name": "ウォーターサーバー"
+      },
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "050",
+        "name": "LINE"
+      },
+      {
+        "key": "023",
+        "name": "ダイエット"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      },
+      {
+        "key": "028",
+        "name": "姿勢改善"
+      },
+      {
+        "key": "032",
+        "name": "運動不足解消"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "hGTadwB52R2cyrqz",
+        "name": "パーソナル 都度利用",
+        "membershipFee": 0,
+        "price": 9900,
+        "sessionCount": null,
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": "入会金・初期費用は0円です。回数券に有効期限はなく、最低契約期間もありません。ご夫婦・友人などペアで通っても料金は1人分です（税込・2026年12月2日 公式確認）。体験トレーニング（60分）は無料です。",
+        "isRecommended": false
+      },
+      {
+        "id": "Q8H7N05ofrXXzuw1",
+        "name": "パーソナル 2回チケット",
+        "membershipFee": 0,
+        "price": 17600,
+        "sessionCount": "2",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "EFszGHcBnInsI3ih",
+        "name": "パーソナル 4回チケット",
+        "membershipFee": 0,
+        "price": 33440,
+        "sessionCount": "4",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "TbfRKxdkht7sv2Sy",
+        "name": "パーソナル 8回チケット",
+        "membershipFee": 0,
+        "price": 63360,
+        "sessionCount": "8",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "pbS3rINYahugJR6A",
+        "name": "ストレッチ 都度利用",
+        "membershipFee": 0,
+        "price": 4500,
+        "sessionCount": null,
+        "numberOfTimes": null,
+        "minutes": 30,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "H0PkcLNDMT3wTMLS",
+        "name": "ストレッチ 2回チケット",
+        "membershipFee": 0,
+        "price": 8800,
+        "sessionCount": "2",
+        "numberOfTimes": null,
+        "minutes": 30,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "0eF1bfXAkLhwnZpd",
+        "name": "ストレッチ 4回チケット",
+        "membershipFee": 0,
+        "price": 16720,
+        "sessionCount": "4",
+        "numberOfTimes": null,
+        "minutes": 30,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "qlpMn6Oo8FHzdMoL",
+        "name": "ストレッチ 8回チケット",
+        "membershipFee": 0,
+        "price": 31680,
+        "sessionCount": "8",
+        "numberOfTimes": null,
+        "minutes": 30,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "7yLZ1o8piG6zxvRt",
+        "name": "食事管理サポート（月額）",
+        "membershipFee": 0,
+        "price": 9900,
+        "sessionCount": null,
+        "numberOfTimes": null,
+        "minutes": null,
+        "days": null,
+        "note": "食事・栄養カウンセリングと目標設定、LINEやメールによる毎食のフィードバックです。すべてのコースに追加でき、食事管理サポートのみの利用もできます。",
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131032",
+      "type": "city",
+      "name": "東京都港区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131032",
+      "cityName": "港区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131032",
+    "_cityName": "港区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "003",
+      "010",
+      "012",
+      "014",
+      "017",
+      "020",
+      "005",
+      "002",
+      "050",
+      "023",
+      "025",
+      "028",
+      "032"
+    ]
+  },
+  "/gyms/repupgym/iidabashi": {
+    "id": "GSG1bGlOJrdeYwGn",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "ElwmrYEE8mBvo8fg",
+    "slug": "iidabashi",
+    "name": "飯田橋・市ヶ谷店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "0",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験は無料です。新規体験の当日キャンセルは11,000円がかかります（利用規約・2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都新宿区市谷田町2丁目20-1",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "AECLnx7SsJDNgj23",
+    "wardId": null,
+    "telephoneNumber": "",
+    "access": "市ケ谷駅から徒歩約4分・飯田橋駅から徒歩約8分・牛込神楽坂駅から徒歩約10分",
+    "openingHours": "9:00〜24:00（年中無休）",
+    "url": "https://www.repgym.jp/iidabashi/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 11335 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "lUFxdRPqHpyQ2nTN",
+        "name": "LINE"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "josLUtWiR7R3bD0u",
+        "name": "マシン"
+      },
+      {
+        "id": "9vXTMYlGLAhlxdYf",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "PxwDAEbNm7zyo472",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "5a4uuOo5ozjJYFhk",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "050",
+        "name": "LINE"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "037",
+        "name": "マシン"
+      },
+      {
+        "key": "024",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "VqFq0pWUsWm3pTDY",
+        "name": "コミットプラスコース（2ヶ月16回）",
+        "membershipFee": 39800,
+        "price": 281600,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 60,
+        "note": "料金は税込で、コースは分割払いができます。別途入会金39,800円（税込）がかかります。コース表の時間は1回50分ですが、同じ料金欄に「※時間は1回60分（トレーニング等）」との注記もあります。初回体験は無料です。3ヶ月目以降はメンテナンス用のサブスクコースがあります（料金は公式サイトに記載がありません）。コースにはLINE食事管理・体重/体型測定・体型撮影・ミネラルウォーター・レンタルウェア/タオル・シャワーが含まれます（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "9LLDhTNTAw8Fn3Jq",
+        "name": "フルコミットプラスコース（3ヶ月24回）",
+        "membershipFee": 39800,
+        "price": 345600,
+        "sessionCount": "24",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 90,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131041",
+      "type": "city",
+      "name": "東京都新宿区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131041",
+      "cityName": "新宿区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131041",
+    "_cityName": "新宿区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "010",
+      "002",
+      "050",
+      "012",
+      "014",
+      "037",
+      "024",
+      "025"
+    ]
+  },
+  "/gyms/repupgym/monzennakacho": {
+    "id": "r16j9aXGrL3kLKyu",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "ElwmrYEE8mBvo8fg",
+    "slug": "monzennakacho",
+    "name": "門前仲町・木場店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "0",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験は無料です。新規体験の当日キャンセルは11,000円がかかります（利用規約・2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都江東区牡丹3丁目17-3",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "MSNG8lEXnte1vOIk",
+    "wardId": null,
+    "telephoneNumber": "",
+    "access": "門前仲町駅から徒歩6分",
+    "openingHours": "9:00〜24:00（年中無休）",
+    "url": "https://www.repgym.jp/monzennakatyo/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 11335 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "lUFxdRPqHpyQ2nTN",
+        "name": "LINE"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "josLUtWiR7R3bD0u",
+        "name": "マシン"
+      },
+      {
+        "id": "9vXTMYlGLAhlxdYf",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "OUh1NPDsJN84Fdax",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "BC1AXJpVLfMdQsXy",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "050",
+        "name": "LINE"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "037",
+        "name": "マシン"
+      },
+      {
+        "key": "024",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "clPe2Jo6nazxOPyD",
+        "name": "コミットプラスコース（2ヶ月16回）",
+        "membershipFee": 39800,
+        "price": 281600,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 60,
+        "note": "料金は税込で、コースは分割払いができます。別途入会金39,800円（税込）がかかります。コース表の時間は1回50分ですが、同じ料金欄に「※時間は1回60分（トレーニング等）」との注記もあります。初回体験は無料です。3ヶ月目以降はメンテナンス用のサブスクコースがあります（料金は公式サイトに記載がありません）。コースにはLINE食事管理・体重/体型測定・体型撮影・ミネラルウォーター・レンタルウェア/タオル・シャワーが含まれます（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "Xdo26CdQ1V9yj7iU",
+        "name": "フルコミットプラスコース（3ヶ月24回）",
+        "membershipFee": 39800,
+        "price": 345600,
+        "sessionCount": "24",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 90,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131083",
+      "type": "city",
+      "name": "東京都江東区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131083",
+      "cityName": "江東区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131083",
+    "_cityName": "江東区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "010",
+      "002",
+      "050",
+      "012",
+      "014",
+      "037",
+      "024",
+      "025"
+    ]
+  },
+  "/gyms/repupgym/ryogoku": {
+    "id": "RFlWRAuf6jLlFHzw",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "ElwmrYEE8mBvo8fg",
+    "slug": "ryogoku",
+    "name": "両国店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "0",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験は無料です。新規体験の当日キャンセルは11,000円がかかります（利用規約・2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都墨田区両国2丁目21-5 両国ダイカンプラザ806号室",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "uiE2Y7ua2KgSjeJx",
+    "wardId": null,
+    "telephoneNumber": "",
+    "access": "JR両国駅から徒歩1分・都営大江戸線両国駅から徒歩6分",
+    "openingHours": "9:00〜24:00（年中無休）",
+    "url": "https://www.repgym.jp/ryogoku/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 11335 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "lUFxdRPqHpyQ2nTN",
+        "name": "LINE"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "josLUtWiR7R3bD0u",
+        "name": "マシン"
+      },
+      {
+        "id": "9vXTMYlGLAhlxdYf",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "jGhktnwfrpV3tN6d",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "K0N0K99B4lO72dQe",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "050",
+        "name": "LINE"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "037",
+        "name": "マシン"
+      },
+      {
+        "key": "024",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "bI43IplutQrm0M2G",
+        "name": "コミットプラスコース（2ヶ月16回）",
+        "membershipFee": 39800,
+        "price": 281600,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 60,
+        "note": "料金は税込で、コースは分割払いができます。別途入会金39,800円（税込）がかかります。コース表の時間は1回50分ですが、同じ料金欄に「※時間は1回60分（トレーニング等）」との注記もあります。初回体験は無料です。3ヶ月目以降はメンテナンス用のサブスクコースがあります（料金は公式サイトに記載がありません）。コースにはLINE食事管理・体重/体型測定・体型撮影・ミネラルウォーター・レンタルウェア/タオル・シャワーが含まれます（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "wY5m31GtbBNe9bua",
+        "name": "フルコミットプラスコース（3ヶ月24回）",
+        "membershipFee": 39800,
+        "price": 345600,
+        "sessionCount": "24",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 90,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131075",
+      "type": "city",
+      "name": "東京都墨田区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131075",
+      "cityName": "墨田区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131075",
+    "_cityName": "墨田区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "010",
+      "002",
+      "050",
+      "012",
+      "014",
+      "037",
+      "024",
+      "025"
+    ]
+  },
+  "/gyms/repupgym/shibuya": {
+    "id": "nXWKsCkQ6wLpLN86",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "ElwmrYEE8mBvo8fg",
+    "slug": "shibuya",
+    "name": "渋谷店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "0",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験は無料です。新規体験の当日キャンセルは11,000円がかかります（利用規約・2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都渋谷区宇田川町36",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "Zah5tXFxnzZrEb9a",
+    "wardId": null,
+    "telephoneNumber": "",
+    "access": "公式サイトに記載がありません（詳細は店舗へお問い合わせください）",
+    "openingHours": "9:00〜24:00（年中無休）",
+    "url": "https://www.repgym.jp/shibuya/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 11335 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "lUFxdRPqHpyQ2nTN",
+        "name": "LINE"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "josLUtWiR7R3bD0u",
+        "name": "マシン"
+      },
+      {
+        "id": "9vXTMYlGLAhlxdYf",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "MNzcKMxatPfBVmqu",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "rwo48rD1gnHuUJOI",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "050",
+        "name": "LINE"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "037",
+        "name": "マシン"
+      },
+      {
+        "key": "024",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "GSG1bGlOJrdeYwGn",
+        "name": "コミットプラスコース（2ヶ月16回）",
+        "membershipFee": 39800,
+        "price": 281600,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 60,
+        "note": "料金は税込で、コースは分割払いができます。別途入会金39,800円（税込）がかかります。コース表の時間は1回50分ですが、同じ料金欄に「※時間は1回60分（トレーニング等）」との注記もあります。初回体験は無料です。3ヶ月目以降はメンテナンス用のサブスクコースがあります（料金は公式サイトに記載がありません）。コースにはLINE食事管理・体重/体型測定・体型撮影・ミネラルウォーター・レンタルウェア/タオル・シャワーが含まれます（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "oMNecrtKn4sJedSE",
+        "name": "フルコミットプラスコース（3ヶ月24回）",
+        "membershipFee": 39800,
+        "price": 345600,
+        "sessionCount": "24",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 90,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131130",
+      "type": "city",
+      "name": "東京都渋谷区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131130",
+      "cityName": "渋谷区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131130",
+    "_cityName": "渋谷区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "010",
+      "002",
+      "050",
+      "012",
+      "014",
+      "037",
+      "024",
+      "025"
+    ]
+  },
+  "/gyms/repupgym/gotanda": {
+    "id": "Z1YNi9gnIdtJh3C4",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "ElwmrYEE8mBvo8fg",
+    "slug": "gotanda",
+    "name": "五反田店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "0",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験は無料です。新規体験の当日キャンセルは11,000円がかかります（利用規約・2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都品川区東五反田5（番地以下は公式サイトに記載がありません）",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "SvjxSLWfc0bLYrUj",
+    "wardId": null,
+    "telephoneNumber": "",
+    "access": "公式サイトに記載がありません（詳細は店舗へお問い合わせください）",
+    "openingHours": "9:00〜24:00（年中無休）",
+    "url": "https://www.repgym.jp/gotanda/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 11335 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "lUFxdRPqHpyQ2nTN",
+        "name": "LINE"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "josLUtWiR7R3bD0u",
+        "name": "マシン"
+      },
+      {
+        "id": "9vXTMYlGLAhlxdYf",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "hx3eTD6oukfbH0bu",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "7FlC5MQSqjr7mOwQ",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "050",
+        "name": "LINE"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "037",
+        "name": "マシン"
+      },
+      {
+        "key": "024",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "Y5G5Xq0PskwBH8C2",
+        "name": "コミットプラスコース（2ヶ月16回）",
+        "membershipFee": 39800,
+        "price": 281600,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 60,
+        "note": "料金は税込で、コースは分割払いができます。別途入会金39,800円（税込）がかかります。コース表の時間は1回50分ですが、同じ料金欄に「※時間は1回60分（トレーニング等）」との注記もあります。初回体験は無料です。3ヶ月目以降はメンテナンス用のサブスクコースがあります（料金は公式サイトに記載がありません）。コースにはLINE食事管理・体重/体型測定・体型撮影・ミネラルウォーター・レンタルウェア/タオル・シャワーが含まれます（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "r16j9aXGrL3kLKyu",
+        "name": "フルコミットプラスコース（3ヶ月24回）",
+        "membershipFee": 39800,
+        "price": 345600,
+        "sessionCount": "24",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 90,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131091",
+      "type": "city",
+      "name": "東京都品川区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131091",
+      "cityName": "品川区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131091",
+    "_cityName": "品川区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "010",
+      "002",
+      "050",
+      "012",
+      "014",
+      "037",
+      "024",
+      "025"
+    ]
+  },
+  "/gyms/repupgym/shinjuku": {
+    "id": "udE0JWlxVHgLw5cZ",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "ElwmrYEE8mBvo8fg",
+    "slug": "shinjuku",
+    "name": "新宿店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "0",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験は無料です。新規体験の当日キャンセルは11,000円がかかります（利用規約・2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都新宿区西新宿7（番地以下は公式サイトに記載がありません）",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "AECLnx7SsJDNgj23",
+    "wardId": null,
+    "telephoneNumber": "",
+    "access": "公式サイトに記載がありません（詳細は店舗へお問い合わせください）",
+    "openingHours": "9:00〜24:00（年中無休）",
+    "url": "https://www.repgym.jp/shinjuku/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 11335 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "lUFxdRPqHpyQ2nTN",
+        "name": "LINE"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "josLUtWiR7R3bD0u",
+        "name": "マシン"
+      },
+      {
+        "id": "9vXTMYlGLAhlxdYf",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "RFlWRAuf6jLlFHzw",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "ymungFzR5mTpqWEE",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "050",
+        "name": "LINE"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "037",
+        "name": "マシン"
+      },
+      {
+        "key": "024",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "gsVCbkVeM8cnMwIK",
+        "name": "コミットプラスコース（2ヶ月16回）",
+        "membershipFee": 39800,
+        "price": 281600,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 60,
+        "note": "料金は税込で、コースは分割払いができます。別途入会金39,800円（税込）がかかります。コース表の時間は1回50分ですが、同じ料金欄に「※時間は1回60分（トレーニング等）」との注記もあります。初回体験は無料です。3ヶ月目以降はメンテナンス用のサブスクコースがあります（料金は公式サイトに記載がありません）。コースにはLINE食事管理・体重/体型測定・体型撮影・ミネラルウォーター・レンタルウェア/タオル・シャワーが含まれます（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "ZvRa2dFqYsxDGsAp",
+        "name": "フルコミットプラスコース（3ヶ月24回）",
+        "membershipFee": 39800,
+        "price": 345600,
+        "sessionCount": "24",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 90,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131041",
+      "type": "city",
+      "name": "東京都新宿区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131041",
+      "cityName": "新宿区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131041",
+    "_cityName": "新宿区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "010",
+      "002",
+      "050",
+      "012",
+      "014",
+      "037",
+      "024",
+      "025"
+    ]
+  },
+  "/gyms/repupgym/nakameguro": {
+    "id": "HaVBSkuFJMci3L1k",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "ElwmrYEE8mBvo8fg",
+    "slug": "nakameguro",
+    "name": "中目黒店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "0",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験は無料です。新規体験の当日キャンセルは11,000円がかかります（利用規約・2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都目黒区上目黒3丁目（番地以下は公式サイトに記載がありません）",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "C3ywOcr6pDgc1J5M",
+    "wardId": null,
+    "telephoneNumber": "",
+    "access": "公式サイトに記載がありません（詳細は店舗へお問い合わせください）",
+    "openingHours": "9:00〜24:00（年中無休）",
+    "url": "https://www.repgym.jp/nakameguro/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 11335 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "lUFxdRPqHpyQ2nTN",
+        "name": "LINE"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "josLUtWiR7R3bD0u",
+        "name": "マシン"
+      },
+      {
+        "id": "9vXTMYlGLAhlxdYf",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "l3UBwamDzHBt7ljJ",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "nXWKsCkQ6wLpLN86",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "050",
+        "name": "LINE"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "037",
+        "name": "マシン"
+      },
+      {
+        "key": "024",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "f2c5EfQ9Bdv38O3g",
+        "name": "コミットプラスコース（2ヶ月16回）",
+        "membershipFee": 39800,
+        "price": 281600,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 60,
+        "note": "料金は税込で、コースは分割払いができます。別途入会金39,800円（税込）がかかります。コース表の時間は1回50分ですが、同じ料金欄に「※時間は1回60分（トレーニング等）」との注記もあります。初回体験は無料です。3ヶ月目以降はメンテナンス用のサブスクコースがあります（料金は公式サイトに記載がありません）。コースにはLINE食事管理・体重/体型測定・体型撮影・ミネラルウォーター・レンタルウェア/タオル・シャワーが含まれます（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "hdRuLpj5KFdxqs1n",
+        "name": "フルコミットプラスコース（3ヶ月24回）",
+        "membershipFee": 39800,
+        "price": 345600,
+        "sessionCount": "24",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 90,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131105",
+      "type": "city",
+      "name": "東京都目黒区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131105",
+      "cityName": "目黒区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131105",
+    "_cityName": "目黒区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "010",
+      "002",
+      "050",
+      "012",
+      "014",
+      "037",
+      "024",
+      "025"
+    ]
+  },
+  "/gyms/repupgym/meguro": {
+    "id": "akFEEJSj7FCRP13X",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "ElwmrYEE8mBvo8fg",
+    "slug": "meguro",
+    "name": "目黒店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "0",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験は無料です。新規体験の当日キャンセルは11,000円がかかります（利用規約・2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都品川区上大崎2（番地以下は公式サイトに記載がありません）",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "SvjxSLWfc0bLYrUj",
+    "wardId": null,
+    "telephoneNumber": "",
+    "access": "公式サイトに記載がありません（詳細は店舗へお問い合わせください）",
+    "openingHours": "9:00〜20:00（年中無休）",
+    "url": "https://www.repgym.jp/meguro/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 11335 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "lUFxdRPqHpyQ2nTN",
+        "name": "LINE"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "josLUtWiR7R3bD0u",
+        "name": "マシン"
+      },
+      {
+        "id": "9vXTMYlGLAhlxdYf",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "wn5l2f7P4baFrpF6",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "UyBMIzLaak69iCS7",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "050",
+        "name": "LINE"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "037",
+        "name": "マシン"
+      },
+      {
+        "key": "024",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "WyoJ8lLoRYHRfcVc",
+        "name": "コミットプラスコース（2ヶ月16回）",
+        "membershipFee": 39800,
+        "price": 281600,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 60,
+        "note": "料金は税込で、コースは分割払いができます。別途入会金39,800円（税込）がかかります。コース表の時間は1回50分ですが、同じ料金欄に「※時間は1回60分（トレーニング等）」との注記もあります。初回体験は無料です。3ヶ月目以降はメンテナンス用のサブスクコースがあります（料金は公式サイトに記載がありません）。コースにはLINE食事管理・体重/体型測定・体型撮影・ミネラルウォーター・レンタルウェア/タオル・シャワーが含まれます（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "xzWaYMw2XVnAOXup",
+        "name": "フルコミットプラスコース（3ヶ月24回）",
+        "membershipFee": 39800,
+        "price": 345600,
+        "sessionCount": "24",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 90,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131091",
+      "type": "city",
+      "name": "東京都品川区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131091",
+      "cityName": "品川区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131091",
+    "_cityName": "品川区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "010",
+      "002",
+      "050",
+      "012",
+      "014",
+      "037",
+      "024",
+      "025"
+    ]
+  },
+  "/gyms/repupgym/umeda": {
+    "id": "ew74D164hII6qTWD",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "ElwmrYEE8mBvo8fg",
+    "slug": "umeda",
+    "name": "梅田店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "0",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験は無料です。新規体験の当日キャンセルは11,000円がかかります（利用規約・2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "大阪府大阪市北区堂山町12",
+    "prefectureId": "UptLMDM8jjHNX7lf",
+    "cityId": "8k2rlRCQRzIyxI9t",
+    "wardId": "TsPrYdikSp58ZNM7",
+    "telephoneNumber": "",
+    "access": "公式サイトに記載がありません（詳細は店舗へお問い合わせください）",
+    "openingHours": "9:00〜24:00（年中無休）",
+    "url": "https://www.repgym.jp/umeda/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 11335 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "lUFxdRPqHpyQ2nTN",
+        "name": "LINE"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "josLUtWiR7R3bD0u",
+        "name": "マシン"
+      },
+      {
+        "id": "9vXTMYlGLAhlxdYf",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "OlhklVSTtYYNDv3W",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "xwxh0itBVxg0T6fJ",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "050",
+        "name": "LINE"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "037",
+        "name": "マシン"
+      },
+      {
+        "key": "024",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "Z1YNi9gnIdtJh3C4",
+        "name": "コミットプラスコース（2ヶ月16回）",
+        "membershipFee": 39800,
+        "price": 281600,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 60,
+        "note": "料金は税込で、コースは分割払いができます。別途入会金39,800円（税込）がかかります。コース表の時間は1回50分ですが、同じ料金欄に「※時間は1回60分（トレーニング等）」との注記もあります。初回体験は無料です。3ヶ月目以降はメンテナンス用のサブスクコースがあります（料金は公式サイトに記載がありません）。コースにはLINE食事管理・体重/体型測定・体型撮影・ミネラルウォーター・レンタルウェア/タオル・シャワーが含まれます（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "S6VsvEo6jmJf08jH",
+        "name": "フルコミットプラスコース（3ヶ月24回）",
+        "membershipFee": 39800,
+        "price": 345600,
+        "sessionCount": "24",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 90,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "271004",
+      "type": "city",
+      "name": "大阪府大阪市",
+      "prefCode": "270008",
+      "prefName": "大阪府",
+      "cityCode": "271004",
+      "cityName": "大阪市",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "UptLMDM8jjHNX7lf",
+      "updatedAt": "2025-10-23T06:06:17.996Z",
+      "createdAt": "2025-10-23T06:06:17.996Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.993Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "270008",
+      "type": "pref",
+      "name": "大阪府",
+      "kana": "ｵｵｻｶﾌ",
+      "prefCode": "270008",
+      "prefKana": "ｵｵｻｶﾌ",
+      "prefName": "大阪府",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": {
+      "id": "TsPrYdikSp58ZNM7",
+      "updatedAt": "2025-10-23T06:09:12.125Z",
+      "createdAt": "2025-10-23T06:09:12.125Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:09:12.121Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "271276",
+      "type": "ward",
+      "name": "大阪府大阪市北区",
+      "kana": "ｵｵｻｶﾌｵｵｻｶｼｷﾀｸ",
+      "prefCode": "270008",
+      "prefKana": "ｵｵｻｶﾌ",
+      "prefName": "大阪府",
+      "cityCode": "271004",
+      "cityName": "大阪市",
+      "cityKana": "ｵｵｻｶｼ",
+      "wardName": "北区",
+      "wardKana": "ｷﾀｸ"
+    },
+    "_prefCode": "270008",
+    "_prefName": "大阪府",
+    "_cityCode": "271004",
+    "_cityName": "大阪市",
+    "_wardCode": "271276",
+    "_wardName": "北区",
+    "_tagKeys": [
+      "010",
+      "002",
+      "050",
+      "012",
+      "014",
+      "037",
+      "024",
+      "025"
+    ]
+  },
+  "/gyms/repupgym/shinsaibashi": {
+    "id": "9ah3gh7euVWPnoih",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "ElwmrYEE8mBvo8fg",
+    "slug": "shinsaibashi",
+    "name": "心斎橋店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "0",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験は無料です。新規体験の当日キャンセルは11,000円がかかります（利用規約・2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "大阪府大阪市中央区南船場4（番地以下は公式サイトに記載がありません）",
+    "prefectureId": "UptLMDM8jjHNX7lf",
+    "cityId": "8k2rlRCQRzIyxI9t",
+    "wardId": "y9Ks5ySpC0ryIVge",
+    "telephoneNumber": "",
+    "access": "公式サイトに記載がありません（詳細は店舗へお問い合わせください）",
+    "openingHours": "9:00〜24:00（年中無休）",
+    "url": "https://www.repgym.jp/shinsaibashi/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 11335 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "lUFxdRPqHpyQ2nTN",
+        "name": "LINE"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "josLUtWiR7R3bD0u",
+        "name": "マシン"
+      },
+      {
+        "id": "9vXTMYlGLAhlxdYf",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "OceUhryKxXfPrYwP",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "4DnUmdSsr1Lwnl4N",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "050",
+        "name": "LINE"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "037",
+        "name": "マシン"
+      },
+      {
+        "key": "024",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "k3xc8SpsHG8gAPVi",
+        "name": "コミットプラスコース（2ヶ月16回）",
+        "membershipFee": 39800,
+        "price": 281600,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 60,
+        "note": "料金は税込で、コースは分割払いができます。別途入会金39,800円（税込）がかかります。コース表の時間は1回50分ですが、同じ料金欄に「※時間は1回60分（トレーニング等）」との注記もあります。初回体験は無料です。3ヶ月目以降はメンテナンス用のサブスクコースがあります（料金は公式サイトに記載がありません）。コースにはLINE食事管理・体重/体型測定・体型撮影・ミネラルウォーター・レンタルウェア/タオル・シャワーが含まれます（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "udE0JWlxVHgLw5cZ",
+        "name": "フルコミットプラスコース（3ヶ月24回）",
+        "membershipFee": 39800,
+        "price": 345600,
+        "sessionCount": "24",
+        "numberOfTimes": null,
+        "minutes": 50,
+        "days": 90,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "271004",
+      "type": "city",
+      "name": "大阪府大阪市",
+      "prefCode": "270008",
+      "prefName": "大阪府",
+      "cityCode": "271004",
+      "cityName": "大阪市",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "UptLMDM8jjHNX7lf",
+      "updatedAt": "2025-10-23T06:06:17.996Z",
+      "createdAt": "2025-10-23T06:06:17.996Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.993Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "270008",
+      "type": "pref",
+      "name": "大阪府",
+      "kana": "ｵｵｻｶﾌ",
+      "prefCode": "270008",
+      "prefKana": "ｵｵｻｶﾌ",
+      "prefName": "大阪府",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": {
+      "id": "y9Ks5ySpC0ryIVge",
+      "updatedAt": "2025-10-23T06:09:12.178Z",
+      "createdAt": "2025-10-23T06:09:12.178Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:09:12.172Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "271284",
+      "type": "ward",
+      "name": "大阪府大阪市中央区",
+      "kana": "ｵｵｻｶﾌｵｵｻｶｼﾁｭｳｵｳｸ",
+      "prefCode": "270008",
+      "prefKana": "ｵｵｻｶﾌ",
+      "prefName": "大阪府",
+      "cityCode": "271004",
+      "cityName": "大阪市",
+      "cityKana": "ｵｵｻｶｼ",
+      "wardName": "中央区",
+      "wardKana": "ﾁｭｳｵｳｸ"
+    },
+    "_prefCode": "270008",
+    "_prefName": "大阪府",
+    "_cityCode": "271004",
+    "_cityName": "大阪市",
+    "_wardCode": "271284",
+    "_wardName": "中央区",
+    "_tagKeys": [
+      "010",
+      "002",
+      "050",
+      "012",
+      "014",
+      "037",
+      "024",
+      "025"
+    ]
+  },
+  "/gyms/estretch/daikanyama": {
+    "id": "sE836dJCMDH4Z5vq",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "2TrrBwyMZDrXqDjr",
+    "slug": "daikanyama",
+    "name": "代官山店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "3300",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験（60分）3,300円は当日入会で全額キャッシュバックされます。カウンセリング・姿勢分析のみは無料です（2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都渋谷区代官山町14-9 ヴァイシャーリー2F",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "Zah5tXFxnzZrEb9a",
+    "wardId": null,
+    "telephoneNumber": "03-6416-1291",
+    "access": "東急東横線 代官山駅から徒歩3分・JR山手線 恵比寿駅から徒歩8分",
+    "openingHours": "平日・土日・祝日 8:00〜22:00\n定休日：なし",
+    "url": "https://e-stretch.jp/shop/daikanyama",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 13815 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "Tqll7BnOdBHfAA2e",
+        "name": "トレーナー指名あり(有料)"
+      },
+      {
+        "id": "403vA5xN3ljygtXt",
+        "name": "姿勢改善"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      },
+      {
+        "id": "YaZpHT0bvjTrrmI8",
+        "name": "健康・体型維持"
+      },
+      {
+        "id": "bQwY8HlcHG0GMlZK",
+        "name": "運動不足解消"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "X5xxsHXbnnFIVYId",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "paid"
+      },
+      {
+        "id": "9s84NLzomrHYPdhp",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "paid"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "022",
+        "name": "トレーナー指名あり(有料)"
+      },
+      {
+        "key": "028",
+        "name": "姿勢改善"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      },
+      {
+        "key": "031",
+        "name": "健康・体型維持"
+      },
+      {
+        "key": "032",
+        "name": "運動不足解消"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "rlQ0HuKvlBKyWHyg",
+        "name": "2ヶ月コース（全16回）",
+        "membershipFee": 33000,
+        "price": 158400,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 180,
+        "note": "料金は全4店舗共通・税込です。入会金33,000円は初回体験当日の入会で無料になります。初回体験（60分）は3,300円で、当日入会で全額キャッシュバックされます。カウンセリング（ヒアリング・姿勢分析）のみは無料です。有効期限は2・3・4ヶ月コースが6ヶ月、6ヶ月コースが12ヶ月です。3ヶ月・4ヶ月・6ヶ月コースはプロテイン付きです。指名料は1回1,100円〜（トレーナーにより異なる）、ウェア・タオルのレンタル一式は1回300円です。支払いは現金・各種クレジットカードで、分割払いもできます（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "xzCaQl7BlmVcMJTQ",
+        "name": "3ヶ月コース（全24回）",
+        "membershipFee": 33000,
+        "price": 224400,
+        "sessionCount": "24",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 180,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "HaVBSkuFJMci3L1k",
+        "name": "4ヶ月コース（全32回）",
+        "membershipFee": 33000,
+        "price": 281600,
+        "sessionCount": "32",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 180,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "XSjtSmKqHtJOYvAw",
+        "name": "6ヶ月コース（全48回）",
+        "membershipFee": 33000,
+        "price": 396000,
+        "sessionCount": "48",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 365,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131130",
+      "type": "city",
+      "name": "東京都渋谷区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131130",
+      "cityName": "渋谷区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131130",
+    "_cityName": "渋谷区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "022",
+      "028",
+      "025",
+      "031",
+      "032"
+    ]
+  },
+  "/gyms/estretch/otemachi": {
+    "id": "Q1XTmvyDaEwvIO2N",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "2TrrBwyMZDrXqDjr",
+    "slug": "otemachi",
+    "name": "大手町店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "3300",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験（60分）3,300円は当日入会で全額キャッシュバックされます。カウンセリング・姿勢分析のみは無料です（2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都千代田区神田錦町3-7-2 フジタビル3F",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "4qP87XRnzmSNqEs9",
+    "wardId": null,
+    "telephoneNumber": "03-5577-4872",
+    "access": "竹橋駅（1b出口）から徒歩3分・神保町駅（A9出口）から徒歩4分・大手町駅（C2b出口）から徒歩9分",
+    "openingHours": "平日・土日・祝日 8:00〜22:00\n定休日：なし",
+    "url": "https://e-stretch.jp/shop/otemachi",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 13815 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "Tqll7BnOdBHfAA2e",
+        "name": "トレーナー指名あり(有料)"
+      },
+      {
+        "id": "403vA5xN3ljygtXt",
+        "name": "姿勢改善"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      },
+      {
+        "id": "YaZpHT0bvjTrrmI8",
+        "name": "健康・体型維持"
+      },
+      {
+        "id": "bQwY8HlcHG0GMlZK",
+        "name": "運動不足解消"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "R1i7fCaklkzMSQhl",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "paid"
+      },
+      {
+        "id": "JU4ZsG5NOUaiocsW",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "paid"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "022",
+        "name": "トレーナー指名あり(有料)"
+      },
+      {
+        "key": "028",
+        "name": "姿勢改善"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      },
+      {
+        "key": "031",
+        "name": "健康・体型維持"
+      },
+      {
+        "key": "032",
+        "name": "運動不足解消"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "Pl6Y07SIBf0EfPKZ",
+        "name": "2ヶ月コース（全16回）",
+        "membershipFee": 33000,
+        "price": 158400,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 180,
+        "note": "料金は全4店舗共通・税込です。入会金33,000円は初回体験当日の入会で無料になります。初回体験（60分）は3,300円で、当日入会で全額キャッシュバックされます。カウンセリング（ヒアリング・姿勢分析）のみは無料です。有効期限は2・3・4ヶ月コースが6ヶ月、6ヶ月コースが12ヶ月です。3ヶ月・4ヶ月・6ヶ月コースはプロテイン付きです。指名料は1回1,100円〜（トレーナーにより異なる）、ウェア・タオルのレンタル一式は1回300円です。支払いは現金・各種クレジットカードで、分割払いもできます（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "akFEEJSj7FCRP13X",
+        "name": "3ヶ月コース（全24回）",
+        "membershipFee": 33000,
+        "price": 224400,
+        "sessionCount": "24",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 180,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "jWGyltg4p7BKfsSU",
+        "name": "4ヶ月コース（全32回）",
+        "membershipFee": 33000,
+        "price": 281600,
+        "sessionCount": "32",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 180,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "Nch3urubJEyqmtVO",
+        "name": "6ヶ月コース（全48回）",
+        "membershipFee": 33000,
+        "price": 396000,
+        "sessionCount": "48",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 365,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131016",
+      "type": "city",
+      "name": "東京都千代田区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131016",
+      "cityName": "千代田区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131016",
+    "_cityName": "千代田区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "022",
+      "028",
+      "025",
+      "031",
+      "032"
+    ]
+  },
+  "/gyms/estretch/shirokanedai": {
+    "id": "qezmujBxoFuaekyl",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "2TrrBwyMZDrXqDjr",
+    "slug": "shirokanedai",
+    "name": "白金台店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "3300",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験（60分）3,300円は当日入会で全額キャッシュバックされます。カウンセリング・姿勢分析のみは無料です（2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都港区白金台5-13-31 白井ビル1F",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "x9klJ69odfNKcYFN",
+    "wardId": null,
+    "telephoneNumber": "03-5422-9130",
+    "access": "白金台駅（1番出口）から徒歩5分・JR目黒駅から徒歩11分・白金台五丁目バス停から徒歩2分",
+    "openingHours": "平日・土曜・祝日 8:00〜22:00\n定休日：火曜日（日曜の営業時間は公式サイトに記載がありません）",
+    "url": "https://e-stretch.jp/shop/shirokanedai",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 13815 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "Tqll7BnOdBHfAA2e",
+        "name": "トレーナー指名あり(有料)"
+      },
+      {
+        "id": "403vA5xN3ljygtXt",
+        "name": "姿勢改善"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      },
+      {
+        "id": "YaZpHT0bvjTrrmI8",
+        "name": "健康・体型維持"
+      },
+      {
+        "id": "bQwY8HlcHG0GMlZK",
+        "name": "運動不足解消"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "gJCVCEPxraUnShdB",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "paid"
+      },
+      {
+        "id": "9ah3gh7euVWPnoih",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "paid"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "022",
+        "name": "トレーナー指名あり(有料)"
+      },
+      {
+        "key": "028",
+        "name": "姿勢改善"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      },
+      {
+        "key": "031",
+        "name": "健康・体型維持"
+      },
+      {
+        "key": "032",
+        "name": "運動不足解消"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "ew74D164hII6qTWD",
+        "name": "2ヶ月コース（全16回）",
+        "membershipFee": 33000,
+        "price": 158400,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 180,
+        "note": "料金は全4店舗共通・税込です。入会金33,000円は初回体験当日の入会で無料になります。初回体験（60分）は3,300円で、当日入会で全額キャッシュバックされます。カウンセリング（ヒアリング・姿勢分析）のみは無料です。有効期限は2・3・4ヶ月コースが6ヶ月、6ヶ月コースが12ヶ月です。3ヶ月・4ヶ月・6ヶ月コースはプロテイン付きです。指名料は1回1,100円〜（トレーナーにより異なる）、ウェア・タオルのレンタル一式は1回300円です。支払いは現金・各種クレジットカードで、分割払いもできます（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "TJ6pC9xGNKpe5bM1",
+        "name": "3ヶ月コース（全24回）",
+        "membershipFee": 33000,
+        "price": 224400,
+        "sessionCount": "24",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 180,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "C5K4FJmD0bKXFWff",
+        "name": "4ヶ月コース（全32回）",
+        "membershipFee": 33000,
+        "price": 281600,
+        "sessionCount": "32",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 180,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "aWI0x9rNzJbyVAJ7",
+        "name": "6ヶ月コース（全48回）",
+        "membershipFee": 33000,
+        "price": 396000,
+        "sessionCount": "48",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 365,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131032",
+      "type": "city",
+      "name": "東京都港区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131032",
+      "cityName": "港区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131032",
+    "_cityName": "港区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "022",
+      "028",
+      "025",
+      "031",
+      "032"
+    ]
+  },
+  "/gyms/estretch/shinsaibashi": {
+    "id": "MD59cv7Ms15oRjsF",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "2TrrBwyMZDrXqDjr",
+    "slug": "shinsaibashi",
+    "name": "心斎橋店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "3300",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験（60分）3,300円は当日入会で全額キャッシュバックされます。カウンセリング・姿勢分析のみは無料です（2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "大阪府大阪市中央区南船場4-13-18 四ツ橋FYSビル5階",
+    "prefectureId": "UptLMDM8jjHNX7lf",
+    "cityId": "8k2rlRCQRzIyxI9t",
+    "wardId": "y9Ks5ySpC0ryIVge",
+    "telephoneNumber": "06-6245-6156",
+    "access": "心斎橋駅から徒歩2分",
+    "openingHours": "平日・土日・祝日 8:00〜22:00\n定休日：火曜日",
+    "url": "https://e-stretch.jp/shop/shinsaibashi",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 13815 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "Tqll7BnOdBHfAA2e",
+        "name": "トレーナー指名あり(有料)"
+      },
+      {
+        "id": "403vA5xN3ljygtXt",
+        "name": "姿勢改善"
+      },
+      {
+        "id": "2oBS6TpcnxuMKrPw",
+        "name": "ボディシェイプ"
+      },
+      {
+        "id": "YaZpHT0bvjTrrmI8",
+        "name": "健康・体型維持"
+      },
+      {
+        "id": "bQwY8HlcHG0GMlZK",
+        "name": "運動不足解消"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "ZOPfizhTilpkiPHz",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "paid"
+      },
+      {
+        "id": "mVkqsVmH6RlzL6lv",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "paid"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "022",
+        "name": "トレーナー指名あり(有料)"
+      },
+      {
+        "key": "028",
+        "name": "姿勢改善"
+      },
+      {
+        "key": "025",
+        "name": "ボディシェイプ"
+      },
+      {
+        "key": "031",
+        "name": "健康・体型維持"
+      },
+      {
+        "key": "032",
+        "name": "運動不足解消"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "Q3p7JFMoYSnOMvrq",
+        "name": "2ヶ月コース（全16回）",
+        "membershipFee": 33000,
+        "price": 158400,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 180,
+        "note": "料金は全4店舗共通・税込です。入会金33,000円は初回体験当日の入会で無料になります。初回体験（60分）は3,300円で、当日入会で全額キャッシュバックされます。カウンセリング（ヒアリング・姿勢分析）のみは無料です。有効期限は2・3・4ヶ月コースが6ヶ月、6ヶ月コースが12ヶ月です。3ヶ月・4ヶ月・6ヶ月コースはプロテイン付きです。指名料は1回1,100円〜（トレーナーにより異なる）、ウェア・タオルのレンタル一式は1回300円です。支払いは現金・各種クレジットカードで、分割払いもできます（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "3QVvTuW9rHyrP77y",
+        "name": "3ヶ月コース（全24回）",
+        "membershipFee": 33000,
+        "price": 224400,
+        "sessionCount": "24",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 180,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "hHnxUAgFTZNHCdQo",
+        "name": "4ヶ月コース（全32回）",
+        "membershipFee": 33000,
+        "price": 281600,
+        "sessionCount": "32",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 180,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "bgXhCJSiUi2VDZ8F",
+        "name": "6ヶ月コース（全48回）",
+        "membershipFee": 33000,
+        "price": 396000,
+        "sessionCount": "48",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 365,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "271004",
+      "type": "city",
+      "name": "大阪府大阪市",
+      "prefCode": "270008",
+      "prefName": "大阪府",
+      "cityCode": "271004",
+      "cityName": "大阪市",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "UptLMDM8jjHNX7lf",
+      "updatedAt": "2025-10-23T06:06:17.996Z",
+      "createdAt": "2025-10-23T06:06:17.996Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.993Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "270008",
+      "type": "pref",
+      "name": "大阪府",
+      "kana": "ｵｵｻｶﾌ",
+      "prefCode": "270008",
+      "prefKana": "ｵｵｻｶﾌ",
+      "prefName": "大阪府",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": {
+      "id": "y9Ks5ySpC0ryIVge",
+      "updatedAt": "2025-10-23T06:09:12.178Z",
+      "createdAt": "2025-10-23T06:09:12.178Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:09:12.172Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "271284",
+      "type": "ward",
+      "name": "大阪府大阪市中央区",
+      "kana": "ｵｵｻｶﾌｵｵｻｶｼﾁｭｳｵｳｸ",
+      "prefCode": "270008",
+      "prefKana": "ｵｵｻｶﾌ",
+      "prefName": "大阪府",
+      "cityCode": "271004",
+      "cityName": "大阪市",
+      "cityKana": "ｵｵｻｶｼ",
+      "wardName": "中央区",
+      "wardKana": "ﾁｭｳｵｳｸ"
+    },
+    "_prefCode": "270008",
+    "_prefName": "大阪府",
+    "_cityCode": "271004",
+    "_cityName": "大阪市",
+    "_wardCode": "271284",
+    "_wardName": "中央区",
+    "_tagKeys": [
+      "022",
+      "028",
+      "025",
+      "031",
+      "032"
+    ]
+  },
+  "/gyms/dandyhouse/ginza": {
+    "id": "a8CCWaRSIvCpsZR0",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "DYazmDtlRyIS4YUh",
+    "slug": "ginza",
+    "name": "銀座店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "5500",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験は5,500円です（税込・2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都中央区銀座5-10-2 GINZA MISS PARIS 7F",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "QBBygE1DaY5PTVaj",
+    "wardId": null,
+    "telephoneNumber": "03-6757-6521",
+    "access": "銀座駅A5出口から徒歩1分・東銀座駅A1出口からすぐ",
+    "openingHours": "平日 11:00〜21:00\n土日祝 10:00〜19:00",
+    "url": "https://www.dandy-house-dc.jp/salon/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 13513 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "2QXooMFohdFJsYK1",
+        "name": "ダイエット"
+      },
+      {
+        "id": "oylaxmMOwY6ixkNg",
+        "name": "アンチエイジング"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "023",
+        "name": "ダイエット"
+      },
+      {
+        "key": "029",
+        "name": "アンチエイジング"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "sE836dJCMDH4Z5vq",
+        "name": "ダイエットコース スピーディー（1ヶ月8回・週2回）",
+        "membershipFee": 33000,
+        "price": 132000,
+        "sessionCount": "8",
+        "numberOfTimes": null,
+        "minutes": null,
+        "days": 30,
+        "note": "料金は税込です。ダイエットコースは別途入会金33,000円がかかります。1回あたりの料金はスピーディー・エクセレントが16,500円、インテリジェンスプラスが26,400円と公式に記載されています。部分集中コース（大胸筋引き締め34,100円・シックスパック26,400円・逆三角形ボディ26,400円・シャープフェイス25,300円）、プラチナエイジングコース（1回26,400円〜）もあります。初回体験は5,500円です。なお、公式FAQには「短いコースで161,680円（税込み）」との記載もあり、料金ページの金額（スピーディー132,000円＋入会金33,000円）とは一致しません（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "bMIFrTLcGCOl2n4g",
+        "name": "ダイエットコース エクセレント（2ヶ月16回・週2回）",
+        "membershipFee": 33000,
+        "price": 264000,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": null,
+        "days": 60,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "F1FtNXscWbO7A0RG",
+        "name": "ダイエットコース＋特別ワークアウト インテリジェンスプラス（2ヶ月8回・週1回）",
+        "membershipFee": 33000,
+        "price": 211200,
+        "sessionCount": "8",
+        "numberOfTimes": null,
+        "minutes": null,
+        "days": 60,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131024",
+      "type": "city",
+      "name": "東京都中央区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131024",
+      "cityName": "中央区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131024",
+    "_cityName": "中央区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "002",
+      "012",
+      "023",
+      "029"
+    ]
+  },
+  "/gyms/dandyhouse/shinjuku": {
+    "id": "sLk7G8WNWZuk5dnI",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "DYazmDtlRyIS4YUh",
+    "slug": "shinjuku",
+    "name": "新宿店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "5500",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験は5,500円です（税込・2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都新宿区西新宿1-18-17 ラウンドクロス西新宿5F",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "AECLnx7SsJDNgj23",
+    "wardId": null,
+    "telephoneNumber": "03-5909-8541",
+    "access": "最寄り駅：新宿駅（JR・丸ノ内線・小田急線・京王線）・西武新宿駅",
+    "openingHours": "平日 12:30〜21:00\n土日祝 10:00〜19:00",
+    "url": "https://www.dandy-house-dc.jp/salon/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 13513 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "2QXooMFohdFJsYK1",
+        "name": "ダイエット"
+      },
+      {
+        "id": "oylaxmMOwY6ixkNg",
+        "name": "アンチエイジング"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "023",
+        "name": "ダイエット"
+      },
+      {
+        "key": "029",
+        "name": "アンチエイジング"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "IeKmDmiyDlVQJCdW",
+        "name": "ダイエットコース スピーディー（1ヶ月8回・週2回）",
+        "membershipFee": 33000,
+        "price": 132000,
+        "sessionCount": "8",
+        "numberOfTimes": null,
+        "minutes": null,
+        "days": 30,
+        "note": "料金は税込です。ダイエットコースは別途入会金33,000円がかかります。1回あたりの料金はスピーディー・エクセレントが16,500円、インテリジェンスプラスが26,400円と公式に記載されています。部分集中コース（大胸筋引き締め34,100円・シックスパック26,400円・逆三角形ボディ26,400円・シャープフェイス25,300円）、プラチナエイジングコース（1回26,400円〜）もあります。初回体験は5,500円です。なお、公式FAQには「短いコースで161,680円（税込み）」との記載もあり、料金ページの金額（スピーディー132,000円＋入会金33,000円）とは一致しません（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "Zr56RW5gCvyo5uiy",
+        "name": "ダイエットコース エクセレント（2ヶ月16回・週2回）",
+        "membershipFee": 33000,
+        "price": 264000,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": null,
+        "days": 60,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "DVRnQ5KeYX8wYv22",
+        "name": "ダイエットコース＋特別ワークアウト インテリジェンスプラス（2ヶ月8回・週1回）",
+        "membershipFee": 33000,
+        "price": 211200,
+        "sessionCount": "8",
+        "numberOfTimes": null,
+        "minutes": null,
+        "days": 60,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131041",
+      "type": "city",
+      "name": "東京都新宿区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131041",
+      "cityName": "新宿区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131041",
+    "_cityName": "新宿区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "002",
+      "012",
+      "023",
+      "029"
+    ]
+  },
+  "/gyms/dandyhouse/umeda": {
+    "id": "mX8MIRPLt2lBPvNg",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "DYazmDtlRyIS4YUh",
+    "slug": "umeda",
+    "name": "梅田店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "5500",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "",
+    "trialPlanSupplement": "初回体験は5,500円です（税込・2026年12月2日 公式確認）。",
+    "trialTrainingRequiredItems": "",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "大阪府大阪市北区曽根崎2-2-18 ミスパリシャトー4F",
+    "prefectureId": "UptLMDM8jjHNX7lf",
+    "cityId": "8k2rlRCQRzIyxI9t",
+    "wardId": "TsPrYdikSp58ZNM7",
+    "telephoneNumber": "06-4967-5555",
+    "access": "最寄り駅：大阪駅・北新地駅・大阪梅田駅・梅田駅・西梅田駅・東梅田駅（東梅田駅から御堂筋沿いに約100m）",
+    "openingHours": "平日 11:00〜20:00\n土日祝 10:00〜19:00",
+    "url": "https://www.dandy-house-dc.jp/salon/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "_aspPending": "ASP: afb 13513 承認後に affiliateLink を設置",
+    "catchcopy": "",
+    "lead": "",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "jIvw9PJp2YTGI8os",
+        "name": "シャワー"
+      },
+      {
+        "id": "2QXooMFohdFJsYK1",
+        "name": "ダイエット"
+      },
+      {
+        "id": "oylaxmMOwY6ixkNg",
+        "name": "アンチエイジング"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "012",
+        "name": "シャワー"
+      },
+      {
+        "key": "023",
+        "name": "ダイエット"
+      },
+      {
+        "key": "029",
+        "name": "アンチエイジング"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "QE9NFEdJkqmbd83A",
+        "name": "ダイエットコース スピーディー（1ヶ月8回・週2回）",
+        "membershipFee": 33000,
+        "price": 132000,
+        "sessionCount": "8",
+        "numberOfTimes": null,
+        "minutes": null,
+        "days": 30,
+        "note": "料金は税込です。ダイエットコースは別途入会金33,000円がかかります。1回あたりの料金はスピーディー・エクセレントが16,500円、インテリジェンスプラスが26,400円と公式に記載されています。部分集中コース（大胸筋引き締め34,100円・シックスパック26,400円・逆三角形ボディ26,400円・シャープフェイス25,300円）、プラチナエイジングコース（1回26,400円〜）もあります。初回体験は5,500円です。なお、公式FAQには「短いコースで161,680円（税込み）」との記載もあり、料金ページの金額（スピーディー132,000円＋入会金33,000円）とは一致しません（2026年12月2日 公式確認）。",
+        "isRecommended": false
+      },
+      {
+        "id": "Q1XTmvyDaEwvIO2N",
+        "name": "ダイエットコース エクセレント（2ヶ月16回・週2回）",
+        "membershipFee": 33000,
+        "price": 264000,
+        "sessionCount": "16",
+        "numberOfTimes": null,
+        "minutes": null,
+        "days": 60,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "aKeYu1q5TVGER2Y3",
+        "name": "ダイエットコース＋特別ワークアウト インテリジェンスプラス（2ヶ月8回・週1回）",
+        "membershipFee": 33000,
+        "price": 211200,
+        "sessionCount": "8",
+        "numberOfTimes": null,
+        "minutes": null,
+        "days": 60,
+        "note": null,
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "271004",
+      "type": "city",
+      "name": "大阪府大阪市",
+      "prefCode": "270008",
+      "prefName": "大阪府",
+      "cityCode": "271004",
+      "cityName": "大阪市",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "UptLMDM8jjHNX7lf",
+      "updatedAt": "2025-10-23T06:06:17.996Z",
+      "createdAt": "2025-10-23T06:06:17.996Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.993Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "270008",
+      "type": "pref",
+      "name": "大阪府",
+      "kana": "ｵｵｻｶﾌ",
+      "prefCode": "270008",
+      "prefKana": "ｵｵｻｶﾌ",
+      "prefName": "大阪府",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": {
+      "id": "TsPrYdikSp58ZNM7",
+      "updatedAt": "2025-10-23T06:09:12.125Z",
+      "createdAt": "2025-10-23T06:09:12.125Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:09:12.121Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "271276",
+      "type": "ward",
+      "name": "大阪府大阪市北区",
+      "kana": "ｵｵｻｶﾌｵｵｻｶｼｷﾀｸ",
+      "prefCode": "270008",
+      "prefKana": "ｵｵｻｶﾌ",
+      "prefName": "大阪府",
+      "cityCode": "271004",
+      "cityName": "大阪市",
+      "cityKana": "ｵｵｻｶｼ",
+      "wardName": "北区",
+      "wardKana": "ｷﾀｸ"
+    },
+    "_prefCode": "270008",
+    "_prefName": "大阪府",
+    "_cityCode": "271004",
+    "_cityName": "大阪市",
+    "_wardCode": "271276",
+    "_wardName": "北区",
+    "_tagKeys": [
+      "002",
+      "012",
+      "023",
+      "029"
+    ]
   }
 }

@@ -215,6 +215,11 @@ const BRAND_ARTICLE_BY_NAME: [RegExp, string, string][] = [
   // 2026-12-02: ライノジム・SPACE GYM の受け皿記事（掲載ジムの名前で照合）
   [/^(ライノジム|RHINO ?GYM)/i, "/articles/brand/rhino-gym", "ライノジム（RHINO GYM）"],
   [/^(SPACE ?GYM|スペースジム)/i, "/articles/brand/space-gym", "SPACE GYM（スペースジム）"],
+  // 2026-12-02: ASP② 新規掲載のブランド記事（掲載ジムの名前で照合）
+  [/^(Runway|ランウェイ)/i, "/articles/brand/runway", "Runway（ランウェイ）"],
+  [/^(REP ?UP ?GYM|レップアップ)/i, "/articles/brand/repupgym", "REP UP GYM（レップアップジム）"],
+  [/^(E-?STRETCH|イーストレッチ)/i, "/articles/brand/estretch", "E-STRETCH GYM（イーストレッチジム）"],
+  [/^ダンディハウス ?PERSONAL ?GYM/i, "/articles/brand/dandyhouse", "ダンディハウス PERSONAL GYM"],
 ];
 export function brandArticleForGymName(name: string): { href: string; name: string } | null {
   const n = (name || "").trim();

@@ -124,7 +124,7 @@
  "/articles/station/okazaki": "2026-11-02",
  "/articles/station/omiya": "2026-11-12",
  "/articles/station/omotesando": "2026-11-27",
- "/articles/station/roppongi": "2026-11-27",
+ "/articles/station/roppongi": "2026-12-02",
  "/articles/station/sakae": "2026-11-19",
  "/articles/station/sangenjaya": "2026-11-27",
  "/articles/station/shibuya": "2026-11-27",
@@ -135,10 +135,14 @@
  "/articles/station/toyonaka": "2026-11-27",
  "/articles/station/tsukuba": "2026-11-26",
  "/articles/station/ueno": "2026-11-27",
- "/articles/station/umeda": "2026-11-27",
+ "/articles/station/umeda": "2026-12-02",
  "/articles/station/urawa": "2026-11-13",
  "/articles/station/utsunomiya": "2026-11-12",
  "/articles/brand/fit-place24": "2026-12-01",
  "/articles/brand/rhino-gym": "2026-12-02",
- "/articles/brand/space-gym": "2026-12-02"
+ "/articles/brand/space-gym": "2026-12-02",
+ "/articles/brand/runway": "2026-12-02",
+ "/articles/brand/repupgym": "2026-12-02",
+ "/articles/brand/estretch": "2026-12-02",
+ "/articles/brand/dandyhouse": "2026-12-02"
 }
