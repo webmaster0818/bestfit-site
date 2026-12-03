@@ -224,6 +224,9 @@ const BRAND_ARTICLE_BY_NAME: [RegExp, string, string][] = [
   [/^(GYMS|ジムズ)(?=[\s　（(]|$)/i, "/articles/brand/gyms", "GYMS（ジムズ）"],
   [/^BCT(?=[\s　（(]|$)/i, "/articles/brand/bct", "BCT"],
   [/^(サスティナ|SUSTAINA)/i, "/articles/brand/sustina", "サスティナ（SUSTAINA）"],
+  // 2026-12-03: STREAM・W2 の受け皿記事（店舗名つきのみ照合。静岡の別事業者「STREAM」単独名は対象外）
+  [/^STREAM[\s　]+\S+店$/, "/articles/brand/stream", "STREAM（ストリーム）"],
+  [/^W2[\s　]+\S+店$/, "/articles/brand/w2", "W2（女性専用パーソナルジム）"],
 ];
 export function brandArticleForGymName(name: string): { href: string; name: string } | null {
   const n = (name || "").trim();
