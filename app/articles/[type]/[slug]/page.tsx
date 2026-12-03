@@ -30,6 +30,10 @@ const EXTRA_BRAND_ARTICLES = [
   { slug: "repupgym", name: "REP UP GYM" },
   { slug: "estretch", name: "E-STRETCH GYM" },
   { slug: "dandyhouse", name: "ダンディハウス PERSONAL GYM" },
+  // 2026-12-03: 12/02 に提携リンクを設置したブランドの受け皿（12:00 成長ルーチン B）
+  { slug: "gyms", name: "GYMS" },
+  { slug: "bct", name: "BCT" },
+  { slug: "sustina", name: "サスティナ" },
 ];
 import PageHero from "@/components/PageHero";
 import ArticleEnhancer from "@/components/ArticleEnhancer";
@@ -285,7 +289,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     // 2026-10-14: TRYVEの料金・体験料金・紹介文を運営会社の依頼と公式サイトで更新
     "/articles/city/sendai": "2026-10-14",
     // 2026-10-15: 提携8ブランドの口コミ・評判記事を新設（公式確認）
-    "/articles/brand/furdi": "2026-11-14",
+    "/articles/brand/furdi": "2026-12-03", // 2026-12-03: 公式FAQ（12/3確認）の補足を追加（12:00 成長ルーチン C）
     "/articles/brand/amazones": "2026-10-15",
     "/articles/brand/ekimaego-go": "2026-10-15",
     "/articles/brand/bbb": "2026-10-15",
@@ -345,6 +349,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/repupgym": "2026-12-02",
     "/articles/brand/estretch": "2026-12-02",
     "/articles/brand/dandyhouse": "2026-12-02",
+    // 2026-12-03: GYMS・BCT・サスティナ の受け皿記事を新設（公式確認）
+    "/articles/brand/gyms": "2026-12-03",
+    "/articles/brand/bct": "2026-12-03",
+    "/articles/brand/sustina": "2026-12-03",
   };
   const canonicalUrl = `https://fit-best.com${m?.canonical || p}`;
   const articleLd = {

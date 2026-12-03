@@ -220,6 +220,10 @@ const BRAND_ARTICLE_BY_NAME: [RegExp, string, string][] = [
   [/^(REP ?UP ?GYM|レップアップ)/i, "/articles/brand/repupgym", "REP UP GYM（レップアップジム）"],
   [/^(E-?STRETCH|イーストレッチ)/i, "/articles/brand/estretch", "E-STRETCH GYM（イーストレッチジム）"],
   [/^ダンディハウス ?PERSONAL ?GYM/i, "/articles/brand/dandyhouse", "ダンディハウス PERSONAL GYM"],
+  // 2026-12-03: GYMS・BCT・サスティナ の受け皿記事（掲載ジムの名前で照合）
+  [/^(GYMS|ジムズ)(?=[\s　（(]|$)/i, "/articles/brand/gyms", "GYMS（ジムズ）"],
+  [/^BCT(?=[\s　（(]|$)/i, "/articles/brand/bct", "BCT"],
+  [/^(サスティナ|SUSTAINA)/i, "/articles/brand/sustina", "サスティナ（SUSTAINA）"],
 ];
 export function brandArticleForGymName(name: string): { href: string; name: string } | null {
   const n = (name || "").trim();
