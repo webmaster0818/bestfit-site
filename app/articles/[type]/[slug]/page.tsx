@@ -359,6 +359,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     // 2026-12-03: STREAM・W2 の受け皿記事を新設（公式確認）
     "/articles/brand/stream": "2026-12-03",
     "/articles/brand/w2": "2026-12-03",
+    // 2026-12-04: チキンジム 料金・入会金・店舗一覧（公式3店舗）・運営会社を公式で再確認し、冒頭の要点とFAQを追加（16:00 遅れ挽回）
+    "/articles/brand/chicken": "2026-12-04",
   };
   const canonicalUrl = `https://fit-best.com${m?.canonical || p}`;
   const articleLd = {
