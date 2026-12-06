@@ -303,7 +303,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     // 2026-10-17: 口コミ・評判の上位記事と比較し、料金総額・返金/退会の規約・口コミ集計の出典を追加（公式確認）
     "/articles/brand/rizap": "2026-11-26",
     "/articles/brand/247workout": "2026-11-26",
-    "/articles/brand/curves": "2026-11-25",
+    "/articles/brand/curves": "2026-12-06",
     "/articles/brand/b-concept": "2026-11-29",
     // 2026-11-27: 0:00受け皿強化（ELEMENT：規約・メニュー・店舗数・口コミの出典件数／ASPI：マンスリー料金と入会金条件を公式店舗ページどおりに是正）
     "/articles/brand/element": "2026-11-27",
