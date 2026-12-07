@@ -6501,3 +6501,7 @@
 /gyms/list/pref-040002/feature-rRtmQaAfI4BBCk09
 # 2026-12-01 GYM CUBE 渋谷・恵比寿の掲載終了で掲載4件以下になり sitemap から外れた一覧（本番 sitemap との差分で確認）
 /gyms/list/pref-130001/city-131130/feature-BqZK5B9M6HOYg36x
+# 2026-12-07 RIZAP WOMAN 上野・池袋西口・新宿の掲載終了で掲載4件以下になった特徴別一覧（11/13 回答B）
+/gyms/list/pref-130001/city-131041/feature-8AU9qejj8RgxYJZU
+/gyms/list/pref-130001/city-131067/feature-jIvw9PJp2YTGI8os
+/gyms/list/pref-130001/city-131164/feature-Uf5IgeJ23zTSyQUi
