@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { listPaths, metaFor, resolveListPage, brands, refineLinks, listCanonicalMap, storeReviews } from "@/lib/data";
+import { listPaths, metaFor, resolveListPage, brands, refineLinks, listCanonicalMap, storeReviews, listSameAsParent, LIST_PAGE_UPDATED } from "@/lib/data";
 import { IcoSprite } from "@/components/Ico";
 import PageHero from "@/components/PageHero";
 import DistanceSort from "@/components/DistanceSort";
@@ -8,6 +8,9 @@ import { planPriceLabel } from "@/lib/data";
 
 // data/place-reviews.json の評点・件数は Places API で 2026-07-08 に取得(02d673b)。再取得したらここも更新
 const PLACE_REVIEWS_FETCHED = "2026年7月8日";
+const LIST_PAGE_UPDATED_JA = LIST_PAGE_UPDATED.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, "$1年$2月$3日");
+// sitemap に載せる一覧(掲載5件以上)のうち、条件を1つ外した一覧と並ぶ店舗がまったく同じものは noindex,follow(MediaXAI 12/7 承認 A)
+const LIST_INDEX_MIN = 5;
 
 export const dynamicParams = false;
 
@@ -35,7 +38,8 @@ export async function generateMetadata({ params }: { params: Promise<{ segs: str
     const canonUrl = listCanonicalMap()[p] ? `https://fit-best.com${listCanonicalMap()[p]}` : p;
     const title = `${head}${hits.length >= 2 ? `おすすめ${hits.length}選` : ""}｜料金比較・口コミ｜BEST-FIT`;
     const desc = `${label}で探せるパーソナルジム${hits.length}件を、料金プラン・アクセス・こだわり条件で比較できます。最安プランや無料カウンセリングの有無もあわせてご確認いただけます。`;
-    return { title: { absolute: title }, description: desc, alternates: { canonical: canonUrl } };
+    const same = hits.length >= LIST_INDEX_MIN && listSameAsParent(segs);
+    return { title: { absolute: title }, description: desc, alternates: { canonical: canonUrl }, ...(same ? { robots: { index: false, follow: true } } : {}) };
   }
   // 閉店の除外で掲載0件になった一覧は、中身が無いので検索に出さない(2026-10-15)
   if (hits.length === 0) return { title: { absolute: m?.title || `${label}の検索結果｜BEST-FIT` }, description: m?.desc || undefined, alternates: { canonical: p }, robots: { index: false, follow: true } };
@@ -97,6 +101,53 @@ export default async function ListPage({ params }: { params: Promise<{ segs: str
         <Link href="/" className="hover:underline">ホーム</Link> ›{" "}
         <Link href="/gyms/list" className="hover:underline">ジムを探す</Link> › {labelText}
       </nav>
+
+      {hits.length >= 2 && (() => {
+        // 掲載データの要約(2026-12-07・MediaXAI 承認 A)。下のカードと同じ判定式で数えるだけで、作文はしない
+        const per: number[] = [];
+        let freeJoin = 0, trial = 0, early = 0, late = 0;
+        const brandIds = new Set<string>();
+        const rated: { name: string; rating: number; count: number }[] = [];
+        for (const [path, s] of hits) {
+          brandIds.add(String(s.brandId));
+          const plans = (Array.isArray(s.pricePlans) ? s.pricePlans : []).filter((pl: any) => typeof pl.price === "number" && pl.price > 0);
+          const pers = plans
+            .map((pl: any) => { const sc = pl.sessionCount ? Number(String(pl.sessionCount).replace(/[^0-9]/g, "")) : 0; return sc > 0 ? Math.round(pl.price / sc) : 0; })
+            .filter((n: number) => n > 0);
+          if (pers.length) per.push(Math.min(...pers));
+          const fees = plans.map((pl: any) => pl.membershipFee).filter((n: any) => typeof n === "number");
+          if (fees.length > 0 && Math.min(...fees) === 0) freeJoin++;
+          const fn = (Array.isArray(s.features) ? s.features : []).map((f: any) => f?.name);
+          if (fn.includes("トライアルプラン")) trial++;
+          const times = [...String(s.openingHours || "").matchAll(/(\d{1,2}):\d{2}/g)].map((m) => Number(m[1]));
+          if (times.length && Math.min(...times) <= 7) early++;
+          if (times.length && Math.max(...times) >= 22) late++;
+          const rev = reviews[path];
+          if (rev?.rating != null) {
+            const b = brandMap.find((x) => x.brandId === s.brandId);
+            rated.push({ name: `${b?.name || ""} ${s.name}`.trim(), rating: rev.rating, count: rev.count ?? 0 });
+          }
+        }
+        per.sort((a, b) => a - b);
+        const med = (a: number[]) => (a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2);
+        const ratings = rated.map((r) => r.rating).sort((a, b) => a - b);
+        const top = rated.filter((r) => r.count >= 10).sort((a, b) => b.rating - a.rating || b.count - a.count)[0];
+        return (
+          <section className="bf-card p-4 mb-6" aria-label="掲載データの要約">
+            <h2 className="text-sm font-extrabold mb-2" style={{ color: "var(--bf-ink)" }}>{`${labelText}のパーソナルジム ${hits.length}件の掲載データ`}</h2>
+            <ul className="text-sm space-y-1" style={{ color: "var(--bf-ink)" }}>
+              <li>{`・掲載：${hits.length}件（${brandIds.size}ブランド）`}</li>
+              {per.length > 0 && <li>{`・1回あたりの料金（回数のあるプランを載せている${per.length}件）：最安 ${per[0].toLocaleString()}円〜、中央値 ${Math.round(med(per)).toLocaleString()}円`}</li>}
+              <li>{`・入会金無料のプランあり：${freeJoin}件／トライアルプランあり：${trial}件`}</li>
+              <li>{`・朝7時台までに開店：${early}件／22時以降まで営業：${late}件`}</li>
+              {ratings.length > 0 && (
+                <li>{`・Googleマップ評点（${ratings.length}件・${PLACE_REVIEWS_FETCHED}取得）：中央値 ${med(ratings).toFixed(1)}${top ? `、最高 ${top.name} ${top.rating.toFixed(1)}（口コミ${top.count}件）` : ""}`}</li>
+              )}
+            </ul>
+            <p className="text-[11px] mt-2" style={{ color: "var(--bf-muted)" }}>{`各店舗の掲載データ（料金プラン・営業時間・こだわり条件）から数えた値です。評点の「最高」は口コミ10件以上の店舗から選んでいます。最新の料金・営業時間は各ジムの公式サイトでご確認ください。ページ更新日：${LIST_PAGE_UPDATED_JA}`}</p>
+          </section>
+        );
+      })()}
 
       {(() => {
         const refs = refineLinks(segs);

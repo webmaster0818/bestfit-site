@@ -140,6 +140,34 @@ export function resolveListPage(segs: string[]) {
   return { cond, labels, stores: hit };
 }
 
+// 一つ上の一覧（条件を1つ外した既存の一覧）と並ぶ店舗がまったく同じなら、その親の path を返す。
+// 同じ中身の一覧を noindex・sitemap 外にするため(MediaXAI 2026-12-07 承認 A・fit-best ch 1579296038794170510)
+// 一覧ページ(/gyms/list/…)を最後に改修した日。画面の「ページ更新日」と sitemap の lastmod に使う。一覧の表示を直したらここも更新
+// 2026-12-07: 冒頭に掲載データの要約を追加・親と同じ中身の一覧を noindex
+export const LIST_PAGE_UPDATED = "2026-12-07";
+const _sameParent = new Map<string, string | null>();
+export function listSameAsParent(segs: string[]): string | null {
+  const key = segs.join("/");
+  if (_sameParent.has(key)) return _sameParent.get(key)!;
+  let found: string | null = null;
+  if (segs.length >= 2) {
+    const own = resolveListPage(segs).stores;
+    if (own.length > 0) {
+      const set = new Set(own.map(([p]) => p));
+      const all = new Set(listPaths());
+      for (let j = 0; j < segs.length && !found; j++) {
+        const ps = segs.filter((_, i) => i !== j);
+        const pp = `/gyms/list/${ps.join("/")}`;
+        if (!all.has(pp)) continue;
+        const ph = resolveListPage(ps).stores;
+        if (ph.length === set.size && ph.every(([p]) => set.has(p))) found = pp;
+      }
+    }
+  }
+  _sameParent.set(key, found);
+  return found;
+}
+
 // 一覧ページの「さらに絞り込む」リンク: 実在する静的list URLだけから「現在の条件+1」の選択肢を生成(セグメント順非依存)
 export function refineLinks(segs: string[]) {
   const tax = taxonomies();

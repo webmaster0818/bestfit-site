@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { articleGyms, listCanonicalMap, resolveListPage, stores, urlMeta } from "@/lib/data";
+import { articleGyms, listCanonicalMap, listSameAsParent, LIST_PAGE_UPDATED, resolveListPage, stores, urlMeta } from "@/lib/data";
 // 記事の本文データの最終コミット日(scripts/gen-article-lastmod.py で生成・2026-10-17)
 import articleLastmod from "@/data/article-lastmod.json";
 
@@ -18,12 +18,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (/^\/gyms\/list\/(.+\/)?tag-\w+$/.test(p)) continue;
     // 掲載0件(noindex)は除外。掲載4件以下の一覧も、クロールの枠を記事・店舗に回すため載せない(ページ自体は残す・MediaXAI 11/8承認)
     if (p.startsWith("/gyms/list/") && resolveListPage(p.slice("/gyms/list/".length).split("/")).stores.length < SITEMAP_MIN_LIST_STORES) continue;
+    // 条件を1つ外した一覧と並ぶ店舗がまったく同じ一覧は noindex にしたので載せない(MediaXAI 12/7 承認 A)
+    if (p.startsWith("/gyms/list/") && listSameAsParent(p.slice("/gyms/list/".length).split("/"))) continue;
     if (listCanonicalMap()[p]) continue; // canonical をエリア記事に寄せた一覧は載せない(公開前チェック[6e]) // feature 一覧へ301で統合(lib/data.ts featurePathForTag)
     const url =
       v?.canonical && v.canonical.startsWith("http")
         ? v.canonical
         : `${BASE}${p === "/" ? "" : p}`;
-    const lastmod = (articleLastmod as Record<string, string>)[p];
+    const lastmod = (articleLastmod as Record<string, string>)[p] || (p.startsWith("/gyms/list/") ? LIST_PAGE_UPDATED : undefined);
     entries.push({
       url,
       ...(lastmod ? { lastModified: lastmod } : {}),
