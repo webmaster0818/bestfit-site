@@ -87,6 +87,10 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
   const articleSlug = ARTICLE_SLUG_MAP[prm.brand.toLowerCase()] || prm.brand.toLowerCase();
   // 2026-11-28: brand-price に無いブランド記事（11/27 提携の gymcube・workoutholic・exe）も本文があれば逆リンクする
   const brandArticleHref = brandPrice(articleSlug) || articleHtml(`/articles/brand/${articleSlug}`) ? `/articles/brand/${articleSlug}` : null;
+  // 2026-12-08: 公式の受付状況などの注記（data/store-notices.json・確認日と出典つきの事実だけ）
+  const storeNotice: { text: string; source: string } | undefined = (() => {
+    try { return JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "store-notices.json"), "utf-8"))[p]; } catch { return undefined; }
+  })();
   const plans: any[] = Array.isArray(s.pricePlans) ? s.pricePlans : [];
   const features: any[] = Array.isArray(s.features) ? s.features : [];
   // 近隣店舗: CMSのnearbyStoresは全nullのため、concierge座標DBから実距離で算出(ブランド不問・4件)
@@ -243,6 +247,12 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
         )}
       </div>
 
+      {storeNotice && (
+        <div className="text-sm leading-relaxed mb-6 p-4 rounded-lg" style={{ background: "#FEF3C7", color: "#78350F", border: "1px solid #FCD34D" }}>
+          <strong>受付状況のお知らせ：</strong>{storeNotice.text}
+          （出典：<a href={storeNotice.source} target="_blank" rel="noopener nofollow" className="underline">公式サイト</a>）
+        </div>
+      )}
       {s.lead && <p className="text-sm leading-relaxed mb-10" style={{ color: "#334155" }}>{s.lead}</p>}
 
       {plans.length > 0 && (
