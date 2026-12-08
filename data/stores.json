@@ -574220,5 +574220,370 @@
       "023",
       "029"
     ]
+  },
+  "/gyms/feerie/shimoakatsuka": {
+    "id": "WFF59MRGbbmjZC9Q",
+    "updatedAt": "2026-12-08T00:00:00.000Z",
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "group": null,
+    "_draft": null,
+    "_published": true,
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "scheduledPublishAt": null,
+    "scheduledUnpublishAt": null,
+    "brandId": "GkRcI1RxuhNCoMHH",
+    "slug": "shimoakatsuka",
+    "name": "下赤塚店",
+    "basicInformation": null,
+    "trialPlan1TrainingTime": null,
+    "trialPlan1CounselingTime": null,
+    "trialPlan1Price": "5500",
+    "trialPlan2CounselingTime": null,
+    "trialPlan2Price": null,
+    "trialDiscountInfo": "2026年12月15日までの問い合わせは先着3名まで体験トレーニング無料（通常5,500円・適用条件あり・12月8日時点の公式サイトの案内）",
+    "trialPlanSupplement": "体験トレーニングは5,500円（税込）。体験のあとに今後のプランを相談し、コースや回数券の説明を受けてから入会手続きに進む流れです。",
+    "trialTrainingRequiredItems": "ウェア・シューズ・タオルは無料で借りられるため手ぶらで可（自分のウェア・シューズを持参しても可）",
+    "addressPrefecture": null,
+    "addressMunicipalities": null,
+    "addressStreet": null,
+    "address": "東京都板橋区赤塚新町1-22-6 下赤塚駅前ビル2F西",
+    "prefectureId": "738pdVp3oSDvqoNF",
+    "cityId": "UY5zQzAUVDtAfHRc",
+    "wardId": null,
+    "telephoneNumber": "03-6631-9998",
+    "access": "下赤塚駅から徒歩10秒／地下鉄赤塚駅から徒歩1分",
+    "openingHours": "平日 11:00〜21:00／土日祝 10:00〜20:00\n定休日：毎週月曜・金曜、お盆、年末年始",
+    "url": "https://feerie-gym.com/shimoakatsuka/",
+    "affiliateLink": "",
+    "affiliateLinkCvTag": "",
+    "catchcopy": "下赤塚駅から徒歩10秒、月4回×30分の月額17,600円から通える完全個室のパーソナルジム",
+    "lead": "féerie（フェリ）下赤塚店は、下赤塚のほか西川口・巣鴨・日暮里に店舗があるパーソナルジムféerie（フェリ）の店舗です。東武東上線の下赤塚駅から徒歩10秒、地下鉄赤塚駅から徒歩1分の駅前ビル2階にあり、完全個室でトレーナーと1対1のトレーニングを受けられます。\n料金の中心は月額制の定額プランで、月4回×30分なら月17,600円です。平日10時〜17時に限ったDaytimeプラン、LINEでの食事指導が付く2か月のプレミアムプラン、家族や友人と共有できる60分の回数券（1回9,900円〜）、2人で受けるペアチケットもあります。入会金は22,000円です。\n営業時間は平日11:00〜21:00、土日祝10:00〜20:00で、月曜・金曜が定休日です（お盆・年末年始も休み）。食事指導は追加料金なしで受けられ、ウェア・タオル・シューズも無料で借りられます。体験トレーニングは5,500円です。",
+    "featuredImage": {},
+    "featuredImageAlt": null,
+    "featuredImageCite": null,
+    "recommendedFor": null,
+    "exposeToConsumerFlag": true,
+    "score": null,
+    "genderRatio": null,
+    "features": [
+      {
+        "id": "lV7bwsP4oRNlgcKh",
+        "name": "食事指導"
+      },
+      {
+        "id": "qW52olWvgbex8Hyq",
+        "name": "完全個室"
+      },
+      {
+        "id": "59LjqHB6raw2Edfz",
+        "name": "手ぶらOK"
+      },
+      {
+        "id": "sGSCtxosyziST0Qi",
+        "name": "月額制"
+      },
+      {
+        "id": "josLUtWiR7R3bD0u",
+        "name": "マシン"
+      },
+      {
+        "id": "2QXooMFohdFJsYK1",
+        "name": "ダイエット"
+      },
+      {
+        "id": "9vXTMYlGLAhlxdYf",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "id": "403vA5xN3ljygtXt",
+        "name": "姿勢改善"
+      },
+      {
+        "id": "bQwY8HlcHG0GMlZK",
+        "name": "運動不足解消"
+      }
+    ],
+    "trainers": [],
+    "ageRatio": null,
+    "rentalItems": [
+      {
+        "id": "oKuOkrJa5GQDt412",
+        "itemId": "8CMxu7D9N8vxonZd",
+        "type": "free"
+      },
+      {
+        "id": "zTDpBZPy8EpXkskf",
+        "itemId": "6yWXeMc7LMI1deai",
+        "type": "free"
+      },
+      {
+        "id": "lfK1ujlmOXl7Gk0p",
+        "itemId": "rmNeHCFxvd5Sf6Jt",
+        "type": "free"
+      }
+    ],
+    "reviews": [],
+    "tags": [
+      {
+        "key": "002",
+        "name": "食事指導"
+      },
+      {
+        "key": "010",
+        "name": "完全個室"
+      },
+      {
+        "key": "014",
+        "name": "手ぶらOK"
+      },
+      {
+        "key": "009",
+        "name": "月額制"
+      },
+      {
+        "key": "037",
+        "name": "マシン"
+      },
+      {
+        "key": "023",
+        "name": "ダイエット"
+      },
+      {
+        "key": "024",
+        "name": "筋力アップ(バルクアップ)"
+      },
+      {
+        "key": "028",
+        "name": "姿勢改善"
+      },
+      {
+        "key": "032",
+        "name": "運動不足解消"
+      }
+    ],
+    "nearbyStores": [],
+    "pricePlans": [
+      {
+        "id": "M3PPNqK4C6L7Ozxe",
+        "name": "定額プラン Right（月額・月4回×30分）",
+        "membershipFee": 22000,
+        "price": 17600,
+        "sessionCount": null,
+        "numberOfTimes": null,
+        "minutes": 30,
+        "days": null,
+        "note": "定額プランの料金は税込の月額です。その月の回数は翌月に繰り越せず、契約した本人だけが利用できます。回数は30分3,850円・60分7,700円で追加できます。Daytimeプランは平日10時〜17時に限った時間限定のプランで、Lifestyleプランは全日利用できます。定員制のため、入会を検討する場合は先に問い合わせるよう公式サイトで案内されています。",
+        "isRecommended": false
+      },
+      {
+        "id": "dHnEiTvf2SeCXuLT",
+        "name": "定額プラン Daytime（月額・月4回×60分または月8回×30分・平日10〜17時限定）",
+        "membershipFee": 22000,
+        "price": 27500,
+        "sessionCount": null,
+        "numberOfTimes": null,
+        "minutes": null,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "QjdlblvnUj0mf2kb",
+        "name": "定額プラン Lifestyle（月額・月4回×60分または月8回×30分）",
+        "membershipFee": 22000,
+        "price": 30800,
+        "sessionCount": null,
+        "numberOfTimes": null,
+        "minutes": null,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "Aqpa8rPu7AutFjyr",
+        "name": "定額プラン Féerie（月額・月8回×60分）",
+        "membershipFee": 22000,
+        "price": 55000,
+        "sessionCount": null,
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "VUdNbUuqne1UkW5A",
+        "name": "プレミアムRight（2か月・8回×30分・LINE食事指導付き）",
+        "membershipFee": 22000,
+        "price": 70400,
+        "sessionCount": 8,
+        "numberOfTimes": null,
+        "minutes": 30,
+        "days": null,
+        "note": "プレミアムプランは、LINEでの食事指導が付く2か月のプランです（税込・表の料金は2か月分）。繰り越し・追加の条件は定額プランと同じです。",
+        "isRecommended": false
+      },
+      {
+        "id": "riAKZVolLEwxjADS",
+        "name": "プレミアムDaytime（2か月・8回×60分・平日10〜17時限定・LINE食事指導付き）",
+        "membershipFee": 22000,
+        "price": 99000,
+        "sessionCount": 8,
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "LGVDV2FLKsXaH3QK",
+        "name": "プレミアムLifestyle（2か月・8回×60分・LINE食事指導付き）",
+        "membershipFee": 22000,
+        "price": 105600,
+        "sessionCount": 8,
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "PZjRii8Wofa1hyud",
+        "name": "プレミアムFéerie（2か月・16回×60分・LINE食事指導付き）",
+        "membershipFee": 22000,
+        "price": 154000,
+        "sessionCount": 16,
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "ExbY9oeJs6uh5B5k",
+        "name": "回数券 1回（60分）",
+        "membershipFee": 22000,
+        "price": 9900,
+        "sessionCount": 1,
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": "回数券は1回60分です（税込）。家族や友人、法人で共有でき、キャンセルによるペナルティはありません。共有する場合は1人につき入会金22,000円が必要です。",
+        "isRecommended": false
+      },
+      {
+        "id": "hljwzGaDjZmvYMeT",
+        "name": "回数券 4回（60分）",
+        "membershipFee": 22000,
+        "price": 35200,
+        "sessionCount": 4,
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "ZHktcDYRK6QCr9pG",
+        "name": "回数券 8回（60分）",
+        "membershipFee": 22000,
+        "price": 66000,
+        "sessionCount": 8,
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "kEhnMkhHIsfcmbXV",
+        "name": "回数券 16回（60分）",
+        "membershipFee": 22000,
+        "price": 123200,
+        "sessionCount": 16,
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "w9wgpj3x3CMbkRUr",
+        "name": "回数券 24回（60分）",
+        "membershipFee": 22000,
+        "price": 171600,
+        "sessionCount": 24,
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": null,
+        "isRecommended": false
+      },
+      {
+        "id": "M7Q8vOSTx0IBmluC",
+        "name": "回数券 48回（60分）",
+        "membershipFee": 22000,
+        "price": 316800,
+        "sessionCount": 48,
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": "このほか、2人で一緒に受けるペアチケット（2人で60分・1回13,200円／4回46,200円／8回83,600円／16回162,800円／24回237,600円・税込、入会金は1人22,000円）があります。\n入会時には入会金・登録手数料・2か月分の会費を店頭で現金またはクレジットカードで支払い、その後の月会費はクレジットカードで毎月前払いです（登録手数料の金額は公式サイトに記載がありません）。\n2026年12月15日までの問い合わせは、先着3名まで体験トレーニング（通常5,500円）と入会金（通常22,000円）が0円になるキャンペーンが案内されています（適用条件あり・12月8日時点）。",
+        "isRecommended": false
+      }
+    ],
+    "paymentMethods": [],
+    "metadata": null,
+    "city": {
+      "code": "131199",
+      "type": "city",
+      "name": "東京都板橋区",
+      "prefCode": "130001",
+      "prefName": "東京都",
+      "cityCode": "131199",
+      "cityName": "板橋区",
+      "wardName": null
+    },
+    "prefecture": {
+      "id": "738pdVp3oSDvqoNF",
+      "updatedAt": "2025-10-23T06:06:17.201Z",
+      "createdAt": "2025-10-23T06:06:17.201Z",
+      "group": null,
+      "_draft": null,
+      "_published": true,
+      "publishedAt": "2025-10-23T06:06:17.195Z",
+      "scheduledPublishAt": null,
+      "scheduledUnpublishAt": null,
+      "code": "130001",
+      "type": "pref",
+      "name": "東京都",
+      "kana": "ﾄｳｷｮｳﾄ",
+      "prefCode": "130001",
+      "prefKana": "ﾄｳｷｮｳﾄ",
+      "prefName": "東京都",
+      "cityCode": null,
+      "cityName": null,
+      "cityKana": null,
+      "wardName": null,
+      "wardKana": null
+    },
+    "ward": null,
+    "_prefCode": "130001",
+    "_prefName": "東京都",
+    "_cityCode": "131199",
+    "_cityName": "板橋区",
+    "_wardCode": null,
+    "_wardName": null,
+    "_tagKeys": [
+      "002",
+      "010",
+      "014",
+      "009",
+      "037",
+      "023",
+      "024",
+      "028",
+      "032"
+    ]
   }
 }
