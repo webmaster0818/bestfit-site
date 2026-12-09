@@ -20,3 +20,4 @@
 - 2026-11-29: /gyms/listed/haku → /articles/station/koriyama 301（郡山記事から外した・公式サイト閉鎖の表示）
 - 2026-12-01: /gyms/gymcube/shibuya・ebisu → 渋谷区一覧へ 301（公式の表示は五反田・六本木・表参道の3店のみ・11/29 宣言の既定案）
 - 2026-12-07: /gyms/rizapwoman/ueno・ikebukuro・shinjuku → 台東区・豊島区・新宿区一覧へ 301（RIZAP 公式店舗APIの女性専用は銀座のみ・12/6 宣言の既定案）
+- 2026-12-09: /gyms/listed/exercise-coach → /gyms/exercisecoach/ikebukuro 301（池袋東口店 12/1 閉店・池袋西口店に統合＝afb 12/8 通知・公式 /store/ikebukuro/ 404）
