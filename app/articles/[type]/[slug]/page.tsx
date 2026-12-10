@@ -296,7 +296,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/amazones": "2026-10-15",
     "/articles/brand/ekimaego-go": "2026-10-15",
     "/articles/brand/bbb": "2026-10-15",
-    "/articles/brand/tokiel": "2026-10-15",
+    "/articles/brand/tokiel": "2026-12-11", // 2026-12-11: 0:00受け皿強化（16回の総額比較・トレーナー資格・口コミサイトの再確認）
+    "/articles/brand/the-personal-gym": "2026-12-11", // 2026-12-11: 0:00受け皿強化（入会金無料の是正・2ヶ月16回の総額比較・分割）
     "/articles/brand/dee-gym": "2026-12-03",
     "/articles/brand/hper": "2026-10-15",
     "/articles/brand/mybodylabo": "2026-10-15",
