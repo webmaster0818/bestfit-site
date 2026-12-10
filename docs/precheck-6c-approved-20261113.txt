@@ -6505,3 +6505,5 @@
 /gyms/list/pref-130001/city-131041/feature-8AU9qejj8RgxYJZU
 /gyms/list/pref-130001/city-131067/feature-jIvw9PJp2YTGI8os
 /gyms/list/pref-130001/city-131164/feature-Uf5IgeJ23zTSyQUi
+# 2026-12-10 Rat 心斎橋店の掲載終了で掲載4件以下になった特徴別一覧（11/13 回答B）
+/gyms/list/pref-270008/feature-vvlAReyeCjuE8LLS

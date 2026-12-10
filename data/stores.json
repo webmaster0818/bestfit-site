@@ -56678,9 +56678,9 @@
     "telephoneNumber": null,
     "access": "東海道本線掛川駅北口から徒歩2分",
     "openingHours": "10:00-22:00 定休日なし",
-    "url": null,
-    "affiliateLink": "https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+5YJRM",
-    "affiliateLinkCvTag": "<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www19.a8.net/0.gif?a8mat=45E3Q1+1FSQEQ+4AOW+5YJRM\" alt=\"\">",
+    "url": "https://beyond-gym.com/gym/gym-kakegawa/",
+    "affiliateLink": null,
+    "affiliateLinkCvTag": null,
     "catchcopy": "フィットネスライフの第一歩を、BEYONDで。美しくなり続ける自分へ",
     "lead": "BEYONDでは、年齢や性別を問わず「美しくなること」を最終目標に掲げています。痩せることはそのための手段のひとつにすぎず、理想のボディラインと健康的なライフスタイルの両立を目指します。お客様一人ひとりの身体や生活習慣の課題を明確にし、効果的なトレーニング方法と持続可能な食事法を丁寧に指導。退会後も自分で美しさを保てる力が身につきます。さらに、通常11,000円の体験トレーニングが今なら無料。まずは実際に体験して、自分の変化を感じてください。",
     "featuredImage": {},
@@ -201374,449 +201374,6 @@
       "009"
     ]
   },
-  "/gyms/rat/shinsaibashi": {
-    "id": "rMbMDbGTlTFGJN0O",
-    "updatedAt": "2026-10-29T00:00:00.000Z",
-    "createdAt": "2025-12-25T11:14:52.054Z",
-    "group": null,
-    "_draft": null,
-    "_published": true,
-    "publishedAt": "2025-12-25T11:14:51.867Z",
-    "scheduledPublishAt": null,
-    "scheduledUnpublishAt": null,
-    "brandId": "Nh3ROehs38l3rsLT",
-    "slug": "shinsaibashi",
-    "name": "心斎橋店",
-    "basicInformation": null,
-    "trialPlan1TrainingTime": null,
-    "trialPlan1CounselingTime": null,
-    "trialPlan1Price": null,
-    "trialPlan2CounselingTime": "60",
-    "trialPlan2Price": "0",
-    "trialDiscountInfo": "",
-    "trialPlanSupplement": "無料カウンセリングあり（ヒアリング・目標設定・プログラムの提案）。公式サイトでは、体験トレーニングの料金は店舗によって異なり、実施していない店舗もあるため、店舗に問い合わせるよう案内されています。",
-    "trialTrainingRequiredItems": "特になし",
-    "addressPrefecture": null,
-    "addressMunicipalities": null,
-    "addressStreet": null,
-    "address": "大阪府大阪市中央区東心斎橋1丁目10-1 グローリー心斎橋 401",
-    "prefectureId": "UptLMDM8jjHNX7lf",
-    "cityId": "8k2rlRCQRzIyxI9t",
-    "wardId": "y9Ks5ySpC0ryIVge",
-    "telephoneNumber": null,
-    "access": "長堀駅から徒歩1分\n心斎橋駅から徒歩4分",
-    "openingHours": "年中無休:7:00~23:00定休日:不定休",
-    "url": null,
-    "affiliateLink": "https://t.afi-b.com/visit.php?a=b14195L-x466703d&p=z961698w",
-    "affiliateLinkCvTag": "<img src=\"https://t.afi-b.com/lead/b14195L/z961698w/S466702c\" width=\"1\" height=\"1\" style=\"border:none;\" />",
-    "catchcopy": "忙しくても楽しく続く！完全個室×オーダーメイドのパーソナルジム",
-    "lead": "完全予約制のプライベート空間で、周囲を気にせず自分のペースでトレーニングに集中できます。経験豊富なトレーナーがマンツーマンで寄り添い、くびれづくり・ヒップアップなど、目的に合わせたオーダーメイドのメニューを作成。短時間でも高い効果を実感できる指導で、忙しい方でも無理なく続けられます。しっかりと結果を出したい方にこそ選ばれる、完全個室のパーソナルジムです。",
-    "featuredImage": {},
-    "featuredImageAlt": null,
-    "featuredImageCite": null,
-    "recommendedFor": null,
-    "exposeToConsumerFlag": true,
-    "score": null,
-    "ageRatio": {
-      "id": "tkG04atbjTiuZCBF",
-      "twenties": 40,
-      "thirties": 40,
-      "forties": 10,
-      "fifties": 10
-    },
-    "genderRatio": {
-      "id": "SLfUSJJspJGTtnCO",
-      "male": 30,
-      "female": 70
-    },
-    "trainers": [],
-    "pricePlans": [
-      {
-        "id": "LPpeRyYRlNWBvsFv",
-        "name": "シェイプアップコース（8回）",
-        "membershipFee": 29800,
-        "price": 131150,
-        "sessionCount": "8",
-        "numberOfTimes": null,
-        "minutes": 50,
-        "days": null,
-        "note": "料金は公式の店舗ページの表示です（税込）。入会金29,800円は現在無料、当日入会で全コース10%OFFのキャンペーン中です（2026年10月29日時点）。一部コースは店舗により料金が異なるため、詳細はカウンセリング時に案内されます。",
-        "isRecommended": false
-      },
-      {
-        "id": "5rJ7Xtkmo7LeHeLW",
-        "name": "美ボディメイクコース（8回）",
-        "membershipFee": 29800,
-        "price": 131150,
-        "sessionCount": "8",
-        "numberOfTimes": null,
-        "minutes": 50,
-        "days": null,
-        "note": null,
-        "isRecommended": false
-      },
-      {
-        "id": "tOwmvV2GUg8GgAx7",
-        "name": "短期ダイエット集中コース（8回）",
-        "membershipFee": 29800,
-        "price": 147780,
-        "sessionCount": "8",
-        "numberOfTimes": null,
-        "minutes": 50,
-        "days": null,
-        "note": null,
-        "isRecommended": false
-      }
-    ],
-    "features": [
-      {
-        "id": "j2ceJHDYVIJAMV13",
-        "name": "施設"
-      },
-      {
-        "id": "6zdj3YfuB4n4u0Tt",
-        "name": "女性トレーナー在籍"
-      },
-      {
-        "id": "Zv2NMCiMcVmi004t",
-        "name": "トレーナー担当制"
-      },
-      {
-        "id": "eRU0YicppbCLy4yg",
-        "name": "毎日"
-      },
-      {
-        "id": "lUFxdRPqHpyQ2nTN",
-        "name": "LINE"
-      },
-      {
-        "id": "Run8chbSV5svsIYQ",
-        "name": "食事報告必須"
-      },
-      {
-        "id": "lV7bwsP4oRNlgcKh",
-        "name": "食事指導"
-      },
-      {
-        "id": "vvlAReyeCjuE8LLS",
-        "name": "通い放題"
-      },
-      {
-        "id": "ZKS5zbvLiS84AC1j",
-        "name": "早朝深夜"
-      },
-      {
-        "id": "5Xdw8OmlLhakG0u2",
-        "name": "モニタープラン"
-      },
-      {
-        "id": "qW52olWvgbex8Hyq",
-        "name": "完全個室"
-      },
-      {
-        "id": "jIvw9PJp2YTGI8os",
-        "name": "シャワー"
-      },
-      {
-        "id": "59LjqHB6raw2Edfz",
-        "name": "手ぶらOK"
-      },
-      {
-        "id": "K89P6oZN8FaAOQD9",
-        "name": "シューズ預かり"
-      },
-      {
-        "id": "xTUmb5OjOwC9iZVv",
-        "name": "脱・リバウンド"
-      },
-      {
-        "id": "403vA5xN3ljygtXt",
-        "name": "姿勢改善"
-      },
-      {
-        "id": "oylaxmMOwY6ixkNg",
-        "name": "アンチエイジング"
-      },
-      {
-        "id": "rRtmQaAfI4BBCk09",
-        "name": "健康診断の数値改善"
-      },
-      {
-        "id": "bQwY8HlcHG0GMlZK",
-        "name": "運動不足解消"
-      },
-      {
-        "id": "XiHMVM7pVpJdyt0e",
-        "name": "ストレス発散"
-      },
-      {
-        "id": "JkAKV67tH6dRdOGq",
-        "name": "産後ダイエット"
-      },
-      {
-        "id": "wY89aXviG7QpF4cf",
-        "name": "フリーウエイト"
-      },
-      {
-        "id": "3Vh6aOkenFWcpwnk",
-        "name": "チューブ"
-      },
-      {
-        "id": "josLUtWiR7R3bD0u",
-        "name": "マシン"
-      },
-      {
-        "id": "9hzcvkuZ6z7tPjUL",
-        "name": "自重"
-      },
-      {
-        "id": "EbA0UL3DYHKbdxV7",
-        "name": "キックボクシング"
-      },
-      {
-        "id": "fkVox7ThTaU1R3sy",
-        "name": "HIIT"
-      },
-      {
-        "id": "8xj3NofQO8iEPcpD",
-        "name": "カロリー計算"
-      },
-      {
-        "id": "Tc8Nyy0driIKLQfN",
-        "name": "メニューアドバイス"
-      },
-      {
-        "id": "mNUvTRDzbJQG5jhl",
-        "name": "レシピ提供"
-      }
-    ],
-    "paymentMethods": [
-      {
-        "id": "YTpnDVP4siILbVMv",
-        "paymentMethodId": "TqdlDpJk3zDkfuKE",
-        "paymentMethod": {
-          "id": "TqdlDpJk3zDkfuKE",
-          "updatedAt": "2025-08-14T02:29:18.061Z",
-          "createdAt": "2025-08-14T02:29:18.061Z",
-          "group": null,
-          "_draft": null,
-          "_published": true,
-          "publishedAt": "2025-08-14T02:29:18.055Z",
-          "scheduledPublishAt": null,
-          "scheduledUnpublishAt": null,
-          "category": "銀行",
-          "name": "銀行振込"
-        }
-      },
-      {
-        "id": "x1YguRue0YqGmYW0",
-        "paymentMethodId": "MA4G7zMEOHh7OWRD",
-        "paymentMethod": {
-          "id": "MA4G7zMEOHh7OWRD",
-          "updatedAt": "2025-08-14T02:29:19.430Z",
-          "createdAt": "2025-08-14T02:29:19.430Z",
-          "group": null,
-          "_draft": null,
-          "_published": true,
-          "publishedAt": "2025-08-14T02:29:19.420Z",
-          "scheduledPublishAt": null,
-          "scheduledUnpublishAt": null,
-          "category": "クレジットカード",
-          "name": "VISA"
-        }
-      },
-      {
-        "id": "ivPWBiLW3waKQFje",
-        "paymentMethodId": "5fuCKRICT7xSbfS8",
-        "paymentMethod": {
-          "id": "5fuCKRICT7xSbfS8",
-          "updatedAt": "2025-08-14T02:29:19.807Z",
-          "createdAt": "2025-08-14T02:29:19.807Z",
-          "group": null,
-          "_draft": null,
-          "_published": true,
-          "publishedAt": "2025-08-14T02:29:19.802Z",
-          "scheduledPublishAt": null,
-          "scheduledUnpublishAt": null,
-          "category": "クレジットカード",
-          "name": "JCB"
-        }
-      },
-      {
-        "id": "PAiQuCWTDSWx0nyM",
-        "paymentMethodId": "YbI9wqLGnkaXom73",
-        "paymentMethod": {
-          "id": "YbI9wqLGnkaXom73",
-          "updatedAt": "2025-08-14T02:29:20.532Z",
-          "createdAt": "2025-08-14T02:29:20.532Z",
-          "group": null,
-          "_draft": null,
-          "_published": true,
-          "publishedAt": "2025-08-14T02:29:20.528Z",
-          "scheduledPublishAt": null,
-          "scheduledUnpublishAt": null,
-          "category": "クレジットカード",
-          "name": "American Express"
-        }
-      },
-      {
-        "id": "6wAGlFfCb7jhsviF",
-        "paymentMethodId": "ckK1HkEvy1ppFMkD",
-        "paymentMethod": {
-          "id": "ckK1HkEvy1ppFMkD",
-          "updatedAt": "2025-08-14T02:29:21.205Z",
-          "createdAt": "2025-08-14T02:29:21.205Z",
-          "group": null,
-          "_draft": null,
-          "_published": true,
-          "publishedAt": "2025-08-14T02:29:21.198Z",
-          "scheduledPublishAt": null,
-          "scheduledUnpublishAt": null,
-          "category": "クレジットカード",
-          "name": "Diners Club"
-        }
-      },
-      {
-        "id": "iOpvhoX1Ox2mULa4",
-        "paymentMethodId": "6NuNROLawRphxL7w",
-        "paymentMethod": {
-          "id": "6NuNROLawRphxL7w",
-          "updatedAt": "2025-08-14T02:29:21.946Z",
-          "createdAt": "2025-08-14T02:29:21.946Z",
-          "group": null,
-          "_draft": null,
-          "_published": true,
-          "publishedAt": "2025-08-14T02:29:21.943Z",
-          "scheduledPublishAt": null,
-          "scheduledUnpublishAt": null,
-          "category": "QRコード決済",
-          "name": "PayPay"
-        }
-      }
-    ],
-    "metadata": null,
-    "rentalItems": [
-      {
-        "id": "PYuaLDoJnlnVQHh2",
-        "itemId": "8CMxu7D9N8vxonZd",
-        "type": "free"
-      },
-      {
-        "id": "EGtvgpqWSqvXFKJe",
-        "itemId": "6yWXeMc7LMI1deai",
-        "type": "unavailable"
-      },
-      {
-        "id": "nDfAfliCn5L9erOX",
-        "itemId": "rmNeHCFxvd5Sf6Jt",
-        "type": "free"
-      }
-    ],
-    "tags": [
-      {
-        "key": "002",
-        "name": "食事指導"
-      },
-      {
-        "key": "034",
-        "name": "産後ダイエット"
-      },
-      {
-        "key": "019",
-        "name": "女性トレーナー在籍"
-      },
-      {
-        "key": "014",
-        "name": "手ぶらOK"
-      },
-      {
-        "key": "012",
-        "name": "シャワー"
-      },
-      {
-        "key": "010",
-        "name": "完全個室"
-      }
-    ],
-    "reviews": [],
-    "nearbyStores": [
-      {
-        "slug": null,
-        "name": null,
-        "brandId": null
-      }
-    ],
-    "city": {
-      "code": "271004",
-      "type": "city",
-      "name": "大阪府大阪市",
-      "prefCode": "270008",
-      "prefName": "大阪府",
-      "cityCode": "271004",
-      "cityName": "大阪市",
-      "wardName": null
-    },
-    "prefecture": {
-      "id": "UptLMDM8jjHNX7lf",
-      "updatedAt": "2025-10-23T06:06:17.996Z",
-      "createdAt": "2025-10-23T06:06:17.996Z",
-      "group": null,
-      "_draft": null,
-      "_published": true,
-      "publishedAt": "2025-10-23T06:06:17.993Z",
-      "scheduledPublishAt": null,
-      "scheduledUnpublishAt": null,
-      "code": "270008",
-      "type": "pref",
-      "name": "大阪府",
-      "kana": "ｵｵｻｶﾌ",
-      "prefCode": "270008",
-      "prefKana": "ｵｵｻｶﾌ",
-      "prefName": "大阪府",
-      "cityCode": null,
-      "cityName": null,
-      "cityKana": null,
-      "wardName": null,
-      "wardKana": null
-    },
-    "ward": {
-      "id": "y9Ks5ySpC0ryIVge",
-      "updatedAt": "2025-10-23T06:09:12.178Z",
-      "createdAt": "2025-10-23T06:09:12.178Z",
-      "group": null,
-      "_draft": null,
-      "_published": true,
-      "publishedAt": "2025-10-23T06:09:12.172Z",
-      "scheduledPublishAt": null,
-      "scheduledUnpublishAt": null,
-      "code": "271284",
-      "type": "ward",
-      "name": "大阪府大阪市中央区",
-      "kana": "ｵｵｻｶﾌｵｵｻｶｼﾁｭｳｵｳｸ",
-      "prefCode": "270008",
-      "prefKana": "ｵｵｻｶﾌ",
-      "prefName": "大阪府",
-      "cityCode": "271004",
-      "cityName": "大阪市",
-      "cityKana": "ｵｵｻｶｼ",
-      "wardName": "中央区",
-      "wardKana": "ﾁｭｳｵｳｸ"
-    },
-    "_prefCode": "270008",
-    "_prefName": "大阪府",
-    "_cityCode": "271004",
-    "_cityName": "大阪市",
-    "_wardCode": "271284",
-    "_wardName": "中央区",
-    "_tagKeys": [
-      "002",
-      "034",
-      "019",
-      "014",
-      "012",
-      "010"
-    ]
-  },
   "/gyms/exercisecoach/tennouji": {
     "id": "hAKtHtFiA43Yomnl",
     "updatedAt": "2026-02-08T02:11:37.957Z",
@@ -251433,12 +250990,12 @@
     "addressPrefecture": null,
     "addressMunicipalities": null,
     "addressStreet": null,
-    "address": "埼玉県さいたま市大宮区桜木町1-11-7 東通ビル3F",
+    "address": "埼玉県さいたま市大宮区桜木町4-248 ミヤサカビル2F",
     "prefectureId": "NjziBlbNhXVA1oyt",
     "cityId": "xTlBXMQVf3llrKGW",
     "wardId": "XNCKo5t4Lt3E1HAz",
     "telephoneNumber": null,
-    "access": "JR各線大宮駅（西口）から徒歩10分",
+    "access": "JR各線大宮駅（西口）から徒歩8分",
     "openingHours": "7:00~23:00",
     "url": null,
     "affiliateLink": "https://px.a8.net/svt/ejp?a8mat=45E3Q1+EF60AA+3D3Q+62ENM",
@@ -282956,7 +282513,7 @@
     "scheduledUnpublishAt": null,
     "brandId": "Un8T38clvKsFmEbY",
     "slug": "wako",
-    "name": "和光店",
+    "name": "和光市店",
     "basicInformation": null,
     "trialPlan1TrainingTime": "35",
     "trialPlan1CounselingTime": "20",
@@ -287977,7 +287534,7 @@
     "scheduledUnpublishAt": null,
     "brandId": "Un8T38clvKsFmEbY",
     "slug": "omotesando",
-    "name": "渋谷宮益坂店",
+    "name": "渋谷表参道店",
     "basicInformation": null,
     "trialPlan1TrainingTime": "35",
     "trialPlan1CounselingTime": "20",
@@ -463473,12 +463030,12 @@
     "addressPrefecture": null,
     "addressMunicipalities": null,
     "addressStreet": null,
-    "address": "石川県金沢市片町1-1-30 金沢朝日ビル7F/8F",
+    "address": "石川県金沢市竪町45-2 CoCoTTo KANAZAWA 2階",
     "prefectureId": "ZikbUNEKDVfzFZoP",
     "cityId": "E1helb6AZ9EslUOb",
     "wardId": null,
     "telephoneNumber": null,
-    "access": "JR北陸本線金沢駅下車後バス香林坊下車から徒歩3分\nJR北陸本線金沢駅東口から徒歩40分",
+    "access": "JR北陸本線金沢駅下車後バス香林坊下車から徒歩7分\nJR北陸本線金沢駅東口から徒歩33分",
     "openingHours": "7:00~23:00",
     "url": null,
     "affiliateLink": "https://px.a8.net/svt/ejp?a8mat=45E3Q1+EF60AA+3D3Q+62ENM",
@@ -562161,9 +561718,9 @@
     "telephoneNumber": null,
     "access": "JR倉敷駅南口から徒歩19分",
     "openingHours": "10:00~22:00 定休日なし",
-    "url": null,
-    "affiliateLink": "https://px.a8.net/svt/ejp?a8mat=45E3Q1+1FSQEQ+4AOW+5YJRM",
-    "affiliateLinkCvTag": "<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www19.a8.net/0.gif?a8mat=45E3Q1+1FSQEQ+4AOW+5YJRM\" alt=\"\">",
+    "url": "https://beyond-gym.com/gym/gym-kurashiki/",
+    "affiliateLink": null,
+    "affiliateLinkCvTag": null,
     "catchcopy": "フィットネスライフの第一歩を、BEYONDで。美しくなり続ける自分へ",
     "lead": "BEYONDでは、年齢や性別を問わず「美しくなること」を最終目標に掲げています。痩せることはそのための手段のひとつにすぎず、理想のボディラインと健康的なライフスタイルの両立を目指します。お客様一人ひとりの身体や生活習慣の課題を明確にし、効果的なトレーニング方法と持続可能な食事法を丁寧に指導。退会後も自分で美しさを保てる力が身につきます。さらに、通常11,000円の体験トレーニングが今なら無料。まずは実際に体験して、自分の変化を感じてください。",
     "featuredImage": {},
