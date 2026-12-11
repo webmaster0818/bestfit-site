@@ -37,6 +37,8 @@ const EXTRA_BRAND_ARTICLES = [
   // 2026-12-03: ブランド名の検索が店舗ページに分散していたための受け皿（16:00 遅れ挽回）
   { slug: "stream", name: "STREAM" },
   { slug: "w2", name: "W2" },
+  // 2026-12-11: 12/10 にもしも 4751 を設置した YARD の受け皿（12:00 成長ルーチン B）
+  { slug: "yard", name: "YARD（ヤード）" },
 ];
 import PageHero from "@/components/PageHero";
 import ArticleEnhancer from "@/components/ArticleEnhancer";
@@ -357,6 +359,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/gyms": "2026-12-03",
     "/articles/brand/bct": "2026-12-03",
     "/articles/brand/sustina": "2026-12-03",
+    // 2026-12-11: YARD の受け皿記事を新設（公式確認）
+    "/articles/brand/yard": "2026-12-11",
     // 2026-12-03: STREAM・W2 の受け皿記事を新設（公式確認）
     "/articles/brand/stream": "2026-12-03",
     "/articles/brand/w2": "2026-12-03",
