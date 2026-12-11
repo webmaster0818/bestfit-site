@@ -296,8 +296,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     // 2026-10-15: 提携8ブランドの口コミ・評判記事を新設（公式確認）
     "/articles/brand/furdi": "2026-12-03", // 2026-12-03: 公式FAQ（12/3確認）の補足を追加（12:00 成長ルーチン C）
     "/articles/brand/amazones": "2026-10-15",
-    "/articles/brand/ekimaego-go": "2026-10-15",
-    "/articles/brand/bbb": "2026-10-15",
+    "/articles/brand/ekimaego-go": "2026-12-12", // 2026-12-12: 0:00受け皿強化（総額・成果保証プラン・体験の流れ・解約と返金の是正）
+    "/articles/brand/bbb": "2026-12-12", // 2026-12-12: 0:00受け皿強化（頻度ごとの総額・無料体験の内容）
     "/articles/brand/tokiel": "2026-12-11", // 2026-12-11: 0:00受け皿強化（16回の総額比較・トレーナー資格・口コミサイトの再確認）
     "/articles/brand/the-personal-gym": "2026-12-11", // 2026-12-11: 0:00受け皿強化（入会金無料の是正・2ヶ月16回の総額比較・分割）
     "/articles/brand/dee-gym": "2026-12-03",
