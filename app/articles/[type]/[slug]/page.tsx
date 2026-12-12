@@ -302,7 +302,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/the-personal-gym": "2026-12-11", // 2026-12-11: 0:00受け皿強化（入会金無料の是正・2ヶ月16回の総額比較・分割）
     "/articles/brand/dee-gym": "2026-12-03",
     "/articles/brand/hper": "2026-10-15",
-    "/articles/brand/mybodylabo": "2026-10-15",
+    "/articles/brand/mybodylabo": "2026-12-13", // 2026-12-13: 0:00受け皿強化（1回単価・分割総額・入会の流れ・店舗分布と営業時間・FAQ5問）
     // 2026-10-17: 口コミ・評判の上位記事と比較し、料金総額・返金/退会の規約・口コミ集計の出典を追加（公式確認）
     "/articles/brand/rizap": "2026-12-09",
     "/articles/brand/247workout": "2026-12-09",
