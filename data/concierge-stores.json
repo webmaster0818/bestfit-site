@@ -30898,5 +30898,32 @@
   "lat": null,
   "lng": null,
   "join0": true
+ },
+ {
+  "path": "/gyms/tpg/utsunomiya",
+  "brand": "THE PERSONAL GYM",
+  "name": "宇都宮店",
+  "pref": "栃木県",
+  "city": "栃木県宇都宮市",
+  "access": "東武宇都宮駅（東武宇都宮線）東口から徒歩9分\nJR宇都宮駅 西口から徒歩15分",
+  "feat": [
+   "ダイエット",
+   "食事指導",
+   "手ぶらOK",
+   "月額制",
+   "マシン",
+   "カロリー計算",
+   "ボディシェイプ",
+   "姿勢改善",
+   "健康・体型維持",
+   "運動不足解消"
+  ],
+  "aff": "https://px.a8.net/svt/ejp?a8mat=45E3Q1+1PBO36+5I98+5YJRM",
+  "per": 7150,
+  "rating": null,
+  "count": null,
+  "lat": null,
+  "lng": null,
+  "join0": false
  }
 ]
