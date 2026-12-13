@@ -301,7 +301,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/tokiel": "2026-12-11", // 2026-12-11: 0:00受け皿強化（16回の総額比較・トレーナー資格・口コミサイトの再確認）
     "/articles/brand/the-personal-gym": "2026-12-11", // 2026-12-11: 0:00受け皿強化（入会金無料の是正・2ヶ月16回の総額比較・分割）
     "/articles/brand/dee-gym": "2026-12-03",
-    "/articles/brand/hper": "2026-10-15",
+    "/articles/brand/hper": "2026-12-14", // 2026-12-14: 0:00受け皿強化（是正：トレーナー変更・女性トレーナーの記載を公式どおりに）
     "/articles/brand/mybodylabo": "2026-12-13", // 2026-12-13: 0:00受け皿強化（1回単価・分割総額・入会の流れ・店舗分布と営業時間・FAQ5問）
     // 2026-10-17: 口コミ・評判の上位記事と比較し、料金総額・返金/退会の規約・口コミ集計の出典を追加（公式確認）
     "/articles/brand/rizap": "2026-12-09",
@@ -309,7 +309,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/curves": "2026-12-06",
     "/articles/brand/b-concept": "2026-12-09",
     // 2026-11-27: 0:00受け皿強化（ELEMENT：規約・メニュー・店舗数・口コミの出典件数／ASPI：マンスリー料金と入会金条件を公式店舗ページどおりに是正）
-    "/articles/brand/element": "2026-11-27",
+    "/articles/brand/element": "2026-12-14", // 2026-12-14: 0:00受け皿強化（是正：店舗数57・入会金の当日割引の記載を削除）
     "/articles/brand/aspi": "2026-11-27",
     // 2026-11-28: 0:00受け皿強化（UNDEUX：月額制への改定・宅配食・完全個室/専任制の記載を公式どおりに是正／MIYAZAKI GYM：店舗数46・48回の入会金無料の記載を削除・入会金の記載差を明記／Dr.トレーニング：店舗数42・地域別料金・口コミ集計の出典）
     "/articles/brand/undeux": "2026-11-28",
