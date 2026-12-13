@@ -574291,19 +574291,19 @@
       {
         "id": "7Rrz0WXa3OL0yg5P",
         "name": "ボディメイクコンサルコース（2ヶ月16回）",
-        "membershipFee": 0,
+        "membershipFee": null,
         "price": 281600,
         "sessionCount": "16",
         "numberOfTimes": null,
         "minutes": 60,
         "days": 60,
-        "note": "トレーニング（約60分）のほか、毎日の食事指導、AIカロリー計算、個人ロッカー、水・プロテイン・EAA、ウェア・タオルの無料レンタルを含みます。料金は公式サイトの料金ページの表示です（税込・2026年12月13日時点）。代表トレーナー・店長が担当する場合は料金が異なる店舗があると案内されています。",
+        "note": "入会金は、公式サイトのよくある質問では「現在無料」、店舗回答（2026年12月13日）では22,000円（税込）と食い違うため、体験時に店舗でご確認ください。トレーニング（約60分）のほか、毎日の食事指導、AIカロリー計算、個人ロッカー、水・プロテイン・EAA、ウェア・タオルの無料レンタルを含みます。料金は公式サイトの料金ページの表示です（税込・2026年12月13日時点）。代表トレーナー・店長が担当する場合は料金が異なる店舗があると案内されています。",
         "isRecommended": false
       },
       {
         "id": "iFaHIFjUaGBKCUII",
         "name": "ボディメイクコンサルコース（3ヶ月24回）",
-        "membershipFee": 0,
+        "membershipFee": null,
         "price": 408000,
         "sessionCount": "24",
         "numberOfTimes": null,
@@ -574315,7 +574315,7 @@
       {
         "id": "R89d3rZvsstQq0n4",
         "name": "ボディメイクコンサルコース（6ヶ月48回）",
-        "membershipFee": 0,
+        "membershipFee": null,
         "price": 720000,
         "sessionCount": "48",
         "numberOfTimes": null,
@@ -574327,7 +574327,7 @@
       {
         "id": "482IKKGmqSUCuLC6",
         "name": "回数券（10回券）",
-        "membershipFee": 0,
+        "membershipFee": null,
         "price": 88000,
         "sessionCount": "10",
         "numberOfTimes": null,
@@ -574339,7 +574339,7 @@
       {
         "id": "FWvkWNN0G7mdmRqM",
         "name": "回数券（20回券）",
-        "membershipFee": 0,
+        "membershipFee": null,
         "price": 165000,
         "sessionCount": "20",
         "numberOfTimes": null,
@@ -574351,7 +574351,7 @@
       {
         "id": "ELsyKaNEbtR9Voih",
         "name": "回数券（30回券）",
-        "membershipFee": 0,
+        "membershipFee": null,
         "price": 231000,
         "sessionCount": "30",
         "numberOfTimes": null,
@@ -574363,7 +574363,7 @@
       {
         "id": "IC7DeJGReLmukG7W",
         "name": "回数券（40回券）",
-        "membershipFee": 0,
+        "membershipFee": null,
         "price": 286000,
         "sessionCount": "40",
         "numberOfTimes": null,
@@ -574375,7 +574375,7 @@
       {
         "id": "pVc3PnQlpqUp62ZL",
         "name": "月額コース（月2回）",
-        "membershipFee": 0,
+        "membershipFee": null,
         "price": 17600,
         "sessionCount": "2",
         "numberOfTimes": null,
@@ -574387,7 +574387,7 @@
       {
         "id": "aWRb5TkXEMZk7iFb",
         "name": "月額コース（月4回）",
-        "membershipFee": 0,
+        "membershipFee": null,
         "price": 33000,
         "sessionCount": "4",
         "numberOfTimes": null,
@@ -574399,7 +574399,7 @@
       {
         "id": "wBYzUrXQRAoyS17v",
         "name": "月額コース（月6回）",
-        "membershipFee": 0,
+        "membershipFee": null,
         "price": 47850,
         "sessionCount": "6",
         "numberOfTimes": null,
@@ -574411,7 +574411,7 @@
       {
         "id": "Jfkcnu4tjdNCGmvb",
         "name": "月額コース（月8回）",
-        "membershipFee": 0,
+        "membershipFee": null,
         "price": 61600,
         "sessionCount": "8",
         "numberOfTimes": null,
