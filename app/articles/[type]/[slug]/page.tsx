@@ -39,6 +39,15 @@ const EXTRA_BRAND_ARTICLES = [
   { slug: "w2", name: "W2" },
   // 2026-12-11: 12/10 にもしも 4751 を設置した YARD の受け皿（12:00 成長ルーチン B）
   { slug: "yard", name: "YARD（ヤード）" },
+  // 2026-12-14: ASP 承認済み・紹介ページなしの8ブランドを新設（make_page・公式確認）
+  { slug: "celestia", name: "Celestia（セレスティア）" },
+  { slug: "dee-pilates", name: "Dee Pilates（ディーピラティス）" },
+  { slug: "bodymakers", name: "BodyMakers'（ボディメーカーズ）" },
+  { slug: "tough-brawn", name: "tough brawn（タフブローン）" },
+  { slug: "studio-kompas", name: "STUDIO KOMPAS（スタジオコンパス）" },
+  { slug: "e9th", name: "E9th PRIVATE GYM" },
+  { slug: "base-body", name: "base BODY（ベースボディ）" },
+  { slug: "fis-ladys", name: "fis.lady's（フィスレディース）" },
 ];
 import PageHero from "@/components/PageHero";
 import ArticleEnhancer from "@/components/ArticleEnhancer";
@@ -361,6 +370,15 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/sustina": "2026-12-03",
     // 2026-12-11: YARD の受け皿記事を新設（公式確認）
     "/articles/brand/yard": "2026-12-11",
+    // 2026-12-14: ASP make_page の8ブランドの記事を新設（公式確認）
+    "/articles/brand/celestia": "2026-12-14",
+    "/articles/brand/dee-pilates": "2026-12-14",
+    "/articles/brand/bodymakers": "2026-12-14",
+    "/articles/brand/tough-brawn": "2026-12-14",
+    "/articles/brand/studio-kompas": "2026-12-14",
+    "/articles/brand/e9th": "2026-12-14",
+    "/articles/brand/base-body": "2026-12-14",
+    "/articles/brand/fis-ladys": "2026-12-14",
     // 2026-12-03: STREAM・W2 の受け皿記事を新設（公式確認）
     "/articles/brand/stream": "2026-12-03",
     "/articles/brand/w2": "2026-12-03",
