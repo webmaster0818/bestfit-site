@@ -48,6 +48,8 @@ const EXTRA_BRAND_ARTICLES = [
   { slug: "e9th", name: "E9th PRIVATE GYM" },
   { slug: "base-body", name: "base BODY（ベースボディ）" },
   { slug: "fis-ladys", name: "fis.lady's（フィスレディース）" },
+  // 2026-12-15: ASP 承認済み（もしも 3209）・紹介ページなしの CLOUD GYM を新設（make_page・公式確認）
+  { slug: "cloud-gym", name: "CLOUD GYM（クラウドジム）" },
 ];
 import PageHero from "@/components/PageHero";
 import ArticleEnhancer from "@/components/ArticleEnhancer";
@@ -379,6 +381,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/e9th": "2026-12-14",
     "/articles/brand/base-body": "2026-12-14",
     "/articles/brand/fis-ladys": "2026-12-14",
+    // 2026-12-15: ASP make_page の CLOUD GYM の記事を新設（公式確認）
+    "/articles/brand/cloud-gym": "2026-12-15",
     // 2026-12-03: STREAM・W2 の受け皿記事を新設（公式確認）
     "/articles/brand/stream": "2026-12-03",
     "/articles/brand/w2": "2026-12-03",
