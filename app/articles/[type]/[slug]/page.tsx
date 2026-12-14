@@ -94,7 +94,7 @@ export async function generateMetadata({ params }: { params: Promise<{ type: str
     : bslug === "247workout"
     ? `24/7ワークアウトの口コミ・評判｜第三者245件の評価4.43・月4回33,000円〜と返金条件【2026年11月】｜BEST-FIT`
     : bslug === "drtraining"
-    ? `Dr.トレーニングの口コミ・評判｜マイベスト39サービス中1位・都度払い60分9,900円〜【2026年11月】｜BEST-FIT`
+    ? `Dr.トレーニングの口コミ・評判｜マイベスト検証スコア4.67は37ジム中最高・都度払い60分9,900円〜【2026年12月】｜BEST-FIT`
     : bslug === "b-concept"
     ? `B-CONCEPTの口コミ・評判｜公式19店舗・太もも総額179,685円と返金制度【2026年11月】｜BEST-FIT`
     // furdi は brand-price に無いため urls-meta の title を使う(2026-11-14 に口コミ・評判の形へ更新)
@@ -270,7 +270,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
   // 個別に改修した記事はこちらで上書きする。触っていない記事に新しい日付を出さないため、
   // 一括の定数は変えずに記事単位で持つ(2026-10-09: エクササイズコーチの表記・営業時間・料金を公式実査で修正した20本)
   const ARTICLE_DATE_MODIFIED_BY_PATH: Record<string, string> = {
-    "/articles/brand/drtraining": "2026-11-28",
+    "/articles/brand/drtraining": "2026-12-14", // 2026-12-14: 12:00 C（マイベストの順位・スコアを 12/14 の値に是正：39サービス中1位4.56→37ジム中17位・スコア4.67は最高）
     "/articles/city/kawasaki": "2026-10-09",
     "/articles/city/kobe": "2026-10-09",
     "/articles/city/tachikawa": "2026-10-09",
