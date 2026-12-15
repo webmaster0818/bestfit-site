@@ -50,6 +50,10 @@ const EXTRA_BRAND_ARTICLES = [
   { slug: "fis-ladys", name: "fis.lady's（フィスレディース）" },
   // 2026-12-15: ASP 承認済み（もしも 3209）・紹介ページなしの CLOUD GYM を新設（make_page・公式確認）
   { slug: "cloud-gym", name: "CLOUD GYM（クラウドジム）" },
+  // 2026-12-15: 掲載ブランドで記事が無かった3つ（kwexp 20:00 の回・公式確認）
+  { slug: "rizapwoman", name: "RIZAP WOMAN（ライザップウーマン）" },
+  { slug: "rebornmyself", name: "Reborn myself（リボーンマイセルフ）" },
+  { slug: "exercisecoach", name: "エクササイズコーチ" },
 ];
 import PageHero from "@/components/PageHero";
 import ArticleEnhancer from "@/components/ArticleEnhancer";
@@ -383,6 +387,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/fis-ladys": "2026-12-15",
     // 2026-12-15: ASP make_page の CLOUD GYM の記事を新設（公式確認）
     "/articles/brand/cloud-gym": "2026-12-15",
+    "/articles/brand/rizapwoman": "2026-12-15",
+    "/articles/brand/rebornmyself": "2026-12-15",
+    "/articles/brand/exercisecoach": "2026-12-15",
     // 2026-12-03: STREAM・W2 の受け皿記事を新設（公式確認）
     "/articles/brand/stream": "2026-12-03",
     "/articles/brand/w2": "2026-12-03",
