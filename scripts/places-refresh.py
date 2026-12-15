@@ -5,10 +5,10 @@
   python3 scripts/places-refresh.py --limit 50            # 試験導入の20店を先に、残りは古い順に最大50件
   python3 scripts/places-refresh.py --limit 50 --dry      # 呼ばずに対象だけ表示
 
-- キー：~/.config/mediax-secrets/places-api-key-mediaxai.txt（MediaXAI のキー。mi26rock のキーは使わない）
+- キー：~/.config/mediax-secrets/places-api-key-mi26rock.txt（12/15 MediaXAI「mi26rockも同じキー・それで進めてok」。pet 等と共用・SearchText 1日30件上限）
 - 結果：data/place-ratings-fresh.json の stores[path] = {rating, count, mapsUri, fetchedAt}
 - place ID は data/place-ids.json に保存（規約上 place ID は保存してよい）。2回目以降は ID で詳細を取る
-- 呼んだ回数は ~/.config/mediax-secrets/places-usage-mediaxai-YYYY-MM-DD.txt に足す
+- 呼んだ回数は共用の ~/.config/mediax-secrets/places-usage-YYYY-MM-DD.txt に1回1行で足す（他の用途と合わせて30件/日を超えない）
 - 住所の市区町村が一致しない候補は採用しない（別店舗の★を載せない）
 - 口コミ本文は取らない・載せない
 """
@@ -17,7 +17,7 @@ import argparse, datetime, json, os, sys, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 SECRETS = os.path.expanduser("~/.config/mediax-secrets")
-KEY_FILE = os.path.join(SECRETS, "places-api-key-mediaxai.txt")
+KEY_FILE = os.path.join(SECRETS, "places-api-key-mi26rock.txt")
 FRESH = os.path.join(DATA, "place-ratings-fresh.json")
 IDS = os.path.join(DATA, "place-ids.json")
 FIELDS = "id,displayName,rating,userRatingCount,googleMapsUri,formattedAddress"
@@ -57,7 +57,13 @@ def main():
     def order(p):
         f = fresh["stores"].get(p)
         return (0 if p in pilot else 1, f["fetchedAt"] if f else "")
-    targets = sorted(stores, key=order)[: a.limit]
+    # 共用キーの1日30件上限：今日すでに使った分（他の用途を含む）を差し引く
+    uf = os.path.join(SECRETS, f"places-usage-{datetime.date.today().isoformat()}.txt")
+    used_today = sum(1 for _ in open(uf)) if os.path.exists(uf) else 0
+    room = max(0, 30 - used_today)
+    if a.limit > room:
+        print(f"今日の使用 {used_today} 件のため上限を {room} 件に下げます")
+    targets = sorted(stores, key=order)[: min(a.limit, room)]
     if a.dry:
         for p in targets:
             print(p, ids.get(p, "-"))
@@ -92,8 +98,9 @@ def main():
         ok += 1
     json.dump(fresh, open(FRESH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(ids, open(IDS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    with open(os.path.join(SECRETS, f"places-usage-mediaxai-{today}.txt"), "a") as f:
-        f.write(f"{datetime.datetime.now().isoformat(timespec='seconds')} fit-best places-refresh calls={used} ok={ok} skip={skip}\n")
+    with open(os.path.join(SECRETS, f"places-usage-{today}.txt"), "a") as f:
+        ts = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        f.write("".join(f"{ts} 1\n" for _ in range(used)))
     print(f"calls={used} ok={ok} skip={skip}")
 
 

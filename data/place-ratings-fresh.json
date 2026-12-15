@@ -1,4 +1,113 @@
 {
  "_note": "Places API(New) で取得した店舗の Google 評点・件数。Google の規約上、fetchedAt から30日を過ぎた値は表示しない（ページ側で判定）。月1回取り直す",
- "stores": {}
+ "stores": {
+  "/gyms/bbody/shinjuku": {
+   "rating": 4.9,
+   "count": 8,
+   "mapsUri": "https://maps.google.com/?cid=5180809323458085725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/reraise/sapporo": {
+   "rating": 5,
+   "count": 22,
+   "mapsUri": "https://maps.google.com/?cid=16927641418516310034&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/mileswoman/aoyama": {
+   "rating": 4.9,
+   "count": 72,
+   "mapsUri": "https://maps.google.com/?cid=12287071917111144244&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/eaglebase/ookayama": {
+   "rating": 5,
+   "count": 20,
+   "mapsUri": "https://maps.google.com/?cid=11985092623411314325&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/privatefit/takamatsu": {
+   "rating": 4.8,
+   "count": 4,
+   "mapsUri": "https://maps.google.com/?cid=18442424096390080500&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/ezil/shinjuku": {
+   "rating": 4.8,
+   "count": 8,
+   "mapsUri": "https://maps.google.com/?cid=4442593418333026323&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/undeux/shinjuku": {
+   "rating": 4.8,
+   "count": 123,
+   "mapsUri": "https://maps.google.com/?cid=8871642675814648106&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/undeux/umeda": {
+   "rating": 4.7,
+   "count": 207,
+   "mapsUri": "https://maps.google.com/?cid=12006113288719817048&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/lamua/hikarinomori": {
+   "rating": 5,
+   "count": 34,
+   "mapsUri": "https://maps.google.com/?cid=13760966485517019830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/undeux/tennoji": {
+   "rating": 4.7,
+   "count": 228,
+   "mapsUri": "https://maps.google.com/?cid=11160535970319870848&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/revina/motoyawata": {
+   "rating": 5,
+   "count": 51,
+   "mapsUri": "https://maps.google.com/?cid=4565490717593423079&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/revina/tsujido": {
+   "rating": 5,
+   "count": 39,
+   "mapsUri": "https://maps.google.com/?cid=12196974956034785083&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/undeux/kawaguchi": {
+   "rating": 4.9,
+   "count": 63,
+   "mapsUri": "https://maps.google.com/?cid=5667394591988543890&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/beyond/oodouri": {
+   "rating": 4.9,
+   "count": 154,
+   "mapsUri": "https://maps.google.com/?cid=5925992621288171412&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/undeux/hiroshima": {
+   "rating": 4.9,
+   "count": 147,
+   "mapsUri": "https://maps.google.com/?cid=9079643869040825808&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/ezil/fukuoka": {
+   "rating": 4.8,
+   "count": 32,
+   "mapsUri": "https://maps.google.com/?cid=7698989384216497087&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/revina/aobadai": {
+   "rating": 5,
+   "count": 44,
+   "mapsUri": "https://maps.google.com/?cid=17228165784575130516&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  },
+  "/gyms/quickpersonal/chiba": {
+   "rating": 4.9,
+   "count": 54,
+   "mapsUri": "https://maps.google.com/?cid=9929369894520755851&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-15"
+  }
+ }
 }
