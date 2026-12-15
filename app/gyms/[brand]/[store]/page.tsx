@@ -6,6 +6,7 @@ import { stores, metaFor, brands, storeReviews, brandPrice, listPaths, articleHt
 import { IcoPin, IcoTrain, IcoYen, IcoClock, IcoPhone, IcoStore, IcoChevron } from "@/components/Ico";
 import PageHero from "@/components/PageHero";
 import { planPriceLabel } from "@/lib/data";
+import { isSeoPilot, freshRating, storeDisplayName, compareRows, areaPerSessionMedian, storeFaq } from "@/lib/store-seo";
 
 // 現行サイト踏襲: カテゴリ別の全項目マスタ(該当=青・非該当=薄グレー表示)
 const FEATURE_CATEGORIES: { en: string; ja: string; items: string[] }[] = [
@@ -66,6 +67,18 @@ export async function generateMetadata({ params }: { params: Promise<{ brand: st
   const p = pagePath(prm);
   const m = metaFor(p);
   if (!m) return {};
+  // 試験導入店（lib/store-seo.ts）：title に読みを入れ、取得30日以内の Google 評点がある店だけ「口コミ・評判」を入れる
+  if (isSeoPilot(p)) {
+    const s = stores()[p];
+    const brand = Object.values(brands()).find((b) => b.slug.toLowerCase() === prm.brand.toLowerCase());
+    const dn = storeDisplayName(brand?.name || "", prm.brand, s?.name || "");
+    const fr = freshRating(p);
+    return {
+      title: { absolute: fr ? `${dn}の口コミ・評判・料金｜BEST-FIT` : `${dn}の料金・アクセス｜BEST-FIT` },
+      description: `${dn}${s?.address ? `（${s.address}）` : ""}の${fr ? "Googleの口コミ評価、" : ""}料金プラン、近くのパーソナルジムとの料金比較、よくある質問をまとめた店舗ページです。`,
+      alternates: m.canonical ? { canonical: m.canonical } : undefined,
+    };
+  }
   return {
     title: { absolute: m.title },
     description: m.desc || storeDesc(p, prm.brand),
@@ -134,6 +147,15 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
     .map(([path, st]: [string, any]) => ({ path, name: st.name, city: st._cityName as string | undefined }));
   const minPlan = plans.filter((pl) => typeof pl.price === "number" && pl.price > 0).sort((a, c) => a.price - c.price)[0];
   const prefName = s._prefName as string | undefined;
+  const pilot = isSeoPilot(p);
+  const displayName = pilot ? storeDisplayName(brand?.name || "", prm.brand, s.name) : `${brand?.name || ""} ${s.name}`.trim();
+  const fresh = pilot ? freshRating(p) : null;
+  const cmpRows = pilot ? compareRows(p, nearby.map((n) => n.path)) : [];
+  const areaMed = pilot ? areaPerSessionMedian(p) : null;
+  const faqs = pilot ? storeFaq(`${brand?.name || ""} ${s.name}`.trim(), s) : [];
+  const faqLd = faqs.length
+    ? { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }
+    : null;
   const cityName = s._cityName as string | undefined;
 
   // S4: geo(Places API実測座標)とurl補完
@@ -189,10 +211,11 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
     <article>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
+      {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
       {brandCrumbLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(brandCrumbLd) }} />}
       <PageHero
         eyebrow="PERSONAL GYM"
-        title={`${brand?.name || ""} ${s.name}`.trim()}
+        title={displayName}
         subtitle={s.catchcopy || [prefName, cityName].filter(Boolean).join(" ")}
       />
       <div className="max-w-4xl mx-auto px-4 py-6 md:py-10">
@@ -303,6 +326,73 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
         </section>
       )}
 
+      {pilot && (
+        <section className="mb-10">
+          <h2 className="bf-h2">{brand?.name} {s.name}の口コミ・評判</h2>
+          <div className="bf-card p-5 text-sm leading-relaxed">
+            {fresh ? (
+              <>
+                <p className="mb-2">
+                  Googleマップでの評価は<strong className="text-lg mx-1" style={{ color: "var(--bf-gold)" }}>★{fresh.rating.toFixed(1)}</strong>（口コミ{fresh.count.toLocaleString()}件）です。
+                </p>
+                <p className="text-xs mb-3" style={{ color: "var(--bf-muted)" }}>出典：Googleマップ（{fresh.fetchedAt.slice(0, 10).replace(/-/g, "/")} 時点・当サイトで毎月更新しています）</p>
+                <a href={fresh.mapsUri} target="_blank" rel="nofollow noopener noreferrer" className="bf-cta-sub">Googleマップで口コミを読む</a>
+              </>
+            ) : (
+              <>
+                <p className="mb-3">この店舗の口コミ評価は、Googleマップの店舗ページでご確認いただけます（当サイトでは、取得から30日以内の評価だけを掲載しています）。</p>
+                {placeRev?.mapsUri && <a href={placeRev.mapsUri} target="_blank" rel="nofollow noopener noreferrer" className="bf-cta-sub">Googleマップで口コミを読む</a>}
+              </>
+            )}
+            {brandArticleHref && (
+              <p className="mt-4">
+                <Link href={brandArticleHref} className="hover:underline font-semibold" style={{ color: "var(--bf-primary)" }}>{brand?.name}全体の口コミ・評判（出典つき）を読む →</Link>
+              </p>
+            )}
+          </div>
+        </section>
+      )}
+
+      {pilot && cmpRows.length > 1 && (
+        <section className="mb-10">
+          <h2 className="bf-h2">近くのパーソナルジムとの料金比較</h2>
+          <p className="text-sm leading-relaxed mb-3" style={{ color: "#334155" }}>
+            {brand?.name} {s.name}と、近くにある当サイト掲載店の料金を比べた表です（当サイト掲載の料金プランから計算）。
+          </p>
+          <div className="bf-card overflow-hidden">
+            <div className="overflow-x-auto">
+              <table className="bf-table min-w-[560px]">
+                <thead>
+                  <tr>
+                    <th>店舗</th>
+                    <th className="whitespace-nowrap">最安プラン</th>
+                    <th className="whitespace-nowrap">1回あたり最安</th>
+                    <th className="whitespace-nowrap">入会金</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {cmpRows.map((r) => (
+                    <tr key={r.path} style={r.self ? { background: "var(--bf-primary-soft)" } : undefined}>
+                      <td className="font-bold min-w-[10em]">{r.self ? <>{r.label}<span className="ml-1 text-xs" style={{ color: "var(--bf-primary)" }}>（このページ）</span></> : <Link href={r.path} className="hover:underline" style={{ color: "var(--bf-primary)" }}>{r.label}</Link>}</td>
+                      <td className="whitespace-nowrap">{r.minPrice != null ? <><span className="bf-price">{yen(r.minPrice)}</span><span className="block text-[11px]" style={{ color: "var(--bf-muted)" }}>{r.minLabel}</span></> : "要問い合わせ"}</td>
+                      <td className="whitespace-nowrap">{r.perSession != null ? `約${yen(r.perSession)}` : "—"}</td>
+                      <td className="whitespace-nowrap">{r.fee}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+          {areaMed && (
+            <p className="text-sm leading-relaxed mt-3" style={{ color: "#334155" }}>
+              当サイトに掲載している{areaMed.area}の{areaMed.n}店では、1回あたり最安料金の中央値は約{areaMed.median.toLocaleString()}円です。
+              {areaMed.selfRank != null ? `${brand?.name} ${s.name}は${areaMed.n}店中、安いほうから${areaMed.selfRank}番目です。` : ""}
+            </p>
+          )}
+          <p className="text-xs mt-2" style={{ color: "var(--bf-muted)" }}>※1回あたりの料金は、各店の料金プランのうち回数の記載があるものについて、料金を回数で割った目安です（最も安いものを表示）。回数の記載がないプランは含みません。料金は変わる場合があるため、各店の公式サイトでご確認ください。</p>
+        </section>
+      )}
+
       <section className="mb-10">
         <h2 className="bf-h2">サービス・設備・特徴（該当項目）</h2>
         {(() => {
@@ -314,7 +404,7 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
           }
           return (
             <div className="bf-card p-5 space-y-6">
-              {FEATURE_CATEGORIES.map((cat) => (
+              {FEATURE_CATEGORIES.map((cat) => ({ ...cat, items: pilot ? cat.items.filter((it) => has.has(it)) : cat.items })).filter((cat) => cat.items.length > 0).map((cat) => (
                 <div key={cat.en}>
                   <p className="text-center text-[10px] font-bold tracking-widest" style={{ color: "var(--bf-primary)" }}>{cat.en}</p>
                   <p className="text-center font-bold mb-3" style={{ color: "var(--bf-ink)" }}>{cat.ja}</p>
@@ -347,7 +437,8 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
                   </div>
                 </div>
               )}
-              <p className="text-center text-[11px]" style={{ color: "var(--bf-muted)" }}>青色の項目は、この店舗で該当するサービス・特徴です（当サイト掲載データ時点）。ご利用前に、公式サイトにて最新情報をご確認ください。</p>
+              {pilot && has.size === 0 && <p className="text-center text-sm">この店舗のサービス・設備の掲載データはまだありません。公式サイトでご確認ください。</p>}
+              <p className="text-center text-[11px]" style={{ color: "var(--bf-muted)" }}>{pilot ? "この店舗で該当するサービス・特徴だけを表示しています（当サイト掲載データ時点）。ご利用前に、公式サイトにて最新情報をご確認ください。" : "青色の項目は、この店舗で該当するサービス・特徴です（当サイト掲載データ時点）。ご利用前に、公式サイトにて最新情報をご確認ください。"}</p>
             </div>
           );
         })()}
@@ -389,6 +480,21 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
           </a>
           <p className="text-[10px] mt-3 opacity-60">※広告リンクを含みます</p>
         </div>
+      )}
+
+      {faqs.length > 0 && (
+        <section className="mb-10">
+          <h2 className="bf-h2">{brand?.name} {s.name}のよくある質問</h2>
+          <div className="space-y-3">
+            {faqs.map((f) => (
+              <div key={f.q} className="bf-card p-4 text-sm leading-relaxed">
+                <p className="font-bold mb-1" style={{ color: "var(--bf-ink)" }}>Q. {f.q}</p>
+                <p style={{ color: "#334155" }}>A. {f.a}</p>
+              </div>
+            ))}
+          </div>
+          <p className="text-xs mt-2" style={{ color: "var(--bf-muted)" }}>※回答は当サイトの掲載データにもとづきます。最新の情報は公式サイトでご確認ください。</p>
+        </section>
       )}
 
       {nearby.length > 0 && (

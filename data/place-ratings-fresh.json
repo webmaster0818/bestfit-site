@@ -1,0 +1,4 @@
+{
+ "_note": "Places API(New) で取得した店舗の Google 評点・件数。Google の規約上、fetchedAt から30日を過ぎた値は表示しない（ページ側で判定）。月1回取り直す",
+ "stores": {}
+}

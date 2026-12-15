@@ -1,0 +1,40 @@
+{
+ "_note": "2026-12-15 MediaXAI 承認（fit-best ch msg 1582239649315823617）：ジム詳細の口コミ欄(Google★件数・月1再取得)・title/h1に口コミ・評判と読み・近隣比較/相場/FAQ・設備は該当のみ。表示の多い20店で試験→4週後(2026-01-12頃)比較して全店展開を判断",
+ "since": "2026-12-15",
+ "paths": [
+  "/gyms/privatefit/takamatsu",
+  "/gyms/lamua/hikarinomori",
+  "/gyms/rat/nakano",
+  "/gyms/revina/aobadai",
+  "/gyms/undeux/shinjuku",
+  "/gyms/beyond/oodouri",
+  "/gyms/ezil/fukuoka",
+  "/gyms/revina/motoyawata",
+  "/gyms/undeux/umeda",
+  "/gyms/fitjaemi/tsukamoto",
+  "/gyms/undeux/tennoji",
+  "/gyms/ezil/shinjuku",
+  "/gyms/undeux/hiroshima",
+  "/gyms/revina/tsujido",
+  "/gyms/bbody/shinjuku",
+  "/gyms/eaglebase/ookayama",
+  "/gyms/mileswoman/aoyama",
+  "/gyms/undeux/kawaguchi",
+  "/gyms/reraise/sapporo",
+  "/gyms/quickpersonal/chiba"
+ ],
+ "aliases": {
+  "privatefit": "プライベートフィット",
+  "lamua": "ラムア",
+  "rat": "ラット",
+  "revina": "レビナ",
+  "undeux": "アンドゥスーパーボディ",
+  "beyond": "BEYOND",
+  "ezil": "エジル",
+  "fitjaemi": "フィットジェミ",
+  "eaglebase": "イーグルベース",
+  "mileswoman": "マイルズウーマンズ",
+  "quickpersonal": "クイックパーソナル",
+  "247workout": "24/7ワークアウト"
+ }
+}
