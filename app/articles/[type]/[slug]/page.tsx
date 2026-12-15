@@ -373,14 +373,14 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     // 2026-12-11: YARD の受け皿記事を新設（公式確認）
     "/articles/brand/yard": "2026-12-11",
     // 2026-12-14: ASP make_page の8ブランドの記事を新設（公式確認）
-    "/articles/brand/celestia": "2026-12-14",
-    "/articles/brand/dee-pilates": "2026-12-14",
-    "/articles/brand/bodymakers": "2026-12-14",
-    "/articles/brand/tough-brawn": "2026-12-14",
-    "/articles/brand/studio-kompas": "2026-12-14",
-    "/articles/brand/e9th": "2026-12-14",
-    "/articles/brand/base-body": "2026-12-14",
-    "/articles/brand/fis-ladys": "2026-12-14",
+    "/articles/brand/celestia": "2026-12-15",
+    "/articles/brand/dee-pilates": "2026-12-15",
+    "/articles/brand/bodymakers": "2026-12-15",
+    "/articles/brand/tough-brawn": "2026-12-15",
+    "/articles/brand/studio-kompas": "2026-12-15",
+    "/articles/brand/e9th": "2026-12-15",
+    "/articles/brand/base-body": "2026-12-15",
+    "/articles/brand/fis-ladys": "2026-12-15",
     // 2026-12-15: ASP make_page の CLOUD GYM の記事を新設（公式確認）
     "/articles/brand/cloud-gym": "2026-12-15",
     // 2026-12-03: STREAM・W2 の受け皿記事を新設（公式確認）
