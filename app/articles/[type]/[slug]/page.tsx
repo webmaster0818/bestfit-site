@@ -54,6 +54,8 @@ const EXTRA_BRAND_ARTICLES = [
   { slug: "rizapwoman", name: "RIZAP WOMAN（ライザップウーマン）" },
   { slug: "rebornmyself", name: "Reborn myself（リボーンマイセルフ）" },
   { slug: "exercisecoach", name: "エクササイズコーチ" },
+  // 2026-12-16: 掲載ブランドで記事が無かった WHOEVER（kwexp 深夜4時の回・公式確認）
+  { slug: "whoever", name: "WHOEVER（フーエバー）" },
 ];
 import PageHero from "@/components/PageHero";
 import ArticleEnhancer from "@/components/ArticleEnhancer";
@@ -390,6 +392,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/rizapwoman": "2026-12-15",
     "/articles/brand/rebornmyself": "2026-12-15",
     "/articles/brand/exercisecoach": "2026-12-15",
+    "/articles/brand/whoever": "2026-12-16",
     // 2026-12-03: STREAM・W2 の受け皿記事を新設（公式確認）
     "/articles/brand/stream": "2026-12-03",
     "/articles/brand/w2": "2026-12-03",
