@@ -56,6 +56,12 @@ const EXTRA_BRAND_ARTICLES = [
   { slug: "exercisecoach", name: "エクササイズコーチ" },
   // 2026-12-16: 掲載ブランドで記事が無かった WHOEVER（kwexp 深夜4時の回・公式確認）
   { slug: "whoever", name: "WHOEVER（フーエバー）" },
+  // 2026-12-16: 掲載ブランドで記事が無かった5つ（kwexp 20:00 の回・公式確認）
+  { slug: "realworkout", name: "REAL WORKOUT（リアルワークアウト）" },
+  { slug: "revina", name: "ReViNa（レビナ）" },
+  { slug: "gos", name: "GO'S GYM（ゴーズジム）" },
+  { slug: "karada-besta", name: "KARADA BESTA（カラダビスタ）" },
+  { slug: "bosty", name: "BOSTY（ボスティ）" },
 ];
 import PageHero from "@/components/PageHero";
 import ArticleEnhancer from "@/components/ArticleEnhancer";
@@ -393,6 +399,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/rebornmyself": "2026-12-15",
     "/articles/brand/exercisecoach": "2026-12-15",
     "/articles/brand/whoever": "2026-12-16",
+    "/articles/brand/realworkout": "2026-12-16",
+    "/articles/brand/revina": "2026-12-16",
+    "/articles/brand/gos": "2026-12-16",
+    "/articles/brand/karada-besta": "2026-12-16",
+    "/articles/brand/bosty": "2026-12-16",
     // 2026-12-03: STREAM・W2 の受け皿記事を新設（公式確認）
     "/articles/brand/stream": "2026-12-03",
     "/articles/brand/w2": "2026-12-03",
