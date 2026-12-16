@@ -357,15 +357,15 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/mermake": "2026-11-30",
     "/articles/brand/nexus": "2026-11-30",
     // 2026-11-29: 0:00受け皿強化（OUTLINE：店舗数10・75分の記載の削除・クラブメンバー単価・通常/ミニマムコース・口コミを公式店舗ページ30件と比較サイトの件数つきに／GOODLIFE・ReXeR：公式どおりに是正／B-CONCEPT：FAQの店舗数を19店に是正）
-    "/articles/brand/outline": "2026-11-29",
-    "/articles/brand/rexer": "2026-11-29",
-    "/articles/brand/goodlife": "2026-11-29",
+    "/articles/brand/outline": "2026-12-17",
+    "/articles/brand/rexer": "2026-12-17",
+    "/articles/brand/goodlife": "2026-12-17",
     // 2026-11-28: 11/27 提携の複数店舗ブランドの受け皿記事を新設（公式確認）
     "/articles/brand/applegym": "2026-12-16",
     "/articles/brand/t-balance": "2026-12-16",
     "/articles/brand/evigym": "2026-12-16",
     "/articles/brand/gymcube": "2026-12-16",
-    "/articles/brand/workoutholic": "2026-11-28",
+    "/articles/brand/workoutholic": "2026-12-17",
     "/articles/brand/exe": "2026-11-28",
     "/articles/brand/calorie-trade-japan": "2026-11-28",
     // 2026-12-01: FIT PLACE24 の受け皿記事を新設（公式確認）
