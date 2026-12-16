@@ -22,3 +22,4 @@
 - 2026-12-07: /gyms/rizapwoman/ueno・ikebukuro・shinjuku → 台東区・豊島区・新宿区一覧へ 301（RIZAP 公式店舗APIの女性専用は銀座のみ・12/6 宣言の既定案）
 - 2026-12-09: /gyms/listed/exercise-coach → /gyms/exercisecoach/ikebukuro 301（池袋東口店 12/1 閉店・池袋西口店に統合＝afb 12/8 通知・公式 /store/ikebukuro/ 404）
 - 2026-12-10: /gyms/rat/shinsaibashi → /gyms/list/pref-270008/city-271004 301（Rat 心斎橋店 10/28 営業終了＝A8 10/27 通知・公式 /shop/ 一覧に掲載なし・店舗ページ 404 を12/10確認）
+- 2026-12-16: /gyms/listed/gym-ac7ac5fe → /articles/station/ginza 301（駅前筋肉留学GO 銀座店：公式の店舗一覧に無し・店舗ページ 404 を12/16確認・12/15 宣言の既定案）

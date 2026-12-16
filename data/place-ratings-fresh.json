@@ -108,6 +108,18 @@
    "count": 54,
    "mapsUri": "https://maps.google.com/?cid=9929369894520755851&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "fetchedAt": "2026-12-15"
+  },
+  "/gyms/rat/nakano": {
+   "rating": 5,
+   "count": 5,
+   "mapsUri": "https://maps.google.com/?cid=5927114626419556018&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-16"
+  },
+  "/gyms/fitjaemi/tsukamoto": {
+   "rating": 5,
+   "count": 71,
+   "mapsUri": "https://maps.google.com/?cid=1978661225431375724&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "fetchedAt": "2026-12-16"
   }
  }
 }
