@@ -376,7 +376,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/evigym": "2026-12-16",
     "/articles/brand/gymcube": "2026-12-16",
     "/articles/brand/workoutholic": "2026-12-17",
-    "/articles/brand/exe": "2026-11-28",
+    "/articles/brand/exe": "2026-12-18",
     "/articles/brand/calorie-trade-japan": "2026-11-28",
     // 2026-12-01: FIT PLACE24 の受け皿記事を新設（公式確認）
     "/articles/brand/fit-place24": "2026-12-01",
@@ -389,9 +389,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/estretch": "2026-12-02",
     "/articles/brand/dandyhouse": "2026-12-02",
     // 2026-12-03: GYMS・BCT・サスティナ の受け皿記事を新設（公式確認）
-    "/articles/brand/gyms": "2026-12-03",
-    "/articles/brand/bct": "2026-12-03",
-    "/articles/brand/sustina": "2026-12-03",
+    "/articles/brand/gyms": "2026-12-18",
+    "/articles/brand/bct": "2026-12-18",
+    "/articles/brand/sustina": "2026-12-18",
     // 2026-12-11: YARD の受け皿記事を新設（公式確認）
     "/articles/brand/yard": "2026-12-11",
     // 2026-12-14: ASP make_page の8ブランドの記事を新設（公式確認）
