@@ -72,6 +72,8 @@ const EXTRA_BRAND_ARTICLES = [
   { slug: "bazooka", name: "STUDIO BAZOOKA（スタジオバズーカ）" },
   { slug: "limit", name: "パーソナルジムLIMIT（リミット）" },
   { slug: "reset", name: "RESET（リセット）" },
+  // 2026-12-18: kwexp 深夜2時の回（公式確認）
+  { slug: "bodydesigngym", name: "Body Design GYM（ボディーデザインジム）" },
 ];
 import PageHero from "@/components/PageHero";
 import ArticleEnhancer from "@/components/ArticleEnhancer";
@@ -422,6 +424,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/bazooka": "2026-12-17",
     "/articles/brand/limit": "2026-12-17",
     "/articles/brand/reset": "2026-12-17",
+    "/articles/brand/bodydesigngym": "2026-12-18",
     // 2026-12-03: STREAM・W2 の受け皿記事を新設（公式確認）
     "/articles/brand/stream": "2026-12-03",
     "/articles/brand/w2": "2026-12-03",
