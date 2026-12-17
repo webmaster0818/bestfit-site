@@ -68,6 +68,10 @@ const EXTRA_BRAND_ARTICLES = [
   { slug: "deed", name: "DEED" },
   { slug: "peachgym", name: "PEACH GYM（ピーチジム）" },
   { slug: "blue-fitness24", name: "BLUE FITNESS24（ブルーフィットネス24）" },
+  // 2026-12-17: 掲載ブランドで記事が無かった3つ（kwexp 20:00の回・公式確認）
+  { slug: "bazooka", name: "STUDIO BAZOOKA（スタジオバズーカ）" },
+  { slug: "limit", name: "パーソナルジムLIMIT（リミット）" },
+  { slug: "reset", name: "RESET（リセット）" },
 ];
 import PageHero from "@/components/PageHero";
 import ArticleEnhancer from "@/components/ArticleEnhancer";
@@ -415,6 +419,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/deed": "2026-12-17",
     "/articles/brand/peachgym": "2026-12-17",
     "/articles/brand/blue-fitness24": "2026-12-17",
+    "/articles/brand/bazooka": "2026-12-17",
+    "/articles/brand/limit": "2026-12-17",
+    "/articles/brand/reset": "2026-12-17",
     // 2026-12-03: STREAM・W2 の受け皿記事を新設（公式確認）
     "/articles/brand/stream": "2026-12-03",
     "/articles/brand/w2": "2026-12-03",
