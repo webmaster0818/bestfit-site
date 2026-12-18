@@ -386,7 +386,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/rhino-gym": "2026-12-02",
     "/articles/brand/space-gym": "2026-12-02",
     // 2026-12-02: ASP② 新規掲載のブランド記事（公式確認）
-    "/articles/brand/runway": "2026-12-02",
+    "/articles/brand/runway": "2026-12-19",
     "/articles/brand/repupgym": "2026-12-02",
     "/articles/brand/estretch": "2026-12-02",
     "/articles/brand/dandyhouse": "2026-12-02",
