@@ -133704,11 +133704,11 @@
     "basicInformation": null,
     "trialPlan1TrainingTime": "40",
     "trialPlan1CounselingTime": "40",
-    "trialPlan1Price": "0",
+    "trialPlan1Price": "3300",
     "trialPlan2CounselingTime": "40",
     "trialPlan2Price": "0",
-    "trialDiscountInfo": "",
-    "trialPlanSupplement": "体験トレーニング&カウンセリングは無料になっております。",
+    "trialDiscountInfo": "体験トレーニングは通常3,300円、当日入会の方は0円です。入会金も通常33,000円が0円になります（公式トップの「今月末までのキャンペーン」・公式サイト（linou.jp・2026年12月20日確認））。",
+    "trialPlanSupplement": "無料カウンセリングではジムの案内・システムの説明と体組成計の測定を行い、プログラムを提案します。体験トレーニングは通常3,300円（当日入会の方は0円）です。",
     "trialTrainingRequiredItems": "トレーニングを希望の方は靴をご持参お願いします。",
     "addressPrefecture": null,
     "addressMunicipalities": null,
@@ -133718,7 +133718,7 @@
     "cityId": "bBWcVXmZgxrlJuh1",
     "wardId": null,
     "telephoneNumber": null,
-    "access": "江坂駅（大阪メトロ御堂筋線）から徒歩3分",
+    "access": "江坂駅（大阪メトロ御堂筋線）8番出口から徒歩3分",
     "openingHours": "10:00~22:00\n年中無休 定休日なし\n年末年始のみお休みです。",
     "url": null,
     "affiliateLink": "https://www.rentracks.jp/adx/r.html?idx=0.72174.374851.7891.11167&dna=134848",
@@ -133754,7 +133754,7 @@
         "numberOfTimes": null,
         "minutes": 50,
         "days": 90,
-        "note": "・ゲスト様お一人一人に合わせたお食事トレーニング方法を提案します。(減量、体型の維持、部分痩せなど)\n・ コラーゲンマシン5回無料利用付き\n・整体プランが安くなる特典付き",
+        "note": "・ゲスト様お一人一人に合わせたお食事トレーニング方法を提案します。(減量、体型の維持、部分痩せなど)\n・ コラーゲンマシン5回無料利用付き\n・整体プランが安くなる特典付き\n※公式サイトにコース料金の記載はありません（公式の表示は「1回あたり9,000円〜」・入会金は通常33,000円でキャンペーン中0円。公式サイト（linou.jp・2026年12月20日確認））。",
         "isRecommended": false
       },
       {
@@ -133766,7 +133766,7 @@
         "numberOfTimes": null,
         "minutes": 50,
         "days": 90,
-        "note": "・美尻、美脚になりたい方おすすめ。\n・特化したメニューを提案させていただきます。\n・ コラーゲンマシン5回無料利用付き\n・整体プランが安くなる特典付き",
+        "note": "・美尻、美脚になりたい方おすすめ。\n・特化したメニューを提案させていただきます。\n・ コラーゲンマシン5回無料利用付き\n・整体プランが安くなる特典付き\n※公式サイトにコース料金の記載はありません（公式の表示は「1回あたり9,000円〜」・入会金は通常33,000円でキャンペーン中0円。公式サイト（linou.jp・2026年12月20日確認））。",
         "isRecommended": false
       },
       {
@@ -133778,7 +133778,7 @@
         "numberOfTimes": null,
         "minutes": 50,
         "days": 120,
-        "note": "・ゲスト様お一人一人に合わせたお食事トレーニング方法を提案します。(減量、体型の維持、部分痩せなど)\n・ コラーゲンマシン8回無料利用付き\n・整体プランが安くなる特典付き",
+        "note": "・ゲスト様お一人一人に合わせたお食事トレーニング方法を提案します。(減量、体型の維持、部分痩せなど)\n・ コラーゲンマシン8回無料利用付き\n・整体プランが安くなる特典付き\n※公式サイトにコース料金の記載はありません（公式の表示は「1回あたり9,000円〜」・入会金は通常33,000円でキャンペーン中0円。公式サイト（linou.jp・2026年12月20日確認））。",
         "isRecommended": false
       },
       {
@@ -133790,7 +133790,7 @@
         "numberOfTimes": null,
         "minutes": 50,
         "days": 90,
-        "note": "・痩せ型の体型の方、筋肉質になりたい方におすすめ。\n・筋肉質になる為のお食事、トレーニング方法を提案させて頂きます。\n・ コラーゲンマシン5回無料利用付き\n・整体プランが安くなる特典付き",
+        "note": "・痩せ型の体型の方、筋肉質になりたい方におすすめ。\n・筋肉質になる為のお食事、トレーニング方法を提案させて頂きます。\n・ コラーゲンマシン5回無料利用付き\n・整体プランが安くなる特典付き\n※公式サイトにコース料金の記載はありません（公式の表示は「1回あたり9,000円〜」・入会金は通常33,000円でキャンペーン中0円。公式サイト（linou.jp・2026年12月20日確認））。",
         "isRecommended": false
       },
       {
@@ -133802,7 +133802,7 @@
         "numberOfTimes": null,
         "minutes": 50,
         "days": 150,
-        "note": "・ゲスト様お一人一人に合わせたお食事トレーニング方法を提案します。(減量、体型の維持、部分痩せなど)\n・ コラーゲンマシン12回無料利用付き\n・整体プランが安くなる特典付き",
+        "note": "・ゲスト様お一人一人に合わせたお食事トレーニング方法を提案します。(減量、体型の維持、部分痩せなど)\n・ コラーゲンマシン12回無料利用付き\n・整体プランが安くなる特典付き\n※公式サイトにコース料金の記載はありません（公式の表示は「1回あたり9,000円〜」・入会金は通常33,000円でキャンペーン中0円。公式サイト（linou.jp・2026年12月20日確認））。",
         "isRecommended": false
       },
       {
@@ -133814,7 +133814,7 @@
         "numberOfTimes": null,
         "minutes": 50,
         "days": 60,
-        "note": "・ゲスト様お一人一人に合わせたお食事トレーニング方法を提案します。(減量、体型の維持、部分痩せなど)\n・ コラーゲンマシン3回無料利用付き\n・整体プランが安くなる特典付き",
+        "note": "・ゲスト様お一人一人に合わせたお食事トレーニング方法を提案します。(減量、体型の維持、部分痩せなど)\n・ コラーゲンマシン3回無料利用付き\n・整体プランが安くなる特典付き\n※公式サイトにコース料金の記載はありません（公式の表示は「1回あたり9,000円〜」・入会金は通常33,000円でキャンペーン中0円。公式サイト（linou.jp・2026年12月20日確認））。",
         "isRecommended": false
       }
     ],
@@ -196634,13 +196634,13 @@
     "slug": "sapporo",
     "name": "パーソナルジムジープライム",
     "basicInformation": null,
-    "trialPlan1TrainingTime": "60",
+    "trialPlan1TrainingTime": "15",
     "trialPlan1CounselingTime": "30",
     "trialPlan1Price": "0",
     "trialPlan2CounselingTime": "30",
     "trialPlan2Price": "0",
-    "trialDiscountInfo": "期間限定！体験料金5,500円(税込)が**無料**に！",
-    "trialPlanSupplement": "30分のカウンセリング+60分の体験トレーニングをすることができます。",
+    "trialDiscountInfo": "無料カウンセリングと約15分の体験トレーニングは無料です。60分の体験トレーニング（1回限り）は5,500円（税込）です（公式プランページ（g-prime.jp/plan・2026年12月20日確認））。",
+    "trialPlanSupplement": "30分のカウンセリング＋約15分の体験トレーニング（無料）を受けることができます。60分の体験トレーニングを希望する場合は5,500円（税込・1回限り）です。",
     "trialTrainingRequiredItems": "運動のできる服装（体験トレーニング希望の場合）",
     "addressPrefecture": null,
     "addressMunicipalities": null,
@@ -196650,8 +196650,8 @@
     "cityId": "bA9GBtTTNFcv2x9q",
     "wardId": "i2C2lUFszDgr9DUJ",
     "telephoneNumber": null,
-    "access": "中島公園駅（南北線）から徒歩3分\n豊水すすきの駅（東豊線）から徒歩5分\nすすきの駅（南北線）から徒歩7分",
-    "openingHours": "年中無休:9:00~22:00（平日）\n9:00~19:00（休日）\n定休日なし",
+    "access": "中島公園駅（南北線）から徒歩4分\n豊水すすきの駅（東豊線）から徒歩5分\nすすきの駅（南北線）から徒歩7分",
+    "openingHours": "平日 9:00〜22:00\n土日祝 9:00〜19:00\n定休日：不定休",
     "url": null,
     "affiliateLink": "https://www.rentracks.jp/adx/r.html?idx=0.72174.374851.8995.12782&dna=149798",
     "affiliateLinkCvTag": "<img src=\"https://www.rentracks.jp/adx/p.gifx?idx=0.72174.374851.8995.12782&dna=149798\" border=\"0\" height=\"1\" width=\"1\">",
@@ -196673,7 +196673,7 @@
         "numberOfTimes": null,
         "minutes": 60,
         "days": 60,
-        "note": "",
+        "note": "回数は「16回＋1回」など公式の表記どおり。料金は公式プランページ（g-prime.jp/plan・2026年12月20日確認）と一致。",
         "isRecommended": false
       },
       {
@@ -196685,7 +196685,7 @@
         "numberOfTimes": null,
         "minutes": 45,
         "days": 60,
-        "note": "",
+        "note": "回数は「16回＋1回」など公式の表記どおり。料金は公式プランページ（g-prime.jp/plan・2026年12月20日確認）と一致。",
         "isRecommended": false
       },
       {
@@ -196697,7 +196697,7 @@
         "numberOfTimes": null,
         "minutes": 75,
         "days": 60,
-        "note": "",
+        "note": "回数は「16回＋1回」など公式の表記どおり。料金は公式プランページ（g-prime.jp/plan・2026年12月20日確認）と一致。",
         "isRecommended": false
       },
       {
@@ -196709,7 +196709,7 @@
         "numberOfTimes": null,
         "minutes": 60,
         "days": 90,
-        "note": "",
+        "note": "回数は「16回＋1回」など公式の表記どおり。料金は公式プランページ（g-prime.jp/plan・2026年12月20日確認）と一致。",
         "isRecommended": false
       },
       {
@@ -196721,19 +196721,67 @@
         "numberOfTimes": null,
         "minutes": 75,
         "days": 90,
-        "note": "",
+        "note": "回数は「16回＋1回」など公式の表記どおり。料金は公式プランページ（g-prime.jp/plan・2026年12月20日確認）と一致。",
         "isRecommended": false
       },
       {
         "id": "KMNTkz7eywbm7ctC",
-        "name": "回数券プラン",
+        "name": "継続用回数券 8回（コース修了者向け）",
         "membershipFee": null,
         "price": 50600,
         "sessionCount": "8",
         "numberOfTimes": null,
         "minutes": 45,
         "days": 180,
-        "note": "もう少し通いたいや、メンテナンスやリバウンド防止などに。 有効期限が半年間もあるので安心。",
+        "note": "コース修了後の継続用の回数券です（Getfit の店舗ページ〔2026年11月25日更新〕では「上記プラン終了の方限定」の継続プランとして掲載）。公式サイトに金額の記載はありません。新規の方の回数券は公式で8回72,200円〜です（公式ブログ「当ジムのプラン紹介」（g-prime.jp/2825・2026年12月20日確認））。",
+        "isRecommended": false
+      },
+      {
+        "id": "gp1220plan0",
+        "name": "サブスク月額プラン ライト（月4回）",
+        "membershipFee": null,
+        "price": 30000,
+        "sessionCount": "4",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 30,
+        "note": "月額30,000円〜（60分・75分・90分から選択。時間により料金が変わります）。未消化1回分まで翌月に繰り越し可。プラン変更・解約は前月20日までに連絡が必要です。入会金の要否は公式に記載がありません（公式ブログ「当ジムのプラン紹介」（g-prime.jp/2825・2026年12月20日確認））。",
+        "isRecommended": false
+      },
+      {
+        "id": "gp1220plan1",
+        "name": "サブスク月額プラン スタンダード（月6回）",
+        "membershipFee": null,
+        "price": 43500,
+        "sessionCount": "6",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 30,
+        "note": "月額43,500円〜（60分・75分・90分から選択）。未消化1回分まで翌月に繰り越し可。入会金の要否は公式に記載がありません（公式ブログ「当ジムのプラン紹介」（g-prime.jp/2825・2026年12月20日確認））。",
+        "isRecommended": false
+      },
+      {
+        "id": "gp1220plan2",
+        "name": "サブスク月額プラン プレミアム（月8回）",
+        "membershipFee": null,
+        "price": 56000,
+        "sessionCount": "8",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 30,
+        "note": "月額56,000円〜（60分・75分・90分から選択）。未消化1回分まで翌月に繰り越し可。入会金の要否は公式に記載がありません（公式ブログ「当ジムのプラン紹介」（g-prime.jp/2825・2026年12月20日確認））。",
+        "isRecommended": false
+      },
+      {
+        "id": "gp1220plan3",
+        "name": "回数券プラン 8回",
+        "membershipFee": null,
+        "price": 72200,
+        "sessionCount": "8",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": 180,
+        "note": "8回72,200円〜（5％OFF・有効期限6ヶ月・60分・75分・90分から選択）。1回の都度払いは9,500円〜、16回136,800円〜（有効期限9ヶ月）、32回258,400円〜（有効期限12ヶ月）。入会金の要否は公式に記載がありません（公式ブログ「当ジムのプラン紹介」（g-prime.jp/2825・2026年12月20日確認））。",
         "isRecommended": false
       }
     ],
@@ -422157,8 +422205,8 @@
     "cityId": "IlMffDaWcje7KEij",
     "wardId": null,
     "telephoneNumber": null,
-    "access": "練馬駅（西武池袋線）から徒歩2分\n練馬駅（大江戸線）から徒歩2分",
-    "openingHours": "平日9:00~22:30\n土日祝10:00~21:30\n不定休\n※機材メンテナンス等により休館となる場合がございます",
+    "access": "練馬駅北口（西武池袋線）から徒歩2分\n練馬駅北口（都営大江戸線）から徒歩2分",
+    "openingHours": "平日 9:00〜22:30（最終受付21:00）\n土日祝 10:00〜21:30（最終受付20:00）\n※機材メンテナンス等により休館となる場合があります",
     "url": null,
     "affiliateLink": "https://www.rentracks.jp/adx/r.html?idx=0.72174.374851.7381.10474&dna=127927",
     "affiliateLinkCvTag": "<img src=\"https://www.rentracks.jp/adx/p.gifx?idx=0.72174.374851.7381.10474&dna=127927\" border=\"0\" height=\"1\" width=\"1\">",
@@ -422193,7 +422241,7 @@
         "numberOfTimes": null,
         "minutes": 90,
         "days": 365,
-        "note": "リバウンド防止のアフターケアが4ヶ月ついております。",
+        "note": "リバウンド防止のアフターケアが4ヶ月ついております。\n・公式の表示は「2ヶ月16回コース＋リバウンド防止4回 月額108,240円」（税込・2ヶ月分の総額を掲載）。入会金35,000円＋税（38,500円）はキャンペーン中0円です。公式料金ページ（morefit.jp/nerima/price/・2026年12月20日確認）",
         "isRecommended": false
       },
       {
@@ -422205,7 +422253,7 @@
         "numberOfTimes": null,
         "minutes": 90,
         "days": 365,
-        "note": "費用を抑えて始めたい方におすすめ！",
+        "note": "費用を抑えて始めたい方におすすめ！\n・公式の表示は「2ヶ月12回コース 月額82,500円」（税込・2ヶ月分の総額を掲載）。入会金35,000円＋税（38,500円）はキャンペーン中0円です。公式料金ページ（morefit.jp/nerima/price/・2026年12月20日確認）",
         "isRecommended": false
       },
       {
@@ -422217,7 +422265,7 @@
         "numberOfTimes": null,
         "minutes": 90,
         "days": 365,
-        "note": "リバウンド防止のアフターケアが4ヶ月ついております。",
+        "note": "リバウンド防止のアフターケアが4ヶ月ついております。\n・公式の表示は「2ヶ月20回コース＋リバウンド防止4回 月額133,100円」（税込・2ヶ月分の総額を掲載）。入会金35,000円＋税（38,500円）はキャンペーン中0円です。公式料金ページ（morefit.jp/nerima/price/・2026年12月20日確認）",
         "isRecommended": false
       },
       {
@@ -422229,7 +422277,7 @@
         "numberOfTimes": null,
         "minutes": 90,
         "days": 365,
-        "note": "",
+        "note": "コース修了後の継続プランです（Getfit の店舗ページ〔2026年11月25日更新〕では「上記プラン終了の方限定」として掲載）。公式料金ページに金額の記載はありません（2026年12月20日確認）。",
         "isRecommended": false
       },
       {
@@ -422241,7 +422289,7 @@
         "numberOfTimes": null,
         "minutes": 90,
         "days": 365,
-        "note": "",
+        "note": "コース修了後の継続プランです（Getfit の店舗ページ〔2026年11月25日更新〕では「上記プラン終了の方限定」として掲載）。公式料金ページに金額の記載はありません（2026年12月20日確認）。",
         "isRecommended": false
       }
     ],
@@ -422556,7 +422604,8 @@
       "012",
       "010",
       "007"
-    ]
+    ],
+    "minPlanLabel": "最安プラン（コース修了後の継続4回）"
   },
   "/gyms/bconcpt/ningyocho": {
     "id": "iQRTLs94qJmansX3",
@@ -456339,13 +456388,13 @@
     "slug": "shijokarasuma",
     "name": "四条烏丸店",
     "basicInformation": null,
-    "trialPlan1TrainingTime": "30",
-    "trialPlan1CounselingTime": "90",
+    "trialPlan1TrainingTime": "20",
+    "trialPlan1CounselingTime": "70",
     "trialPlan1Price": "0",
-    "trialPlan2CounselingTime": "90",
+    "trialPlan2CounselingTime": "75",
     "trialPlan2Price": "0",
-    "trialDiscountInfo": "期間限定！体験トレーニング5,500円(税込)が**無料**に！",
-    "trialPlanSupplement": "無料カウンセリング：インボディの計測を含んだ計90分のカウンセリングを実施いたします。体験トレーニング：ウェアとシューズはご用意しておりますので手ぶらでお越しください。",
+    "trialDiscountInfo": "期間限定キャンペーンで体験トレーニング5,500円（税込）が0円です（公式料金ページ（beautywellness-racine.com/price/・2026年12月20日確認））。",
+    "trialPlanSupplement": "体験トレーニング：カウンセリング70分＋トレーニング20分（計90分・ウェアとシューズの貸出あり）。カウンセリングのみの場合は75分です。",
     "trialTrainingRequiredItems": "",
     "addressPrefecture": null,
     "addressMunicipalities": null,
@@ -456355,8 +456404,8 @@
     "cityId": "eUuLzT9AQ5Z56pwZ",
     "wardId": "rw9b7tM7okirYDWj",
     "telephoneNumber": null,
-    "access": "烏丸駅（阪急京都線）から徒歩3分\n四条駅（地下鉄烏丸線）から徒歩3分",
-    "openingHours": "年中無休:8:00~22:00不定休",
+    "access": "烏丸駅（阪急京都線）・四条駅（地下鉄烏丸線）22番出口から徒歩約3分",
+    "openingHours": "8:00〜22:00（平日・土日祝も営業）\n定休日：不定休（年末年始など）",
     "url": null,
     "affiliateLink": "https://www.rentracks.jp/adx/r.html?idx=0.72174.374851.7222.10258&dna=125798",
     "affiliateLinkCvTag": "<img src=\"https://www.rentracks.jp/adx/p.gifx?idx=0.72174.374851.7222.10258&dna=125798\" border=\"0\" height=\"1\" width=\"1\">",
@@ -456391,8 +456440,8 @@
         "sessionCount": "8",
         "numberOfTimes": null,
         "minutes": 50,
-        "days": 120,
-        "note": "・お食事カウンセリング付きのプランです。",
+        "days": 60,
+        "note": "・お食事カウンセリング付きのプランです。\n・有効期間は8回2ヵ月／20回5ヵ月／32回8ヵ月。最大割引時の総額は82,500円（入会金無料・25％OFF）。\n期間限定キャンペーン：入会金無料、条件（当日入会・60歳以上・トレーニングのみ・医療従事者・12〜17時の利用・トレーナー指名なし）に1つ該当するごとにトレーニング料金5％OFF（最大25％OFF）。振込払いでトレーニング＋1回。初めて入会する方は初回トレーニングから10日以内の全額返金保証あり（条件あり）。公式料金ページ（beautywellness-racine.com/price/・2026年12月20日確認）",
         "isRecommended": false
       },
       {
@@ -456404,7 +456453,7 @@
         "numberOfTimes": null,
         "minutes": 50,
         "days": 150,
-        "note": "・お食事カウンセリング付きのプランです。",
+        "note": "・お食事カウンセリング付きのプランです。\n・有効期間は8回2ヵ月／20回5ヵ月／32回8ヵ月。最大割引時の総額は196,625円。\n期間限定キャンペーン：入会金無料、条件（当日入会・60歳以上・トレーニングのみ・医療従事者・12〜17時の利用・トレーナー指名なし）に1つ該当するごとにトレーニング料金5％OFF（最大25％OFF）。振込払いでトレーニング＋1回。初めて入会する方は初回トレーニングから10日以内の全額返金保証あり（条件あり）。公式料金ページ（beautywellness-racine.com/price/・2026年12月20日確認）",
         "isRecommended": false
       },
       {
@@ -456416,7 +456465,7 @@
         "numberOfTimes": null,
         "minutes": 50,
         "days": 240,
-        "note": "・お食事カウンセリング付きのプランです。",
+        "note": "・お食事カウンセリング付きのプランです。\n・有効期間は8回2ヵ月／20回5ヵ月／32回8ヵ月。最大割引時の総額は330,000円。\n期間限定キャンペーン：入会金無料、条件（当日入会・60歳以上・トレーニングのみ・医療従事者・12〜17時の利用・トレーナー指名なし）に1つ該当するごとにトレーニング料金5％OFF（最大25％OFF）。振込払いでトレーニング＋1回。初めて入会する方は初回トレーニングから10日以内の全額返金保証あり（条件あり）。公式料金ページ（beautywellness-racine.com/price/・2026年12月20日確認）",
         "isRecommended": false
       },
       {
@@ -456428,7 +456477,7 @@
         "numberOfTimes": null,
         "minutes": 50,
         "days": 30,
-        "note": "・最低3ヶ月間の継続が必要です。\n・サービスにお食事カウンセリングは含まれません。\n・トレーナーの指定はできません。\n・本コースは30日間全額返金保証の対象外です。",
+        "note": "・最低3ヶ月間の継続が必要です。\n・サービスにお食事カウンセリングは含まれません。\n・トレーナーの指定はできません。\n・本コースは10日間全額返金保証の対象外です。\n・月額19,800円（初月は入会金込み39,050円の表示。入会金19,250円はキャンペーンでOFF）。公式料金ページ（beautywellness-racine.com/price/・2026年12月20日確認）",
         "isRecommended": false
       },
       {
@@ -456440,7 +456489,7 @@
         "numberOfTimes": null,
         "minutes": 90,
         "days": 30,
-        "note": "以下の二つがパッケージになったプランです。\n・トレーニング1回90分×2回\n・お食事カウンセリング30日間",
+        "note": "以下の二つがパッケージになったプランです。\n・トレーニング1回90分×2回\n・お食事カウンセリング30日間\n・10日間全額返金保証の対象外です。初月料金は入会金込み68,750円の表示（入会金19,250円はキャンペーンでOFF）。公式料金ページ（beautywellness-racine.com/price/・2026年12月20日確認）",
         "isRecommended": false
       },
       {
@@ -456452,7 +456501,7 @@
         "numberOfTimes": null,
         "minutes": 70,
         "days": 90,
-        "note": "4回～48回の延長コースあり／長期契約特別割引あり",
+        "note": "4回～48回の延長コースあり／長期契約特別割引あり\n※延長コースは継続の方向け。公式料金ページに金額の記載はありません（公式料金ページ（beautywellness-racine.com/price/・2026年12月20日確認））。",
         "isRecommended": false
       }
     ],
@@ -456797,7 +456846,8 @@
       "014",
       "012",
       "010"
-    ]
+    ],
+    "minPlanLabel": "最安プラン（月2回通い放題・月額）"
   },
   "/gyms/aspi/ikebukuro": {
     "id": "T1O3fID5VgzH5PV2",
