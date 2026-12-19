@@ -242,7 +242,7 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
       <div className="bf-card p-6 md:p-8 mb-8" style={{ borderTop: "4px solid var(--bf-primary)" }}>
         <div className="grid sm:grid-cols-3 gap-3 mb-5 text-sm">
           <div className="rounded-lg p-3" style={{ background: "var(--bf-bg)" }}>
-            <p className="text-xs mb-0.5 flex items-center gap-1" style={{ color: "var(--bf-muted)" }}><IcoYen className="text-xs" />最安プラン{minPlan ? `（${planPriceLabel(minPlan)}）` : ""}</p>
+            <p className="text-xs mb-0.5 flex items-center gap-1" style={{ color: "var(--bf-muted)" }}><IcoYen className="text-xs" />{s.minPlanLabel ? s.minPlanLabel : <>最安プラン{minPlan ? `（${planPriceLabel(minPlan)}）` : ""}</>}</p>
             <p className="font-bold">{minPlan ? <span className="bf-price">{yen(minPlan.price)}</span> : "要問い合わせ"}{minPlan?.sessionCount ? <span className="text-xs font-normal">（{minPlan.sessionCount}回）</span> : null}</p>
           </div>
           <div className="rounded-lg p-3" style={{ background: "var(--bf-bg)" }}>
