@@ -395,7 +395,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/bct": "2026-12-18",
     "/articles/brand/sustina": "2026-12-18",
     // 2026-12-11: YARD の受け皿記事を新設（公式確認）
-    "/articles/brand/yard": "2026-12-11",
+    "/articles/brand/yard": "2026-12-22",
     // 2026-12-14: ASP make_page の8ブランドの記事を新設（公式確認）
     "/articles/brand/celestia": "2026-12-15",
     "/articles/brand/dee-pilates": "2026-12-15",

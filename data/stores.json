@@ -356914,11 +356914,11 @@
     "basicInformation": null,
     "trialPlan1TrainingTime": "40",
     "trialPlan1CounselingTime": "20",
-    "trialPlan1Price": "0",
+    "trialPlan1Price": "5000",
     "trialPlan2CounselingTime": "20",
     "trialPlan2Price": "0",
     "trialDiscountInfo": "",
-    "trialPlanSupplement": "当日、ご入会いただいた場合は体験トレーニングの料金は無料になります。",
+    "trialPlanSupplement": "体験トレーニングは5,000円（税込）で、当日に入会すると5,000円がキャッシュバックされます。カウンセリングだけの利用は無料です。所要時間は約1時間です。",
     "trialTrainingRequiredItems": "",
     "addressPrefecture": null,
     "addressMunicipalities": null,
@@ -356929,7 +356929,7 @@
     "wardId": "MDGSNROw51jGsf4o",
     "telephoneNumber": null,
     "access": "新高島駅(みなとみらい線)から徒歩5分\nみなとみらい駅(みなとみらい線)から徒歩5分\n横浜駅(JR線・東横線・みなとみらい線・相鉄線)から徒歩10分",
-    "openingHours": "7:00〜23:00(最終受付21:30)\n年末年始のみ店舗全体のお休みをいただいております。",
+    "openingHours": "7:00〜23:00（最終受付21:30）\n定休日：不定休",
     "url": null,
     "affiliateLink": "https://www.rentracks.jp/adx/r.html?idx=0.72174.374851.7258.10305&dna=126254",
     "affiliateLinkCvTag": "<img src=\"https://www.rentracks.jp/adx/p.gifx?idx=0.72174.374851.7258.10305&dna=126254\" border=\"0\" height=\"1\" width=\"1\">",
@@ -356989,10 +356989,6 @@
       {
         "id": "lV7bwsP4oRNlgcKh",
         "name": "食事指導"
-      },
-      {
-        "id": "hSvoqkFkXCCDRqDt",
-        "name": "入会金不要"
       },
       {
         "id": "qW52olWvgbex8Hyq",
@@ -357062,6 +357058,18 @@
     ],
     "pricePlans": [
       {
+        "id": "baysfit-tryout-20261222",
+        "name": "トライアウトコース（入会時限定）",
+        "membershipFee": 30000,
+        "price": 44000,
+        "sessionCount": "4",
+        "numberOfTimes": null,
+        "minutes": 60,
+        "days": null,
+        "note": "・入会時だけ選べる4回のコースです。1回あたり11,000円（当サイト計算）で、別に入会金30,000円がかかります。公式サイト（exp-ds.com・2026年12月22日確認）",
+        "isRecommended": false
+      },
+      {
         "id": "vlOY8dddnBiewlyb",
         "name": "トレーニングコース",
         "membershipFee": 30000,
@@ -357070,7 +357078,7 @@
         "numberOfTimes": null,
         "minutes": 60,
         "days": 180,
-        "note": "・ウェア,タオル,アメニティ貸出・アミノ酸ドリンク・水",
+        "note": "・ウェア,タオル,アメニティ貸出・アミノ酸ドリンク・水\n・1回あたり10,313円（当サイト計算）。有効期限は6ヶ月です。\n・入会金は30,000円です。カウンセリングは無料、体験トレーニングは5,000円（税込）で、当日に入会すると5,000円がキャッシュバックされます。\n・クレジットカード・PayPayのほか、分割払いにも対応しています。公式サイト（exp-ds.com・2026年12月22日確認）",
         "isRecommended": false
       },
       {
@@ -357082,7 +357090,7 @@
         "numberOfTimes": null,
         "minutes": 60,
         "days": 180,
-        "note": "・60分のうちトレーニング30分+ペアストレッチ30分\n・ウェア,タオル,アメニティ貸出・アミノ酸ドリンク・水",
+        "note": "・60分のうちトレーニング30分+ペアストレッチ30分\n・ウェア,タオル,アメニティ貸出・アミノ酸ドリンク・水\n・1回あたり12,375円（当サイト計算）。ペアストレッチは単体でも利用でき、30分4,000円・60分8,000円・90分11,000円（税込）、10回セットは30分35,000円〜です。公式サイト（exp-ds.com・2026年12月22日確認）",
         "isRecommended": false
       },
       {
@@ -357094,7 +357102,7 @@
         "numberOfTimes": null,
         "minutes": 60,
         "days": 180,
-        "note": "・ウェア,タオル,アメニティ貸出・アミノ酸ドリンク・水\n・個別での食事習慣改善指導付きのプラン",
+        "note": "・ウェア,タオル,アメニティ貸出・アミノ酸ドリンク・水\n・個別での食事習慣改善指導付きのプラン\n・1回あたり12,813円（当サイト計算）。食事の報告に対してトレーナーが助言し、糖質制限などの極端な指導は行わないと案内されています。公式サイト（exp-ds.com・2026年12月22日確認）",
         "isRecommended": false
       }
     ],
@@ -357211,10 +357219,6 @@
         "name": "食事指導"
       },
       {
-        "key": "003",
-        "name": "入会金不要"
-      },
-      {
         "key": "019",
         "name": "女性トレーナー在籍"
       },
@@ -357300,13 +357304,13 @@
     "_wardName": "西区",
     "_tagKeys": [
       "002",
-      "003",
       "019",
       "017",
       "014",
       "012",
       "010"
-    ]
+    ],
+    "minPlanLabel": "最安プラン（トライアウト4回・入会時限定）"
   },
   "/gyms/katagiri/fudomae": {
     "id": "knIihq3l5HO1P3BR",
