@@ -361,10 +361,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/miyazaki-gym": "2026-11-28",
     "/articles/brand/katagirijuku": "2026-12-14", // 2026-12-14: 0:00受け皿強化（店舗数314に更新・利用店舗のルール・女性専門店14・公式の口コミ集計・FAQ2問）
     // 2026-12-01: 0:00受け皿強化（HABIT：店舗19・日曜営業時間・分割払いの対象・体験料を是正し出典の無い口コミ傾向を削除（10日ルール中のため是正のみ）／1to1：設備・ウェアの扱い・18回の注記・店舗18・出典の無い口コミ傾向を公式の確認点に／MMM：表示されなくなった体験1,100円の記載を是正／Lastyle：公式に無い12回191,400円・分割月々4,700円を16回コースの公式値に是正し返金規定・キャッシュバック条件を追記）
-    "/articles/brand/habit": "2026-12-01",
+    "/articles/brand/habit": "2026-12-23",
     "/articles/brand/1to1": "2026-12-17",
-    "/articles/brand/mmm": "2026-12-01",
-    "/articles/brand/lastyle": "2026-12-01",
+    "/articles/brand/mmm": "2026-12-23",
+    "/articles/brand/lastyle": "2026-12-23",
     // 2026-12-02: 0:00受け皿強化（NINE：非表示の割引額を削除・ダイエットコースの回数・大平台店の日曜営業・支払い方法／ハコジム：34店舗・パーソナル全店共通・栄養の相談・シャワーなし・入会金の当日無料・退会休会／ARISAN FIT：通常価格50,000円とキャンペーン価格44,000円の取り違えを是正・返金休会キャンセル規定／ACCEPT：営業時間8:00〜23:00・公式に無い「30分単価7,678円〜」を当サイト計算の1回単価に・12月キャンペーン。4本とも出典の無い推測を削除）
     "/articles/brand/nine": "2026-12-02",
     "/articles/brand/hacogym": "2026-12-02",
@@ -376,7 +376,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     // 2026-11-30: 0:00受け皿強化（RITA-STYLE：運営会社・店舗4・入会金と返金制度の対象を是正／Rat：店舗32・営業時間・料金水準・アフターサポートを是正／メルメイク：停止中の店舗・返金条件・口コミをHPB 30件の件数つきに／NEXUS：運営会社・店舗68・現行料金・保証制度・同名の別ジム。4本とも出典の無い口コミ傾向を削除）
     "/articles/brand/ritastyle": "2026-12-22", // 2026-12-22: 現行の公式料金に更新
     "/articles/brand/rat": "2026-12-22", // 2026-12-22: 返金保証の条件・割引後の料金・34店舗を公式で是正
-    "/articles/brand/mermake": "2026-11-30",
+    "/articles/brand/mermake": "2026-12-23",
     "/articles/brand/nexus": "2026-12-22", // 2026-12-22: 現行の公式料金に更新
     // 2026-11-29: 0:00受け皿強化（OUTLINE：店舗数10・75分の記載の削除・クラブメンバー単価・通常/ミニマムコース・口コミを公式店舗ページ30件と比較サイトの件数つきに／GOODLIFE・ReXeR：公式どおりに是正／B-CONCEPT：FAQの店舗数を19店に是正）
     "/articles/brand/outline": "2026-12-17",
