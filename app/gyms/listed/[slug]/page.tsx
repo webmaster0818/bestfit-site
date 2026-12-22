@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import { articleGyms, urlMeta, brandArticleForGymName } from "@/lib/data";
+import listedOfficial from "@/data/listed-official.json";
 
 // エリア記事に掲載されているが店舗DBに詳細ページが無いジムの詳細ページ。
 // 本文は現行サイトのエリア記事に掲載されている紹介ブロックをそのまま使用(記事原文由来・創作なし)。
@@ -103,6 +104,14 @@ export default async function ListedGymPage({ params }: { params: Promise<{ slug
             </ul>
           </section>
         )}
+        {(() => {
+          const o = (listedOfficial as Record<string, { label: string; url: string } | string>)[prm.slug];
+          return o && typeof o === "object" ? (
+            <p className="text-sm mt-8 mb-4">
+              <a href={o.url} target="_blank" rel="noopener noreferrer" className="hover:underline" style={{ color: "var(--bf-primary)" }}>{o.label} →</a>
+            </p>
+          ) : null;
+        })()}
         <p className="text-[11px] mb-12" style={{ color: "var(--bf-muted)" }}>
           ※本ページの紹介内容は、BEST-FIT編集部のエリア特集記事に掲載している情報にもとづきます。料金・営業時間等は変更される場合があるため、ご利用前に、公式サイトにて最新情報をご確認ください。
         </p>
