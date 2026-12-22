@@ -74,6 +74,12 @@ const EXTRA_BRAND_ARTICLES = [
   { slug: "reset", name: "RESET（リセット）" },
   // 2026-12-18: kwexp 深夜2時の回（公式確認）
   { slug: "bodydesigngym", name: "Body Design GYM（ボディーデザインジム）" },
+  // 2026-12-22: kwexp 20:00の回（公式確認）
+  { slug: "fang", name: "FANG（ファング）" },
+  { slug: "chancegym", name: "CHANCE GYM（チャンスジム）" },
+  { slug: "blueoceangym", name: "Blue Ocean Gym（ブルーオーシャンジム）" },
+  { slug: "switchbody", name: "SWITCH BODY（スイッチボディ）" },
+  { slug: "bodystoic", name: "BODY STOIC（ボディストイック）" },
 ];
 import PageHero from "@/components/PageHero";
 import ArticleEnhancer from "@/components/ArticleEnhancer";
@@ -429,6 +435,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/limit": "2026-12-17",
     "/articles/brand/reset": "2026-12-17",
     "/articles/brand/bodydesigngym": "2026-12-18",
+    "/articles/brand/fang": "2026-12-22",
+    "/articles/brand/chancegym": "2026-12-22",
+    "/articles/brand/blueoceangym": "2026-12-22",
+    "/articles/brand/switchbody": "2026-12-22",
+    "/articles/brand/bodystoic": "2026-12-22",
     // 2026-12-03: STREAM・W2 の受け皿記事を新設（公式確認）
     "/articles/brand/stream": "2026-12-03",
     "/articles/brand/w2": "2026-12-03",
