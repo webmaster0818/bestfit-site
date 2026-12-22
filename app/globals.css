@@ -382,3 +382,7 @@ body {
 .glc-on { background: var(--bf-primary); color: #fff; }
 .glc-arr { @apply absolute bottom-4 right-4 w-7 h-7 rounded-full flex items-center justify-center text-white text-sm group-hover:translate-x-0.5 transition-transform; background: var(--bf-primary); }
 .glc-i { width: 1em; height: 1em; fill: currentColor; }
+
+/* 2026-12-22: 486px幅の広告バナーがスマホ幅からはみ出すため、枠内に収める（広告タグ自体は変更しない） */
+[data-orizm-block-type="Html"] a { max-width: 100%; }
+[data-orizm-block-type="Html"] img { max-width: 100%; height: auto; }
