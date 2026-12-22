@@ -414624,7 +414624,7 @@
     "wardId": null,
     "telephoneNumber": null,
     "access": "渋谷駅（JR山手線）から徒歩3分\n渋谷駅（井の頭線）から徒歩1分\n神泉駅（井の頭線）から徒歩6分",
-    "openingHours": "年中無休:9:00~22:00 定休日なし",
+    "openingHours": "9:00~22:00 定休日:木曜日",
     "url": null,
     "affiliateLink": "https://af.moshimo.com/af/c/click?a_id=5174977&p_id=6189&pc_id=17406&pl_id=79991",
     "affiliateLinkCvTag": "https://i.moshimo.com/af/i/impression?a_id=5176388&p_id=3734&pc_id=9145&pl_id=52247",
@@ -414652,50 +414652,26 @@
     "pricePlans": [
       {
         "id": "f631WKadQjCTW1Hr",
-        "name": "基本コース週1回",
-        "membershipFee": 50000,
-        "price": 39000,
+        "name": "週1回（月4回）プラン",
+        "membershipFee": 55000,
+        "price": 48400,
         "sessionCount": "4",
         "numberOfTimes": null,
         "minutes": 60,
         "days": 30,
-        "note": "食事指導付きです。",
+        "note": "食事指導込みです。公式のキャンペーン価格（税込）で、通常は月55,000円です。2026年12月28日までは、先着5名は入会金が0円です（2026年12月22日確認）。",
         "isRecommended": false
       },
       {
         "id": "rwu3IYgsL0aCp4wf",
-        "name": "基本コース週2回",
-        "membershipFee": 50000,
-        "price": 75000,
+        "name": "週2回（月8回）プラン",
+        "membershipFee": 55000,
+        "price": 88000,
         "sessionCount": "8",
         "numberOfTimes": null,
         "minutes": 60,
         "days": 30,
-        "note": "食事指導付きです。",
-        "isRecommended": false
-      },
-      {
-        "id": "kosmBISe0OpUE40E",
-        "name": "集中コース2ヵ月16回",
-        "membershipFee": 50000,
-        "price": 120000,
-        "sessionCount": "16",
-        "numberOfTimes": null,
-        "minutes": 60,
-        "days": 90,
-        "note": "食事指導付きです。 ※人数に限りがございます",
-        "isRecommended": false
-      },
-      {
-        "id": "dB7MGHo52LThsZT0",
-        "name": "集中コース2ヵ月8回",
-        "membershipFee": 50000,
-        "price": 100000,
-        "sessionCount": "8",
-        "numberOfTimes": null,
-        "minutes": 60,
-        "days": 90,
-        "note": "食事指導付きです。",
+        "note": "食事指導込みです。公式のキャンペーン価格（税込）で、通常は月110,000円です。",
         "isRecommended": false
       }
     ],
@@ -414810,23 +414786,6 @@
       }
     ],
     "paymentMethods": [
-      {
-        "id": "7RkkG2261fyCwGB8",
-        "paymentMethodId": "TqdlDpJk3zDkfuKE",
-        "paymentMethod": {
-          "id": "TqdlDpJk3zDkfuKE",
-          "updatedAt": "2025-08-14T02:29:18.061Z",
-          "createdAt": "2025-08-14T02:29:18.061Z",
-          "group": null,
-          "_draft": null,
-          "_published": true,
-          "publishedAt": "2025-08-14T02:29:18.055Z",
-          "scheduledPublishAt": null,
-          "scheduledUnpublishAt": null,
-          "category": "銀行",
-          "name": "銀行振込"
-        }
-      },
       {
         "id": "Vt8BSJeLixqiBVJO",
         "paymentMethodId": "MA4G7zMEOHh7OWRD",
