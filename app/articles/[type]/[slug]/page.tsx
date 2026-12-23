@@ -80,6 +80,12 @@ const EXTRA_BRAND_ARTICLES = [
   { slug: "blueoceangym", name: "Blue Ocean Gym（ブルーオーシャンジム）" },
   { slug: "switchbody", name: "SWITCH BODY（スイッチボディ）" },
   { slug: "bodystoic", name: "BODY STOIC（ボディストイック）" },
+  // 2026-12-23: kwexp 20:00の回（公式確認）
+  { slug: "alesco", name: "Alesco（アレスコ）" },
+  { slug: "revia", name: "REVIA（レヴィア）" },
+  { slug: "exeed", name: "EXEED（エクシード）" },
+  { slug: "chart", name: "CHART（チャート）" },
+  { slug: "soragym", name: "SORAGYM（ソラジム）" },
 ];
 import PageHero from "@/components/PageHero";
 import ArticleEnhancer from "@/components/ArticleEnhancer";
@@ -440,6 +446,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/blueoceangym": "2026-12-22",
     "/articles/brand/switchbody": "2026-12-22",
     "/articles/brand/bodystoic": "2026-12-22",
+    "/articles/brand/alesco": "2026-12-23",
+    "/articles/brand/revia": "2026-12-23",
+    "/articles/brand/exeed": "2026-12-23",
+    "/articles/brand/chart": "2026-12-23",
+    "/articles/brand/soragym": "2026-12-23",
     // 2026-12-03: STREAM・W2 の受け皿記事を新設（公式確認）
     "/articles/brand/stream": "2026-12-03",
     "/articles/brand/w2": "2026-12-03",
