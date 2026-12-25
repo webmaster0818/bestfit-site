@@ -1,41 +1,42 @@
 ﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
-/gyms/lifemake/hashima,岐阜羽島店,③その他,店舗名,岐阜羽島店,岐阜羽島店,一致,https://personalkoba2019.com/,2026-12-25,
-/gyms/lifemake/hashima,岐阜羽島店,③その他,住所,岐阜県羽島市舟橋町宮北3丁目19番地 南館1F,羽島市舟橋町宮北3-19,一致,https://personalkoba2019.com/,2026-12-25,番地まで一致（建物名は未照合）
-/gyms/lifemake/hashima,岐阜羽島店,③その他,アクセス,JR岐阜羽島駅・名鉄新羽島駅から徒歩約14分（約1.0km）,,公式に記載なし,https://personalkoba2019.com/,2026-12-25,本文に同じ駅・分数が見つからない：岐阜羽島駅14分
+/gyms/lifemake/hashima,岐阜羽島店,③その他,店舗名,岐阜羽島店,岐阜羽島店,一致,https://personalkoba2019.com/gifuhashimaten/,2026-12-25,
+/gyms/lifemake/hashima,岐阜羽島店,③その他,住所,岐阜県羽島市舟橋町宮北3丁目19番地 南館1F,羽島市舟橋町宮北3-19,一致,https://personalkoba2019.com/gifuhashimaten/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/lifemake/hashima,岐阜羽島店,③その他,アクセス,JR岐阜羽島駅・名鉄新羽島駅から徒歩約14分（約1.0km）,JR岐阜羽島駅・名鉄新羽島駅から徒歩約14分（約1.0km）,一致,https://personalkoba2019.com/gifuhashimaten/,2026-12-25,
 /gyms/lifemake/hashima,岐阜羽島店,③その他,営業時間,"9:00〜22:00（最終受付21:00開始）
-定休日：不定休",,公式に記載なし,https://personalkoba2019.com/,2026-12-25,本文に見つからない時刻：21:00
-/gyms/lifemake/hashima,岐阜羽島店,③その他,料金プラン,"週2回60分コース（16回）：158,400円",,公式に記載なし,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/lifemake/hashima,岐阜羽島店,③その他,料金プラン,"週2回60分コース（24回）：237,600円",,公式に記載なし,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/lifemake/hashima,岐阜羽島店,③その他,料金プラン,"週2回60分コース（32回）：316,800円",,公式に記載なし,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/lifemake/hashima,岐阜羽島店,③その他,料金プラン,"週1回60分コース（16回）：158,400円",,公式に記載なし,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/lifemake/hashima,岐阜羽島店,③その他,料金プラン,"週1回継続プラン：39,600円","39,600円",一致,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/lifemake/hashima,岐阜羽島店,③その他,料金プラン,"週2回継続プラン：79,200円","79,200円",一致,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/lifemake/hashima,岐阜羽島店,③その他,入会金,"22,000円","22,000円",一致,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,
-/gyms/lifemake/hashima,岐阜羽島店,③その他,入会金,"33,000円","33,000円",一致,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,
-/gyms/lifemake/hashima,岐阜羽島店,③その他,体験,0円,0円,一致,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,0円は「無料」の記載で確認
-/gyms/lifemake/motosu,岐阜本巣店,③その他,店舗名,岐阜本巣店,岐阜本巣店,一致,https://personalkoba2019.com/,2026-12-25,
-/gyms/lifemake/motosu,岐阜本巣店,③その他,住所,岐阜県岐阜市寺田3-46,岐阜市寺田3-46,一致,https://personalkoba2019.com/,2026-12-25,番地まで一致（建物名は未照合）
-/gyms/lifemake/motosu,岐阜本巣店,③その他,アクセス,JR西岐阜駅から車で約8分、徒歩約40分,,公式に記載なし,https://personalkoba2019.com/,2026-12-25,本文に同じ駅・分数が見つからない：西岐阜駅40分
-/gyms/lifemake/motosu,岐阜本巣店,③その他,営業時間,8:00~22:00 不定休,8:00~22:00 不定休,一致,https://personalkoba2019.com/,2026-12-25,
-/gyms/lifemake/motosu,岐阜本巣店,③その他,料金プラン,"週2回60分コース（16回）：158,400円",,公式に記載なし,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/lifemake/motosu,岐阜本巣店,③その他,料金プラン,"週2回60分コース（24回）：237,600円",,公式に記載なし,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/lifemake/motosu,岐阜本巣店,③その他,料金プラン,"週2回60分コース（32回）：316,800円",,公式に記載なし,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/lifemake/motosu,岐阜本巣店,③その他,料金プラン,"週1回60分コース（16回）：158,400円",,公式に記載なし,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/lifemake/motosu,岐阜本巣店,③その他,料金プラン,"週1回継続プラン：39,600円","39,600円",一致,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/lifemake/motosu,岐阜本巣店,③その他,料金プラン,"週2回継続プラン：79,200円","79,200円",一致,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/lifemake/motosu,岐阜本巣店,③その他,入会金,"22,000円","22,000円",一致,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,
-/gyms/lifemake/motosu,岐阜本巣店,③その他,入会金,"33,000円","33,000円",一致,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,
-/gyms/lifemake/motosu,岐阜本巣店,③その他,体験,0円,0円,一致,https://personalkoba2019.com/ ／ https://personalkoba2019.com/price/,2026-12-25,0円は「無料」の記載で確認
-/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,店舗名,各務原鵜沼店,各務原鵜沼店,一致,https://personalkoba2019.com/studio/,2026-12-25,
-/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,住所,岐阜県各務原市鵜沼羽場町5丁目153 三品マンション1階中号,各務原市鵜沼羽場町5-153,一致,https://personalkoba2019.com/studio/,2026-12-25,番地まで一致（建物名は未照合）
-/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,アクセス,羽場駅（名鉄）から徒歩8分,,公式に記載なし,https://personalkoba2019.com/studio/,2026-12-25,本文に同じ駅・分数が見つからない：羽場駅8分
-/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,営業時間,年中無休:8:00〜22:00定休日あり,年中無休:8:00〜22:00定休日あり,一致,https://personalkoba2019.com/studio/,2026-12-25,
-/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,料金プラン,"週2回60分コース（16回）：158,400円",,公式に記載なし,https://personalkoba2019.com/studio/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,料金プラン,"週2回60分コース（24回）：237,600円",,公式に記載なし,https://personalkoba2019.com/studio/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,料金プラン,"週2回60分コース（32回）：316,800円",,公式に記載なし,https://personalkoba2019.com/studio/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,料金プラン,"週1回60分コース（16回）：158,400円",,公式に記載なし,https://personalkoba2019.com/studio/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,料金プラン,"週1回継続プラン：39,600円","39,600円",一致,https://personalkoba2019.com/studio/ ／ https://personalkoba2019.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,料金プラン,"週2回継続プラン：79,200円","79,200円",一致,https://personalkoba2019.com/studio/ ／ https://personalkoba2019.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,入会金,"22,000円","22,000円",一致,https://personalkoba2019.com/studio/ ／ https://personalkoba2019.com/price/,2026-12-25,
-/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,入会金,"33,000円","33,000円",一致,https://personalkoba2019.com/studio/ ／ https://personalkoba2019.com/price/,2026-12-25,
-/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,体験,0円,0円,一致,https://personalkoba2019.com/studio/ ／ https://personalkoba2019.com/price/,2026-12-25,0円は「無料」の記載で確認
+定休日：不定休","9:00〜22:00（最終受付21:00開始）
+定休日：不定休",一致,https://personalkoba2019.com/gifuhashimaten/,2026-12-25,
+/gyms/lifemake/hashima,岐阜羽島店,③その他,料金プラン,"週2回60分コース（16回）：158,400円",,公式に記載なし,https://personalkoba2019.com/gifuhashimaten/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lifemake/hashima,岐阜羽島店,③その他,料金プラン,"週2回60分コース（24回）：237,600円",,公式に記載なし,https://personalkoba2019.com/gifuhashimaten/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lifemake/hashima,岐阜羽島店,③その他,料金プラン,"週2回60分コース（32回）：316,800円",,公式に記載なし,https://personalkoba2019.com/gifuhashimaten/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lifemake/hashima,岐阜羽島店,③その他,料金プラン,"週1回60分コース（16回）：158,400円",,公式に記載なし,https://personalkoba2019.com/gifuhashimaten/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lifemake/hashima,岐阜羽島店,③その他,料金プラン,"週1回継続プラン：39,600円","39,600円",一致,https://personalkoba2019.com/gifuhashimaten/ ／ https://personalkoba2019.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lifemake/hashima,岐阜羽島店,③その他,料金プラン,"週2回継続プラン：79,200円","79,200円",一致,https://personalkoba2019.com/gifuhashimaten/ ／ https://personalkoba2019.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lifemake/hashima,岐阜羽島店,③その他,入会金,"22,000円","22,000円",一致,https://personalkoba2019.com/gifuhashimaten/ ／ https://personalkoba2019.com/price/,2026-12-25,
+/gyms/lifemake/hashima,岐阜羽島店,③その他,入会金,"33,000円","33,000円",一致,https://personalkoba2019.com/gifuhashimaten/ ／ https://personalkoba2019.com/price/,2026-12-25,
+/gyms/lifemake/hashima,岐阜羽島店,③その他,体験,0円,0円,一致,https://personalkoba2019.com/gifuhashimaten/ ／ https://personalkoba2019.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/lifemake/motosu,岐阜本巣店,③その他,店舗名,岐阜本巣店,岐阜本巣店,一致,https://personalkoba2019.com/gifumotosu/,2026-12-25,
+/gyms/lifemake/motosu,岐阜本巣店,③その他,住所,岐阜県岐阜市寺田3-46,岐阜市寺田3-46,一致,https://personalkoba2019.com/gifumotosu/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/lifemake/motosu,岐阜本巣店,③その他,アクセス,JR西岐阜駅から車で約8分、徒歩約40分,,公式に記載なし,https://personalkoba2019.com/gifumotosu/,2026-12-25,本文に同じ駅・分数が見つからない：西岐阜駅40分
+/gyms/lifemake/motosu,岐阜本巣店,③その他,営業時間,8:00~22:00 不定休,8:00~22:00 不定休,一致,https://personalkoba2019.com/gifumotosu/,2026-12-25,
+/gyms/lifemake/motosu,岐阜本巣店,③その他,料金プラン,"週2回60分コース（16回）：158,400円",,公式に記載なし,https://personalkoba2019.com/gifumotosu/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lifemake/motosu,岐阜本巣店,③その他,料金プラン,"週2回60分コース（24回）：237,600円",,公式に記載なし,https://personalkoba2019.com/gifumotosu/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lifemake/motosu,岐阜本巣店,③その他,料金プラン,"週2回60分コース（32回）：316,800円",,公式に記載なし,https://personalkoba2019.com/gifumotosu/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lifemake/motosu,岐阜本巣店,③その他,料金プラン,"週1回60分コース（16回）：158,400円",,公式に記載なし,https://personalkoba2019.com/gifumotosu/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lifemake/motosu,岐阜本巣店,③その他,料金プラン,"週1回継続プラン：39,600円","39,600円",一致,https://personalkoba2019.com/gifumotosu/ ／ https://personalkoba2019.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lifemake/motosu,岐阜本巣店,③その他,料金プラン,"週2回継続プラン：79,200円","79,200円",一致,https://personalkoba2019.com/gifumotosu/ ／ https://personalkoba2019.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lifemake/motosu,岐阜本巣店,③その他,入会金,"22,000円","22,000円",一致,https://personalkoba2019.com/gifumotosu/ ／ https://personalkoba2019.com/price/,2026-12-25,
+/gyms/lifemake/motosu,岐阜本巣店,③その他,入会金,"33,000円","33,000円",一致,https://personalkoba2019.com/gifumotosu/ ／ https://personalkoba2019.com/price/,2026-12-25,
+/gyms/lifemake/motosu,岐阜本巣店,③その他,体験,0円,0円,一致,https://personalkoba2019.com/gifumotosu/ ／ https://personalkoba2019.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,店舗名,各務原鵜沼店,各務原鵜沼店,一致,https://personalkoba2019.com/kakamigaharaunuma/,2026-12-25,
+/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,住所,岐阜県各務原市鵜沼羽場町5丁目153 三品マンション1階中号,各務原市鵜沼羽場町5-153,一致,https://personalkoba2019.com/kakamigaharaunuma/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,アクセス,羽場駅（名鉄）から徒歩8分,,公式に記載なし,https://personalkoba2019.com/kakamigaharaunuma/,2026-12-25,本文に同じ駅・分数が見つからない：羽場駅8分
+/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,営業時間,年中無休:8:00〜22:00定休日あり,年中無休:8:00〜22:00定休日あり,一致,https://personalkoba2019.com/kakamigaharaunuma/,2026-12-25,
+/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,料金プラン,"週2回60分コース（16回）：158,400円",,公式に記載なし,https://personalkoba2019.com/kakamigaharaunuma/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,料金プラン,"週2回60分コース（24回）：237,600円",,公式に記載なし,https://personalkoba2019.com/kakamigaharaunuma/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,料金プラン,"週2回60分コース（32回）：316,800円",,公式に記載なし,https://personalkoba2019.com/kakamigaharaunuma/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,料金プラン,"週1回60分コース（16回）：158,400円",,公式に記載なし,https://personalkoba2019.com/kakamigaharaunuma/ ／ https://personalkoba2019.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,料金プラン,"週1回継続プラン：39,600円","39,600円",一致,https://personalkoba2019.com/kakamigaharaunuma/ ／ https://personalkoba2019.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,料金プラン,"週2回継続プラン：79,200円","79,200円",一致,https://personalkoba2019.com/kakamigaharaunuma/ ／ https://personalkoba2019.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,入会金,"22,000円","22,000円",一致,https://personalkoba2019.com/kakamigaharaunuma/ ／ https://personalkoba2019.com/price/,2026-12-25,
+/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,入会金,"33,000円","33,000円",一致,https://personalkoba2019.com/kakamigaharaunuma/ ／ https://personalkoba2019.com/price/,2026-12-25,
+/gyms/lifemake/unumakakamigahara,各務原鵜沼店,③その他,体験,0円,0円,一致,https://personalkoba2019.com/kakamigaharaunuma/ ／ https://personalkoba2019.com/price/,2026-12-25,0円は「無料」の記載で確認

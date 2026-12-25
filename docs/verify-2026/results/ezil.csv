@@ -1,0 +1,58 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/ezil/fukuoka,福岡店,③その他,店舗名,福岡店,福岡店,一致,https://www.ezil.jp/studios/fukuoka,2026-12-25,
+/gyms/ezil/fukuoka,福岡店,③その他,住所,福岡県福岡市中央区大名1丁目-4-35 MODERN BUREAU大名702号室,福岡市中央区大名1-4-35,一致,https://www.ezil.jp/studios/fukuoka,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/ezil/fukuoka,福岡店,③その他,アクセス,"赤坂駅から徒歩8分
+薬院大通駅から徒歩10分","赤坂駅から徒歩8分
+薬院大通駅から徒歩10分",一致,https://www.ezil.jp/studios/fukuoka,2026-12-25,
+/gyms/ezil/fukuoka,福岡店,③その他,営業時間,年中無休:7:00〜22:00 定休日なし,年中無休:7:00〜22:00 定休日なし,一致,https://www.ezil.jp/studios/fukuoka,2026-12-25,
+/gyms/ezil/fukuoka,福岡店,③その他,料金プラン,"16回コース：288,000円","288,000円",一致,https://www.ezil.jp/studios/fukuoka,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/ezil/fukuoka,福岡店,③その他,料金プラン,"24回コース：421,000円",,公式に記載なし,https://www.ezil.jp/studios/fukuoka,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/fukuoka,福岡店,③その他,料金プラン,"継続16回コース：272,000円",,公式に記載なし,https://www.ezil.jp/studios/fukuoka,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/fukuoka,福岡店,③その他,料金プラン,"継続24回コース：394,500円",,公式に記載なし,https://www.ezil.jp/studios/fukuoka,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/fukuoka,福岡店,③その他,入会金,"55,000円","55,000円",一致,https://www.ezil.jp/studios/fukuoka,2026-12-25,
+/gyms/ezil/fukuoka,福岡店,③その他,体験,"11,000円","11,000円",一致,https://www.ezil.jp/studios/fukuoka,2026-12-25,
+/gyms/ezil/ginza,銀座店,③その他,店舗名,銀座店,銀座店,一致,https://www.ezil.jp/studios/ginzashimbashi,2026-12-25,
+/gyms/ezil/ginza,銀座店,③その他,住所,東京都中央区銀座3-11-17  パトリアタワー701号室,中央区銀座3-11-17,一致,https://www.ezil.jp/studios/ginzashimbashi,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/ezil/ginza,銀座店,③その他,アクセス,"東銀座駅（東京メトロ日比谷線）から徒歩1分
+銀座駅（東京メトロ銀座線）から徒歩4分
+新富町駅（東京メトロ有楽町線）から徒歩6分",,公式に記載なし,https://www.ezil.jp/studios/ginzashimbashi,2026-12-25,本文に同じ駅・分数が見つからない：銀座駅4分
+/gyms/ezil/ginza,銀座店,③その他,営業時間,年中無休:7:00〜22:00 定休日なし,年中無休:7:00〜22:00 定休日なし,一致,https://www.ezil.jp/studios/ginzashimbashi,2026-12-25,
+/gyms/ezil/ginza,銀座店,③その他,料金プラン,"16回コース：288,000円","288,000円",一致,https://www.ezil.jp/studios/ginzashimbashi,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/ezil/ginza,銀座店,③その他,料金プラン,"24回コース：421,000円",,公式に記載なし,https://www.ezil.jp/studios/ginzashimbashi,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/ginza,銀座店,③その他,料金プラン,"継続16回コース：272,000円",,公式に記載なし,https://www.ezil.jp/studios/ginzashimbashi,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/ginza,銀座店,③その他,料金プラン,"継続24回コース：394,500円",,公式に記載なし,https://www.ezil.jp/studios/ginzashimbashi,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/ginza,銀座店,③その他,入会金,"55,000円","55,000円",一致,https://www.ezil.jp/studios/ginzashimbashi,2026-12-25,
+/gyms/ezil/ginza,銀座店,③その他,体験,"11,000円","11,000円",一致,https://www.ezil.jp/studios/ginzashimbashi,2026-12-25,
+/gyms/ezil/honmachi,大阪本町店,③その他,店舗名,大阪本町店,,公式に記載なし,https://www.ezil.jp/studios/osaka,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/ezil/honmachi,大阪本町店,③その他,住所,大阪府大阪市中央区瓦町2丁目3-15 Jun's瓦町ビルディングB101,大阪市中央区瓦町2-3-15,一致,https://www.ezil.jp/studios/osaka,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/ezil/honmachi,大阪本町店,③その他,アクセス,"堺筋本町駅から徒歩3分
+本町駅から徒歩4分",,公式に記載なし,https://www.ezil.jp/studios/osaka,2026-12-25,本文に同じ駅・分数が見つからない：本町駅4分
+/gyms/ezil/honmachi,大阪本町店,③その他,営業時間,年中無休:7:00〜22:00 定休日なし,年中無休:7:00〜22:00 定休日なし,一致,https://www.ezil.jp/studios/osaka,2026-12-25,
+/gyms/ezil/honmachi,大阪本町店,③その他,料金プラン,"16回コース：288,000円","288,000円",一致,https://www.ezil.jp/studios/osaka,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/ezil/honmachi,大阪本町店,③その他,料金プラン,"24回コース：421,000円",,公式に記載なし,https://www.ezil.jp/studios/osaka,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/honmachi,大阪本町店,③その他,料金プラン,"継続16回コース：272,000円",,公式に記載なし,https://www.ezil.jp/studios/osaka,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/honmachi,大阪本町店,③その他,料金プラン,"継続24回コース：394,500円",,公式に記載なし,https://www.ezil.jp/studios/osaka,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/honmachi,大阪本町店,③その他,入会金,"55,000円","55,000円",一致,https://www.ezil.jp/studios/osaka,2026-12-25,
+/gyms/ezil/honmachi,大阪本町店,③その他,体験,"11,000円","11,000円",一致,https://www.ezil.jp/studios/osaka,2026-12-25,
+/gyms/ezil/shibuya,渋谷店,③その他,店舗名,渋谷店,渋谷店,一致,https://www.ezil.jp/studios/shibuya,2026-12-25,
+/gyms/ezil/shibuya,渋谷店,③その他,住所,東京都渋谷区桜丘町9-20  ALLEY SHIBUYA503号室,渋谷区桜丘町9-20,一致,https://www.ezil.jp/studios/shibuya,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/ezil/shibuya,渋谷店,③その他,アクセス,"渋谷駅（JR 山手線）から徒歩5分
+代官山駅（東急東横線）から徒歩12分",,公式に記載なし,https://www.ezil.jp/studios/shibuya,2026-12-25,本文に同じ駅・分数が見つからない：渋谷駅5分・代官山駅12分
+/gyms/ezil/shibuya,渋谷店,③その他,営業時間,年中無休:7:00〜22:00 定休日なし,年中無休:7:00〜22:00 定休日なし,一致,https://www.ezil.jp/studios/shibuya,2026-12-25,
+/gyms/ezil/shibuya,渋谷店,③その他,料金プラン,"16回コース：288,000円","288,000円",一致,https://www.ezil.jp/studios/shibuya,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/ezil/shibuya,渋谷店,③その他,料金プラン,"24回コース：421,000円",,公式に記載なし,https://www.ezil.jp/studios/shibuya,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/shibuya,渋谷店,③その他,料金プラン,"継続16回コース：272,000円",,公式に記載なし,https://www.ezil.jp/studios/shibuya,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/shibuya,渋谷店,③その他,料金プラン,"継続24回コース：394,500円",,公式に記載なし,https://www.ezil.jp/studios/shibuya,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/shibuya,渋谷店,③その他,入会金,"55,000円","55,000円",一致,https://www.ezil.jp/studios/shibuya,2026-12-25,
+/gyms/ezil/shibuya,渋谷店,③その他,体験,"11,000円","11,000円",一致,https://www.ezil.jp/studios/shibuya,2026-12-25,
+/gyms/ezil/shinjuku,新宿店,③その他,店舗名,新宿店,新宿店,一致,https://www.ezil.jp/studios/shinjuku,2026-12-25,
+/gyms/ezil/shinjuku,新宿店,③その他,住所,東京都新宿区新宿5-10-23MYレジデンス新宿1F,新宿区新宿5-10-23,一致,https://www.ezil.jp/studios/shinjuku,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/ezil/shinjuku,新宿店,③その他,アクセス,"新宿三丁目駅から徒歩4分
+新宿駅（JR山手線）から徒歩12分",,公式に記載なし,https://www.ezil.jp/studios/shinjuku,2026-12-25,本文に同じ駅・分数が見つからない：新宿三丁目駅4分・新宿駅12分
+/gyms/ezil/shinjuku,新宿店,③その他,営業時間,年中無休:7:00〜22:00 定休日なし,年中無休:7:00〜22:00 定休日なし,一致,https://www.ezil.jp/studios/shinjuku,2026-12-25,
+/gyms/ezil/shinjuku,新宿店,③その他,料金プラン,"16回コース：288,000円","288,000円",一致,https://www.ezil.jp/studios/shinjuku,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/ezil/shinjuku,新宿店,③その他,料金プラン,"24回コース：421,000円",,公式に記載なし,https://www.ezil.jp/studios/shinjuku,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/shinjuku,新宿店,③その他,料金プラン,"継続16回コース：272,000円",,公式に記載なし,https://www.ezil.jp/studios/shinjuku,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/shinjuku,新宿店,③その他,料金プラン,"継続24回コース：394,500円",,公式に記載なし,https://www.ezil.jp/studios/shinjuku,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/ezil/shinjuku,新宿店,③その他,入会金,"55,000円","55,000円",一致,https://www.ezil.jp/studios/shinjuku,2026-12-25,
+/gyms/ezil/shinjuku,新宿店,③その他,体験,"11,000円","11,000円",一致,https://www.ezil.jp/studios/shinjuku,2026-12-25,

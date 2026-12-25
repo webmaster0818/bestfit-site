@@ -33,8 +33,8 @@ for path, v in S.items():
         base0 = norm(re.sub(r"店$", "", v.get("name", "")))
         hit = [u for u in hit if norm(cut) in T[u][:1500] or (len(base0) >= 2 and base0 in T[u][:600])] or hit
     if len(hit) > 1:  # まだ複数：店舗一覧（PREFER）→ URLが最も短いページ（単店サイトのトップ等）
-        pref = [u for u in hit if u.rstrip("/") in PREFER]
-        hit = pref[:1] if pref else sorted(hit, key=len)[:1]
+        # 番地が本文の最も前に出るページ（フッターの店舗一覧ではなく本文に住所がある店舗ページ）。同位なら店舗一覧→URLが短い順
+        hit = sorted(hit, key=lambda u: (bool(re.search(r"legal|terms|kiyaku|outline|reserve|claim|company|about|guide|form|inquiry|entry|trial|counsel", u)), T[u].find(norm(cut)), u.rstrip("/") not in PREFER, len(u)))[:1]
         how[path] = "address-multi"; res[path] = hit[0]; continue
     if len(hit) == 1: res[path] = hit[0]; how[path] = "address"; continue
     base = norm(re.sub(r"店$", "", v.get("name", "")))

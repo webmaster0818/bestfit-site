@@ -2,7 +2,7 @@
  "brand": "peachgym",
  "kubun": "③その他",
  "stores": {
-  "/gyms/peachgym/akihabara": "https://peach-gym.com/",
+  "/gyms/peachgym/akihabara": "https://peach-gym.com/stores/akihabara-kanda/",
   "/gyms/peachgym/azabujuban": "https://peach-gym.com/azabu-juban-gym/"
  },
  "extra": [],
