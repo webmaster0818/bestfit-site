@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+"""区分③のやり直し（2026-12-25〜・tomomi-2 1585908255698190348 / 1585909769242284114）。
+方法：ブランドごとに公式ページ（HTMLコメント・非表示要素を除いた画面の文字）から店舗ごとの値を書き写し、
+docs/verify-2026/official3/<brand>.json に保存。このスクリプトはそれを当サイトの値と項目ごとに比べる。
+・料金はプラン名・回数・時間・税込で合わせる（価格だけ一致して回数・時間が違えば不一致）
+・食い違いには公式の値で修正案。公式に無い項目は空欄（公式に記載なし）。公式にあって当サイトに無いものは「当サイト未掲載」
+・当サイト未掲載のうち、利用者が払う総額に関わるもの（入会金・月会費・会費）と支払い方法は「足す」修正案
+・キャンペーンは通常価格を主にし、キャンペーン中・確認日・期限を添える
+分類：公開候補（主要項目が公式の値で埋まった）／要修正（未転記あり）／確認できない／閉店・移転の疑い
+使い方：python3 scripts/verify/redo3.py <brand> [<brand> ...]
+"""
+import sys, os, re, csv, json, unicodedata
+sys.path.insert(0, os.path.dirname(__file__))
+from common import *
+D = "2026-12-25"; OUT = os.path.join(ROOT, "docs/verify-2026/redo/g3"); OFF = os.path.join(ROOT, "docs/verify-2026/official3")
+S = stores()
+PM = {}
+for v in S.values():
+    for m in v.get("paymentMethods") or []:
+        if m.get("paymentMethod"): PM[m["paymentMethodId"]] = m["paymentMethod"]["name"]
+CARDS = {"VISA", "MasterCard", "JCB", "American Express", "Diners Club"}
+H = ["店舗URL", "店舗名", "項目", "当サイトの値", "公式の値", "判定", "修正案", "出典URL", "確認日", "メモ"]
+
+def nf(s): return unicodedata.normalize("NFKC", s or "")
+def akey(x):
+    """(町名の末尾2字, 番地)"""
+    x = re.sub(r"〒?\s*\d{3}-?\d{4}", "", nf(x).replace("⻄", "西")); x = re.sub(r"(\d)\s+(\d)", r"\1-\2", x)
+    for i, k in enumerate("一二三四五六七八九", 1): x = x.replace(k + "丁目", f"{i}丁目")
+    n = norm(x); m = re.search(r"([^\d-]{1,3})(\d+(?:-\d+)*)", n)
+    return (m.group(1)[-2:], m.group(2)) if m else (n, "")
+def akey_strip(x):
+    x = nf(x).replace("⻄", "西")
+    for i, k in enumerate("一二三四五六七八九", 1): x = x.replace(k + "丁目", f"{i}丁目")
+    return re.sub(r"^.*?[都道府県]", "", x)
+LINE = r"^.*(線|ライン|鉄道|電鉄|メトロ|地下鉄|各線|軌道|モノレール|市電|電車|エクスプレス|在来線)"
+CO = r"^(JR|東急|京王|小田急|西武|東武|京成|京急|阪急|阪神|近鉄|南海|名鉄|大阪メトロ|東京メトロ|都営|市営|地下鉄|ゆいレール|OsakaMetro)"
+def apar(x):
+    """駅名と徒歩分数の組（区切りごとに、駅名と最初の「徒歩N分」を対にする）"""
+    x = nf(x or "").replace("「", "").replace("」", "")
+    x = re.sub(r"最寄り?駅\s*[:：]?", "", x); x = re.sub(r"[（(][^）)]*[）)]", "", x)
+    out = []
+    for seg in re.split(r"[／/\n|]+|\s{2,}", x):
+        if seg.strip().startswith("※") or ("駅" not in seg and "駅" in x): continue
+        m = re.search(r"徒歩\s*約?\s*(\d+)\s*分", seg) or re.search(r"(?<![\d番])(\d+)\s*分", seg)
+        if not m:
+            m2 = re.search(r"徒歩\s*約?\s*(\d+)\s*秒", seg)
+            if not m2: continue
+            m = re.match(r"(1)", "1"); seg = seg[:m2.start()]; mstart = len(seg)
+        else: mstart = m.start()
+        head = seg[:mstart]
+        for st in re.findall(r"([^\s、,/・]+?)駅", head if "駅" in head else re.sub(r"(から|より)?\s*$", "", head) + "駅"):
+            st = re.sub(r"(から|より)$", "", st)
+            st = re.sub(LINE, "", st) or st; st = re.sub(CO, "", st) or st
+            st = st.replace("ケ", "ヶ").replace("ノ", "の").strip()
+            if st and not re.fullmatch(r"[\d番出口改札東西南北口]+", st): out.append((st[-8:], int(m.group(1))))
+    return out
+def times(s):
+    s = nf(s).replace("：", ":")
+    return sorted({f"{int(h)}:{mm}" for h, mm in re.findall(r"(\d{1,2}):(\d{2})", s)})
+DOW = "月火水木金土日祝"
+def closed_days(s):
+    s = nf(s)
+    if not s or re.search(r"なし|無休|年中無休|無し", s): return set()
+    s = s.replace("平日", "月火水木金")
+    out = {c for c in s if c in DOW}
+    return out
+def pay_names(v):
+    out = []
+    for m in v.get("paymentMethods") or []:
+        n = (m.get("paymentMethod") or {}).get("name") or PM.get(m.get("paymentMethodId"), "")
+        if n: out.append(n)
+    return out
+def pay_norm(names):
+    s = set()
+    for n in names:
+        n = nf(n)
+        if n in CARDS or "カード" in n or n.lower() in ("visa", "mastercard", "jcb", "amex", "diners"): s.add("クレジットカード")
+        elif "振込" in n: s.add("銀行振込")
+        elif "現金" in n: s.add("現金")
+        elif "paypay" in n.lower(): s.add("PayPay")
+        elif "振替" in n or "引き落" in n or "引落" in n: s.add("口座振替")
+        elif "ローン" in n or "分割" in n: s.add("分割・ローン")
+        else: s.add(n)
+    return s
+
+def run(brand):
+    O = json.load(open(os.path.join(OFF, brand + ".json"), encoding="utf-8")); C = O.get("common", {})
+    rows = []; cat = {}
+    def add(p, item, ours, off, judge, fix, src, memo=""):
+        assert judge in ("一致", "不一致", "公式に記載なし", "当サイト未掲載", "照合できない"), judge
+        rows.append([p, S[p]["name"], item, ours, off, judge, fix, src, D if judge != "照合できない" else "", memo])
+    for p in sorted(O["stores"]):
+        o = O["stores"][p]; v = S[p]; src = o.get("src", "")
+        st = o.get("status", "ok")
+        if st in ("nostore", "refused"):
+            add(p, "店舗の特定", v.get("address", ""), "", "照合できない", "", src or O.get("list_url", ""), o.get("memo", ""))
+            cat[p] = ("確認できない", o.get("memo", "")); continue
+        if st == "closed":
+            add(p, "店舗の状態", v.get("address", ""), o.get("evidence", ""), "不一致", "", src, o.get("memo", ""))
+            cat[p] = ("閉店・移転の疑い", o.get("memo", "")); continue
+        need = []  # 未転記の主要項目
+        # 店舗名
+        if o.get("name"): add(p, "店舗名", v["name"], o["name"], "一致", "", src, o.get("name_memo", ""))
+        # 住所
+        oa = o.get("address", "")
+        if not oa: add(p, "住所", v.get("address", ""), "", "公式に記載なし", "", src); need.append("住所") if o.get("address") is None else None
+        else:
+            ka, ko = akey(v.get("address", "")), akey(oa)
+            same = ka[0] == ko[0] and (ka[1] == ko[1] or ka[1].startswith(ko[1] + "-") or ko[1].startswith(ka[1] + "-"))
+            if o.get("address_same"): same = True
+            if not same:
+                add(p, "住所", v.get("address", ""), oa, "不一致", f"住所を「{oa}」に直す", src, "番地が違う（移転の可能性）")
+            else:
+                def bn(x): return re.sub(r"(\d)f", r"\1", re.sub(r"[()（）]", "", re.sub(r"〒?\d{3}-\d{4}", "", norm(x))))
+                bo = bn(akey_strip(oa)); bu = bn(akey_strip(v.get("address", "")))
+                diff_b = bo != bu and not (bo in bu or bu in bo)
+                add(p, "住所", v.get("address", ""), oa, "一致", "" if o.get("address_same") else f"建物名・部屋番号を公式の表記「{oa}」に合わせる" if diff_b and len(norm(oa)) > len(addr_core(oa)) + 1 else "", src, o.get("address_same") or ("番地まで一致" + ("・建物名等の表記が異なる" if diff_b else "")))
+        # アクセス
+        oc = o.get("access", ""); our = v.get("access", "") or ""
+        if not oc: add(p, "アクセス", our, "", "公式に記載なし", "", src)
+        else:
+            def pre(x): return re.sub(r"[（(][^）)]*[）)](?=駅)", "", re.sub(r"最寄り?駅\s*[:：]?", "", nf(x or "")))
+            po, pu = apar(oc), apar(our)
+            dj = re.search(r"(\S+?)駅\S*直結", nf(our))
+            if not pu and dj and re.search(re.escape(dj.group(1)) + r"駅[^／]*直結", pre(oc)): add(p, "アクセス", our, oc, "一致", "", src, "駅直結の表記が公式にもある")
+            elif not pu: add(p, "アクセス", our, oc, "当サイト未掲載" if not re.search(r"徒歩|駅", our) else "不一致", f"アクセスを「{oc}」に直す", src)
+            else:
+                def stn(x): return x.replace("なんば", "難波").replace("が", "ヶ").replace("ガ", "ヶ").replace("大阪難波", "難波")
+                def hit(s, m): return any((stn(s) in stn(a) or stn(a) in stn(s)) and b == m for a, b in po)
+                miss = [f"{s}駅{m}分" for s, m in pu if not hit(s, m)]
+                add(p, "アクセス", our, oc, "一致" if not miss else "不一致", "" if not miss else f"アクセスを「{oc}」に直す", src, ("公式と違う：" + "・".join(miss)) if miss else "")
+        # 営業時間・定休日
+        oh = o.get("hours", ""); ocl = o.get("closed")
+        ours_h = v.get("openingHours", "") or ""
+        if not oh: add(p, "営業時間・定休日", ours_h, "", "公式に記載なし", "", src)
+        else:
+            to, tu = times(oh), times(ours_h)
+            off_txt = oh + (f"／定休日 {ocl}" if ocl else "（定休日の記載なし）" if ocl is None else "")
+            bad = []
+            if to != tu: bad.append("時刻")
+            if ocl is not None:
+                cu = closed_days(re.sub(r"^.*?定休日?[:：]?", "", ours_h) if "定休" in ours_h else ("" if "無休" not in ours_h else "なし"))
+                if "定休" in ours_h or "無休" in ours_h:
+                    if cu != closed_days(ocl): bad.append("定休日")
+            add(p, "営業時間・定休日", ours_h.replace("\n", " / "), off_txt, "一致" if not bad else "不一致", "" if not bad else f"営業時間・定休日を「{off_txt}」に直す", src, ("違い：" + "・".join(bad)) if bad else o.get("hours_memo", ""))
+        # 料金
+        plans = o.get("plans", C.get("plans")); psrc = o.get("price_src", C.get("price_src", src))
+        if plans is None: add(p, "料金プラン", "", "", "公式に記載なし", "", psrc, C.get("plans_memo", "")); 
+        else:
+            used = set()
+            for pl in v.get("pricePlans") or []:
+                cnt = pl.get("sessionCount"); cnt = int(cnt) if cnt is not None and str(cnt).isdigit() else None; mn = pl.get("minutes")
+                ours_s = f'{pl["name"]}：{pl["price"]:,}円' + (f"・{cnt}回" if cnt else "") + (f"・{mn}分" if mn else "")
+                cand = [i for i, q in enumerate(plans) if q["price"] == pl["price"] or (q.get("range") and q["range"][0] <= pl["price"] <= q["range"][1])]
+                cand = [i for i in cand if not plans[i].get("name_re") or re.search(plans[i]["name_re"], pl["name"])]
+                exact = [i for i in cand if (q := plans[i]) and (q.get("count") in (None, cnt) or cnt is None) and (q.get("minutes") in (None, mn) or mn is None)]
+                if exact:
+                    i = exact[0]; used.add(i); q = plans[i]
+                    add(p, "料金プラン", ours_s, q["label"], "一致", "", psrc, q.get("memo", ""))
+                elif cand:
+                    q = plans[cand[0]]; used.add(cand[0])
+                    add(p, "料金プラン", ours_s, q["label"], "不一致", f"回数・時間を公式どおり（{q['label']}）に直す", psrc, "金額は一致・回数か時間が違う")
+                elif o.get("plans_unlisted", C.get("plans_unlisted")):
+                    add(p, "料金プラン", ours_s, "", "公式に記載なし", "", psrc, o.get("plans_unlisted", C.get("plans_unlisted")))
+                else:
+                    add(p, "料金プラン", ours_s, "公式に同じ金額のプランなし", "不一致", "公式の料金表に差し替える：" + "／".join(q["label"] for q in plans), psrc)
+            rest = [q for i, q in enumerate(plans) if i not in used and not q.get("hide")]
+            if rest: add(p, "料金プラン（当サイト未掲載）", "", "／".join(q["label"] for q in rest), "当サイト未掲載", "", psrc, "掲載するかは判断事項")
+        # 入会金
+        fee = o.get("fee", C.get("fee"))
+        uf = sorted({pl.get("membershipFee") for pl in v.get("pricePlans") or [] if pl.get("membershipFee") is not None})
+        if fee is None: add(p, "入会金", "・".join(f"{x:,}円" for x in uf) or "（記載なし）", "", "公式に記載なし", "", psrc)
+        else:
+            fp = set(fee.get("prices", []))
+            if not uf: add(p, "入会金", "（記載なし）", fee["text"], "当サイト未掲載", f"足す：{fee['text']}", psrc, fee.get("memo", ""))
+            else:
+                ok = set(uf) <= fp
+                add(p, "入会金", "・".join(f"{x:,}円" for x in uf), fee["text"], "一致" if ok else "不一致", fee.get("fix", "") if ok else f"入会金を公式どおり（{fee['text']}）に直す", psrc, fee.get("memo", ""))
+        # 体験
+        tr = o.get("trial", C.get("trial"))
+        ut = v.get("trialPlan1Price"); ut = int(ut) if ut is not None and str(ut).isdigit() else None
+        if tr is None: add(p, "体験", f"{ut:,}円" if ut is not None else "（記載なし）", "", "公式に記載なし", "", C.get("trial_src", psrc))
+        elif ut is None: add(p, "体験", "（記載なし）", tr["text"], "当サイト未掲載", f"足す：{tr['text']}", tr.get("src", psrc))
+        else:
+            ok = ut in tr.get("prices", [tr.get("price")])
+            add(p, "体験", f"{ut:,}円", tr["text"], "一致" if ok else "不一致", tr.get("fix", "") if ok else f"体験料金を公式どおり（{tr['text']}）に直す", tr.get("src", psrc), tr.get("memo", ""))
+        # 支払い方法
+        pay = o.get("payment", C.get("payment")); un = pay_names(v)
+        if pay is None: add(p, "支払い方法", "・".join(un) or "（記載なし）", "", "公式に記載なし", "", C.get("payment_src", psrc))
+        else:
+            po_, pu_ = set(pay["kinds"]), pay_norm(un)
+            if not un: add(p, "支払い方法", "（記載なし）", pay["text"], "当サイト未掲載", f"足す：{pay['text']}", pay.get("src", psrc))
+            else:
+                extra = set() if pay.get("partial") else pu_ - po_
+                add(p, "支払い方法", "・".join(un), pay["text"], "一致" if not extra else "不一致", "" if not extra else f"支払い方法を公式どおり（{pay['text']}）に直す", pay.get("src", psrc), ("公式に無い：" + "・".join(sorted(extra))) if extra else ("公式にはほかに " + "・".join(sorted(po_ - pu_)) if po_ - pu_ else "") + (("。公式に記載のない手段：" + "・".join(sorted(pu_ - po_))) if pay.get("partial") and pu_ - po_ else ""))
+        # レンタル
+        rn = o.get("rental", C.get("rental"))
+        ur = {RENTAL.get(x["itemId"], x["itemId"]): RTYPE.get(x["type"], x["type"]) for x in v.get("rentalItems") or []}
+        us = "・".join(f"{k}:{t}" for k, t in ur.items()) or "（記載なし）"
+        if rn is None: add(p, "レンタル", us, "", "公式に記載なし", "", C.get("rental_src", psrc))
+        else:
+            bad = [k for k, t in rn["items"].items() if k in ur and ur[k] != t and not (t in ("無料", "有料") and ur[k] == "レンタルあり")]
+            if not ur: add(p, "レンタル", us, rn["text"], "当サイト未掲載", "", rn.get("src", psrc))
+            else: add(p, "レンタル", us, rn["text"], "一致" if not bad else "不一致", "" if not bad else "レンタルを公式どおり（" + "・".join(f"{k}:{rn['items'][k]}" for k in bad) + "）に直す", rn.get("src", psrc))
+        # キャンペーン
+        cp = o.get("campaign", C.get("campaign"))
+        if cp: add(p, "キャンペーン", "", cp["text"], "当サイト未掲載", "通常価格を主にし、「" + cp["text"] + f"（{D}確認・" + (cp.get("until") or "期限の記載なし") + "）」を添える", cp.get("src", psrc))
+        mine = [r for r in rows if r[0] == p]
+        nm = sum(r[5] == "不一致" for r in mine)
+        if need: cat[p] = ("要修正", "未転記：" + "・".join(need))
+        else: cat[p] = ("公開候補", f"不一致{nm}件の修正案あり" if nm else "")
+    os.makedirs(OUT, exist_ok=True)
+    with open(f"{OUT}/{brand}.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f, lineterminator="\n"); w.writerow(H); w.writerows(rows)
+    from collections import Counter
+    json.dump({p: {"分類": c, "要点": n} for p, (c, n) in cat.items()}, open(f"{OUT}/{brand}.status.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(brand, len(cat), dict(Counter(c for c, _ in cat.values())), dict(Counter(r[5] for r in rows)))
+
+for b in sys.argv[1:]: run(b)

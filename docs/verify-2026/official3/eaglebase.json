@@ -1,0 +1,176 @@
+{
+ "brand": "eaglebase",
+ "list_url": "https://gym.eaglebase-gym.com/access/annex/",
+ "common": {
+  "price_src": "https://gym.eaglebase-gym.com/price/",
+  "plans": [
+   {
+    "label": "月4回プラン 31,900円〜（税込・60分×月4回）",
+    "count": 4,
+    "minutes": 60,
+    "price": 31900
+   },
+   {
+    "label": "トライアルコース 77,000円〜（税込・60分×8回）",
+    "count": 8,
+    "minutes": 60,
+    "price": 77000
+   },
+   {
+    "label": "スタンダードコース 149,600円〜（税込・60分×16回）",
+    "count": 16,
+    "minutes": 60,
+    "price": 149600
+   }
+  ],
+  "plans_unlisted": "公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない",
+  "fee": {
+   "text": "入会金 33,000円（税込）。当日入会で半額",
+   "prices": [
+    33000
+   ],
+   "src": "https://gym.eaglebase-gym.com/price/"
+  },
+  "trial": {
+   "text": "体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",
+   "prices": [
+    5500,
+    0
+   ],
+   "fix": "通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",
+   "src": "https://gym.eaglebase-gym.com/price/"
+  },
+  "payment": {
+   "text": "クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）",
+   "kinds": [
+    "クレジットカード"
+   ],
+   "partial": true,
+   "src": "https://gym.eaglebase-gym.com/faq/"
+  },
+  "rental": null,
+  "rental_src": "https://gym.eaglebase-gym.com/faq/"
+ },
+ "stores": {
+  "/gyms/eaglebase/akatsuka": {
+   "src": "https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/",
+   "name": "下赤塚・赤塚店",
+   "address": "東京都板橋区赤塚新町１丁目２５−６ 第２千種ビル １０２号室",
+   "closed": "火曜日、金曜日",
+   "hours": "平日10:00~23:00／土日9:00~20:00",
+   "access": "東武東上線下赤塚駅から徒歩1分"
+  },
+  "/gyms/eaglebase/gotanda": {
+   "src": "https://gym.eaglebase-gym.com/access/gotanda/",
+   "name": "五反田店",
+   "address": "東京都品川区東五反田５丁目２２−３２ サンテラス池田山 102号室",
+   "closed": null,
+   "hours": "平日10:00~23:00／土日9:00~20:00",
+   "access": "JR五反田駅より徒歩2分／東急池上線五反田駅より徒歩3分／都営浅草線五反田駅より徒歩3分"
+  },
+  "/gyms/eaglebase/hiyoshi": {
+   "src": "https://gym.eaglebase-gym.com/access/hiyoshi/",
+   "name": "日吉店",
+   "address": "神奈川県横浜市港北区日吉本町１丁目５−７ 日吉センタービル 201号室",
+   "closed": null,
+   "hours": "平日10:00~23:00／土日9:00~20:00",
+   "access": "東急東横線日吉駅より徒歩3分／東急目黒線日吉駅より徒歩3分"
+  },
+  "/gyms/eaglebase/hoshikawa": {
+   "src": "https://gym.eaglebase-gym.com/access/hoshikawa/",
+   "name": "星川店",
+   "address": "神奈川県横浜市保土ケ谷区星川２丁目３−２５ 安藤ビル １０１号室",
+   "closed": null,
+   "hours": "平日10:00~23:00／土日9:00~20:00",
+   "access": "相鉄線星川駅から徒歩2分"
+  },
+  "/gyms/eaglebase/ishikawadai": {
+   "src": "https://gym.eaglebase-gym.com/access/ishikawadai/",
+   "name": "石川台店",
+   "address": "東京都大田区東雪谷２丁目２２−３ 南部ビル 1F",
+   "closed": null,
+   "hours": "平日10:00~23:00／土日9:00~20:00",
+   "access": "東急池上線石川台駅より徒歩1分"
+  },
+  "/gyms/eaglebase/komagome": {
+   "src": "https://gym.eaglebase-gym.com/access/komagome/",
+   "name": "駒込店",
+   "address": "東京都北区中里１丁目１１−３ 萩原ビル 103",
+   "closed": null,
+   "hours": "平日10:00~23:00／土日9:00~23:00",
+   "access": "JR山手線駒込駅より徒歩3分／東京メトロ南北線駒込駅より徒歩3分"
+  },
+  "/gyms/eaglebase/motosumiyoshi": {
+   "src": "https://gym.eaglebase-gym.com/access/motosumiyoshi/",
+   "name": "元住吉店",
+   "address": "神奈川県川崎市中原区木月住吉町7−４８ メゾンFM102号室",
+   "closed": "月曜日、木曜日",
+   "hours": "平日10:00~23:00／土日9:00~20:00",
+   "access": "東急東横線元住吉駅から徒歩4分／東急目黒線元住吉駅から徒歩4分"
+  },
+  "/gyms/eaglebase/motoyama": {
+   "src": "https://gym.eaglebase-gym.com/access/motoyama/",
+   "name": "本山店",
+   "address": "愛知県名古屋市千種区稲舟通１丁目13番 坪井ビル 2階",
+   "closed": null,
+   "hours": "",
+   "access": "名古屋市営地下鉄本山駅4番出口から徒歩４分"
+  },
+  "/gyms/eaglebase/musashikoyama": {
+   "src": "https://gym.eaglebase-gym.com/access/musashikoyama/",
+   "name": "武蔵小山店",
+   "address": "東京都目黒区目黒本町４丁目３−１４ ミチノサキ 5F",
+   "closed": "水曜日、金曜日",
+   "hours": "平日10:00~23:00／土日9:00~20:00",
+   "access": "東急目黒線武蔵小山駅より徒歩6分／東急目黒線西小山駅より徒歩11分"
+  },
+  "/gyms/eaglebase/nakanobu": {
+   "src": "https://gym.eaglebase-gym.com/access/ebaranakanobu/",
+   "name": "荏原中延店",
+   "address": "東京都品川区中延３丁目１−５ ノイ荏原中延 1F",
+   "closed": "水曜日、金曜日",
+   "hours": "平日10:00~23:00／土日9:00~20:00",
+   "access": "東急池上線荏原中延駅から徒歩1分"
+  },
+  "/gyms/eaglebase/nishikoyama": {
+   "src": "https://gym.eaglebase-gym.com/access/nishikoyama/",
+   "name": "西小山店",
+   "address": "東京都品川区小山６丁目７−１１ カメリア・コート 102号室",
+   "closed": "火曜日、金曜日",
+   "hours": "平日10:00~23:00／土日9:00~20:00",
+   "access": "東急目黒線西小山駅から徒歩3分"
+  },
+  "/gyms/eaglebase/ookayama": {
+   "src": "https://gym.eaglebase-gym.com/access/ookayama/",
+   "name": "大岡山店",
+   "address": "東京都大田区北千束１丁目５６−９ コミチテラス０２",
+   "closed": null,
+   "hours": "平日10:00~23:00／土日9:00~20:00",
+   "access": "東急目黒線大岡山駅より徒歩3分／東急大井町線大岡山駅より徒歩3分"
+  },
+  "/gyms/eaglebase/ookayamaannex": {
+   "src": "https://gym.eaglebase-gym.com/access/annex/",
+   "name": "大岡山ANNEX店",
+   "address": "東京都大田区北千束１丁目５１−１７ 1f",
+   "closed": null,
+   "hours": "平日10:00~23:00／土日9:00~20:00",
+   "access": "東急目黒線大岡山駅より徒歩1分／東急大井町線大岡山駅より徒歩1分"
+  },
+  "/gyms/eaglebase/oyamadai": {
+   "src": "https://gym.eaglebase-gym.com/access/oyamadai/",
+   "name": "尾山台店",
+   "address": "東京都世田谷区等々力５丁目３−３ マウントハイツ 102",
+   "closed": null,
+   "hours": "平日10:00~23:00／土日9:00~20:00",
+   "access": "東急大井町線尾山台駅より徒歩3分"
+  },
+  "/gyms/eaglebase/todoroki": {
+   "src": "https://gym.eaglebase-gym.com/access/todoroki/",
+   "name": "等々力店",
+   "address": "東京都世田谷区等々力２丁目３９−２１ ファミール等々力 101号室",
+   "closed": null,
+   "hours": "平日10:00~23:00／土日9:00~20:00",
+   "access": "東急大井町線等々力駅から徒歩30秒"
+  }
+ }
+}

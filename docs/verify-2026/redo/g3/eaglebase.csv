@@ -1,0 +1,203 @@
+﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,店舗名,赤塚・下赤塚店,下赤塚・赤塚店,一致,,https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/,2026-12-25,
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,住所,東京都板橋区赤塚新町1-25-6 第2千種ビル102号室,東京都板橋区赤塚新町１丁目２５−６ 第２千種ビル １０２号室,一致,,https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/,2026-12-25,番地まで一致
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,アクセス,下赤塚駅から徒歩1分,東武東上線下赤塚駅から徒歩1分,一致,,https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/,2026-12-25,
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,営業時間・定休日,平日祝:10:00-23:00 / 土日:9:00-20:00,平日10:00~23:00／土日9:00~20:00／定休日 火曜日、金曜日,一致,,https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/,2026-12-25,
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
+/gyms/eaglebase/gotanda,五反田店,店舗名,五反田店,五反田店,一致,,https://gym.eaglebase-gym.com/access/gotanda/,2026-12-25,
+/gyms/eaglebase/gotanda,五反田店,住所,東京都品川区東五反田5-22-32 サンテラス池田山102,東京都品川区東五反田５丁目２２−３２ サンテラス池田山 102号室,一致,,https://gym.eaglebase-gym.com/access/gotanda/,2026-12-25,番地まで一致
+/gyms/eaglebase/gotanda,五反田店,アクセス,五反田駅（JR山手線・東急池上線）から徒歩3分,JR五反田駅より徒歩2分／東急池上線五反田駅より徒歩3分／都営浅草線五反田駅より徒歩3分,一致,,https://gym.eaglebase-gym.com/access/gotanda/,2026-12-25,
+/gyms/eaglebase/gotanda,五反田店,営業時間・定休日,平日祝:10:00-23:00 / 土日:9:00-20:00 / 定休日なし,平日10:00~23:00／土日9:00~20:00（定休日の記載なし）,一致,,https://gym.eaglebase-gym.com/access/gotanda/,2026-12-25,
+/gyms/eaglebase/gotanda,五反田店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/gotanda,五反田店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/gotanda,五反田店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/gotanda,五反田店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/gotanda,五反田店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/gotanda,五反田店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/gotanda,五反田店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/gotanda,五反田店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/gotanda,五反田店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
+/gyms/eaglebase/hiyoshi,日吉店,店舗名,日吉店,日吉店,一致,,https://gym.eaglebase-gym.com/access/hiyoshi/,2026-12-25,
+/gyms/eaglebase/hiyoshi,日吉店,住所,神奈川県港北区日吉本町1-24-13 ヴィラ・マーレ1階,神奈川県横浜市港北区日吉本町１丁目５−７ 日吉センタービル 201号室,不一致,住所を「神奈川県横浜市港北区日吉本町１丁目５−７ 日吉センタービル 201号室」に直す,https://gym.eaglebase-gym.com/access/hiyoshi/,2026-12-25,番地が違う（移転の可能性）
+/gyms/eaglebase/hiyoshi,日吉店,アクセス,日吉駅から徒歩3分,東急東横線日吉駅より徒歩3分／東急目黒線日吉駅より徒歩3分,一致,,https://gym.eaglebase-gym.com/access/hiyoshi/,2026-12-25,
+/gyms/eaglebase/hiyoshi,日吉店,営業時間・定休日,平日祝:10:00-23:00 / 土日:9:00-20:00 / 定休日なし,平日10:00~23:00／土日9:00~20:00（定休日の記載なし）,一致,,https://gym.eaglebase-gym.com/access/hiyoshi/,2026-12-25,
+/gyms/eaglebase/hiyoshi,日吉店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/hiyoshi,日吉店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/hiyoshi,日吉店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/hiyoshi,日吉店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/hiyoshi,日吉店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/hiyoshi,日吉店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/hiyoshi,日吉店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/hiyoshi,日吉店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/hiyoshi,日吉店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
+/gyms/eaglebase/hoshikawa,星川店,店舗名,星川店,星川店,一致,,https://gym.eaglebase-gym.com/access/hoshikawa/,2026-12-25,
+/gyms/eaglebase/hoshikawa,星川店,住所,神奈川県横浜市保土ヶ谷区星川2-3-25 安藤ビル1F,神奈川県横浜市保土ケ谷区星川２丁目３−２５ 安藤ビル １０１号室,一致,建物名・部屋番号を公式の表記「神奈川県横浜市保土ケ谷区星川２丁目３−２５ 安藤ビル １０１号室」に合わせる,https://gym.eaglebase-gym.com/access/hoshikawa/,2026-12-25,番地まで一致・建物名等の表記が異なる
+/gyms/eaglebase/hoshikawa,星川店,アクセス,星川駅から徒歩2分,相鉄線星川駅から徒歩2分,一致,,https://gym.eaglebase-gym.com/access/hoshikawa/,2026-12-25,
+/gyms/eaglebase/hoshikawa,星川店,営業時間・定休日,平日祝:10:00-23:00 / 土日:9:00-20:00,平日10:00~23:00／土日9:00~20:00（定休日の記載なし）,一致,,https://gym.eaglebase-gym.com/access/hoshikawa/,2026-12-25,
+/gyms/eaglebase/hoshikawa,星川店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/hoshikawa,星川店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/hoshikawa,星川店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/hoshikawa,星川店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/hoshikawa,星川店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/hoshikawa,星川店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/hoshikawa,星川店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/hoshikawa,星川店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/hoshikawa,星川店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
+/gyms/eaglebase/ishikawadai,石川台店,店舗名,石川台店,石川台店,一致,,https://gym.eaglebase-gym.com/access/ishikawadai/,2026-12-25,
+/gyms/eaglebase/ishikawadai,石川台店,住所,東京都大田区東雪谷2-22-3 南部ビル１F,東京都大田区東雪谷２丁目２２−３ 南部ビル 1F,一致,,https://gym.eaglebase-gym.com/access/ishikawadai/,2026-12-25,番地まで一致
+/gyms/eaglebase/ishikawadai,石川台店,アクセス,石川台駅から徒歩1分,東急池上線石川台駅より徒歩1分,一致,,https://gym.eaglebase-gym.com/access/ishikawadai/,2026-12-25,
+/gyms/eaglebase/ishikawadai,石川台店,営業時間・定休日,平日祝:10:00-23:00 / 土日:9:00-20:00 / 定休日なし,平日10:00~23:00／土日9:00~20:00（定休日の記載なし）,一致,,https://gym.eaglebase-gym.com/access/ishikawadai/,2026-12-25,
+/gyms/eaglebase/ishikawadai,石川台店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/ishikawadai,石川台店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/ishikawadai,石川台店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/ishikawadai,石川台店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/ishikawadai,石川台店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/ishikawadai,石川台店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/ishikawadai,石川台店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/ishikawadai,石川台店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/ishikawadai,石川台店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
+/gyms/eaglebase/komagome,駒込店,店舗名,駒込店,駒込店,一致,,https://gym.eaglebase-gym.com/access/komagome/,2026-12-25,
+/gyms/eaglebase/komagome,駒込店,住所,東京都北区中里1-11-3 萩原ビル103,東京都北区中里１丁目１１−３ 萩原ビル 103,一致,,https://gym.eaglebase-gym.com/access/komagome/,2026-12-25,番地まで一致
+/gyms/eaglebase/komagome,駒込店,アクセス,駒込駅（山手線・南北線）から徒歩3分,JR山手線駒込駅より徒歩3分／東京メトロ南北線駒込駅より徒歩3分,一致,,https://gym.eaglebase-gym.com/access/komagome/,2026-12-25,
+/gyms/eaglebase/komagome,駒込店,営業時間・定休日,平日祝:10:00-23:00 / 土日:9:00-20:00 / 定休日なし,平日10:00~23:00／土日9:00~23:00（定休日の記載なし）,不一致,営業時間・定休日を「平日10:00~23:00／土日9:00~23:00（定休日の記載なし）」に直す,https://gym.eaglebase-gym.com/access/komagome/,2026-12-25,違い：時刻
+/gyms/eaglebase/komagome,駒込店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/komagome,駒込店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/komagome,駒込店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/komagome,駒込店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/komagome,駒込店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/komagome,駒込店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/komagome,駒込店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/komagome,駒込店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/komagome,駒込店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
+/gyms/eaglebase/motosumiyoshi,元住吉店,店舗名,元住吉店,元住吉店,一致,,https://gym.eaglebase-gym.com/access/motosumiyoshi/,2026-12-25,
+/gyms/eaglebase/motosumiyoshi,元住吉店,住所,神奈川県中原区木月住吉町7-48 メゾンFM102号室,神奈川県川崎市中原区木月住吉町7−４８ メゾンFM102号室,一致,,https://gym.eaglebase-gym.com/access/motosumiyoshi/,2026-12-25,番地まで一致
+/gyms/eaglebase/motosumiyoshi,元住吉店,アクセス,元住吉駅から徒歩4分,東急東横線元住吉駅から徒歩4分／東急目黒線元住吉駅から徒歩4分,一致,,https://gym.eaglebase-gym.com/access/motosumiyoshi/,2026-12-25,
+/gyms/eaglebase/motosumiyoshi,元住吉店,営業時間・定休日,平日祝:10:00-23:00 / 土日:9:00-20:00 / 定休日なし,平日10:00~23:00／土日9:00~20:00／定休日 月曜日、木曜日,不一致,営業時間・定休日を「平日10:00~23:00／土日9:00~20:00／定休日 月曜日、木曜日」に直す,https://gym.eaglebase-gym.com/access/motosumiyoshi/,2026-12-25,違い：定休日
+/gyms/eaglebase/motosumiyoshi,元住吉店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/motosumiyoshi,元住吉店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/motosumiyoshi,元住吉店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/motosumiyoshi,元住吉店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/motosumiyoshi,元住吉店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/motosumiyoshi,元住吉店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/motosumiyoshi,元住吉店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/motosumiyoshi,元住吉店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/motosumiyoshi,元住吉店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
+/gyms/eaglebase/motoyama,本山店,店舗名,本山店,本山店,一致,,https://gym.eaglebase-gym.com/access/motoyama/,2026-12-25,
+/gyms/eaglebase/motoyama,本山店,住所,愛知県名古屋市千種区稲舟通1丁目13番 坪井ビル2階,愛知県名古屋市千種区稲舟通１丁目13番 坪井ビル 2階,一致,,https://gym.eaglebase-gym.com/access/motoyama/,2026-12-25,番地まで一致
+/gyms/eaglebase/motoyama,本山店,アクセス,本山駅から徒歩4分,名古屋市営地下鉄本山駅4番出口から徒歩４分,一致,,https://gym.eaglebase-gym.com/access/motoyama/,2026-12-25,
+/gyms/eaglebase/motoyama,本山店,営業時間・定休日,"平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし",,公式に記載なし,,https://gym.eaglebase-gym.com/access/motoyama/,2026-12-25,
+/gyms/eaglebase/motoyama,本山店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/motoyama,本山店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/motoyama,本山店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/motoyama,本山店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/motoyama,本山店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/motoyama,本山店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/motoyama,本山店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/motoyama,本山店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/motoyama,本山店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
+/gyms/eaglebase/musashikoyama,武蔵小山店,店舗名,武蔵小山店,武蔵小山店,一致,,https://gym.eaglebase-gym.com/access/musashikoyama/,2026-12-25,
+/gyms/eaglebase/musashikoyama,武蔵小山店,住所,東京都目黒区目黒本町4-3-14 ミチノサキ5F,東京都目黒区目黒本町４丁目３−１４ ミチノサキ 5F,一致,,https://gym.eaglebase-gym.com/access/musashikoyama/,2026-12-25,番地まで一致
+/gyms/eaglebase/musashikoyama,武蔵小山店,アクセス,"武蔵小山（東急目黒線）から徒歩7分
+西小山（東急目黒線）から徒歩11分",東急目黒線武蔵小山駅より徒歩6分／東急目黒線西小山駅より徒歩11分,不一致,アクセスを「東急目黒線武蔵小山駅より徒歩6分／東急目黒線西小山駅より徒歩11分」に直す,https://gym.eaglebase-gym.com/access/musashikoyama/,2026-12-25,公式と違う：武蔵小山駅7分
+/gyms/eaglebase/musashikoyama,武蔵小山店,営業時間・定休日,平日:9:00〜23:00 / 土日祝:8:00〜22:00 / 定休日なし,平日10:00~23:00／土日9:00~20:00／定休日 水曜日、金曜日,不一致,営業時間・定休日を「平日10:00~23:00／土日9:00~20:00／定休日 水曜日、金曜日」に直す,https://gym.eaglebase-gym.com/access/musashikoyama/,2026-12-25,違い：時刻・定休日
+/gyms/eaglebase/musashikoyama,武蔵小山店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/musashikoyama,武蔵小山店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/musashikoyama,武蔵小山店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/musashikoyama,武蔵小山店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/musashikoyama,武蔵小山店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/musashikoyama,武蔵小山店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/musashikoyama,武蔵小山店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/musashikoyama,武蔵小山店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/musashikoyama,武蔵小山店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
+/gyms/eaglebase/nakanobu,荏原中延店,店舗名,荏原中延店,荏原中延店,一致,,https://gym.eaglebase-gym.com/access/ebaranakanobu/,2026-12-25,
+/gyms/eaglebase/nakanobu,荏原中延店,住所,東京都品川区中延3-1-5 ノイ荏原中延1F,東京都品川区中延３丁目１−５ ノイ荏原中延 1F,一致,,https://gym.eaglebase-gym.com/access/ebaranakanobu/,2026-12-25,番地まで一致
+/gyms/eaglebase/nakanobu,荏原中延店,アクセス,荏原中延駅から徒歩1分,東急池上線荏原中延駅から徒歩1分,一致,,https://gym.eaglebase-gym.com/access/ebaranakanobu/,2026-12-25,
+/gyms/eaglebase/nakanobu,荏原中延店,営業時間・定休日,平日:9:00〜23:00 / 土日祝:8:00〜22:00 / 定休日なし,平日10:00~23:00／土日9:00~20:00／定休日 水曜日、金曜日,不一致,営業時間・定休日を「平日10:00~23:00／土日9:00~20:00／定休日 水曜日、金曜日」に直す,https://gym.eaglebase-gym.com/access/ebaranakanobu/,2026-12-25,違い：時刻・定休日
+/gyms/eaglebase/nakanobu,荏原中延店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/nakanobu,荏原中延店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/nakanobu,荏原中延店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/nakanobu,荏原中延店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/nakanobu,荏原中延店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/nakanobu,荏原中延店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/nakanobu,荏原中延店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/nakanobu,荏原中延店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/nakanobu,荏原中延店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
+/gyms/eaglebase/nishikoyama,西小山店,店舗名,西小山店,西小山店,一致,,https://gym.eaglebase-gym.com/access/nishikoyama/,2026-12-25,
+/gyms/eaglebase/nishikoyama,西小山店,住所,東京都品川区小山6-7-11 カメリア・コート西小山,東京都品川区小山６丁目７−１１ カメリア・コート 102号室,一致,建物名・部屋番号を公式の表記「東京都品川区小山６丁目７−１１ カメリア・コート 102号室」に合わせる,https://gym.eaglebase-gym.com/access/nishikoyama/,2026-12-25,番地まで一致・建物名等の表記が異なる
+/gyms/eaglebase/nishikoyama,西小山店,アクセス,西小山駅から徒歩2分,東急目黒線西小山駅から徒歩3分,不一致,アクセスを「東急目黒線西小山駅から徒歩3分」に直す,https://gym.eaglebase-gym.com/access/nishikoyama/,2026-12-25,公式と違う：西小山駅2分
+/gyms/eaglebase/nishikoyama,西小山店,営業時間・定休日,平日祝:10:00-23:00 / 土日:9:00-20:00 / 定休日なし,平日10:00~23:00／土日9:00~20:00／定休日 火曜日、金曜日,不一致,営業時間・定休日を「平日10:00~23:00／土日9:00~20:00／定休日 火曜日、金曜日」に直す,https://gym.eaglebase-gym.com/access/nishikoyama/,2026-12-25,違い：定休日
+/gyms/eaglebase/nishikoyama,西小山店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/nishikoyama,西小山店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/nishikoyama,西小山店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/nishikoyama,西小山店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/nishikoyama,西小山店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/nishikoyama,西小山店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/nishikoyama,西小山店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/nishikoyama,西小山店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/nishikoyama,西小山店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
+/gyms/eaglebase/ookayama,大岡山店,店舗名,大岡山店,大岡山店,一致,,https://gym.eaglebase-gym.com/access/ookayama/,2026-12-25,
+/gyms/eaglebase/ookayama,大岡山店,住所,東京都大田区北千束1-56-9 コミチテラス02号室,東京都大田区北千束１丁目５６−９ コミチテラス０２,一致,,https://gym.eaglebase-gym.com/access/ookayama/,2026-12-25,番地まで一致
+/gyms/eaglebase/ookayama,大岡山店,アクセス,"大岡山（東急目黒線・東急大井町線）から徒歩3分
+緑ヶ丘（東急大井町線）から徒歩11分
+洗足（東急目黒線）から徒歩13分",東急目黒線大岡山駅より徒歩3分／東急大井町線大岡山駅より徒歩3分,不一致,アクセスを「東急目黒線大岡山駅より徒歩3分／東急大井町線大岡山駅より徒歩3分」に直す,https://gym.eaglebase-gym.com/access/ookayama/,2026-12-25,公式と違う：緑ヶ丘駅11分・洗足駅13分
+/gyms/eaglebase/ookayama,大岡山店,営業時間・定休日,平日祝:10:00-23:00 / 土日:9:00-20:00 / 定休日なし,平日10:00~23:00／土日9:00~20:00（定休日の記載なし）,一致,,https://gym.eaglebase-gym.com/access/ookayama/,2026-12-25,
+/gyms/eaglebase/ookayama,大岡山店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/ookayama,大岡山店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/ookayama,大岡山店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/ookayama,大岡山店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/ookayama,大岡山店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/ookayama,大岡山店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/ookayama,大岡山店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/ookayama,大岡山店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/ookayama,大岡山店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,店舗名,大岡山ANNEX店,大岡山ANNEX店,一致,,https://gym.eaglebase-gym.com/access/annex/,2026-12-25,
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,住所,東京都大田区北千束1-55-7 誠ビル201号室,東京都大田区北千束１丁目５１−１７ 1f,不一致,住所を「東京都大田区北千束１丁目５１−１７ 1f」に直す,https://gym.eaglebase-gym.com/access/annex/,2026-12-25,番地が違う（移転の可能性）
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,アクセス,"大岡山（東急目黒線・東急大井町線）から徒歩3分
+緑ヶ丘（東急大井町線）から徒歩11分
+洗足（東急目黒線）から徒歩13分",東急目黒線大岡山駅より徒歩1分／東急大井町線大岡山駅より徒歩1分,不一致,アクセスを「東急目黒線大岡山駅より徒歩1分／東急大井町線大岡山駅より徒歩1分」に直す,https://gym.eaglebase-gym.com/access/annex/,2026-12-25,公式と違う：大岡山駅3分・緑ヶ丘駅11分・洗足駅13分
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,営業時間・定休日,平日祝:10:00-23:00 / 土日:9:00-20:00 / 定休日なし,平日10:00~23:00／土日9:00~20:00（定休日の記載なし）,一致,,https://gym.eaglebase-gym.com/access/annex/,2026-12-25,
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
+/gyms/eaglebase/oyamadai,尾山台店,店舗名,尾山台店,尾山台店,一致,,https://gym.eaglebase-gym.com/access/oyamadai/,2026-12-25,
+/gyms/eaglebase/oyamadai,尾山台店,住所,東京都世田谷区等々力5丁目3-3 マウントハイツ102,東京都世田谷区等々力５丁目３−３ マウントハイツ 102,一致,,https://gym.eaglebase-gym.com/access/oyamadai/,2026-12-25,番地まで一致
+/gyms/eaglebase/oyamadai,尾山台店,アクセス,尾山台駅から徒歩3分,東急大井町線尾山台駅より徒歩3分,一致,,https://gym.eaglebase-gym.com/access/oyamadai/,2026-12-25,
+/gyms/eaglebase/oyamadai,尾山台店,営業時間・定休日,平日祝:10:00-23:00 / 土日:9:00-20:00 / 定休日なし,平日10:00~23:00／土日9:00~20:00（定休日の記載なし）,一致,,https://gym.eaglebase-gym.com/access/oyamadai/,2026-12-25,
+/gyms/eaglebase/oyamadai,尾山台店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/oyamadai,尾山台店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/oyamadai,尾山台店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/oyamadai,尾山台店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/oyamadai,尾山台店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/oyamadai,尾山台店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/oyamadai,尾山台店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/oyamadai,尾山台店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/oyamadai,尾山台店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
+/gyms/eaglebase/todoroki,等々力店,店舗名,等々力店,等々力店,一致,,https://gym.eaglebase-gym.com/access/todoroki/,2026-12-25,
+/gyms/eaglebase/todoroki,等々力店,住所,東京都世田谷区等々力2-39-21　ファミール等々力101号室,東京都世田谷区等々力２丁目３９−２１ ファミール等々力 101号室,一致,,https://gym.eaglebase-gym.com/access/todoroki/,2026-12-25,番地まで一致
+/gyms/eaglebase/todoroki,等々力店,アクセス,等々力駅から徒歩1分,東急大井町線等々力駅から徒歩30秒,一致,,https://gym.eaglebase-gym.com/access/todoroki/,2026-12-25,
+/gyms/eaglebase/todoroki,等々力店,営業時間・定休日,平日祝:10:00-23:00 / 土日:9:00-20:00 / 定休日なし,平日10:00~23:00／土日9:00~20:00（定休日の記載なし）,一致,,https://gym.eaglebase-gym.com/access/todoroki/,2026-12-25,
+/gyms/eaglebase/todoroki,等々力店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/todoroki,等々力店,料金プラン,"ゴールドコース：204,600円・24回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/todoroki,等々力店,料金プラン,"スタンダードコース：149,000円・16回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
+/gyms/eaglebase/todoroki,等々力店,料金プラン,"月4回プラン：31,900円・60分","月4回プラン 31,900円〜（税込・60分×月4回）",一致,,https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/todoroki,等々力店,料金プラン（当サイト未掲載）,,"トライアルコース 77,000円〜（税込・60分×8回）／スタンダードコース 149,600円〜（税込・60分×16回）",当サイト未掲載,,https://gym.eaglebase-gym.com/price/,2026-12-25,掲載するかは判断事項
+/gyms/eaglebase/todoroki,等々力店,入会金,0円,"入会金 33,000円（税込）。当日入会で半額",不一致,"入会金を公式どおり（入会金 33,000円（税込）。当日入会で半額）に直す",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/todoroki,等々力店,体験,0円,"体験トレーニング 5,500円（税込）。入会キャンペーンで今なら0円（期限の記載なし）",一致,"通常5,500円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://gym.eaglebase-gym.com/price/,2026-12-25,
+/gyms/eaglebase/todoroki,等々力店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,一致,,https://gym.eaglebase-gym.com/faq/,2026-12-25,。公式に記載のない手段：PayPay
+/gyms/eaglebase/todoroki,等々力店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
