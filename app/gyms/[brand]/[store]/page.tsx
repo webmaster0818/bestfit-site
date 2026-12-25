@@ -3,7 +3,7 @@ import path from "path";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { isStoreHidden } from "@/lib/store-visibility";
+import { isStoreHidden, REMOVED_STORES } from "@/lib/store-visibility";
 import StoreLink from "@/components/StoreLink";
 import { stores, metaFor, brands, storeReviews, brandPrice, listPaths, articleHtml } from "@/lib/data";
 import { IcoPin, IcoTrain, IcoYen, IcoClock, IcoPhone, IcoStore, IcoChevron } from "@/components/Ico";
@@ -47,7 +47,7 @@ export const dynamicParams = false;
 
 export function generateStaticParams() {
   // 非公開の店舗も同じURLに「非公開の案内」だけのページを出す（Cloudflare Pages が削除済みページを最大1週間出し続けるため上書きする・12/25）
-  return Object.keys(stores())
+  return [...Object.keys(stores()), ...REMOVED_STORES.filter((p) => !stores()[p])]
     .map((p) => p.split("/"))
     .map((seg) => ({ brand: seg[2], store: seg[3] }));
 }

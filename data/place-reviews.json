@@ -14784,13 +14784,6 @@
   "lng": 136.90801,
   "mapsUri": "https://maps.google.com/?cid=9653552258050068925&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
  },
- "/gyms/gprime/sapporo": {
-  "rating": 5,
-  "count": 29,
-  "lat": 43.0513349,
-  "lng": 141.35549319999998,
-  "mapsUri": "https://maps.google.com/?cid=6891076587513687986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
- },
  "/gyms/rizap/amagasaki": {
   "rating": 3.8,
   "count": 29,
@@ -17149,13 +17142,6 @@
   "lat": 35.7161378,
   "lng": 139.6947869,
   "mapsUri": "https://maps.google.com/?cid=11264840628122243045&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
- },
- "/gyms/morefit/nerima": {
-  "rating": 4.9,
-  "count": 52,
-  "lat": 35.7390749,
-  "lng": 139.656379,
-  "mapsUri": "https://maps.google.com/?cid=2562828046773215519&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
  },
  "/gyms/rizapwoman/shinjuku": {
   "rating": 4.4,
