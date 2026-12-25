@@ -1,0 +1,62 @@
+{
+ "akasaka": {
+  "url": "https://personal.rexer-group.com/store/akasaka",
+  "name": "赤坂店",
+  "address": "東京都港区赤坂3丁目10-5 赤坂クインビル B1F",
+  "tel": "03-6807-4265",
+  "hours": "10：00～22：00(最終受付21：00)年中無休",
+  "access": "銀座線・丸の内線 赤坂見附駅から徒歩2分、千代田線 赤坂駅から徒歩5分",
+  "fee": "33,000",
+  "trial": "3,960"
+ },
+ "ashiya-kurakuen": {
+  "url": "https://personal.rexer-group.com/store/ashiya-kurakuen",
+  "name": "芦屋・苦楽園店",
+  "address": "兵庫県西宮市南越木岩町11-6 エクセルビル102号",
+  "tel": "0798-61-5544",
+  "hours": "9：00～22：00(最終受付21：00)年中無休",
+  "access": "阪急電鉄甲陽線 苦楽園口駅 徒歩2分",
+  "fee": "33,000",
+  "trial": "8,800"
+ },
+ "gotanda": {
+  "url": "https://personal.rexer-group.com/store/gotanda",
+  "name": "五反田店",
+  "address": "東京都品川区東五反田１丁目１４−１１ 須賀ビル B1F",
+  "tel": "03-6277-1660",
+  "hours": "10：00～22：00(最終受付21：00)年中無休",
+  "access": "JR山手線、都営浅草線、東急池上線 五反田駅 徒歩1分",
+  "fee": "33,000",
+  "trial": "3,960"
+ },
+ "nishinomiya": {
+  "url": "https://personal.rexer-group.com/store/nishinomiya",
+  "name": "西宮店",
+  "address": "兵庫県西宮市大畑町6−10 テクノ21ビル2F・3F",
+  "tel": "0798-67-8575",
+  "hours": "9：00～22：00(最終受付21：00)年中無休",
+  "access": "阪急神戸本線 西宮北口駅 徒歩12分",
+  "fee": "33,000",
+  "trial": "8,800"
+ },
+ "tenroku": {
+  "url": "https://personal.rexer-group.com/store/tenroku",
+  "name": "天六店",
+  "address": "大阪府大阪市北区天神橋７丁目２−１３ サンキョウ天六ビル2階・3階",
+  "tel": "06-6585-0935",
+  "hours": "10：00～22：00(最終受付21：00)年中無休",
+  "access": "Osaka Metro堺筋線 天神橋筋六丁目駅 徒歩1分",
+  "fee": "33,000",
+  "trial": "3,960"
+ },
+ "umenaka": {
+  "url": "https://personal.rexer-group.com/store/umenaka",
+  "name": "梅田中津店",
+  "address": "大阪府大阪市北区中津１丁目２−２０",
+  "tel": "06-6376-1661",
+  "hours": "10：00～22：00(最終受付21：00)年中無休",
+  "access": "Osaka Metro御堂筋線 中津駅 徒歩1分",
+  "fee": "33,000",
+  "trial": "3,960"
+ }
+}
