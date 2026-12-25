@@ -1,0 +1,148 @@
+{
+ "brand": "ezil",
+ "list_url": "https://www.ezil.jp/studios",
+ "common": {
+  "price_src": "https://www.ezil.jp/pricing",
+  "plans": [
+   {
+    "label": "新規16回コース 288,000円（1回75分・税込）",
+    "count": 16,
+    "minutes": 75,
+    "price": 288000
+   },
+   {
+    "label": "新規24回コース 421,000円（1回75分・税込）",
+    "count": 24,
+    "minutes": 75,
+    "price": 421000
+   },
+   {
+    "label": "新規32回コース 544,000円（1回75分・税込）",
+    "count": 32,
+    "minutes": 75,
+    "price": 544000
+   },
+   {
+    "label": "新規48回コース 789,500円（1回75分・税込）",
+    "count": 48,
+    "minutes": 75,
+    "price": 789500
+   },
+   {
+    "label": "新規64回コース 1,017,500円（1回75分・税込）",
+    "count": 64,
+    "minutes": 75,
+    "price": 1017500
+   },
+   {
+    "label": "新規100回コース 1,500,000円（1回75分・税込）",
+    "count": 100,
+    "minutes": 75,
+    "price": 1500000
+   },
+   {
+    "label": "継続16回コース 272,000円（1回75分・税込）",
+    "count": 16,
+    "minutes": 75,
+    "price": 272000
+   },
+   {
+    "label": "継続24回コース 394,500円（1回75分・税込）",
+    "count": 24,
+    "minutes": 75,
+    "price": 394500
+   },
+   {
+    "label": "継続32回コース 508,500円（1回75分・税込）",
+    "count": 32,
+    "minutes": 75,
+    "price": 508500
+   },
+   {
+    "label": "継続48回コース 736,500円（1回75分・税込）",
+    "count": 48,
+    "minutes": 75,
+    "price": 736500
+   },
+   {
+    "label": "継続64回コース 947,000円（1回75分・税込）",
+    "count": 64,
+    "minutes": 75,
+    "price": 947000
+   },
+   {
+    "label": "継続100回コース 1,430,000円（1回75分・税込）",
+    "count": 100,
+    "minutes": 75,
+    "price": 1430000
+   }
+  ],
+  "fee": {
+   "text": "入会金55,000円（税込）。継続コースは更新費用無料",
+   "prices": [
+    55000
+   ]
+  },
+  "trial": {
+   "text": "体験トレーニング（75分）11,000円（税込）",
+   "prices": [
+    11000
+   ]
+  },
+  "trial_src": "https://www.ezil.jp/trial",
+  "payment": null,
+  "payment_src": "https://www.ezil.jp/pricing",
+  "rental": {
+   "text": "ウェア・シューズ・タオルのレンタルあり（料金の記載なし）",
+   "items": {
+    "ウェア": "あり",
+    "シューズ": "あり",
+    "タオル": "あり"
+   }
+  }
+ },
+ "stores": {
+  "/gyms/ezil/fukuoka": {
+   "src": "https://www.ezil.jp/studios/fukuoka",
+   "name": "福岡(天神)スタジオ",
+   "address": "福岡県福岡市中央区大名1丁目4-35 MODERN BUREAU大名702号室",
+   "access": "赤坂駅 徒歩8分／薬院大通駅 徒歩10分／西鉄福岡（天神）駅 徒歩11分",
+   "hours": "7:00 ~ 22:00",
+   "closed": "12月31日〜1月3日（年末年始）"
+  },
+  "/gyms/ezil/ginza": {
+   "src": "https://www.ezil.jp/studios/ginzashimbashi",
+   "name": "銀座・新橋スタジオ 本店 / 別館",
+   "address": "東京都中央区銀座3-11-17 パトリアタワー1401号室(本店),701号室 (別館)",
+   "access": "東銀座駅 A7出口 徒歩1分／銀座駅 A12出口 徒歩5分／新橋駅 1番出口 徒歩14分／新富町駅 徒歩6分／宝町駅 徒歩7分／有楽町駅 徒歩10分",
+   "hours": "7:00~22:00",
+   "closed": "12月31日〜1月3日（年末年始）",
+   "address_memo": "公式は「パトリアタワー1401号室(本店),701号室 (別館)」。当サイトの701号室は別館",
+   "name_memo": "公式は1ページで本店（1401号室）と別館（701号室）を案内。当サイトの住所は別館"
+  },
+  "/gyms/ezil/honmachi": {
+   "src": "https://www.ezil.jp/studios/osaka",
+   "name": "大阪(本町)スタジオ",
+   "address": "大阪府大阪市中央区瓦町2丁目3-15 Jun's瓦町ビルディングB1F",
+   "access": "堺筋本町駅 徒歩3分",
+   "hours": "7:00~22:00",
+   "closed": "12月31日〜1月3日（年末年始）"
+  },
+  "/gyms/ezil/shibuya": {
+   "src": "https://www.ezil.jp/studios/shibuya",
+   "name": "渋谷スタジオ",
+   "address": "東京都渋谷区桜丘町9-20 ALLEY SHIBUYA503号室",
+   "access": "渋谷駅 徒歩約7分",
+   "hours": "7:00~22:00",
+   "closed": "12月31日〜1月3日（年末年始）"
+  },
+  "/gyms/ezil/shinjuku": {
+   "src": "https://www.ezil.jp/studios/shinjuku",
+   "name": "新宿スタジオ",
+   "address": "東京都新宿区新宿5-10-23 MYレジデンス新宿1F",
+   "access": "新宿三丁目駅 徒歩３分／新宿御苑前駅 徒歩７分／新宿駅 徒歩１０分",
+   "hours": "7:00~22:00",
+   "closed": "12月31日〜1月3日（年末年始）"
+  }
+ }
+}

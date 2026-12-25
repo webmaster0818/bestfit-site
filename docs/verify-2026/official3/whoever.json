@@ -1,0 +1,148 @@
+{
+ "brand": "whoever",
+ "list_url": "https://www.whoever.jp/shop/",
+ "common": {
+  "price_src": "https://www.whoever.jp/course/",
+  "plans": [
+   {
+    "label": "ベリーショートコース（75分・1ヶ月/全8回）税込114,400円",
+    "count": 8,
+    "minutes": 75,
+    "price": 114400
+   },
+   {
+    "label": "クイックダイエットコース（75分・2ヶ月/全16回）税込198,000円",
+    "count": 16,
+    "minutes": 75,
+    "price": 198000
+   },
+   {
+    "label": "クイックダイエットコース（75分・3ヶ月/全24回）税込290,400円",
+    "count": 24,
+    "minutes": 75,
+    "price": 290400
+   },
+   {
+    "label": "スタンダードボディメイクコース（105分・2ヶ月/全16回）税込290,400円",
+    "count": 16,
+    "minutes": 105,
+    "price": 290400
+   },
+   {
+    "label": "スタンダードボディメイクコース（105分・3ヶ月/全24回）税込422,400円",
+    "count": 24,
+    "minutes": 105,
+    "price": 422400
+   },
+   {
+    "label": "延長4回チケット 税込50,600円（コース終了後の会員向け）",
+    "count": 4,
+    "minutes": null,
+    "price": 50600
+   },
+   {
+    "label": "延長8回チケット 税込99,000円（コース終了後の会員向け）",
+    "count": 8,
+    "minutes": null,
+    "price": 99000
+   },
+   {
+    "label": "延長16回チケット 税込193,600円（コース終了後の会員向け）",
+    "count": 16,
+    "minutes": null,
+    "price": 193600
+   },
+   {
+    "label": "延長24回チケット 税込283,800円（コース終了後の会員向け）",
+    "count": 24,
+    "minutes": null,
+    "price": 283800
+   },
+   {
+    "label": "延長32回チケット 税込369,600円（コース終了後の会員向け）",
+    "count": 32,
+    "minutes": null,
+    "price": 369600
+   }
+  ],
+  "fee": {
+   "text": "入会金 通常33,000円（税込）。当日入会の場合に限り無料",
+   "prices": [
+    33000,
+    0
+   ],
+   "fix": "通常33,000円を主にし、「当日入会で無料」を添える"
+  },
+  "trial": {
+   "text": "体験レッスン 5,000円（税込）。ページ下部に「今なら体験＆入会金0円」の案内（期限の記載なし）",
+   "prices": [
+    5000,
+    0
+   ],
+   "src": "https://www.whoever.jp/flow/",
+   "fix": "通常5,000円を主にし、「キャンペーン中：体験0円（期限の記載なし・2026-12-25確認）」を添える"
+  },
+  "payment": {
+   "text": "お振込み・クレジットカード払い。分割でのお支払いも相談可（/flow/）",
+   "kinds": [
+    "銀行振込",
+    "クレジットカード",
+    "分割・ローン"
+   ]
+  },
+  "payment_src": "https://www.whoever.jp/flow/",
+  "rental": {
+   "text": "料金にハンドタオル・バスタオル・レンタルウェアを含む（シューズの記載なし）",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "無料"
+   }
+  },
+  "campaign": {
+   "text": "今なら体験＆入会金0円（期限の記載なし）",
+   "src": "https://www.whoever.jp/"
+  }
+ },
+ "stores": {
+  "/gyms/whoever/kosugi": {
+   "src": "https://www.whoever.jp/shop/musashi-kosugi/",
+   "name": "武蔵小杉1号店",
+   "address": "神奈川県川崎市中原区新丸子東1-764-12 C.Gフラット402号",
+   "access": "JR武蔵小杉北口より徒歩5分／東横線新丸子東口より徒歩1分",
+   "hours": "9:00〜23:00",
+   "closed": null
+  },
+  "/gyms/whoever/kosugi2": {
+   "src": "https://www.whoever.jp/shop/musashi-kosugi/",
+   "name": "武蔵小杉2号店",
+   "address": "神奈川県川崎市中原区新丸子東１丁目982 MOANA静401号",
+   "access": "JR武蔵小杉北口より徒歩5分／東横線新丸子西口より徒歩1分",
+   "hours": "9:00〜23:00",
+   "closed": null
+  },
+  "/gyms/whoever/shinyokohama": {
+   "src": "https://www.whoever.jp/shop/shin-yokohama/",
+   "name": "新横浜店",
+   "address": "神奈川県横浜市港北区新横浜2-5-22 エクセレントプラザ新横浜 1101号",
+   "access": "JR横浜線「新横浜駅」徒歩2分／市営地下鉄ブルーライン「新横浜駅」徒歩1分",
+   "hours": "9:00〜23:00",
+   "closed": null
+  },
+  "/gyms/whoever/tsunashima": {
+   "src": "https://www.whoever.jp/shop/tsunashima/",
+   "name": "綱島店",
+   "address": "神奈川県横浜市港北区綱島西２－６－１８ ラポルト綱島701号",
+   "access": "東横線「綱島駅」西口徒歩3分／東急新横浜線「新綱島駅」徒歩5分",
+   "hours": "9:00〜23:00",
+   "closed": null
+  },
+  "/gyms/whoever/yokohama": {
+   "src": "https://www.whoever.jp/shop/yokohama/",
+   "name": "横浜店",
+   "address": "神奈川県横浜市神奈川区鶴屋町3丁目35-11 ストーク横浜二番館 203号室",
+   "access": "横浜駅西口から徒歩6分",
+   "hours": "9:00〜23:00",
+   "closed": null
+  }
+ }
+}

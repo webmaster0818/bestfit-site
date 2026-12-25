@@ -39,7 +39,7 @@ def apar(x):
     x = nf(x or "").replace("「", "").replace("」", "")
     x = re.sub(r"最寄り?駅\s*[:：]?", "", x); x = re.sub(r"[（(][^）)]*[）)]", "", x)
     out = []
-    for seg in re.split(r"[／/\n|]+|\s{2,}", x):
+    for seg in re.split(r"[／/\n|]+|\s{2,}|(?<=分)\s*[、，,。]", x):
         if seg.strip().startswith("※") or ("駅" not in seg and "駅" in x): continue
         m = re.search(r"徒歩\s*約?\s*(\d+)\s*分", seg) or re.search(r"(?<![\d番])(\d+)\s*分", seg)
         if not m:
@@ -120,8 +120,9 @@ def run(brand):
             same = ka[0] == ko[0] and (ka[1] == ko[1] or ka[1].startswith(ko[1] + "-") or ko[1].startswith(ka[1] + "-"))
             if o.get("address_same"): same = True
             if not same:
-                add(p, "住所", v.get("address", ""), oa, "不一致", o.get("address_fix") or ("要確認（公開しない）：公式の中で住所が食い違う。地図・道順・予約ページ・お知らせで2つ以上の根拠がそろった住所を採用する" if ASR.get(p, "").startswith("当サイトの住所") else f"公式の住所に更新：{oa}"), src, (o.get("address_memo") or ASR.get(p) or "番地が違う（公式の他店舗との照合は未実施）") + ("" if ASR.get(p, "").startswith("当サイトの住所") else "　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか"))
-                if ASR.get(p, "").startswith("当サイトの住所"): hold.append("公式の中で住所が食い違う（" + ASR[p][:60] + "）")
+                _cf = ASR.get(p, "").startswith("当サイトの住所") and not o.get("address_resolved")
+                add(p, "住所", v.get("address", ""), oa, "不一致", o.get("address_fix") or ("要確認（公開しない）：公式の中で住所が食い違う。地図・道順・予約ページ・お知らせで2つ以上の根拠がそろった住所を採用する" if _cf else f"公式の住所に更新：{oa}"), src, (o.get("address_memo") or ASR.get(p) or "番地が違う（公式の他店舗との照合は未実施）") + ("" if _cf else "　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか"))
+                if _cf: hold.append("公式の中で住所が食い違う（" + ASR[p][:60] + "）")
             else:
                 def bn(x): return re.sub(r"(\d)f", r"\1", re.sub(r"[()（）]", "", re.sub(r"〒?\d{3}-\d{4}", "", norm(x))))
                 bo = bn(akey_strip(oa)); bu = bn(akey_strip(v.get("address", "")))
@@ -135,12 +136,17 @@ def run(brand):
             po, pu = apar(oc), apar(our)
             dj = re.search(r"(\S+?)駅\S*直結", nf(our))
             if not pu and dj and re.search(re.escape(dj.group(1)) + r"駅[^／]*直結", pre(oc)): add(p, "アクセス", our, oc, "一致", "", src, "駅直結の表記が公式にもある")
+            elif not pu and (sts := re.findall(r"([^\s、,/・（）()]+?)駅", nf(our))) and all(re.sub(r"^.*[」「]", "", x) in nf(oc) for x in sts) and not re.search(r"徒歩\s*\d", nf(oc)):
+                add(p, "アクセス", our, oc, "一致", "", src, "公式は駅名のみ（直結・分の記載なし）")
             elif not pu: add(p, "アクセス", our, oc, "当サイト未掲載" if not re.search(r"徒歩|駅", our) else "不一致", f"アクセスを「{oc}」に直す", src)
             else:
                 def stn(x): return x.replace("なんば", "難波").replace("が", "ヶ").replace("ガ", "ヶ").replace("大阪難波", "難波")
                 def hit(s, m): return any((stn(s) in stn(a) or stn(a) in stn(s)) and b == m for a, b in po)
                 miss = [f"{s}駅{m}分" for s, m in pu if not hit(s, m)]
-                add(p, "アクセス", our, oc, "一致" if not miss else "不一致", "" if not miss else f"アクセスを「{oc}」に直す", src, (("公式と違う：" + "・".join(miss)) if miss else "") + ("　" + o["access_memo"] if o.get("access_memo") else ""))
+                nomin = [x for x in miss if not any(stn(a) in stn(x) or stn(x.split("駅")[0]) in stn(a) for a, b in po) and stn(x.split("駅")[0]) in stn(nf(oc))]
+                if miss and len(nomin) == len(miss):
+                    add(p, "アクセス", our, oc, "一致", "", src, "公式は駅名のみで分の記載なし：" + "・".join(nomin)); miss = None
+                if miss is not None: add(p, "アクセス", our, oc, "一致" if not miss else "不一致", "" if not miss else f"アクセスを「{oc}」に直す", src, (("公式と違う：" + "・".join(miss)) if miss else "") + ("　" + o["access_memo"] if o.get("access_memo") else ""))
         # 営業時間・定休日
         oh = o.get("hours", ""); ocl = o.get("closed")
         ours_h = v.get("openingHours", "") or ""
@@ -154,6 +160,7 @@ def run(brand):
                 cu = closed_days(re.sub(r"^.*?定休日?[:：]?", "", ours_h) if "定休" in ours_h else ("" if "無休" not in ours_h else "なし"))
                 if "定休" in ours_h or "無休" in ours_h:
                     if cu != closed_days(ocl): bad.append("定休日")
+                elif closed_days(ocl): bad.append("定休日（当サイトに記載なし）")
             add(p, "営業時間・定休日", ours_h.replace("\n", " / "), off_txt, "一致" if not bad else "不一致", "" if not bad else f"営業時間・定休日を「{off_txt}」に直す", src, ("違い：" + "・".join(bad)) if bad else o.get("hours_memo", ""))
         # 料金
         plans = o.get("plans", C.get("plans")); psrc = o.get("price_src", C.get("price_src", src))
@@ -192,15 +199,21 @@ def run(brand):
             if not uf: add(p, "入会金", "（記載なし）", fee["text"], "当サイト未掲載", f"足す：{fee['text']}", psrc, fee.get("memo", ""))
             else:
                 ok = set(uf) <= fp
-                add(p, "入会金", "・".join(f"{x:,}円" for x in uf), fee["text"], "一致" if ok else "不一致", fee.get("fix", "") if ok else f"入会金を公式どおり（{fee['text']}）に直す", psrc, fee.get("memo", ""))
+                f0 = (fee.get("prices") or [None])[0]
+                if ok and f0 is not None and f0 not in uf:
+                    add(p, "入会金", "・".join(f"{x:,}円" for x in uf), fee["text"], "不一致", fee.get("fix") or f"通常の{f0:,}円を主にし、条件付きの金額は添え書きにする", psrc, ("当サイトの値は条件付きの金額（通常は" + f"{f0:,}円）　" + fee.get("memo", "")).strip())
+                else: add(p, "入会金", "・".join(f"{x:,}円" for x in uf), fee["text"], "一致" if ok else "不一致", fee.get("fix", "") if ok else f"入会金を公式どおり（{fee['text']}）に直す", psrc, fee.get("memo", ""))
         # 体験
         tr = o.get("trial", C.get("trial"))
         ut = v.get("trialPlan1Price"); ut = int(ut) if ut is not None and str(ut).isdigit() else None
         if tr is None: add(p, "体験", f"{ut:,}円" if ut is not None else "（記載なし）", "", "公式に記載なし", "", C.get("trial_src", psrc))
         elif ut is None: add(p, "体験", "（記載なし）", tr["text"], "当サイト未掲載", f"足す：{tr['text']}", tr.get("src", psrc))
         else:
-            ok = ut in tr.get("prices", [tr.get("price")])
-            add(p, "体験", f"{ut:,}円", tr["text"], "一致" if ok else "不一致", tr.get("fix", "") if ok else f"体験料金を公式どおり（{tr['text']}）に直す", tr.get("src", psrc), tr.get("memo", ""))
+            tp = tr.get("prices", [tr.get("price")]); ok = ut in tp
+            if ok and ut != tp[0]:
+                add(p, "体験", f"{ut:,}円", tr["text"], "不一致", (tr.get("fix") or f"通常の{tp[0]:,}円を主にし、条件付きの{ut:,}円は添え書きにする"), tr.get("src", psrc), ("当サイトの値は条件付きの金額（通常は" + f"{tp[0]:,}円）　" + tr.get("memo", "")).strip())
+            else:
+                add(p, "体験", f"{ut:,}円", tr["text"], "一致" if ok else "不一致", tr.get("fix", "") if ok else f"体験料金を公式どおり（{tr['text']}）に直す", tr.get("src", psrc), tr.get("memo", ""))
         # 支払い方法
         pay = o.get("payment", C.get("payment")); un = pay_names(v)
         if pay is None:

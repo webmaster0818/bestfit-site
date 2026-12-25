@@ -1,0 +1,412 @@
+{
+ "brand": "studiou",
+ "list_url": "https://p-studio-u.com/locations/",
+ "common": {
+  "rental": null
+ },
+ "stores": {
+  "/gyms/studiou/chofu": {
+   "src": "https://p-studio-u.com/facility/",
+   "price_src": "https://p-studio-u.com/price/",
+   "name": "調布本店",
+   "address": "東京都調布市布田２丁目３０−５プロミネンスNENOYA１０３",
+   "access": "調布駅東口より徒歩3分／布田駅より徒歩5分",
+   "hours": "9:00～23:00",
+   "closed": null,
+   "name_memo": "施設案内では「調布店」、公式の店舗一覧では「調布本店」",
+   "plans": [
+    {
+     "label": "月2回 50分コース 月額22,000円（1回11,000円・税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 22000
+    },
+    {
+     "label": "月4回 50分コース 月額39,600円（1回9,900円・税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 39600
+    },
+    {
+     "label": "月8回 50分コース 月額70,400円（1回8,800円・税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 70400
+    },
+    {
+     "label": "ビジター（都度）1回50分 13,200円（税込）",
+     "count": 1,
+     "minutes": 50,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。当日入会で0円",
+    "prices": [
+     33000,
+     0
+    ],
+    "fix": "通常33,000円を主にし、「当日入会で0円」を添える"
+   },
+   "trial": {
+    "text": "体験トレーニング 50分 5,500円（税込）",
+    "prices": [
+     5500
+    ]
+   },
+   "payment": {
+    "text": "クレジットカード・キャッシュレス決済（PayPay）・現金・銀行振込",
+    "kinds": [
+     "クレジットカード",
+     "PayPay",
+     "現金",
+     "銀行振込"
+    ]
+   }
+  },
+  "/gyms/studiou/chofuannex": {
+   "src": "https://p-studio-u.com/facility/",
+   "price_src": "https://p-studio-u.com/price/",
+   "name": "調布ANNEX店",
+   "address": "東京都調布市布田２丁目２８−４ 橋本ビル １０２",
+   "access": "調布駅東口より徒歩3分／布田駅より徒歩5分",
+   "hours": "9:00～22:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "月2回 50分コース 月額22,000円（1回11,000円・税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 22000
+    },
+    {
+     "label": "月4回 50分コース 月額39,600円（1回9,900円・税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 39600
+    },
+    {
+     "label": "月8回 50分コース 月額70,400円（1回8,800円・税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 70400
+    },
+    {
+     "label": "ビジター（都度）1回50分 13,200円（税込）",
+     "count": 1,
+     "minutes": 50,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。当日入会で0円",
+    "prices": [
+     33000,
+     0
+    ],
+    "fix": "通常33,000円を主にし、「当日入会で0円」を添える"
+   },
+   "trial": {
+    "text": "体験トレーニング 50分 5,500円（税込）",
+    "prices": [
+     5500
+    ]
+   },
+   "payment": {
+    "text": "クレジットカード・キャッシュレス決済（PayPay）・現金・銀行振込",
+    "kinds": [
+     "クレジットカード",
+     "PayPay",
+     "現金",
+     "銀行振込"
+    ]
+   }
+  },
+  "/gyms/studiou/fuchu": {
+   "src": "https://p-studio-u-fuchu.com/",
+   "price_src": "https://p-studio-u-fuchu.com/price/",
+   "name": "府中女性専用店",
+   "address": "東京都府中市寿町２丁目２−４８ フェリシア府中 １０１",
+   "access": "府中駅より徒歩3分",
+   "hours": "9:00～23:00",
+   "closed": "なし",
+   "name_memo": "公式の店名は「府中女性専用店」（女性専用）",
+   "plans": [
+    {
+     "label": "月2回 50分コース 月額22,000円（1回11,000円・税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 22000
+    },
+    {
+     "label": "月4回 50分コース 月額39,600円（1回9,900円・税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 39600
+    },
+    {
+     "label": "月8回 50分コース 月額70,400円（1回8,800円・税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 70400
+    },
+    {
+     "label": "ビジター（都度）1回50分 13,200円（税込）",
+     "count": 1,
+     "minutes": 50,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。当日入会で0円",
+    "prices": [
+     33000,
+     0
+    ],
+    "fix": "通常33,000円を主にし、「当日入会で0円」を添える"
+   },
+   "trial": {
+    "text": "体験トレーニング 50分 5,500円（税込）",
+    "prices": [
+     5500
+    ]
+   },
+   "payment": {
+    "text": "クレジットカード・キャッシュレス決済（PayPay）・現金・銀行振込",
+    "kinds": [
+     "クレジットカード",
+     "PayPay",
+     "現金",
+     "銀行振込"
+    ]
+   }
+  },
+  "/gyms/studiou/mejiro": {
+   "src": "https://p-studio-arg.com/",
+   "price_src": "https://p-studio-arg.com/price/",
+   "name": "高田馬場店",
+   "address": "東京都新宿区下落合２丁目１０−１５ 斎藤ビル １０１",
+   "access": "JR高田馬場駅より徒歩7分／JR目白駅より徒歩10分／西武新宿線下落合駅より徒歩6分",
+   "hours": "9:00～22:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "月2回 50分コース 月額26,400円（1回13,200円・税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 26400
+    },
+    {
+     "label": "月4回 50分コース 月額44,000円（1回11,000円・税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 44000
+    },
+    {
+     "label": "月8回 50分コース 月額83,600円（1回10,450円・税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 83600
+    },
+    {
+     "label": "ビジター（都度）1回50分 13,200円（税込）",
+     "count": 1,
+     "minutes": 50,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。当日入会で0円",
+    "prices": [
+     33000,
+     0
+    ],
+    "fix": "通常33,000円を主にし、「当日入会で0円」を添える"
+   },
+   "trial": {
+    "text": "体験トレーニング 50分 5,500円（税込）",
+    "prices": [
+     5500
+    ]
+   },
+   "payment": {
+    "text": "クレジットカード・キャッシュレス決済（PayPay）・現金・銀行振込",
+    "kinds": [
+     "クレジットカード",
+     "PayPay",
+     "現金",
+     "銀行振込"
+    ]
+   }
+  },
+  "/gyms/studiou/musashishinjou": {
+   "src": "https://p-studio-u-musashishinjou.com/",
+   "price_src": "https://p-studio-u-musashishinjou.com/price/",
+   "name": "武蔵新城女性専用店",
+   "address": "神奈川県川崎市中原区上新城２丁目７−１６ ダイアパレスステーション１１３",
+   "access": "武蔵新城駅より徒歩2分",
+   "hours": "9:00～23:00",
+   "closed": null,
+   "name_memo": "公式の店名は「武蔵新城女性専用店」（女性専用）",
+   "plans": [
+    {
+     "label": "月2回 50分コース 月額22,000円（1回11,000円・税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 22000
+    },
+    {
+     "label": "月4回 50分コース 月額39,600円（1回9,900円・税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 39600
+    },
+    {
+     "label": "月8回 50分コース 月額70,400円（1回8,800円・税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 70400
+    },
+    {
+     "label": "ビジター（都度）1回50分 13,200円（税込）",
+     "count": 1,
+     "minutes": 50,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。当日入会で0円",
+    "prices": [
+     33000,
+     0
+    ],
+    "fix": "通常33,000円を主にし、「当日入会で0円」を添える"
+   },
+   "trial": {
+    "text": "体験トレーニング 50分 5,500円（税込）",
+    "prices": [
+     5500
+    ]
+   },
+   "payment": {
+    "text": "クレジットカード・キャッシュレス決済（PayPay）・現金・銀行振込",
+    "kinds": [
+     "クレジットカード",
+     "PayPay",
+     "現金",
+     "銀行振込"
+    ]
+   }
+  },
+  "/gyms/studiou/sengawa": {
+   "src": "https://p-studio-u-sengawa.com/",
+   "price_src": "https://p-studio-u-sengawa.com/price/",
+   "name": "仙川店",
+   "address": "東京都調布市仙川町１丁目１１−１７ 中江店舗 １０２号",
+   "access": "仙川駅より徒歩2分",
+   "hours": "9:00～23:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "月2回 50分コース 月額22,000円（1回11,000円・税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 22000
+    },
+    {
+     "label": "月4回 50分コース 月額39,600円（1回9,900円・税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 39600
+    },
+    {
+     "label": "月8回 50分コース 月額70,400円（1回8,800円・税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 70400
+    },
+    {
+     "label": "ビジター（都度）1回50分 13,200円（税込）",
+     "count": 1,
+     "minutes": 50,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。当日入会で0円",
+    "prices": [
+     33000,
+     0
+    ],
+    "fix": "通常33,000円を主にし、「当日入会で0円」を添える"
+   },
+   "trial": {
+    "text": "体験トレーニング 50分 5,500円（税込）",
+    "prices": [
+     5500
+    ]
+   },
+   "payment": {
+    "text": "クレジットカード・キャッシュレス決済（PayPay）・現金・銀行振込",
+    "kinds": [
+     "クレジットカード",
+     "PayPay",
+     "現金",
+     "銀行振込"
+    ]
+   }
+  },
+  "/gyms/studiou/shinyurigaoka": {
+   "src": "https://p-studio-u-shinyuri.com/",
+   "price_src": "https://p-studio-u-shinyuri.com/price/",
+   "name": "新百合ヶ丘店",
+   "address": "神奈川県川崎市麻生区万福寺１丁目１２−１ クロスアベニュー新百合 ２階C号室",
+   "access": "小田急線 新百合ヶ丘駅より徒歩2分",
+   "hours": "9:00～23:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "月2回 50分コース 月額26,400円（1回13,200円・税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 26400
+    },
+    {
+     "label": "月4回 50分コース 月額44,000円（1回11,000円・税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 44000
+    },
+    {
+     "label": "ビジター（都度）1回50分 13,200円（税込）",
+     "count": 1,
+     "minutes": 50,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。当日入会で0円",
+    "prices": [
+     33000,
+     0
+    ],
+    "fix": "通常33,000円を主にし、「当日入会で0円」を添える"
+   },
+   "trial": {
+    "text": "体験トレーニング 50分 5,500円（税込）",
+    "prices": [
+     5500
+    ]
+   },
+   "payment": {
+    "text": "クレジットカード・キャッシュレス決済（PayPay）・現金・銀行振込",
+    "kinds": [
+     "クレジットカード",
+     "PayPay",
+     "現金",
+     "銀行振込"
+    ]
+   }
+  }
+ }
+}

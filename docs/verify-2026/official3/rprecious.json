@@ -1,0 +1,112 @@
+{
+ "brand": "rprecious",
+ "list_url": "https://rprecious.com/",
+ "common": {
+  "price_src": "https://rprecious.com/",
+  "plans": [
+   {
+    "label": "クイックコース 87,120円（50分×8回・1ヶ月。入会金22,000円が別途）",
+    "count": 8,
+    "minutes": 50,
+    "price": 87120
+   },
+   {
+    "label": "ダイエットコース 174,240円（50分×16回・2ヶ月・リバウンドサポート3ヶ月付き）",
+    "count": 16,
+    "minutes": 50,
+    "price": 174240
+   },
+   {
+    "label": "ボディメイクコース 251,240円（50分×24回・3ヶ月・リバウンドサポート3ヶ月付き）",
+    "count": 24,
+    "minutes": 50,
+    "price": 251240
+   }
+  ],
+  "fee": {
+   "text": "クイックコースは入会金22,000円。ダイエット・ボディメイクコースは入会金の記載なし（「入会キャンペーン」の表示あり）",
+   "prices": [
+    22000,
+    0
+   ],
+   "memo": "入会キャンペーンの内容は画面の文字では読めない"
+  },
+  "trial": {
+   "text": "カウンセリング＆体験トレーニング（約2時間）5,000円（当日入会で無料）",
+   "prices": [
+    5000,
+    0
+   ],
+   "fix": "5,000円を主にし、「当日入会で無料」を添える"
+  },
+  "payment": {
+   "text": "銀行振込・クレジットカード（VISA・Masterのみ、分割可）・ローン分割",
+   "kinds": [
+    "銀行振込",
+    "クレジットカード",
+    "分割・ローン"
+   ]
+  },
+  "rental": {
+   "text": "ウェア・タオルレンタル 500円/回・3,000円/月（シューズの記載なし）",
+   "items": {
+    "ウェア": "有料",
+    "タオル": "有料"
+   }
+  }
+ },
+ "stores": {
+  "/gyms/rprecious/honten": {
+   "src": "https://rprecious.com/",
+   "name": "氷川参道本店",
+   "address": "さいたま市大宮区浅間町2-45 地下1F",
+   "access": "大宮東口徒歩9分",
+   "hours": "9:00〜23:00",
+   "closed": null
+  },
+  "/gyms/rprecious/kawagoe": {
+   "src": "https://rprecious.com/",
+   "name": "川越クレアモール店",
+   "address": "埼玉県川越市新富町2-2-5 マルフジビル3F",
+   "access": "本川越駅徒歩3分、川越駅徒歩8分",
+   "hours": "9:00〜23:00",
+   "closed": null
+  },
+  "/gyms/rprecious/kawaguchi": {
+   "status": "closed",
+   "src": "https://rprecious.com/",
+   "evidence": "公式の店舗情報：氷川参道本店・大宮西口店・浦和店・川越クレアモール店・熊谷店・春日部店・所沢店・前橋店・宇都宮店",
+   "memo": "公式トップの店舗情報・STUDIO LIST（氷川参道本店・大宮西口店・浦和店・川越クレアモール店・熊谷店・春日部店・所沢店・前橋店・宇都宮店）に川口店が無い（2026-12-25確認）。トップの予約フォームの一つに「川口店」の選択肢だけが残る"
+  },
+  "/gyms/rprecious/kumagaya": {
+   "src": "https://rprecious.com/",
+   "name": "熊谷店",
+   "address": "埼玉県熊谷市筑波3丁目157-2 オレゴントレイルビル3F",
+   "access": "熊谷駅東口徒歩1分",
+   "hours": "9:00〜23:00",
+   "closed": null
+  },
+  "/gyms/rprecious/omiya": {
+   "src": "https://rprecious.com/",
+   "name": "大宮西口店",
+   "address": "さいたま市中央区上落合8-3-26 プルメリア大宮2F",
+   "access": "大宮西口徒歩8分",
+   "hours": "9:00〜23:00",
+   "closed": null
+  },
+  "/gyms/rprecious/takasaki": {
+   "status": "closed",
+   "src": "https://rprecious.com/",
+   "evidence": "公式の店舗情報：氷川参道本店・大宮西口店・浦和店・川越クレアモール店・熊谷店・春日部店・所沢店・前橋店・宇都宮店",
+   "memo": "公式トップの店舗情報・STUDIO LIST（氷川参道本店・大宮西口店・浦和店・川越クレアモール店・熊谷店・春日部店・所沢店・前橋店・宇都宮店）に高崎店が無い（2026-12-25確認）"
+  },
+  "/gyms/rprecious/urawa": {
+   "src": "https://rprecious.com/",
+   "name": "浦和店",
+   "address": "さいたま市浦和区仲町1-15-7 リベリエ浦和仲町401",
+   "access": "浦和駅西口から徒歩5分",
+   "hours": "9:00〜23:00",
+   "closed": null
+  }
+ }
+}

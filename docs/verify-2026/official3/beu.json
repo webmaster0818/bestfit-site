@@ -1,0 +1,115 @@
+{
+ "brand": "beu",
+ "list_url": "https://beu.co.jp/",
+ "common": {
+  "price_src": "https://beu.co.jp/plan-fee/",
+  "plans": [
+   {
+    "label": "月1回 60分×1回 11,000円（税込）",
+    "count": 1,
+    "minutes": 60,
+    "price": 11000
+   },
+   {
+    "label": "月2回 60分×2回 19,800円（税込）",
+    "count": 2,
+    "minutes": 60,
+    "price": 19800
+   },
+   {
+    "label": "月3回 60分×3回 28,000円（税込）",
+    "count": 3,
+    "minutes": 60,
+    "price": 28000
+   },
+   {
+    "label": "月4回 60分×4回 35,000円（税込）",
+    "count": 4,
+    "minutes": 60,
+    "price": 35000
+   },
+   {
+    "label": "チケット8 60分×8回 75,000円（税込）",
+    "count": 8,
+    "minutes": 60,
+    "price": 75000
+   },
+   {
+    "label": "チケット16 60分×16回 140,000円（税込）",
+    "count": 16,
+    "minutes": 60,
+    "price": 140000
+   }
+  ],
+  "fee": {
+   "text": "入会金・事務手数料 0円",
+   "prices": [
+    0
+   ]
+  },
+  "trial": {
+   "text": "初回限定体験コース（90分）初回限定3,000円（税込・通常価格11,000円）。初回体験後の入会で無料（料金ページのバナー画像の表記）",
+   "prices": [
+    3000,
+    0
+   ],
+   "fix": "初回限定3,000円（通常11,000円）を主にし、「体験後の入会で無料」を添える"
+  },
+  "payment": {
+   "text": "クレジットカード（VISA・Mastercard・JCB・American Express）※料金ページの画像「ご利用可能なクレジットカード一覧」",
+   "kinds": [
+    "クレジットカード"
+   ]
+  },
+  "rental": {
+   "text": "レンタル一式（ウェア・シューズ・水・タオル）すべて無料",
+   "items": {
+    "ウェア": "無料",
+    "シューズ": "無料",
+    "タオル": "無料"
+   }
+  }
+ },
+ "stores": {
+  "/gyms/beu/ginza": {
+   "src": "https://beu.co.jp/ginzatsukiji/",
+   "name": "パーソナルジムビーユー銀座築地店",
+   "address": "東京都中央区築地１丁目５−３ K&R TODAビル B1階",
+   "hours": "10:00~21:00 (完全予約制)",
+   "closed": null,
+   "access": "新富町駅1番出口から徒歩1分／築地駅4番出口から徒歩4分／東銀座駅A7出口から徒歩8分／八丁堀駅A2出口から徒歩12分"
+  },
+  "/gyms/beu/kannai": {
+   "src": "https://beu.co.jp/kannai/",
+   "name": "ビーユー関内女性専門店",
+   "address": "神奈川県横浜市中区不老町１丁目３−９ 関内駅前ビル 3階",
+   "hours": "平日 10:00~21:00 土日 10:00~19:00 (完全予約制)",
+   "closed": null,
+   "access": "JR関内駅南口から徒歩1分"
+  },
+  "/gyms/beu/mita": {
+   "src": "https://beu.co.jp/tamachi/",
+   "name": "ビーユー田町三田店",
+   "address": "東京都港区芝４丁目６−７ SKビル 2階",
+   "hours": "10:00~22:00(完全予約制)",
+   "closed": null,
+   "access": "都営三田線「三田駅」A9出口より徒歩5分／都営三田線「芝公園駅」A1出口より徒歩7分／JR「田町駅」西口より徒歩8分"
+  },
+  "/gyms/beu/tamachi": {
+   "src": "https://beu.co.jp/tamachi/",
+   "name": "ビーユー田町芝浦店",
+   "address": "東京都港区芝浦3-14-5 YMビル 2階 3階",
+   "hours": "10:00~22:00(完全予約制)",
+   "closed": null,
+   "access": "JR「田町駅」東口より徒歩5分／都営浅草線「三田駅」A4出口より徒歩7分"
+  },
+  "/gyms/beu/uehara": {
+   "src": "https://beu.co.jp/yoyogi-uehara/",
+   "name": "ビーユー代々木上原店",
+   "address": "東京都渋谷区上原１丁目４７−５ 平田ビル 203",
+   "hours": "10:00~22:00(完全予約制)",
+   "closed": "月曜",
+   "access": "代々木八幡駅 南口より徒歩2分／代々木公園駅 1番出口より徒歩3分／代々木上原駅 東口より徒歩8分"
+  }
+ }
+}

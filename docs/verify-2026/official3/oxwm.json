@@ -1,0 +1,73 @@
+{
+ "brand": "oxwm",
+ "list_url": "https://oxwm.net/",
+ "common": {
+  "price_src": "https://oxwm.net/course/personal/",
+  "plans": [
+   {
+    "label": "基本2ヶ月コース 週1回45分×8回 月額40,000円（税込）",
+    "count": 8,
+    "minutes": 45,
+    "price": 40000
+   },
+   {
+    "label": "基本2ヶ月コース 週1回60分×8回 月額48,000円（税込）",
+    "count": 8,
+    "minutes": 60,
+    "price": 48000
+   }
+  ],
+  "plans_memo": "公式は2ヶ月・8回のコースに「月額」と表記。当サイトの96,000円は月額48,000円×2ヶ月に当たる可能性があるが、公式に総額の記載はない",
+  "fee": null,
+  "trial": null,
+  "trial_src": "https://oxwm.net/first/",
+  "payment": null,
+  "payment_src": "https://oxwm.net/course/personal/",
+  "rental": {
+   "text": "レンタルウェア・タオル・シャワー 無料貸出",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "無料"
+   }
+  }
+ },
+ "stores": {
+  "/gyms/oxwm/nihonbashi": {
+   "src": "https://oxwm.net/",
+   "name": "東日本橋店",
+   "address": "東京都中央区東日本橋3丁目3-17RE KNOW 東日本橋 4E室",
+   "access": null,
+   "hours": null,
+   "closed": null,
+   "hours_memo": "公式はお問い合わせ時間（9時から23時・年中無休）のみ"
+  },
+  "/gyms/oxwm/sendagaya": {
+   "src": "https://oxwm.net/",
+   "name": "千駄ヶ谷店",
+   "address": "東京都渋谷区千駄ヶ谷2-10-5 IBビル 302",
+   "access": null,
+   "hours": null,
+   "closed": null,
+   "hours_memo": "公式はお問い合わせ時間（9時から23時・年中無休）のみ"
+  },
+  "/gyms/oxwm/setagaya": {
+   "src": "https://oxwm.net/",
+   "name": "上目黒5丁目店",
+   "address": "",
+   "access": null,
+   "hours": null,
+   "closed": null,
+   "hours_memo": "公式はお問い合わせ時間（9時から23時・年中無休）のみ",
+   "address_memo": "公式は「完全予約制の隠れ家ジムのため、住所は掲載しておりません」"
+  },
+  "/gyms/oxwm/ueno": {
+   "src": "https://oxwm.net/",
+   "name": "新御徒町店",
+   "address": "東京都台東区台東4丁目25-5 ラシクラス INFINA 御徒町 201",
+   "access": null,
+   "hours": null,
+   "closed": null,
+   "hours_memo": "公式はお問い合わせ時間（9時から23時・年中無休）のみ"
+  }
+ }
+}

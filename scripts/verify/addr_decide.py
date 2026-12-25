@@ -54,12 +54,13 @@ for b in sorted({BF.get(p.split("/")[2], p.split("/")[2]) for p in list(NOTATION
             out.append([p, r[ix["店舗名"]], "①", "要確認（公開しない）・店舗の取り違え", r[ix["当サイトの値"]], r[ix["公式の値"]], MIX[p], "自由が丘店のページと全項目を比べ直し済み。" + CHK])
     with open(f, "w", newline="", encoding="utf-8-sig") as fo: csv.writer(fo, lineterminator="\n").writerows(rows)
 # ③
-for b in ("revina", "drtraining", "exercisecoach", "eaglebase", "exeed", "bodyhl", "deed", "bodydesigngym", "chart"):
+for b in sorted(x[:-12] for x in os.listdir(G3) if x.endswith(".status.json")):
     for r in csv.DictReader(open(os.path.join(G3, f"{b}.csv"), encoding="utf-8-sig")):
         if r["項目"] != "住所" or r["判定"] != "不一致": continue
-        p = r["店舗URL"]
+        p = r["店舗URL"]; memo = r["メモ"].split("　⚠")[0]
         if p in HOLD: out.append([p, r["店舗名"], "③", "要確認（公開しない）", r["当サイトの値"], r["公式の値"], HOLD[p], "根拠がそろわないため MediaXAI に相談"])
-        else: out.append([p, r["店舗名"], "③", "公式の住所に更新", r["当サイトの値"], r["公式の値"], "公式の保存ページに当サイトと同じ番地の店は無く、店舗ページの住所は1つ", CHK])
+        elif r["修正案"].startswith("要確認"): out.append([p, r["店舗名"], "③", "要確認（公開しない）", r["当サイトの値"], r["公式の値"], memo, "根拠がそろわないため MediaXAI に相談"])
+        else: out.append([p, r["店舗名"], "③", "公式の住所に更新", r["当サイトの値"], r["公式の値"], memo if not memo.startswith("番地が違う（公式の他店舗との照合は未実施）") else "公式の保存ページに当サイトと同じ番地の店は無く、店舗ページの住所は1つ", CHK])
 with open(os.path.join(ROOT, "docs/verify-2026/redo/addr-decisions.csv"), "w", newline="", encoding="utf-8-sig") as fo:
     w = csv.writer(fo, lineterminator="\n"); w.writerow(["店舗URL", "店舗名", "区分", "扱い", "当サイトの住所", "公式の住所", "根拠・表記の直し", "公開前確認"]); w.writerows(out)
 from collections import Counter
