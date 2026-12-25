@@ -2,12 +2,17 @@
  "brand": "sense",
  "kubun": "③その他",
  "stores": {
-  "/gyms/sense/ekimaeten": "https://sense-bodydesign.jp/shoplist.html",
-  "/gyms/sense/musashikosugi": "https://sense-bodydesign.jp/shoplist.html",
-  "/gyms/sense/honten": "https://sense-bodydesign.jp/shoplist.html"
+  "/gyms/sense/ekimaeten": "https://sense-bodydesign.jp/ekimae_access.html",
+  "/gyms/sense/musashikosugi": "https://sense-bodydesign.jp/musashikosugi.html",
+  "/gyms/sense/honten": "https://sense-bodydesign.jp/honten.html"
  },
  "extra": [
-  "https://sense-bodydesign.jp/fastcourse.html"
+  "https://sense-bodydesign.jp/fastcourse.html",
+  "https://sense-bodydesign.jp/shoplist.html",
+  "https://sense-bodydesign.jp/price.html",
+  "https://sense-bodydesign.jp/price_ekimae.html",
+  "https://sense-bodydesign.jp/musashi_kosugi_price.html",
+  "https://sense-bodydesign.jp/registration.html"
  ],
  "list_url": "https://sense-bodydesign.jp/",
  "skip_unmatched": true,

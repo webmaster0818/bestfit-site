@@ -1,0 +1,90 @@
+﻿ブランド,店舗URL,店舗名,分類,一致,不一致,公式に記載なし,当サイト未掲載,不一致の項目,要点
+palms,/gyms/palms/kyoto,京都店,確認できない,0,0,0,0,,公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）
+palms,/gyms/palms/roppongi,六本木店,確認できない,0,0,0,0,,公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）
+palms,/gyms/palms/shibuya,渋谷店,確認できない,0,0,0,0,,公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）
+palms,/gyms/palms/shinjuku,新宿三丁目店,確認できない,0,0,0,0,,公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）
+palms,/gyms/palms/shonan,湘南平塚店,確認できない,0,0,0,0,,公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）
+palms,/gyms/palms/takatsuki,高槻店,確認できない,0,0,0,0,,公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）
+axis,/gyms/axis/gifu,岐阜店,確認できない,0,0,0,0,,公式サイト（http://www.axis-ts.com/）のドメインが名前解決できず（DNS応答なし）、公式ページを確認できない（2026-12-25）。MUKTA の『AXIS TRAINING STUDIO 一宮店・岐阜店・可児店』ページも404で、MUKTA の店舗一覧に無い。閉店か移転かは公式の文字で確認できない
+axis,/gyms/axis/hara,原店,確認できない,0,0,0,0,,公式サイト（http://www.axis-ts.com/）のドメインが名前解決できず（DNS応答なし）、公式ページを確認できない（2026-12-25）。MUKTA の『AXIS TRAINING STUDIO 一宮店・岐阜店・可児店』ページも404で、MUKTA の店舗一覧に無い。閉店か移転かは公式の文字で確認できない
+axis,/gyms/axis/heiwa,平和店,確認できない,0,0,0,0,,公式サイト（http://www.axis-ts.com/）のドメインが名前解決できず（DNS応答なし）、公式ページを確認できない（2026-12-25）。MUKTA の『AXIS TRAINING STUDIO 一宮店・岐阜店・可児店』ページも404で、MUKTA の店舗一覧に無い。閉店か移転かは公式の文字で確認できない
+axis,/gyms/axis/honmati,本町店,確認できない,0,0,0,0,,公式サイト（http://www.axis-ts.com/）のドメインが名前解決できず（DNS応答なし）、公式ページを確認できない（2026-12-25）。MUKTA の『AXIS TRAINING STUDIO 一宮店・岐阜店・可児店』ページも404で、MUKTA の店舗一覧に無い。閉店か移転かは公式の文字で確認できない
+axis,/gyms/axis/kaji,可児店,確認できない,0,0,0,0,,公式サイト（http://www.axis-ts.com/）のドメインが名前解決できず（DNS応答なし）、公式ページを確認できない（2026-12-25）。MUKTA の『AXIS TRAINING STUDIO 一宮店・岐阜店・可児店』ページも404で、MUKTA の店舗一覧に無い。閉店か移転かは公式の文字で確認できない
+peace,/gyms/peace/hakata,博多店,公開候補,13,2,0,2,住所・定休日,不一致2件の修正案あり
+peace,/gyms/peace/hiroshima,広島店,公開候補,14,1,0,2,定休日,不一致1件の修正案あり
+peace,/gyms/peace/kurume,久留米店,公開候補,14,1,0,2,定休日,不一致1件の修正案あり
+peace,/gyms/peace/nakagawa,那珂川店,公開候補,14,1,0,2,定休日,不一致1件の修正案あり
+peace,/gyms/peace/tenjin,天神店,公開候補,13,2,0,2,営業時間・定休日,不一致2件の修正案あり
+bazooka,/gyms/bazooka/jiyugaoka,自由が丘店,公開候補,7,2,3,2,アクセス・支払い方法,不一致2件の修正案あり
+bazooka,/gyms/bazooka/nakano,中野駅北口店,公開候補,6,3,3,2,レンタル・営業時間・支払い方法,不一致3件の修正案あり
+bazooka,/gyms/bazooka/shibuya,渋谷一丁目店,公開候補,7,2,3,2,レンタル・支払い方法,不一致2件の修正案あり
+bazooka,/gyms/bazooka/toritsuuniv,都立大学店,公開候補,7,2,3,2,レンタル・支払い方法,不一致2件の修正案あり
+bele,/gyms/bele/denenchofu,田園調布店,公開候補,8,6,0,1,アクセス・レンタル・体験・営業時間・定休日・支払い方法,不一致6件の修正案あり
+bele,/gyms/bele/kichijyoji,吉祥寺店,公開候補,9,5,0,1,レンタル・体験・営業時間・定休日・支払い方法,不一致5件の修正案あり
+bele,/gyms/bele/sapporo,円山公園店,公開候補,7,6,0,1,アクセス・レンタル・体験・営業時間・定休日・支払い方法,不一致6件の修正案あり
+bele,/gyms/bele/youga,用賀店,公開候補,9,5,0,1,レンタル・体験・営業時間・定休日・支払い方法,不一致5件の修正案あり
+blueoceangym,/gyms/blueoceangym/sannomiya,神戸三宮店,閉店・移転の疑い,0,1,0,0,店舗の状態,公式トップのお知らせに「当店舗は【2026年11月30日（月）】をもちまして閉店いたしました」（2026-12-25確認）。店舗一覧・メニューにも神戸三宮店が無い（サイト名の【…神戸三宮】だけ残る）
+blueoceangym,/gyms/blueoceangym/shinmachi,新町店,公開候補,10,3,0,2,体験・入会金・支払い方法,不一致3件の修正案あり
+blueoceangym,/gyms/blueoceangym/tamade,玉出・帝塚山店,公開候補,10,3,0,1,体験・入会金・支払い方法,不一致3件の修正案あり
+blueoceangym,/gyms/blueoceangym/toyonaka,箕面豊中店,公開候補,9,3,0,2,体験・入会金・支払い方法,不一致3件の修正案あり
+bosty,/gyms/bosty/ebisu,恵比寿スタジオ,公開候補,9,4,0,3,レンタル・体験・入会金・定休日,不一致4件の修正案あり
+bosty,/gyms/bosty/ginza2,銀座スタジオ,公開候補,8,5,0,3,アクセス・レンタル・体験・入会金・定休日,不一致5件の修正案あり
+bosty,/gyms/bosty/omiya,大宮スタジオ,閉店・移転の疑い,0,1,0,0,店舗の状態,公式の店舗一覧（/store/）とトップの体験導線（六本木・恵比寿・銀座）に大宮スタジオが無い。保存した公式ページに「大宮」の文字なし。閉店の告知も見当たらない（2026-12-25確認）
+bosty,/gyms/bosty/roppongi,六本木スタジオ,公開候補,8,5,0,3,レンタル・体験・入会金・定休日・店舗名,不一致5件の修正案あり
+brillio,/gyms/brillio/kawaguchi,西川口店,公開候補,7,6,0,1,アクセス・体験・入会金・営業時間・定休日・支払い方法,不一致6件の修正案あり
+brillio,/gyms/brillio/omiya,大宮店,公開候補,9,4,0,1,体験・入会金・営業時間・支払い方法,不一致4件の修正案あり
+brillio,/gyms/brillio/tokorozawa,所沢店,公開候補,7,6,0,1,アクセス・体験・入会金・営業時間・定休日・支払い方法,不一致6件の修正案あり
+brillio,/gyms/brillio/urawa,浦和店,閉店・移転の疑い,0,1,0,0,店舗の状態,公式トップ・/plan の店舗一覧（西川口店・川口店・大宮店・所沢店・南浦和店）とメニューに浦和店が無い。当サイトの住所（東仲町25-11）も公式サイト内に無い。閉店の告知は保存したページに無い（2026-12-25確認）
+chicken,/gyms/chicken/ikebukuro,池袋店,公開候補,4,3,3,1,定休日・支払い方法・料金プラン,不一致3件の修正案あり
+chicken,/gyms/chicken/machida,町田店,閉店・移転の疑い,0,1,0,0,店舗の状態,公式サイト（chicken-gym.jp・1ページのみ）の店舗一覧は池袋店だけで、町田店の記載が無い。閉店の告知も無い（2026-12-25確認）
+chicken,/gyms/chicken/okayama,岡山店,閉店・移転の疑い,0,1,0,0,店舗の状態,公式サイト（chicken-gym.jp・1ページのみ）の店舗一覧は池袋店だけで、岡山店の記載が無い。閉店の告知も無い（2026-12-25確認）
+chicken,/gyms/chicken/shinsaibashi,心斎橋店,閉店・移転の疑い,0,1,0,0,店舗の状態,公式サイト（chicken-gym.jp・1ページのみ）の店舗一覧は池袋店だけで、心斎橋店の記載が無い。閉店の告知も無い（2026-12-25確認）
+gos,/gyms/gos/ginza,銀座店,公開候補,6,9,0,2,アクセス・入会金・定休日・支払い方法・料金プラン,不一致9件の修正案あり
+gos,/gyms/gos/nakameguro,中目黒店,公開候補,7,8,0,2,入会金・定休日・支払い方法・料金プラン,不一致8件の修正案あり
+gos,/gyms/gos/shinagawa,品川店,公開候補,7,8,0,2,入会金・定休日・支払い方法・料金プラン,不一致8件の修正案あり
+gos,/gyms/gos/yokohamahonkan,横浜元町店,公開候補,6,9,0,2,入会金・営業時間・定休日・支払い方法・料金プラン,不一致9件の修正案あり
+lamua,/gyms/lamua/hikarinomori,光の森店,公開候補,9,5,1,1,入会金・営業時間・定休日・支払い方法・料金プラン,不一致5件の修正案あり
+lamua,/gyms/lamua/kamitori,上通り店,公開候補,9,6,0,1,レンタル・入会金・営業時間・定休日・支払い方法・料金プラン,不一致6件の修正案あり
+lamua,/gyms/lamua/kasugahara,春日原・大野城店,公開候補,9,5,1,1,入会金・営業時間・定休日・支払い方法・料金プラン,不一致5件の修正案あり
+lamua,/gyms/lamua/takamiya,高宮店,公開候補,8,6,1,1,アクセス・入会金・営業時間・定休日・支払い方法・料金プラン,不一致6件の修正案あり
+limit,/gyms/limit/fuchu,府中店,公開候補,6,3,2,1,支払い方法・料金プラン,不一致3件の修正案あり
+limit,/gyms/limit/meguro,目黒店,公開候補,6,3,2,1,支払い方法・料金プラン,不一致3件の修正案あり
+limit,/gyms/limit/musako,武蔵小山店,公開候補,5,4,2,1,アクセス・支払い方法・料金プラン,不一致4件の修正案あり
+limit,/gyms/limit/shirokane,白金高輪店,閉店・移転の疑い,0,1,0,0,店舗の状態,公式トップのメニュー・お問い合わせの店舗選択（目黒店・目黒アネックス店・武蔵小山店・府中店）に白金高輪店が無い。当サイトの住所（港区白金3-9-8 鈴木ビル202）は公式の4店舗ページのどれにも無い（目黒ANNEX店は上大崎2-13-1 グリーンビュー白金401）。閉店の告知は保存したページに無い（2026-12-25確認）
+samona,/gyms/samona/ojima,大島本店,公開候補,3,4,7,1,レンタル・体験・営業時間・支払い方法,不一致4件の修正案あり
+samona,/gyms/samona/ojima2,大島2号店,公開候補,2,5,7,1,アクセス・レンタル・体験・営業時間・支払い方法,不一致5件の修正案あり
+samona,/gyms/samona/sumiyoshi,住吉本店,公開候補,3,4,7,1,レンタル・体験・営業時間・支払い方法,不一致4件の修正案あり
+samona,/gyms/samona/sumiyoshi2,住吉2号店,公開候補,3,4,7,1,レンタル・体験・営業時間・支払い方法,不一致4件の修正案あり
+arcs,/gyms/arcs/miraidaira,みらい平店,公開候補,3,9,2,2,アクセス・営業時間・支払い方法・料金プラン,不一致9件の修正案あり
+arcs,/gyms/arcs/tsukuba,つくば店,公開候補,2,10,2,2,アクセス・営業時間・店舗名・支払い方法・料金プラン,不一致10件の修正案あり
+arcs,/gyms/arcs/ushiku,牛久店,公開候補,3,9,2,2,アクセス・営業時間・支払い方法・料金プラン,不一致9件の修正案あり
+chancegym,/gyms/chancegym/gotanda,五反田店,閉店・移転の疑い,0,1,0,0,店舗の状態,公式の各店舗ページのメニュー「店舗一覧」（中目黒店・新宿店・心斎橋店）に五反田店が無い。保存したページに五反田の記載なし。閉店の告知は未確認（2026-12-25確認）
+chancegym,/gyms/chancegym/nakameguro,中目黒店,公開候補,4,10,0,3,アクセス・レンタル・体験・定休日・料金プラン,不一致10件の修正案あり
+chancegym,/gyms/chancegym/shinjuku,新宿店,公開候補,11,3,0,3,アクセス・体験・定休日,不一致3件の修正案あり
+lifemake,/gyms/lifemake/hashima,岐阜羽島店,公開候補,7,8,0,2,レンタル・体験・入会金・支払い方法・料金プラン,不一致8件の修正案あり
+lifemake,/gyms/lifemake/motosu,岐阜本巣店,公開候補,7,8,0,2,レンタル・体験・入会金・支払い方法・料金プラン,不一致8件の修正案あり
+lifemake,/gyms/lifemake/unumakakamigahara,各務原鵜沼店,公開候補,5,9,1,2,レンタル・体験・入会金・定休日・支払い方法・料金プラン,不一致9件の修正案あり
+mermake,/gyms/mermake/fukuoka,西新店,公開候補,6,6,1,2,アクセス・入会金・支払い方法・料金プラン,不一致6件の修正案あり
+mermake,/gyms/mermake/fushimi,伏見店,公開候補,8,5,1,3,アクセス・入会金・料金プラン,不一致5件の修正案あり
+mermake,/gyms/mermake/nagoya,女性専用・名古屋駅店,公開候補,9,5,1,2,入会金・支払い方法・料金プラン,不一致5件の修正案あり
+nextbody,/gyms/nextbody/hatsukaichi,ゆめタウン廿日市店,公開候補,10,3,0,2,アクセス・支払い方法・料金プラン,不一致3件の修正案あり
+nextbody,/gyms/nextbody/hiroshima,広島店,公開候補,8,6,0,1,アクセス・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致6件の修正案あり
+nextbody,/gyms/nextbody/hiroshimalect,広島レクト店,公開候補,9,5,0,1,アクセス・営業時間・店舗名・支払い方法・料金プラン,不一致5件の修正案あり
+nextgymtokyo,/gyms/nextgymtokyo/komagome,駒込店,公開候補,6,8,0,3,店舗名・支払い方法・料金プラン,不一致8件の修正案あり
+nextgymtokyo,/gyms/nextgymtokyo/meguro,目黒店,公開候補,6,8,0,3,店舗名・支払い方法・料金プラン,不一致8件の修正案あり
+nextgymtokyo,/gyms/nextgymtokyo/yoyogi,代々木・新宿店,公開候補,7,7,0,3,支払い方法・料金プラン,不一致7件の修正案あり
+qualitas,/gyms/qualitas/kagurazaka,神楽坂店,公開候補,3,10,0,2,アクセス・住所・入会金・営業時間・定休日・支払い方法・料金プラン,不一致10件の修正案あり
+qualitas,/gyms/qualitas/minamiaoyama,青山外苑前店,公開候補,3,10,0,2,アクセス・レンタル・入会金・営業時間・定休日・支払い方法・料金プラン,不一致10件の修正案あり
+qualitas,/gyms/qualitas/waseda,早稲田店,公開候補,3,7,0,2,レンタル・入会金・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致7件の修正案あり
+rebornmyself,/gyms/rebornmyself/kyoto,京都駅店,公開候補,8,2,0,2,アクセス・レンタル,不一致2件の修正案あり
+rebornmyself,/gyms/rebornmyself/ohorikouen,大濠公園店,公開候補,8,1,1,3,レンタル,不一致1件の修正案あり
+rebornmyself,/gyms/rebornmyself/umeda,梅田店,公開候補,6,3,1,3,アクセス・レンタル・営業時間,不一致3件の修正案あり
+sense,/gyms/sense/ekimaeten,川崎駅前店,公開候補,9,3,1,3,レンタル・営業時間・支払い方法,不一致3件の修正案あり
+sense,/gyms/sense/honten,川崎本店,公開候補,7,4,2,3,支払い方法・料金プラン,不一致4件の修正案あり
+sense,/gyms/sense/musashikosugi,武蔵小杉店,公開候補,9,3,1,3,レンタル・営業時間・支払い方法,不一致3件の修正案あり
+b3fit,/gyms/b3fit/joto,甲府城東店,公開候補,4,9,1,1,体験・入会金・営業時間・定休日・料金プラン,不一致9件の修正案あり
+b3fit,/gyms/b3fit/kokubo,甲府国母店,公開候補,4,9,1,1,体験・入会金・営業時間・定休日・料金プラン,不一致9件の修正案あり
+bbody,/gyms/bbody/shinjuku,ビーボディ,公開候補,4,5,3,1,アクセス・入会金・定休日・店舗名・支払い方法,不一致5件の修正案あり
+bbody,/gyms/bbody/tamachisibaura,ビーボディ,公開候補,5,4,3,1,入会金・定休日・店舗名・支払い方法,不一致4件の修正案あり
+functionjunction,/gyms/functionjunction/tomaturi,宇都宮戸祭スタジオ,公開候補,5,4,4,0,定休日・支払い方法・料金プラン,不一致4件の修正案あり
+functionjunction,/gyms/functionjunction/yoto,宇都宮陽東スタジオ,公開候補,5,4,4,0,定休日・支払い方法・料金プラン,不一致4件の修正案あり

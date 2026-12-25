@@ -1,0 +1,326 @@
+{
+ "brand": "lamua",
+ "list_url": "https://lamua-fit.com/",
+ "common": {
+  "trial": {
+   "text": "無料体験",
+   "prices": [
+    0
+   ]
+  },
+  "payment": {
+   "text": "クレジットカード・銀行口座振替（VISA・MasterCard・JCB・American Express・Diners Club・Discover）",
+   "kinds": [
+    "クレジットカード",
+    "口座振替"
+   ]
+  },
+  "rental": null,
+  "list_memo": "公式の店舗一覧（店舗ページ下部 OUR STUDIOS）：旭川店・広島店・高松店・大濠公園店・春日原・大野城店・高宮・平尾店・浜町店・大分店・上通店・水前寺・大江店・光の森店・鹿児島中央店・谷山店・那覇店"
+ },
+ "stores": {
+  "/gyms/lamua/hikarinomori": {
+   "src": "https://lamua-fit.com/hikarinomori/",
+   "price_src": "https://lamua-fit.com/hikarinomori/",
+   "trial_src": "https://lamua-fit.com/hikarinomori/",
+   "plans": [
+    {
+     "label": "セミパーソナル（最大3名まで）月4回プラン ¥11,880（税込・月額制・チケット1枚30分）",
+     "count": 4,
+     "minutes": 30,
+     "price": 11880,
+     "name_re": "セミ"
+    },
+    {
+     "label": "セミパーソナル（最大3名まで）月8回プラン ¥19,800（税込・月額制・チケット1枚30分）",
+     "count": 8,
+     "minutes": 30,
+     "price": 19800,
+     "name_re": "セミ"
+    },
+    {
+     "label": "セミパーソナル（最大3名まで）月10回プラン ¥22,000（税込・月額制・チケット1枚30分）",
+     "count": 10,
+     "minutes": 30,
+     "price": 22000,
+     "name_re": "セミ"
+    },
+    {
+     "label": "マンツーマン 月4回プラン ¥15,840（税込・月額制・チケット1枚30分）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15840
+    },
+    {
+     "label": "マンツーマン 月8回プラン ¥31,680（税込・月額制・チケット1枚30分）",
+     "count": 8,
+     "minutes": 30,
+     "price": 31680
+    },
+    {
+     "label": "マンツーマン 月10回プラン ¥35,200（税込・月額制・チケット1枚30分）",
+     "count": 10,
+     "minutes": 30,
+     "price": 35200
+    }
+   ],
+   "fee": {
+    "text": "入会金（初回のみ）¥11,000（税込）",
+    "prices": [
+     11000
+    ]
+   },
+   "trial": {
+    "text": "無料体験",
+    "prices": [
+     0
+    ],
+    "src": "https://lamua-fit.com/hikarinomori/"
+   },
+   "payment": {
+    "text": "クレジットカード・銀行口座振替（VISA・MasterCard・JCB・American Express・Diners Club・Discover）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://lamua-fit.com/hikarinomori/"
+   },
+   "rental_memo": "レンタルの記載なし（無料体験の案内に「動きやすい服装・タオルをご用意ください」「室内シューズ不要」）",
+   "name": "光の森店",
+   "address": "熊本県熊本市北区武蔵ケ丘1丁目15−17 ムサシ1番館 H号室",
+   "access": "武蔵塚駅より徒歩5分／ゆめタウン光の森から車で5分",
+   "hours": "9:30〜22:00",
+   "closed": null,
+   "campaign": null
+  },
+  "/gyms/lamua/kamitori": {
+   "src": "https://lamua-fit.com/kamitori/",
+   "price_src": "https://lamua-fit.com/kamitori/",
+   "trial_src": "https://lamua-fit.com/kamitori/",
+   "plans": [
+    {
+     "label": "セミパーソナル（最大2名まで）月4回プラン ¥11,880（税込・月額制・チケット1枚30分）",
+     "count": 4,
+     "minutes": 30,
+     "price": 11880,
+     "name_re": "セミ"
+    },
+    {
+     "label": "セミパーソナル（最大2名まで）月8回プラン ¥19,800（税込・月額制・チケット1枚30分）",
+     "count": 8,
+     "minutes": 30,
+     "price": 19800,
+     "name_re": "セミ"
+    },
+    {
+     "label": "セミパーソナル（最大2名まで）月10回プラン ¥22,000（税込・月額制・チケット1枚30分）",
+     "count": 10,
+     "minutes": 30,
+     "price": 22000,
+     "name_re": "セミ"
+    },
+    {
+     "label": "マンツーマン 月4回プラン ¥15,840（税込・月額制・チケット1枚30分）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15840
+    },
+    {
+     "label": "マンツーマン 月8回プラン ¥31,680（税込・月額制・チケット1枚30分）",
+     "count": 8,
+     "minutes": 30,
+     "price": 31680
+    },
+    {
+     "label": "マンツーマン 月10回プラン ¥35,200（税込・月額制・チケット1枚30分）",
+     "count": 10,
+     "minutes": 30,
+     "price": 35200
+    }
+   ],
+   "fee": {
+    "text": "入会金（初回のみ）¥11,000（税込）",
+    "prices": [
+     11000
+    ]
+   },
+   "trial": {
+    "text": "無料体験",
+    "prices": [
+     0
+    ],
+    "src": "https://lamua-fit.com/kamitori/"
+   },
+   "payment": {
+    "text": "クレジットカード・銀行口座振替（VISA・MasterCard・JCB・American Express・Diners Club・Discover）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://lamua-fit.com/kamitori/"
+   },
+   "rental": {
+    "text": "初回体験は手ぶらでOK・レンタルウェア無料・シューズ不要",
+    "items": {
+     "ウェア": "無料"
+    },
+    "src": "https://lamua-fit.com/kamitori/"
+   },
+   "name_memo": "店舗ページのQ&Aでは「上通り店」の表記もある",
+   "name": "上通店",
+   "address": "熊本県熊本市中央区上通町4-14 大森ビル3F-4",
+   "access": "通町筋駅・鶴屋から徒歩2分",
+   "hours": "10:00〜22:00",
+   "closed": "不定休",
+   "campaign": null
+  },
+  "/gyms/lamua/kasugahara": {
+   "src": "https://lamua-fit.com/kasuga/",
+   "price_src": "https://lamua-fit.com/kasuga/",
+   "trial_src": "https://lamua-fit.com/kasuga/",
+   "plans": [
+    {
+     "label": "セミパーソナル（最大3名まで）月4回プラン ¥11,880（税込・月額制・チケット1枚30分）",
+     "count": 4,
+     "minutes": 30,
+     "price": 11880,
+     "name_re": "セミ"
+    },
+    {
+     "label": "セミパーソナル（最大3名まで）月8回プラン ¥19,800（税込・月額制・チケット1枚30分）",
+     "count": 8,
+     "minutes": 30,
+     "price": 19800,
+     "name_re": "セミ"
+    },
+    {
+     "label": "セミパーソナル（最大3名まで）月10回プラン ¥22,000（税込・月額制・チケット1枚30分）",
+     "count": 10,
+     "minutes": 30,
+     "price": 22000,
+     "name_re": "セミ"
+    },
+    {
+     "label": "マンツーマン 月4回プラン ¥15,840（税込・月額制・チケット1枚30分）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15840
+    },
+    {
+     "label": "マンツーマン 月8回プラン ¥31,680（税込・月額制・チケット1枚30分）",
+     "count": 8,
+     "minutes": 30,
+     "price": 31680
+    },
+    {
+     "label": "マンツーマン 月10回プラン ¥35,200（税込・月額制・チケット1枚30分）",
+     "count": 10,
+     "minutes": 30,
+     "price": 35200
+    }
+   ],
+   "fee": {
+    "text": "入会金（初回のみ）¥11,000（税込）",
+    "prices": [
+     11000
+    ]
+   },
+   "trial": {
+    "text": "無料体験",
+    "prices": [
+     0
+    ],
+    "src": "https://lamua-fit.com/kasuga/"
+   },
+   "payment": {
+    "text": "クレジットカード・銀行口座振替（VISA・MasterCard・JCB・American Express・Diners Club・Discover）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://lamua-fit.com/kasuga/"
+   },
+   "rental_memo": "レンタルの記載なし（無料体験の案内に「動きやすい服装・タオルをご用意ください」「室内シューズ不要」）",
+   "name": "春日原・大野城店",
+   "address": "福岡県春日市春日原北町3丁目6 SUGIYAビル T105",
+   "access": "春日原駅より徒歩2分／JR春日駅より徒歩5分",
+   "hours": "11:00〜21:00",
+   "closed": null,
+   "campaign": null
+  },
+  "/gyms/lamua/takamiya": {
+   "src": "https://lamua-fit.com/takamiya/",
+   "price_src": "https://lamua-fit.com/takamiya/",
+   "trial_src": "https://lamua-fit.com/takamiya/",
+   "plans": [
+    {
+     "label": "セミパーソナル（最大2名まで）月4回プラン ¥11,880（税込・月額制・チケット1枚30分）",
+     "count": 4,
+     "minutes": 30,
+     "price": 11880,
+     "name_re": "セミ"
+    },
+    {
+     "label": "セミパーソナル（最大2名まで）月8回プラン ¥19,800（税込・月額制・チケット1枚30分）",
+     "count": 8,
+     "minutes": 30,
+     "price": 19800,
+     "name_re": "セミ"
+    },
+    {
+     "label": "セミパーソナル（最大2名まで）月10回プラン ¥22,000（税込・月額制・チケット1枚30分）",
+     "count": 10,
+     "minutes": 30,
+     "price": 22000,
+     "name_re": "セミ"
+    },
+    {
+     "label": "マンツーマン 月4回プラン ¥15,840（税込・月額制・チケット1枚30分）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15840
+    },
+    {
+     "label": "マンツーマン 月8回プラン ¥31,680（税込・月額制・チケット1枚30分）",
+     "count": 8,
+     "minutes": 30,
+     "price": 31680
+    },
+    {
+     "label": "マンツーマン 月10回プラン ¥35,200（税込・月額制・チケット1枚30分）",
+     "count": 10,
+     "minutes": 30,
+     "price": 35200
+    }
+   ],
+   "fee": {
+    "text": "入会金（初回のみ）¥11,000（税込）",
+    "prices": [
+     11000
+    ]
+   },
+   "trial": {
+    "text": "無料体験",
+    "prices": [
+     0
+    ],
+    "src": "https://lamua-fit.com/takamiya/"
+   },
+   "payment": {
+    "text": "クレジットカード・銀行口座振替（VISA・MasterCard・JCB・American Express・Diners Club・Discover）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://lamua-fit.com/takamiya/"
+   },
+   "rental_memo": "レンタルの記載なし（無料体験の案内に「動きやすい服装・タオルをご用意ください」「室内シューズ不要」）",
+   "name": "高宮・平尾店",
+   "address": "福岡県福岡市南区大楠3丁目19-6 SunMark高宮 203",
+   "access": "西鉄高宮駅徒歩2分",
+   "hours": "11:00〜21:00",
+   "closed": null,
+   "campaign": null
+  }
+ }
+}

@@ -5,10 +5,16 @@
   "/gyms/blueoceangym/tamade": "https://www.blueocean-gym.com/store_shopinfo/tamade-tezukayamastore/",
   "/gyms/blueoceangym/sannomiya": "",
   "/gyms/blueoceangym/toyonaka": "https://www.blueocean-gym.com/store_shopinfo/minotoyonakastore/",
-  "/gyms/blueoceangym/shinmachi": "https://www.blueocean-gym.com/shinmachistore/"
+  "/gyms/blueoceangym/shinmachi": "https://www.blueocean-gym.com/store_shopinfo/shinmachistore/"
  },
- "extra": [],
- "list_url": "https://www.blueocean-gym.com/",
+ "extra": [
+  "https://www.blueocean-gym.com/",
+  "https://www.blueocean-gym.com/commercial/",
+  "https://www.blueocean-gym.com/experience/",
+  "https://www.blueocean-gym.com/qanda/",
+  "https://www.blueocean-gym.com/store_shopinfo/"
+ ],
+ "list_url": "https://www.blueocean-gym.com/store_shopinfo/",
  "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）",
  "skip_unmatched": true
 }

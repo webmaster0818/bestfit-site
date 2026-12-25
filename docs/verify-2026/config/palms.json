@@ -9,7 +9,9 @@
   "/gyms/palms/takatsuki": "",
   "/gyms/palms/shinjuku": ""
  },
- "extra": [],
+ "extra": [
+  "https://www.palms-gym.com/"
+ ],
  "list_url": "ekitan brand page official link -> palms-gym.com (site blocks curl); ekitan lists 六本木/渋谷店",
  "skip_unmatched": false,
  "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",

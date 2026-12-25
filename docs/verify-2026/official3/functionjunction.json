@@ -1,0 +1,69 @@
+{
+ "brand": "functionjunction",
+ "list_url": "https://functionjunction.info/",
+ "common": {
+  "price_src": "https://functionjunction.info/%e6%96%99%e9%87%91%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0/",
+  "plans": [
+   {
+    "label": "短期集中16回プラン 158,400円（税込・税別の表記なし）",
+    "count": 16,
+    "minutes": 50,
+    "price": 158400
+   },
+   {
+    "label": "体質改善24回プラン 224,400円（税込・税別の表記なし）",
+    "count": 24,
+    "minutes": 50,
+    "price": 224400
+   }
+  ],
+  "plans_memo": "料金ページに回数・金額のみ。1回50分はよくある質問の記載。税込・税別の表記なし",
+  "fee": {
+   "text": "入会金33,000円（税込・税別の表記なし）",
+   "prices": [
+    33000
+   ]
+  },
+  "trial": {
+   "text": "無料カウンセリング・無料体験トレーニング（トップ）。よくある質問では「無料体験トレーニングは不定期イベントで行っています」（HP・フェイスブックページで告知）",
+   "prices": [
+    0
+   ],
+   "src": "https://functionjunction.info/%e3%82%88%e3%81%8f%e3%81%82%e3%82%8b%e8%b3%aa%e5%95%8f/"
+  },
+  "trial_src": "https://functionjunction.info/%e3%82%88%e3%81%8f%e3%81%82%e3%82%8b%e8%b3%aa%e5%95%8f/",
+  "payment": {
+   "text": "分割払いは利用可能（手続きに時間を要する）。ほかの支払い方法の記載なし",
+   "kinds": [
+    "分割・ローン"
+   ]
+  },
+  "payment_src": "https://functionjunction.info/%e3%82%88%e3%81%8f%e3%81%82%e3%82%8b%e8%b3%aa%e5%95%8f/",
+  "rental": null,
+  "rental_src": "https://functionjunction.info/%e3%82%88%e3%81%8f%e3%81%82%e3%82%8b%e8%b3%aa%e5%95%8f/"
+ },
+ "stores": {
+  "/gyms/functionjunction/tomaturi": {
+   "src": "https://functionjunction.info/",
+   "name": "戸祭スタジオ",
+   "address": "",
+   "access": "",
+   "hours": "",
+   "closed": null,
+   "address_memo": "公式は所在地非公開。よくある質問「おおよそですが、宇都宮市陽東付近と、宇都宮市戸祭付近2店舗です。」（予約後にメール等で伝える）",
+   "name_memo": "公式トップは「陽東地区と戸祭地区に2店舗」。店名としての表記（○○スタジオ）は LINE リンクの「陽東スタジオＬＩＮＥ」「戸祭スタジオＬＩＮＥ」のみ",
+   "hours_memo": "公式に営業時間・定休日の記載なし"
+  },
+  "/gyms/functionjunction/yoto": {
+   "src": "https://functionjunction.info/",
+   "name": "陽東スタジオ",
+   "address": "",
+   "access": "",
+   "hours": "",
+   "closed": null,
+   "address_memo": "公式は所在地非公開。よくある質問「おおよそですが、宇都宮市陽東付近と、宇都宮市戸祭付近2店舗です。」（予約後にメール等で伝える）",
+   "name_memo": "公式トップは「陽東地区と戸祭地区に2店舗」。店名としての表記（○○スタジオ）は LINE リンクの「陽東スタジオＬＩＮＥ」「戸祭スタジオＬＩＮＥ」のみ",
+   "hours_memo": "公式に営業時間・定休日の記載なし"
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "brand": "limit",
+ "list_url": "https://limit-fitness.com/",
+ "common": {
+  "price_src": "https://limit-fitness.com/",
+  "plans": [
+   {
+    "label": "マンスリー・プラン ライト 40分 月4回 ¥21,800（税込23,980円）/月",
+    "count": 4,
+    "minutes": 40,
+    "price": 23980
+   },
+   {
+    "label": "マンスリー・プラン ライト 40分 月6回 ¥30,600（税込33,660円）/月",
+    "count": 6,
+    "minutes": 40,
+    "price": 33660
+   },
+   {
+    "label": "マンスリー・プラン ライト 40分 月8回 ¥39,800（税込43,780円）/月",
+    "count": 8,
+    "minutes": 40,
+    "price": 43780
+   },
+   {
+    "label": "マンスリー・プラン スタンダード 60分 月4回 ¥27,200（税込29,920円）/月",
+    "count": 4,
+    "minutes": 60,
+    "price": 29920
+   },
+   {
+    "label": "マンスリー・プラン スタンダード 60分 月6回 ¥40,200（税込44,220円）/月",
+    "count": 6,
+    "minutes": 60,
+    "price": 44220
+   },
+   {
+    "label": "マンスリー・プラン スタンダード 60分 月8回 ¥52,400（税込57,640円）/月",
+    "count": 8,
+    "minutes": 60,
+    "price": 57640
+   },
+   {
+    "label": "ダイエット・プラン フルチェンジコース（週2回/60分・2ヶ月16回〜）¥57,000（税込62,700円）/月",
+    "count": null,
+    "minutes": 60,
+    "price": 62700,
+    "memo": "公式は月額表示（2ヶ月の総額の記載なし）"
+   },
+   {
+    "label": "ダイエット・プラン プレミアムコース（週3回/60分・2ヶ月24回〜）¥100,000（税込110,000円）/月",
+    "count": null,
+    "minutes": 60,
+    "price": 110000,
+    "memo": "公式は月額表示（2ヶ月の総額の記載なし）"
+   }
+  ],
+  "fee": {
+   "text": "入会金 ¥15,000（税込16,500）",
+   "prices": [
+    16500
+   ]
+  },
+  "trial": {
+   "text": "体験トレーニング TRIALプラン 1回60分 0円（無料カウンセリング・体験トレーニング無料）",
+   "prices": [
+    0
+   ],
+   "src": "https://limit-fitness.com/"
+  },
+  "trial_src": "https://limit-fitness.com/",
+  "payment": {
+   "text": "銀行振込（お振込み口座は各店舗にてご案内）／クレジットカード／キャッシュレス決済 PayPay / LINE pay / Alipay／分割払い（月々4,000円〜、最大36回払い）",
+   "kinds": [
+    "銀行振込",
+    "クレジットカード",
+    "PayPay",
+    "LINE Pay",
+    "Alipay",
+    "分割・ローン"
+   ],
+   "src": "https://limit-fitness.com/",
+   "memo": "店舗情報欄は「お振込・クレジットカード・ローン」。同じページのFAQは「毎月、口座振替かカードの自動引き落としでの決済になりますので分割はございません」と書いており、公式の中で食い違う"
+  },
+  "payment_src": "https://limit-fitness.com/",
+  "rental": null,
+  "rental_src": "https://limit-fitness.com/"
+ },
+ "stores": {
+  "/gyms/limit/fuchu": {
+   "src": "https://limit-fitness.com/fuchu/",
+   "name": "府中店",
+   "address": "東京都府中市府中町2-3-4 仲山ビル2階",
+   "hours": "7:00〜23:00",
+   "closed": null,
+   "access": "京王線 府中駅から徒歩1分"
+  },
+  "/gyms/limit/meguro": {
+   "src": "https://limit-fitness.com/",
+   "name": "目黒店",
+   "address": "東京都品川区上大崎2丁目13-1グリーンビュー白金 701",
+   "hours": "7:00〜23:00",
+   "closed": null,
+   "access": "JR山手線 目黒駅から徒歩1分"
+  },
+  "/gyms/limit/musako": {
+   "src": "https://limit-fitness.com/musashikoyama/",
+   "name": "武蔵小山店",
+   "address": "東京都品川区小山3-7-2 ワールドパレス武蔵小山Ⅱ103号",
+   "hours": "7:00〜23:00",
+   "closed": null,
+   "access": "東急武蔵小山線 武蔵小山駅から徒歩5分"
+  },
+  "/gyms/limit/shirokane": {
+   "status": "closed",
+   "src": "https://limit-fitness.com/",
+   "evidence": "公式の店舗一覧：目黒店・目黒アネックス店・府中店・武蔵小山店",
+   "memo": "公式トップのメニュー・お問い合わせの店舗選択（目黒店・目黒アネックス店・武蔵小山店・府中店）に白金高輪店が無い。当サイトの住所（港区白金3-9-8 鈴木ビル202）は公式の4店舗ページのどれにも無い（目黒ANNEX店は上大崎2-13-1 グリーンビュー白金401）。閉店の告知は保存したページに無い（2026-12-25確認）"
+  }
+ }
+}

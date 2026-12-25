@@ -3,19 +3,24 @@
  "kubun": "③その他",
  "stores": {
   "/gyms/qualitas/kagurazaka": "https://qualitas-kagurazaka.com/",
-  "/gyms/qualitas/minamiaoyama": "https://qualitas-kagurazaka.com/",
-  "/gyms/qualitas/waseda": "https://qualitas-kagurazaka.com/"
+  "/gyms/qualitas/minamiaoyama": "https://qualitas-conditioning.com/studio/minamiaoyama/",
+  "/gyms/qualitas/waseda": "https://kirei-qualitas.com/"
  },
  "extra": [
-  "https://qualitas-kagurazaka.com/price/"
+  "https://qualitas-kagurazaka.com/price/",
+  "https://qualitas-conditioning.com/",
+  "https://qualitas-conditioning.com/price-plan/",
+  "https://qualitas-conditioning.com/studio/kagurazaka/",
+  "https://qualitas-conditioning.com/trial-lesson/",
+  "https://qualitas-conditioning.com/faq/",
+  "https://kirei-qualitas.com/price-system/",
+  "https://kirei-qualitas.com/access/",
+  "https://kirei-qualitas.com/questions/",
+  "https://kirei-qualitas.com/trial-lesson/",
+  "https://qualitas-kagurazaka.com/faq/"
  ],
  "list_url": "https://qualitas-kagurazaka.com/",
  "skip_unmatched": true,
- "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
- "store_memo": {
-  "/gyms/qualitas/kagurazaka": "。公式サイトの調査メモ：神楽坂店 site; history lists 青山外苑前店/早稲田店 (神楽坂店 address now 神楽坂3-6, moved from 矢来町?)",
-  "/gyms/qualitas/minamiaoyama": "。公式サイトの調査メモ：神楽坂店 site; history lists 青山外苑前店/早稲田店 (神楽坂店 address now 神楽坂3-6, moved from 矢来町?)",
-  "/gyms/qualitas/waseda": "。公式サイトの調査メモ：神楽坂店 site; history lists 青山外苑前店/早稲田店 (神楽坂店 address now 神楽坂3-6, moved from 矢来町?)"
- },
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし ／2026-12-25 作業者修正：店舗ごとに公式サイトが別（神楽坂=qualitas-kagurazaka.com、青山外苑前=qualitas-conditioning.com/studio/minamiaoyama/（店舗ドメイン qualitas-aoyama-gaienmae.com は2026-12-25にDNS解決不可）、早稲田=Kirei by QUALITAS kirei-qualitas.com、ブランド総合=qualitas-conditioning.com）。検索で特定。robots.txt に不許可なし",
  "require_addr": true
 }

@@ -1,0 +1,72 @@
+{
+ "brand": "b3fit",
+ "list_url": "https://b3fit.jp/access/",
+ "common": {
+  "price_src": "https://b3fit.jp/plan/",
+  "plans": [
+   {
+    "label": "TRY 4 お試し4回 39,800円（75分×4回＋食事指導2週間・お一人様1回限り）",
+    "count": 4,
+    "minutes": 75,
+    "price": 39800
+   },
+   {
+    "label": "Result リザルト 2ヶ月 230,000円〜（75分×16回・食事指導込み）",
+    "count": 16,
+    "minutes": 75,
+    "price": 230000
+   },
+   {
+    "label": "Beyond ビヨンド 1回券 13,000円（リザルト卒業者向け継続プラン・有効期限1年）",
+    "count": 1,
+    "minutes": null,
+    "price": 13000
+   }
+  ],
+  "plans_memo": "パーソナルストレッチ（30分3,300円〜）とマシンピラティスは除外。月額プラン・上位プラン（VIP／PLATINUM）は「カウンセリングでご案内」で金額の記載なし",
+  "fee": {
+   "text": "入会金0円",
+   "prices": [
+    0
+   ]
+  },
+  "trial": {
+   "text": "1回だけの「パーソナル体験」4,980円（ほかに TRY 4 お試し4回 39,800円）",
+   "prices": [
+    4980
+   ],
+   "src": "https://b3fit.jp/plan/"
+  },
+  "trial_src": "https://b3fit.jp/plan/",
+  "payment": null,
+  "payment_src": "https://b3fit.jp/faq/",
+  "rental": {
+   "text": "ウェア、タオル レンタル無料（新規ご入会時のサービス）。シューズはお預かり。体験トレーニングは室内用シューズ持参・ウェアはお貸しします",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "無料"
+   },
+   "src": "https://b3fit.jp/plan/"
+  }
+ },
+ "stores": {
+  "/gyms/b3fit/joto": {
+   "src": "https://b3fit.jp/access/",
+   "name": "城東店",
+   "hours": "9:00〜23:00",
+   "closed": "年末年始",
+   "address": "山梨県甲府市城東3-11-12 環境第一ビル 1F",
+   "access": "JR身延線「善光寺駅」徒歩約7分／JR身延線「金手駅」からも歩けます"
+  },
+  "/gyms/b3fit/kokubo": {
+   "src": "https://b3fit.jp/access/",
+   "name": "甲府国母店",
+   "hours": "9:00〜23:00",
+   "closed": "年末年始",
+   "address": "山梨県甲府市国母3-11-17",
+   "access": "JR身延線「国母駅」",
+   "access_memo": "公式は「JR身延線「国母駅」 駅から約2kmのため、お車がおすすめです」（徒歩分の記載なし）",
+   "address_memo": "公式の住所は「山梨県甲府市国母3-11-17」のみで建物名なし。「入口・受付は1階です」と記載（当サイトは ANJA2F）"
+  }
+ }
+}

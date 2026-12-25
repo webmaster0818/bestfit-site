@@ -1,0 +1,141 @@
+{
+ "brand": "bosty",
+ "list_url": "https://bosty.jp/store/",
+ "common": {
+  "price_src": "https://bosty.jp/price/",
+  "plans": [
+   {
+    "label": "ボディメイクプラン 月4回 ¥49,800（税込・60分）",
+    "count": 4,
+    "minutes": 60,
+    "price": 49800
+   },
+   {
+    "label": "ボディメイクプラン 月8回 ¥88,000（税込・60分）",
+    "count": 8,
+    "minutes": 60,
+    "price": 88000
+   },
+   {
+    "label": "ボディメイク×姿勢改善プラン 月4回＋ストレッチ2回（ストレッチ30分）¥66,000（税込）",
+    "count": 4,
+    "minutes": 60,
+    "price": 66000,
+    "name_re": "姿勢"
+   },
+   {
+    "label": "ピラティスプラン 月4回 ¥66,000（税込・60分）",
+    "count": 4,
+    "minutes": 60,
+    "price": 66000,
+    "name_re": "ピラティス"
+   },
+   {
+    "label": "ピラティスプラン 月8回 ¥112,000（税込・60分）",
+    "count": 8,
+    "minutes": 60,
+    "price": 112000
+   },
+   {
+    "label": "回数券 4回券 ¥55,000（税込）",
+    "count": 4,
+    "minutes": 60,
+    "price": 55000,
+    "memo": "回数券はピラティスプランの下に掲載（どのプランの回数券かの明記なし）"
+   },
+   {
+    "label": "回数券 8回券 ¥110,000（税込）",
+    "count": 8,
+    "minutes": 60,
+    "price": 110000,
+    "memo": "回数券はピラティスプランの下に掲載（どのプランの回数券かの明記なし）"
+   },
+   {
+    "label": "回数券 16回券 ¥207,500（税込）",
+    "count": 16,
+    "minutes": 60,
+    "price": 207500,
+    "memo": "回数券はピラティスプランの下に掲載（どのプランの回数券かの明記なし）"
+   },
+   {
+    "label": "回数券 24回券 ¥288,200（税込）",
+    "count": 24,
+    "minutes": 60,
+    "price": 288200,
+    "memo": "回数券はピラティスプランの下に掲載（どのプランの回数券かの明記なし）"
+   }
+  ],
+  "fee": {
+   "text": "入会金33,000円（税込）→11,000円（税込）",
+   "prices": [
+    33000,
+    11000
+   ],
+   "fix": "通常33,000円を主にし、「→11,000円」を添える"
+  },
+  "trial": {
+   "text": "無料カウンセリング30分・体験トレーニング60分11,000円（税込）→キャンペーン中で無料（ピラティス体験¥6,600）",
+   "prices": [
+    11000,
+    0
+   ],
+   "src": "https://bosty.jp/price/"
+  },
+  "trial_src": "https://bosty.jp/price/",
+  "payment": {
+   "text": "①クレジット払い（クレジット会社で分割手続き可）②当社提携ローン（2～60回）③2ヶ月以上のプランはご来店月数での分割対応",
+   "kinds": [
+    "クレジットカード",
+    "分割・ローン"
+   ],
+   "src": "https://bosty.jp/qa/"
+  },
+  "payment_src": "https://bosty.jp/qa/",
+  "rental": {
+   "text": "全てのプランに服上下レンタル、お水付き",
+   "items": {
+    "ウェア": "無料"
+   },
+   "src": "https://bosty.jp/price/"
+  },
+  "rental_src": "https://bosty.jp/price/",
+  "campaign": {
+   "text": "体験トレーニング60分 11,000円→キャンペーン中で無料／入会金33,000円→11,000円",
+   "src": "https://bosty.jp/price/",
+   "until": null
+  }
+ },
+ "stores": {
+  "/gyms/bosty/ebisu": {
+   "src": "https://bosty.jp/store/ebisu/",
+   "name": "恵比寿スタジオ",
+   "address": "東京都渋谷区恵比寿4-11-8 グランヌーノ201・202",
+   "access": "JR山手線「恵比寿駅」東口 徒歩5分／東京メトロ日比谷線「恵比寿駅」3番出口 徒歩5分",
+   "hours": "8:00-23:00 / 月〜日",
+   "closed": null
+  },
+  "/gyms/bosty/ginza2": {
+   "src": "https://bosty.jp/store/ginza/",
+   "name": "銀座スタジオ",
+   "address": "東京都中央区銀座2-3-18銀座高孝ビルB1",
+   "access": "東京メトロ有楽町線「銀座一丁目」駅 4番出口より徒歩1分",
+   "hours": "8:00-23:00 / 月〜日",
+   "closed": null
+  },
+  "/gyms/bosty/omiya": {
+   "status": "closed",
+   "src": "https://bosty.jp/store/",
+   "evidence": "公式の店舗一覧：恵比寿スタジオ・BOSTYジム 六本木・銀座スタジオ",
+   "memo": "公式の店舗一覧（/store/）とトップの体験導線（六本木・恵比寿・銀座）に大宮スタジオが無い。保存した公式ページに「大宮」の文字なし。閉店の告知も見当たらない（2026-12-25確認）"
+  },
+  "/gyms/bosty/roppongi": {
+   "src": "https://bosty.jp/store/roppongi/",
+   "name": "BOSTYジム 六本木",
+   "address": "東京都港区西麻布1-11-6ホテル＆レジデンス六本木1208号室",
+   "access": "日比谷線「六本木」駅 2番出口より徒歩6分／大江戸線「六本木」駅 4b出口より徒歩7分／千代田線「乃木坂」駅 5番出口より徒歩8分",
+   "hours": "8:00-23:00 / 月〜日",
+   "closed": null,
+   "name_memo": "公式の店舗ページ・一覧とも「BOSTYジム 六本木」（トップの体験導線は「六本木スタジオを体験する」）"
+  }
+ }
+}

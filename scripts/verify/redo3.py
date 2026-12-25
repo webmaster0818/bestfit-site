@@ -57,6 +57,7 @@ def apar(x):
 def times(s):
     s = nf(s).replace("：", ":")
     s = re.sub(r"(\d{1,2})時(\d{2})分", r"\1:\2", s)
+    s = re.sub(r"(\d{1,2})時(?![\d間])", r"\1:00", s)  # 「朝7時～夜23時」
     return sorted({f"{int(h)}:{mm}" for h, mm in re.findall(r"(\d{1,2}):(\d{2})", s)})
 DOW = "月火水木金土日祝"
 def closed_days(s):
@@ -64,7 +65,7 @@ def closed_days(s):
     if not s: return set()
     if "不定" in s: return {"不定休"}
     if re.search(r"なし|無休|年中無休|無し", s): return set()
-    s = s.replace("平日", "月火水木金")
+    s = s.replace("平日", "月火水木金").replace("曜日", "").replace("曜", "")
     out = {c for c in s if c in DOW}
     return out
 def pay_names(v):

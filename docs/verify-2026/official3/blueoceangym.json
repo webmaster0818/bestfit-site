@@ -1,0 +1,282 @@
+{
+ "brand": "blueoceangym",
+ "list_url": "https://www.blueocean-gym.com/store_shopinfo/",
+ "common": {
+  "fee": {
+   "text": "入会金（初月のみ）11,000円（税込）・事務手数料（初月のみ）3,300円（税込）",
+   "prices": [
+    11000
+   ],
+   "memo": "公式は入会金11,000円と事務手数料3,300円を別々に記載（当サイトの14,300円は両者の合計と同額）"
+  },
+  "payment": {
+   "text": "月会費は登録のクレジットカードで毎月20日に自動決済。完全キャッシュレスで、店頭でのお支払いはPayPayまたは交通系、クレジットカード",
+   "kinds": [
+    "クレジットカード",
+    "PayPay",
+    "交通系電子マネー"
+   ],
+   "src": "https://www.blueocean-gym.com/qanda/"
+  },
+  "payment_src": "https://www.blueocean-gym.com/qanda/",
+  "rental": {
+   "text": "レンタルのご用意はございません（室内履きのシューズと動きやすい服装を用意）。アメニティにタオル(110円)",
+   "items": {
+    "ウェア": "レンタル不可",
+    "シューズ": "レンタル不可"
+   },
+   "src": "https://www.blueocean-gym.com/qanda/"
+  },
+  "rental_src": "https://www.blueocean-gym.com/qanda/"
+ },
+ "stores": {
+  "/gyms/blueoceangym/sannomiya": {
+   "status": "closed",
+   "src": "https://www.blueocean-gym.com/",
+   "evidence": "公式の店舗一覧：新町店・玉出・帝塚山店・箕面豊中店／トップのお知らせ「2026.12.1 神戸三宮店 閉店のお知らせ」",
+   "memo": "公式トップのお知らせに「当店舗は【2026年11月30日（月）】をもちまして閉店いたしました」（2026-12-25確認）。店舗一覧・メニューにも神戸三宮店が無い（サイト名の【…神戸三宮】だけ残る）"
+  },
+  "/gyms/blueoceangym/shinmachi": {
+   "src": "https://www.blueocean-gym.com/store_shopinfo/shinmachistore/",
+   "name": "新町店",
+   "address": "大阪府大阪市西区新町4丁目2－2 WOB新町1階",
+   "access": "大阪メトロ長堀鶴見緑地線 西長堀駅 4-C出口 徒歩3分",
+   "hours": "10：00～22：00",
+   "closed": "火曜",
+   "price_src": "https://www.blueocean-gym.com/store_shopinfo/shinmachistore/",
+   "trial_src": "https://www.blueocean-gym.com/store_shopinfo/shinmachistore/",
+   "hours_memo": "定休日は基本情報欄の「※定休日　火曜」を採った（同ページ下の電話受付欄は「定休日 火曜日」）",
+   "plans": [
+    {
+     "label": "目標達成プログラム 2ヶ月集中プラン 週2回×2ヶ月＝合計16回 99,000円（税込・1回60分。入会金・事務手数料は別途）",
+     "count": 16,
+     "minutes": 60,
+     "price": 99000
+    },
+    {
+     "label": "目標達成プログラム 1ヶ月お試しプラン 週2回×1ヶ月＝合計8回 49,500円（税込・1回60分。平日17時までの予約に限る）",
+     "count": 8,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "30分集中プラン 1回当たり2,750円（税込・1回30分。別途月会費5,500円）",
+     "count": 1,
+     "minutes": 30,
+     "price": 2750
+    },
+    {
+     "label": "ストレッチプラン 腰痛解消コース 4回×60分 22,000円（税込）（ストレッチのみ・トレーニングは含まれない）",
+     "count": 4,
+     "minutes": 60,
+     "price": 22000,
+     "exclude": true,
+     "memo": "ストレッチのみのプラン（料金表の載せ直し案からは除く）"
+    },
+    {
+     "label": "ストレッチプラン 肩こり解消コース 8回×30分 26,400円（税込）（ストレッチのみ・トレーニングは含まれない）",
+     "count": 8,
+     "minutes": 30,
+     "price": 26400,
+     "exclude": true,
+     "memo": "ストレッチのみのプラン（料金表の載せ直し案からは除く）"
+    },
+    {
+     "label": "ストレッチプラン 姿勢改善コース 8回×60分 38,500円（税込）（ストレッチのみ・トレーニングは含まれない）",
+     "count": 8,
+     "minutes": 60,
+     "price": 38500,
+     "exclude": true,
+     "memo": "ストレッチのみのプラン（料金表の載せ直し案からは除く）"
+    },
+    {
+     "label": "都度払いプラン（レギュラー会員）パーソナルトレーニング1回60分（ストレッチ込）5,500円（税込）。月会費11,000円（税込）",
+     "count": 1,
+     "minutes": 60,
+     "price": 5500
+    }
+   ],
+   "trial": {
+    "text": "ビジター体験（初回のみ）3,300円（税込）。体験料金3,300円が今だけ０円（2026年12月1日～12月28日）",
+    "prices": [
+     3300,
+     0
+    ],
+    "src": "https://www.blueocean-gym.com/store_shopinfo/shinmachistore/"
+   },
+   "campaign": {
+    "text": "体験料金3,300円が今だけ０円（ブルーオーシャンジムを初めて利用する方のみ）",
+    "src": "https://www.blueocean-gym.com/store_shopinfo/shinmachistore/",
+    "until": "2026年12月28日(月)"
+   }
+  },
+  "/gyms/blueoceangym/tamade": {
+   "src": "https://www.blueocean-gym.com/store_shopinfo/tamade-tezukayamastore/",
+   "name": "玉出・帝塚山店",
+   "address": "大阪市西成区玉出東2丁目14－10 木村興産ビル1階",
+   "access": "大阪メトロ四つ橋線 玉出駅 2番出口 徒歩4分",
+   "hours": "10：00～22：00",
+   "closed": "火曜",
+   "price_src": "https://www.blueocean-gym.com/store_shopinfo/tamade-tezukayamastore/",
+   "trial_src": "https://www.blueocean-gym.com/store_shopinfo/tamade-tezukayamastore/",
+   "hours_memo": "定休日は基本情報欄の「※定休日　火曜」を採った（同ページ下の電話受付欄は「定休日 火曜日」）",
+   "plans": [
+    {
+     "label": "目標達成プログラム 2ヶ月集中プラン 週2回×2ヶ月＝合計16回 99,000円（税込・1回60分。入会金・事務手数料は別途）",
+     "count": 16,
+     "minutes": 60,
+     "price": 99000
+    },
+    {
+     "label": "ストレッチプラン 腰痛解消コース 4回×60分 22,000円（税込）（ストレッチのみ・トレーニングは含まれない）",
+     "count": 4,
+     "minutes": 60,
+     "price": 22000,
+     "exclude": true,
+     "memo": "ストレッチのみのプラン（料金表の載せ直し案からは除く）"
+    },
+    {
+     "label": "ストレッチプラン 肩こり解消コース 8回×30分 26,400円（税込）（ストレッチのみ・トレーニングは含まれない）",
+     "count": 8,
+     "minutes": 30,
+     "price": 26400,
+     "exclude": true,
+     "memo": "ストレッチのみのプラン（料金表の載せ直し案からは除く）"
+    },
+    {
+     "label": "ストレッチプラン 姿勢改善コース 8回×60分 38,500円（税込）（ストレッチのみ・トレーニングは含まれない）",
+     "count": 8,
+     "minutes": 60,
+     "price": 38500,
+     "exclude": true,
+     "memo": "ストレッチのみのプラン（料金表の載せ直し案からは除く）"
+    },
+    {
+     "label": "都度払いプラン（レギュラー会員）パーソナルトレーニング1回60分（ストレッチ込）5,500円（税込）。月会費11,000円（税込）",
+     "count": 1,
+     "minutes": 60,
+     "price": 5500
+    }
+   ],
+   "trial": {
+    "text": "ビジター体験（初回のみ）3,300円（税込）",
+    "prices": [
+     3300
+    ],
+    "src": "https://www.blueocean-gym.com/store_shopinfo/tamade-tezukayamastore/",
+    "memo": "店舗ページに「今ならお得な無料キャンペーン中です」「期間：2026年12月1日～12月28日」の文はあるが、同じ枠の金額は「3,300円で体験できます」「体験料金3,300円」で0円の記載なし"
+   }
+  },
+  "/gyms/blueoceangym/toyonaka": {
+   "src": "https://www.blueocean-gym.com/store_shopinfo/minotoyonakastore/",
+   "name": "箕面豊中店",
+   "address": "大阪府豊中市永楽荘4丁目11－6",
+   "access": "阪急バス 永楽荘四丁目駅から徒歩1分",
+   "hours": "10：00～22：00",
+   "closed": "火曜",
+   "price_src": "https://www.blueocean-gym.com/store_shopinfo/minotoyonakastore/",
+   "trial_src": "https://www.blueocean-gym.com/store_shopinfo/minotoyonakastore/",
+   "hours_memo": "定休日は基本情報欄の「※定休日　火曜」を採った（同ページ下の電話受付欄は「定休日 火曜日」）",
+   "plans_memo": "2ヶ月集中プランの「トレーニング回数」欄は「6回（週2回×2ヶ月）」、見出しと内容は16回",
+   "plans": [
+    {
+     "label": "目標達成プログラム 2ヶ月集中プラン 週2回×2ヶ月＝合計16回 99,000円（税込・1回60分。入会金・事務手数料は別途）",
+     "count": 16,
+     "minutes": 60,
+     "price": 99000
+    },
+    {
+     "label": "月回数プラン 月6プラン 月額33,000円（税込）",
+     "count": 6,
+     "minutes": null,
+     "price": 33000
+    },
+    {
+     "label": "月回数プラン 月8プラン 月額44,000円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 44000
+    },
+    {
+     "label": "ゴルフプラン 月4プラン 月額35,200円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 35200
+    },
+    {
+     "label": "ゴルフプラン 月8プラン 月額70,400円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400
+    },
+    {
+     "label": "マタニティプラン 5回券 27,500円（税込）",
+     "count": 5,
+     "minutes": null,
+     "price": 27500
+    },
+    {
+     "label": "マタニティプラン 10回券 49,500円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 49500
+    },
+    {
+     "label": "セミパーソナル（セッション月2回＋フリー利用付き・箕面豊中店限定）月額22,000円（税込・1回60分・月会費込み。入会金・事務手数料は別途）",
+     "count": 2,
+     "minutes": 60,
+     "price": 22000
+    },
+    {
+     "label": "ダイエットプログラム Tri-Method8週間 週3回×8週間＝合計24回 110,000円（税込・60分。入会金・事務手数料・月会費込み）",
+     "count": 24,
+     "minutes": 60,
+     "price": 110000
+    },
+    {
+     "label": "ストレッチプラン 腰痛解消コース 4回×60分 22,000円（税込）（ストレッチのみ・トレーニングは含まれない）",
+     "count": 4,
+     "minutes": 60,
+     "price": 22000,
+     "exclude": true,
+     "memo": "ストレッチのみのプラン（料金表の載せ直し案からは除く）"
+    },
+    {
+     "label": "ストレッチプラン 肩こり解消コース 8回×30分 26,400円（税込）（ストレッチのみ・トレーニングは含まれない）",
+     "count": 8,
+     "minutes": 30,
+     "price": 26400,
+     "exclude": true,
+     "memo": "ストレッチのみのプラン（料金表の載せ直し案からは除く）"
+    },
+    {
+     "label": "ストレッチプラン 姿勢改善コース 8回×60分 38,500円（税込）（ストレッチのみ・トレーニングは含まれない）",
+     "count": 8,
+     "minutes": 60,
+     "price": 38500,
+     "exclude": true,
+     "memo": "ストレッチのみのプラン（料金表の載せ直し案からは除く）"
+    },
+    {
+     "label": "都度払いプラン（レギュラー会員）パーソナルトレーニング1回60分（ストレッチ込）5,500円（税込）。月会費11,000円（税込）",
+     "count": 1,
+     "minutes": 60,
+     "price": 5500
+    }
+   ],
+   "trial": {
+    "text": "ビジター体験（初回のみ）3,300円（税込）。体験料金3,300円が今だけ０円（2026年12月1日～12月28日）",
+    "prices": [
+     3300,
+     0
+    ],
+    "src": "https://www.blueocean-gym.com/store_shopinfo/minotoyonakastore/"
+   },
+   "campaign": {
+    "text": "体験料金3,300円が今だけ０円（ブルーオーシャンジムを初めて利用する方のみ）",
+    "src": "https://www.blueocean-gym.com/store_shopinfo/minotoyonakastore/",
+    "until": "2026年12月28日(月)"
+   }
+  }
+ }
+}

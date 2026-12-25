@@ -1,0 +1,29 @@
+バッチ3：89店（palms・axis・peace・bazooka・bele・blueoceangym・bosty・brillio・chicken・gos・lamua・limit・samona・arcs・chancegym・lifemake・mermake・nextbody・nextgymtokyo・qualitas・rebornmyself・sense・b3fit・bbody・functionjunction）
+分類：公開候補 70／確認できない 11／閉店・移転の疑い 8
+項目の判定：一致 492／不一致 368／当サイト未掲載 124／公式に記載なし 84／修正案 63／照合できない 11
+不一致の項目（行数）：料金プラン 123／支払い方法 54／定休日 36／営業時間 31／入会金 30／レンタル 26／アクセス 25／体験 24／店舗名 9／店舗の状態 8／住所 2
+  palms: 6店 確認できない6
+  axis: 5店 確認できない5
+  peace: 5店 公開候補5
+  bazooka: 4店 公開候補4
+  bele: 4店 公開候補4
+  blueoceangym: 4店 閉店・移転の疑い1／公開候補3
+  bosty: 4店 公開候補3／閉店・移転の疑い1
+  brillio: 4店 公開候補3／閉店・移転の疑い1
+  chicken: 4店 公開候補1／閉店・移転の疑い3
+  gos: 4店 公開候補4
+  lamua: 4店 公開候補4
+  limit: 4店 公開候補3／閉店・移転の疑い1
+  samona: 4店 公開候補4
+  arcs: 3店 公開候補3
+  chancegym: 3店 閉店・移転の疑い1／公開候補2
+  lifemake: 3店 公開候補3
+  mermake: 3店 公開候補3
+  nextbody: 3店 公開候補3
+  nextgymtokyo: 3店 公開候補3
+  qualitas: 3店 公開候補3
+  rebornmyself: 3店 公開候補3
+  sense: 3店 公開候補3
+  b3fit: 2店 公開候補2
+  bbody: 2店 公開候補2
+  functionjunction: 2店 公開候補2

@@ -1,0 +1,106 @@
+{
+ "brand": "bazooka",
+ "list_url": "https://www.studiobazooka.com/access",
+ "common": {
+  "price_src": "https://www.studiobazooka.com/plan",
+  "plans": [
+   {
+    "label": "スタンダードプラン 1セッション（30分）あたり¥5,500〜（ご利用は1日2セッション＝60分から。税込・税別の表記なし）",
+    "count": 1,
+    "minutes": 30,
+    "price": 5500,
+    "memo": "セッション数ごとの金額は公式では画像（ご利用例）のみで文字に無い。税込・税別の表記なし"
+   }
+  ],
+  "plans_unlisted": "16・32・48セッション等の金額は公式の画面の文字に無い（/course のご利用例は画像）",
+  "fee": {
+   "text": "入会金33,000円（体験キャンペーンで半額、乗り換えキャンペーンで0円）",
+   "prices": [
+    33000,
+    0
+   ],
+   "src": "https://www.studiobazooka.com/course"
+  },
+  "trial": {
+   "text": "体験料11,000円（体験キャンペーン：毎月先着で5,500円）",
+   "prices": [
+    11000,
+    5500
+   ],
+   "src": "https://www.studiobazooka.com/course"
+  },
+  "trial_src": "https://www.studiobazooka.com/course",
+  "payment": {
+   "text": "分割払い可能（店舗へ対応可否ご確認ください）",
+   "kinds": [
+    "分割・ローン"
+   ],
+   "src": "https://www.studiobazooka.com/plan"
+  },
+  "payment_src": "https://www.studiobazooka.com/plan",
+  "rental": {
+   "text": "無料サービス：バスタオル・ミネラルウォーター・フェイスタオル・プロテイン（※店舗毎にサービス内容が異なる場合あり）。ウェア・シューズの記載なし",
+   "items": {
+    "タオル": "無料"
+   },
+   "src": "https://www.studiobazooka.com/course"
+  },
+  "rental_src": "https://www.studiobazooka.com/course"
+ },
+ "stores": {
+  "/gyms/bazooka/jiyugaoka": {
+   "src": "https://www.studiobazooka.com/jiyugaoka",
+   "name": "自由が丘店",
+   "address": "東京都目黒区自由が丘２丁目６−９ ERZ自由が丘 104",
+   "access": "東急東横線「自由が丘駅」徒歩9分",
+   "hours": "10時～22時（※時間外応相談）",
+   "closed": "年末年始",
+   "campaign": {
+    "text": "体験キャンペーン（毎月先着5名）体験料11,000円→5,500円・入会金33,000円→半額／乗り換えキャンペーン 体験料11,000円→5,500円・入会金33,000円→0円（乗り換えの条件を満たす方に限る）",
+    "src": "https://www.studiobazooka.com/jiyugaoka",
+    "until": null
+   }
+  },
+  "/gyms/bazooka/nakano": {
+   "src": "https://www.studiobazooka.com/nakano-kita",
+   "name": "中野駅北口店",
+   "address": "東京都中野区新井１丁目10-12中野88 ビル2F",
+   "access": "JR線「中野駅北口」 徒歩7分",
+   "hours": "9時～22時（※時間外応相談）",
+   "closed": "年末年始",
+   "campaign": {
+    "text": "体験キャンペーン（毎月先着1名）体験料11,000円→5,500円・入会金33,000円→半額／乗り換えキャンペーン 体験料11,000円→5,500円・入会金33,000円→0円（乗り換えの条件を満たす方に限る）。※現在、中野店は新規のお客様の受付を制限（ご入会はキャンセル待ち）",
+    "src": "https://www.studiobazooka.com/nakano-kita",
+    "until": null
+   },
+   "hours_memo": "店舗ページのキャンペーン欄に「現在、中野店は新規のお客様の受付を制限しております」「ご入会はキャンセル待ち」とある",
+   "access_memo": "店舗一覧（/access）では「JR線「中野駅」 徒歩7分」"
+  },
+  "/gyms/bazooka/shibuya": {
+   "src": "https://www.studiobazooka.com/shibuya",
+   "name": "渋谷一丁目店",
+   "address": "東京都渋谷区渋谷1-19-1　HOUSEONE 2F",
+   "access": "JR線「渋谷駅」 徒歩6分",
+   "hours": "10時～22時（※時間外応相談）",
+   "closed": "年末年始",
+   "campaign": {
+    "text": "体験キャンペーン（毎月先着5名）体験料11,000円→5,500円・入会金33,000円→半額／乗り換えキャンペーン 体験料11,000円→5,500円・入会金33,000円→0円（乗り換えの条件を満たす方に限る）",
+    "src": "https://www.studiobazooka.com/shibuya",
+    "until": null
+   }
+  },
+  "/gyms/bazooka/toritsuuniv": {
+   "src": "https://www.studiobazooka.com/toritsudai",
+   "name": "都立大学店",
+   "address": "東京都目黒区八雲1-7-21 第2ベルハウス201号室",
+   "access": "東急東横線「都立大学駅」 徒歩4分",
+   "hours": "10時～22時（※時間外応相談）",
+   "closed": "年末年始",
+   "campaign": {
+    "text": "体験キャンペーン（毎月先着5名）体験料11,000円→5,500円・入会金33,000円→半額／乗り換えキャンペーン 体験料11,000円→5,500円・入会金33,000円→0円（乗り換えの条件を満たす方に限る）",
+    "src": "https://www.studiobazooka.com/toritsudai",
+    "until": null
+   }
+  }
+ }
+}

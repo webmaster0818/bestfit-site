@@ -3,12 +3,14 @@
  "kubun": "③その他",
  "stores": {
   "/gyms/rebornmyself/umeda": "https://reborn-myself.com/",
-  "/gyms/rebornmyself/kyoto": "",
+  "/gyms/rebornmyself/kyoto": "https://reborn-myself.com/",
   "/gyms/rebornmyself/ohorikouen": "https://reborn-myself.com/"
  },
  "extra": [
   "https://reborn-myself.com/price/",
-  "https://reborn-myself.com/price_umeda/"
+  "https://reborn-myself.com/price_umeda/",
+  "https://reborn-myself.com/faq/",
+  "https://reborn-myself.com/flow/"
  ],
  "list_url": "https://reborn-myself.com/",
  "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式トップの内部リンクから自動割当（スラッグ／番地／店名）",

@@ -2,13 +2,20 @@
  "brand": "brillio",
  "kubun": "③その他",
  "stores": {
-  "/gyms/brillio/urawa": "https://brillio-gym.com/",
-  "/gyms/brillio/omiya": "https://brillio-gym.com/oomiya/gym",
+  "/gyms/brillio/urawa": "",
+  "/gyms/brillio/omiya": "https://brillio-gym.com/oomiya",
   "/gyms/brillio/tokorozawa": "https://brillio-gym.com/tokorozawa",
-  "/gyms/brillio/kawaguchi": "https://brillio-gym.com/kawaguchi"
+  "/gyms/brillio/kawaguchi": "https://brillio-gym.com/nishikawaguchi"
  },
  "extra": [
-  "https://brillio-gym.com/plan"
+  "https://brillio-gym.com/",
+  "https://brillio-gym.com/access",
+  "https://brillio-gym.com/kawaguchi",
+  "https://brillio-gym.com/minamiurawa",
+  "https://brillio-gym.com/oomiya/gym",
+  "https://brillio-gym.com/plan",
+  "https://brillio-gym.com/question",
+  "https://brillio-gym.com/tokusho"
  ],
  "list_url": "https://brillio-gym.com/",
  "skip_unmatched": true,
@@ -16,5 +23,6 @@
  "store_memo": {
   "/gyms/brillio/urawa": "。公式サイトの調査メモ：title【公式】埼玉の女性専用パーソナルジム; page has 西川口/高鼻/元町"
  },
- "require_addr": true
+ "require_addr": true,
+ "access_note": "2026-12-25 再確認：当サイト /gyms/brillio/kawaguchi（西川口店・西川口1-20-21）は公式 /nishikawaguchi。公式 /kawaguchi は別店の川口店（幸町2-15-2）。浦和店は公式の店舗一覧に無い"
 }

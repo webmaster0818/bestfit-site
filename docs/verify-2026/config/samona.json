@@ -2,17 +2,24 @@
  "brand": "samona",
  "kubun": "③その他",
  "stores": {
-  "/gyms/samona/ojima": "",
-  "/gyms/samona/ojima2": "",
-  "/gyms/samona/sumiyoshi": "",
-  "/gyms/samona/sumiyoshi2": ""
+  "/gyms/samona/ojima": "https://samona.training/honten/",
+  "/gyms/samona/ojima2": "https://samona.training/samona-2nd/",
+  "/gyms/samona/sumiyoshi": "https://samona.training/sumiyoshihonten/",
+  "/gyms/samona/sumiyoshi2": "https://samona.training/sumiyoshiten/"
  },
- "extra": [],
+ "extra": [
+  "https://samona.training/",
+  "https://samona.training/price/",
+  "https://samona.training/access/",
+  "https://samona.training/qa/",
+  "https://samona.training/first-experience-course/",
+  "https://samona.training/company/",
+  "https://samona.training/membership-rules/"
+ ],
  "skip_unmatched": false,
  "store_memo": {},
- "memo": {
-  "nostore": "公式として見つかったのは運営会社の整骨院サイトのみで、ジム店舗の情報が無い（2026-12-25）"
- },
- "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
- "require_addr": true
+ "memo": {},
+ "note": "2026-12-25 作業者修正：公式サイト samona.training を検索で特定（旧メモの「整骨院サイトのみ」は誤り）。robots.txt に AI エージェント・全体の不許可なし。店舗ページは公式トップのリンク（/honten・/samona-2nd・/sumiyoshihonten・/sumiyoshiten）",
+ "require_addr": true,
+ "list_url": "https://samona.training/access/"
 }

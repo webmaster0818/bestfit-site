@@ -8,9 +8,13 @@
   "/gyms/bele/youga": "https://belebodymake.jp/studio/yoga/"
  },
  "extra": [
-  "https://belebodymake.jp/price/"
+  "https://belebodymake.jp/faq/",
+  "https://belebodymake.jp/legal/tokushoho/",
+  "https://belebodymake.jp/price/",
+  "https://belebodymake.jp/studio/",
+  "https://belebodymake.jp/trial/"
  ],
- "list_url": "https://belebodymake.jp/",
+ "list_url": "https://belebodymake.jp/studio/",
  "skip_unmatched": true,
  "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
 }

@@ -1,0 +1,18 @@
+{
+ "brand": "axis",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/axis/hara": "",
+  "/gyms/axis/gifu": "",
+  "/gyms/axis/heiwa": "",
+  "/gyms/axis/honmati": "",
+  "/gyms/axis/kaji": ""
+ },
+ "extra": [],
+ "list_url": "http://www.axis-ts.com/",
+ "skip_unmatched": false,
+ "note": "2026-12-25 検索で公式サイトを探索。比較サイト（cani.jp）の公式リンクは http://www.axis-ts.com だが、ドメインが名前解決できず（DNS応答なし）取得不可。axistrainingstudio.com は米国フロリダ州の別事業者、axis-ichinomiya.com は柔術道場で別物。MUKTA（mukta6910.com）の『AXIS TRAINING STUDIO 一宮店／岐阜店／可児店』ページは404で、MUKTAの店舗一覧にも無い",
+ "memo": {
+  "nostore": "公式サイト（http://www.axis-ts.com/）のドメインが名前解決できず、公式ページを確認できない（2026-12-25）"
+ }
+}

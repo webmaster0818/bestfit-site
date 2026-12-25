@@ -3,14 +3,16 @@
  "kubun": "③その他",
  "stores": {
   "/gyms/mermake/fukuoka": "https://mermake.co.jp/f-fukuoka/",
-  "/gyms/mermake/nagoya": "https://mermake.co.jp/n-meieki/",
+  "/gyms/mermake/nagoya": "https://mermake.co.jp/n-f-nagoya/",
   "/gyms/mermake/fushimi": "https://mermake.co.jp/n-fusimi/"
  },
  "extra": [
   "https://mermake.co.jp/menu/",
-  "https://mermake.co.jp/menu-pilates/"
+  "https://mermake.co.jp/menu-pilates/",
+  "https://mermake.co.jp/n-meieki/",
+  "https://mermake.co.jp/faq/"
  ],
  "list_url": "https://mermake.co.jp/",
- "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）",
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地） ／2026-12-25 作業者修正：/gyms/mermake/nagoya（当サイト名 女性専用・名古屋駅店）は自動割当の /n-meieki/（名駅店）ではなく /n-f-nagoya/（女性専用・名古屋駅店【パーソナルジム】）に割当て直し。名駅店ページは参照用に extra へ",
  "skip_unmatched": true
 }

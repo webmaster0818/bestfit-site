@@ -1,0 +1,251 @@
+{
+ "brand": "qualitas",
+ "list_url": "https://qualitas-conditioning.com/",
+ "common": {},
+ "stores": {
+  "/gyms/qualitas/kagurazaka": {
+   "src": "https://qualitas-kagurazaka.com/",
+   "price_src": "https://qualitas-kagurazaka.com/price/",
+   "name": "神楽坂店",
+   "address": "東京都新宿区神楽坂3-6 丸岡ビル 3F",
+   "access": "飯田橋駅「B3出口」徒歩2分／神楽坂駅「1a出口」徒歩6分／牛込神楽坂駅「1a出口」徒歩4分",
+   "hours": "9:00 〜 21:30 （20:00最終受付）",
+   "closed": "年末年始（12月31日 〜 1月2日）",
+   "plans": [
+    {
+     "label": "月額プラン 90分 / 月2回 35,200円（税込・1回あたり17,600円）",
+     "count": 2,
+     "minutes": 90,
+     "price": 35200
+    },
+    {
+     "label": "月額プラン 90分 / 月4回 55,000円（税込・1回あたり13,750円）",
+     "count": 4,
+     "minutes": 90,
+     "price": 55000
+    },
+    {
+     "label": "月額プラン 90分 / 月6回 75,900円（税込・1回あたり12,650円）",
+     "count": 6,
+     "minutes": 90,
+     "price": 75900
+    },
+    {
+     "label": "月額プラン 90分 / 月8回 96,800円（税込・1回あたり12,100円）",
+     "count": 8,
+     "minutes": 90,
+     "price": 96800
+    },
+    {
+     "label": "回数券プラン 5回券 60,500円（税込・1回あたり12,100円・有効期限3ヶ月間）",
+     "count": 5,
+     "minutes": null,
+     "price": 60500,
+     "memo": "回数券の1回の時間の記載なし"
+    },
+    {
+     "label": "回数券プラン 10回券 115,000円（税込・1回あたり11,500円・有効期限6ヶ月間）",
+     "count": 10,
+     "minutes": null,
+     "price": 115000,
+     "memo": "回数券の1回の時間の記載なし"
+    },
+    {
+     "label": "回数券プラン 15回券 165,000円（税込・1回あたり11,000円・有効期限9ヶ月間）",
+     "count": 15,
+     "minutes": null,
+     "price": 165000,
+     "memo": "回数券の1回の時間の記載なし"
+    }
+   ],
+   "plans_memo": "月額プラン限定オプション（サクッとトレーニング45分5,000円・サクッとエステ）はオプションのため除外",
+   "fee": {
+    "text": "入会金16,500円（税込）→ 体験レッスン当日入会で無料（2026年12月31日まで）",
+    "prices": [
+     16500,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験レッスン8,800円（税込）→ 体験レッスン当日入会で無料（2026年12月31日まで）",
+    "prices": [
+     8800,
+     0
+    ],
+    "src": "https://qualitas-kagurazaka.com/price/"
+   },
+   "trial_src": "https://qualitas-kagurazaka.com/price/",
+   "payment": {
+    "text": "クレジットカードのみ承っております（回数券プランは一括払いのみ）",
+    "kinds": [
+     "クレジットカード"
+    ],
+    "src": "https://qualitas-kagurazaka.com/"
+   },
+   "rental": {
+    "text": "レンタルウェア、シューズ、タオル、靴下、ミネラルウォーター、セッション後のプロテインをすべて無料で提供",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://qualitas-kagurazaka.com/"
+   },
+   "campaign": {
+    "text": "体験レッスン当日入会で体験レッスン8,800円→無料・入会金16,500円→無料（総額25,300円分）",
+    "src": "https://qualitas-kagurazaka.com/price/",
+    "until": "2026年12月31日まで"
+   },
+   "address_memo": "公式（店舗サイトの店舗詳細・ブランド総合サイトの店舗一覧）はいずれも「東京都新宿区神楽坂3-6 丸岡ビル 3F」。当サイトの矢来町80-14 KAGURA'S 1F は公式のどのページにも無い。沿革に「2025年06月｜QUALITAS神楽坂店リニューアルオープン」",
+   "access_memo": "店舗サイトは「飯田橋駅B3出口徒歩2分／神楽坂駅1a出口徒歩6分／牛込神楽坂駅1a出口徒歩4分」、ブランド総合サイトの店舗一覧は「飯田橋駅徒歩2分／牛込神楽坂駅徒歩5分／神楽坂駅徒歩8分」で、公式の中で分数が食い違う。店舗サイトの値を採用"
+  },
+  "/gyms/qualitas/minamiaoyama": {
+   "src": "https://qualitas-conditioning.com/studio/minamiaoyama/",
+   "price_src": "https://qualitas-conditioning.com/studio/minamiaoyama/",
+   "name": "青山外苑前店",
+   "address": "東京都港区南青山2-27-11 Hilltop青山 2階",
+   "access": "外苑前駅「1a出口」徒歩１分／表参道駅「A4出口」徒歩９分",
+   "hours": "9:00 〜 21:30 （20:00最終受付）",
+   "closed": "年末年始（12月31日 〜 1月2日）",
+   "plans": [
+    {
+     "label": "月額プラン Premium Plan（90分 × 月8回）月額96,800円（税込・1回あたり12,100円）",
+     "count": 8,
+     "minutes": 90,
+     "price": 96800
+    },
+    {
+     "label": "月額プラン Advance Plan（90分 × 月6回）月額75,900円（税込・1回あたり12,650円）",
+     "count": 6,
+     "minutes": 90,
+     "price": 75900
+    },
+    {
+     "label": "月額プラン Basic Plan（90分 × 月4回）月額55,000円（税込・1回あたり13,750円）",
+     "count": 4,
+     "minutes": 90,
+     "price": 55000
+    },
+    {
+     "label": "月額プラン 2Times Plan（90分 × 月2回）月額35,200円（税込・1回あたり17,600円）",
+     "count": 2,
+     "minutes": 90,
+     "price": 35200
+    }
+   ],
+   "fee": {
+    "text": "入会金55,000円（税込）※当日入会で33,000円",
+    "prices": [
+     55000,
+     33000
+    ]
+   },
+   "trial": {
+    "text": "体験レッスン8,800円（税込）※当日入会で無料",
+    "prices": [
+     8800,
+     0
+    ],
+    "src": "https://qualitas-conditioning.com/studio/minamiaoyama/"
+   },
+   "trial_src": "https://qualitas-conditioning.com/studio/minamiaoyama/",
+   "payment": null,
+   "payment_src": "https://qualitas-conditioning.com/faq/",
+   "payment_memo": "ブランド総合サイト（店舗ページ・FAQ）に支払い方法の記載なし。神楽坂店サイトの「クレジットカードのみ」は他店のため流用しない",
+   "rental": {
+    "text": "すべてのプランについてくる無料サービス：レンタルフルセット（レンタルウェア（上下）、タオル、レンタルシューズ、ミネラルウォーター）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://qualitas-conditioning.com/price-plan/"
+   },
+   "campaign": {
+    "text": "体験レッスン当日入会で体験レッスン8,800円→無料・入会金55,000→33,000円",
+    "src": "https://qualitas-conditioning.com/studio/minamiaoyama/",
+    "until": null
+   },
+   "address_memo": "店舗ページに載る公式サイト https://qualitas-aoyama-gaienmae.com/ は 2026-12-25 に DNS 解決できず取得不可。ブランド総合サイトの店舗ページと店舗一覧の値"
+  },
+  "/gyms/qualitas/waseda": {
+   "src": "https://kirei-qualitas.com/",
+   "price_src": "https://kirei-qualitas.com/price-system/",
+   "name": "Kirei by QUALITAS早稲田店",
+   "name_mismatch": true,
+   "name_memo": "公式の店名は「Kirei by QUALITAS早稲田店」（女性専用セミパーソナルジム・別サイト kirei-qualitas.com）。ブランド総合サイト qualitas-conditioning.com の店舗一覧には無い（沿革に「2021年11月｜Kirei by QUALITAS早稲田店オープン」）",
+   "address": "東京都新宿区馬場下町61-4 長谷部第11ビル5階",
+   "access": "東京メトロ東西線「早稲田駅」徒歩1分",
+   "hours": "平日 10:00 〜 22:00 / 土日祝 9:00 〜 21:00",
+   "closed": "年末年始",
+   "plans": [
+    {
+     "label": "月４回プラン 月額24,200円（税込・1回あたり6,050円）セミパーソナル",
+     "count": 4,
+     "minutes": 50,
+     "price": 24200,
+     "memo": "女性専用セミパーソナル（専用ブースでのレッスン）。50分はトップ・料金ページの比較表の「レッスン時間 50分」"
+    },
+    {
+     "label": "月６回プラン 月額31,900円（税込・1回あたり5,317円）セミパーソナル",
+     "count": 6,
+     "minutes": 50,
+     "price": 31900,
+     "memo": "女性専用セミパーソナル（専用ブースでのレッスン）。50分はトップ・料金ページの比較表の「レッスン時間 50分」"
+    },
+    {
+     "label": "月８回プラン 月額38,500円（税込・1回あたり4,813円）セミパーソナル",
+     "count": 8,
+     "minutes": 50,
+     "price": 38500,
+     "memo": "女性専用セミパーソナル（専用ブースでのレッスン）。50分はトップ・料金ページの比較表の「レッスン時間 50分」"
+    },
+    {
+     "label": "単発チケット（会員様限定）1回5,500円（税込）",
+     "count": 1,
+     "minutes": 50,
+     "price": 5500
+    }
+   ],
+   "plans_memo": "料金ページの見出しは「月4回・6回・8回・通い放題の4つのプラン」だが、表に通い放題プランの金額は無い",
+   "fee": {
+    "text": "入会金16,500円（税込）→ 体験レッスン当日入会で無料",
+    "prices": [
+     16500,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験レッスン5,500円（税込）→ 体験レッスン当日入会で無料",
+    "prices": [
+     5500,
+     0
+    ],
+    "src": "https://kirei-qualitas.com/price-system/"
+   },
+   "trial_src": "https://kirei-qualitas.com/price-system/",
+   "payment": {
+    "text": "会費はすべて、お客様のクレジットカードからの自動御引き落とし",
+    "kinds": [
+     "クレジットカード"
+    ],
+    "src": "https://kirei-qualitas.com/questions/"
+   },
+   "rental": {
+    "text": "レンタルウェア（上下）、タオル、レンタルシューズ、ミネラルウォーターを無料で提供",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://kirei-qualitas.com/price-system/"
+   },
+   "campaign": {
+    "text": "体験レッスン当日入会で体験レッスン5,500円→無料・入会金16,500円→無料・初月会費から10,000円割引",
+    "src": "https://kirei-qualitas.com/price-system/",
+    "until": null,
+    "memo": "お得額の合計がトップでは「総額32,000円分」、料金ページでは「総額30,800円分」と食い違う"
+   }
+  }
+ }
+}

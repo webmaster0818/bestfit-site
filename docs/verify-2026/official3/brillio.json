@@ -1,0 +1,110 @@
+{
+ "brand": "brillio",
+ "list_url": "https://brillio-gym.com/",
+ "common": {
+  "price_src": "https://brillio-gym.com/plan",
+  "plans": [
+   {
+    "label": "月8回コース 合計66,000円（1回7,500円・税込8,250円）",
+    "count": 8,
+    "minutes": 50,
+    "price": 66000
+   },
+   {
+    "label": "月6回コース 合計52,800円（1回8,000円・税込8,800円）",
+    "count": 6,
+    "minutes": 50,
+    "price": 52800
+   },
+   {
+    "label": "月4回コース 合計37,400円（1回8,500円・税込9,350円）",
+    "count": 4,
+    "minutes": 50,
+    "price": 37400
+   },
+   {
+    "label": "月2回コース 合計19,800円（1回9,000円・税込9,900円）",
+    "count": 2,
+    "minutes": 50,
+    "price": 19800
+   }
+  ],
+  "fee": {
+   "text": "入会金 通常33,000円(税込)→無料（無料キャンペーン実施中）",
+   "prices": [
+    33000,
+    0
+   ],
+   "fix": "通常33,000円を主にし、「無料キャンペーン実施中」を添える"
+  },
+  "trial": {
+   "text": "体験レッスン 通常5,500円(税込)→無料（無料キャンペーン実施中）",
+   "prices": [
+    5500,
+    0
+   ],
+   "src": "https://brillio-gym.com/plan",
+   "fix": "通常5,500円を主にし、「無料キャンペーン実施中」を添える"
+  },
+  "trial_src": "https://brillio-gym.com/plan",
+  "payment": {
+   "text": "クレジットカード・現金払い・口座振替",
+   "kinds": [
+    "クレジットカード",
+    "現金",
+    "口座振替"
+   ],
+   "src": "https://brillio-gym.com/plan"
+  },
+  "payment_src": "https://brillio-gym.com/plan",
+  "rental": {
+   "text": "ウェアレンタルすべて無料（ウェア・ハーフパンツ・ソックス・シューズ・タオル）",
+   "items": {
+    "ウェア": "無料",
+    "シューズ": "無料",
+    "タオル": "無料"
+   },
+   "src": "https://brillio-gym.com/plan"
+  },
+  "rental_src": "https://brillio-gym.com/plan",
+  "campaign": {
+   "text": "入会金 通常33,000円→無料・体験レッスン 通常5,500円→無料（無料キャンペーン実施中）",
+   "src": "https://brillio-gym.com/plan",
+   "until": null
+  }
+ },
+ "stores": {
+  "/gyms/brillio/kawaguchi": {
+   "src": "https://brillio-gym.com/nishikawaguchi",
+   "name": "西川口店",
+   "address": "埼玉県川口市西川口1丁目20-21 西川口第一共同ビル2階一部",
+   "hours": "10:00 ~22:00",
+   "closed": "不定休",
+   "access": "西川口駅西口から徒歩3分",
+   "name_memo": "当サイトの店名「西川口店」・住所（西川口1-20-21）は公式の西川口店（/nishikawaguchi）。公式には別に川口店（幸町2-15-2・/kawaguchi）がある。当サイトのURLスラッグ kawaguchi は西川口店を指す"
+  },
+  "/gyms/brillio/omiya": {
+   "src": "https://brillio-gym.com/oomiya",
+   "name": "大宮店",
+   "address": "埼玉県さいたま市大宮区高鼻町1-56 氷川の杜501",
+   "hours": "10:00 ~22:00",
+   "closed": "木曜日",
+   "access": "大宮駅東口から徒歩7分"
+  },
+  "/gyms/brillio/tokorozawa": {
+   "src": "https://brillio-gym.com/tokorozawa",
+   "name": "所沢店",
+   "address": "埼玉県所沢市元町２１－１７ Ｈ－ＳＱＵＡＲＥ元町２０１",
+   "hours": "10:00 ~22:00",
+   "closed": "不定休",
+   "access": "所沢駅西口から徒歩9分",
+   "hours_memo": "定休日は店舗ページの「不定休」を採った。公式トップ・/plan の店舗一覧では「木曜日」で、公式の中で食い違う"
+  },
+  "/gyms/brillio/urawa": {
+   "status": "closed",
+   "src": "https://brillio-gym.com/",
+   "evidence": "公式の店舗一覧：西川口店・川口店・大宮店・所沢店・南浦和店",
+   "memo": "公式トップ・/plan の店舗一覧（西川口店・川口店・大宮店・所沢店・南浦和店）とメニューに浦和店が無い。当サイトの住所（東仲町25-11）も公式サイト内に無い。閉店の告知は保存したページに無い（2026-12-25確認）"
+  }
+ }
+}

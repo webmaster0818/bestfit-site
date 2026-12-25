@@ -3,12 +3,14 @@
  "kubun": "③その他",
  "stores": {
   "/gyms/bazooka/jiyugaoka": "https://www.studiobazooka.com/jiyugaoka/",
-  "/gyms/bazooka/toritsuuniv": "https://www.studiobazooka.com/access/",
+  "/gyms/bazooka/toritsuuniv": "https://www.studiobazooka.com/toritsudai",
   "/gyms/bazooka/shibuya": "https://www.studiobazooka.com/shibuya/",
   "/gyms/bazooka/nakano": "https://www.studiobazooka.com/nakano-kita/"
  },
  "extra": [
+  "https://www.studiobazooka.com/access/",
   "https://www.studiobazooka.com/course/",
+  "https://www.studiobazooka.com/faq",
   "https://www.studiobazooka.com/plan/"
  ],
  "list_url": "https://www.studiobazooka.com/access/",

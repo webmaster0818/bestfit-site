@@ -5,7 +5,10 @@
   "/gyms/functionjunction/yoto": "https://functionjunction.info/",
   "/gyms/functionjunction/tomaturi": "https://functionjunction.info/"
  },
- "extra": [],
+ "extra": [
+  "https://functionjunction.info/%e6%96%99%e9%87%91%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0/",
+  "https://functionjunction.info/%e3%82%88%e3%81%8f%e3%81%82%e3%82%8b%e8%b3%aa%e5%95%8f/"
+ ],
  "list_url": "https://functionjunction.info/",
  "skip_unmatched": true,
  "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",

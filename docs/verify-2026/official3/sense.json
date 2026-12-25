@@ -1,0 +1,378 @@
+{
+ "brand": "sense",
+ "list_url": "https://sense-bodydesign.jp/shoplist.html",
+ "common": {
+  "fee": {
+   "text": "入会金 通常22,000円（税込）。当日のご入会で11,000円",
+   "prices": [
+    22000,
+    11000
+   ]
+  },
+  "trial": {
+   "text": "初回体験料 40分 4,400円（税込）。当日のご入会で50%OFFの2,200円",
+   "prices": [
+    4400,
+    2200
+   ]
+  }
+ },
+ "stores": {
+  "/gyms/sense/ekimaeten": {
+   "src": "https://sense-bodydesign.jp/ekimae_access.html",
+   "name": "川崎駅前店",
+   "address": "神奈川県川崎市川崎区砂子2-4-20ニュータケウチビル401",
+   "hours": "全日 7：00 - 23：00",
+   "closed": "なし",
+   "access": "",
+   "price_src": "https://sense-bodydesign.jp/price_ekimae.html",
+   "trial_src": "https://sense-bodydesign.jp/price_ekimae.html",
+   "plans": [
+    {
+     "label": "月会員 4回コース（1回60分×4回）32,000円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 32000
+    },
+    {
+     "label": "月会員 8回コース（1回60分×8回）60,000円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 60000
+    },
+    {
+     "label": "月会員（デイタイム） 4回コース（1回60分×4回）28,000円（税込）・平日13:00～17:00",
+     "count": 4,
+     "minutes": 60,
+     "price": 28000
+    },
+    {
+     "label": "月会員（デイタイム） 8回コース（1回60分×8回）54,400円（税込）・平日13:00～17:00",
+     "count": 8,
+     "minutes": 60,
+     "price": 54400
+    },
+    {
+     "label": "チケット会員 30分コース 1回 5,800円（税込）",
+     "count": 1,
+     "minutes": 30,
+     "price": 5800
+    },
+    {
+     "label": "チケット会員 30分コース 5回 29,000円→27,500円（税込）",
+     "count": 5,
+     "minutes": 30,
+     "price": 27500
+    },
+    {
+     "label": "チケット会員 30分コース 11回 63,800円→58,300円（税込）",
+     "count": 11,
+     "minutes": 30,
+     "price": 58300
+    },
+    {
+     "label": "チケット会員 60分コース 1回 8,800円（税込）",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "チケット会員 60分コース 5回 44,000円→42,500円（税込）",
+     "count": 5,
+     "minutes": 60,
+     "price": 42500
+    },
+    {
+     "label": "チケット会員 60分コース 11回 96,800円→91,300円（税込）",
+     "count": 11,
+     "minutes": 60,
+     "price": 91300
+    },
+    {
+     "label": "チケット会員 90分コース 1回 12,800円（税込）",
+     "count": 1,
+     "minutes": 90,
+     "price": 12800
+    },
+    {
+     "label": "チケット会員 90分コース 5回 64,000円→62,500円（税込）",
+     "count": 5,
+     "minutes": 90,
+     "price": 62500
+    },
+    {
+     "label": "チケット会員 90分コース 11回 140,800円→135,300円（税込）",
+     "count": 11,
+     "minutes": 90,
+     "price": 135300
+    },
+    {
+     "label": "2ヶ月短期集中コース（60分×16回）190,000円→178,000円（税込）",
+     "count": 16,
+     "minutes": 60,
+     "price": 190000
+    }
+   ],
+   "plans_memo": "セミパーソナル（ペア・3名・4名）・ゴルフコンディショニング・酸素カプセル・ボディケア・回復屋は除外",
+   "payment": {
+    "text": "現金、クレジットカード、PayPayがご利用頂けます。（料金ページ）。入会案内ページは「お支払い方法は現金またはクレジットカードをお選びいただけます」",
+    "kinds": [
+     "現金",
+     "クレジットカード",
+     "PayPay"
+    ]
+   },
+   "payment_src": "https://sense-bodydesign.jp/price_ekimae.html",
+   "rental": {
+    "text": "プロテイン￥250、BCAA￥200、ウェアー上下、シューズ、タオル無料レンタル（手ぶらでお越しください。）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://sense-bodydesign.jp/price_ekimae.html"
+   },
+   "campaign": {
+    "text": "2ヶ月短期集中コース 190,000円→178,000円（税込）。モニター会員価格107,800円（掲載協力・週2回が条件）",
+    "src": "https://sense-bodydesign.jp/fastcourse.html",
+    "until": null
+   },
+   "access_memo": "公式の店舗ページ・店舗一覧に最寄り駅・徒歩分の記載なし"
+  },
+  "/gyms/sense/honten": {
+   "src": "https://sense-bodydesign.jp/honten.html",
+   "name": "川崎本店",
+   "address": "神奈川県川崎市川崎区藤崎4-33-7",
+   "hours": "月曜～金曜 10：00 - 21：00 土曜・祝日 10：00 - 18：00",
+   "closed": "日曜日",
+   "access": "",
+   "price_src": "https://sense-bodydesign.jp/price.html",
+   "trial_src": "https://sense-bodydesign.jp/price.html",
+   "plans": [
+    {
+     "label": "月会員 4回コース（1回60分×4回）28,000円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 28000
+    },
+    {
+     "label": "月会員 8回コース（1回60分×8回）52,000円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 52000
+    },
+    {
+     "label": "月会員（デイタイム） 4回コース（1回60分×4回）25,200円（税込）・平日13:00～17:00",
+     "count": 4,
+     "minutes": 60,
+     "price": 25200
+    },
+    {
+     "label": "月会員（デイタイム） 8回コース（1回60分×8回）48,000円（税込）・平日13:00～17:00",
+     "count": 8,
+     "minutes": 60,
+     "price": 48000
+    },
+    {
+     "label": "チケット会員 30分コース 1回 4,500円（税込）",
+     "count": 1,
+     "minutes": 30,
+     "price": 4500
+    },
+    {
+     "label": "チケット会員 30分コース 5回 22,500円→21,500円（税込）",
+     "count": 5,
+     "minutes": 30,
+     "price": 21500
+    },
+    {
+     "label": "チケット会員 30分コース 11回 49,500円→44,000円（税込）",
+     "count": 11,
+     "minutes": 30,
+     "price": 44000
+    },
+    {
+     "label": "チケット会員 60分コース 1回 8,000円（税込）",
+     "count": 1,
+     "minutes": 60,
+     "price": 8000
+    },
+    {
+     "label": "チケット会員 60分コース 5回 40,000円→39,000円（税込）",
+     "count": 5,
+     "minutes": 60,
+     "price": 39000
+    },
+    {
+     "label": "チケット会員 60分コース 11回 88,000円→82,500円（税込）",
+     "count": 11,
+     "minutes": 60,
+     "price": 82500
+    },
+    {
+     "label": "チケット会員 90分コース 1回 11,000円（税込）",
+     "count": 1,
+     "minutes": 90,
+     "price": 11000
+    },
+    {
+     "label": "チケット会員 90分コース 5回 55,000円→53,500円（税込）",
+     "count": 5,
+     "minutes": 90,
+     "price": 53500
+    },
+    {
+     "label": "チケット会員 90分コース 11回 121,000円→115,500円（税込）",
+     "count": 11,
+     "minutes": 90,
+     "price": 115500
+    },
+    {
+     "label": "2ヶ月短期集中コース（60分×16回）190,000円→178,000円（税込）",
+     "count": 16,
+     "minutes": 60,
+     "price": 190000
+    }
+   ],
+   "plans_memo": "セミパーソナル（ペア・3名・4名）・ゴルフコンディショニング・酸素カプセル・ボディケア・回復屋は除外",
+   "payment": {
+    "text": "現金、クレジットカード、PayPayがご利用頂けます。（料金ページ）。入会案内ページは「お支払い方法は現金またはクレジットカードをお選びいただけます」",
+    "kinds": [
+     "現金",
+     "クレジットカード",
+     "PayPay"
+    ]
+   },
+   "payment_src": "https://sense-bodydesign.jp/price.html",
+   "rental": null,
+   "campaign": {
+    "text": "2ヶ月短期集中コース 190,000円→178,000円（税込）。モニター会員価格107,800円（掲載協力・週2回が条件）",
+    "src": "https://sense-bodydesign.jp/fastcourse.html",
+    "until": null
+   },
+   "access_memo": "公式の店舗ページに最寄り駅・徒歩分の記載なし。バス案内のみ：川崎駅東口バスターミナル (1) 番のりば 川21系統 (14)番のりば 川10系統 バスで約10分 「池藤橋」下車　徒歩0分"
+  },
+  "/gyms/sense/musashikosugi": {
+   "src": "https://sense-bodydesign.jp/musashikosugi.html",
+   "name": "武蔵小杉店",
+   "address": "神奈川県川崎市中原区新丸子東1-982MOANA静2F",
+   "hours": "全日 7：00 - 23：00",
+   "closed": "なし",
+   "access": "",
+   "price_src": "https://sense-bodydesign.jp/musashi_kosugi_price.html",
+   "trial_src": "https://sense-bodydesign.jp/musashi_kosugi_price.html",
+   "plans": [
+    {
+     "label": "月会員 4回コース（1回60分×4回）32,000円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 32000
+    },
+    {
+     "label": "月会員 8回コース（1回60分×8回）60,000円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 60000
+    },
+    {
+     "label": "月会員（デイタイム） 4回コース（1回60分×4回）28,000円（税込）・平日13:00～17:00",
+     "count": 4,
+     "minutes": 60,
+     "price": 28000
+    },
+    {
+     "label": "月会員（デイタイム） 8回コース（1回60分×8回）54,400円（税込）・平日13:00～17:00",
+     "count": 8,
+     "minutes": 60,
+     "price": 54400
+    },
+    {
+     "label": "チケット会員 30分コース 1回 5,800円（税込）",
+     "count": 1,
+     "minutes": 30,
+     "price": 5800
+    },
+    {
+     "label": "チケット会員 30分コース 5回 29,000円→27,500円（税込）",
+     "count": 5,
+     "minutes": 30,
+     "price": 27500
+    },
+    {
+     "label": "チケット会員 30分コース 11回 63,800円→58,300円（税込）",
+     "count": 11,
+     "minutes": 30,
+     "price": 58300
+    },
+    {
+     "label": "チケット会員 60分コース 1回 8,800円（税込）",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "チケット会員 60分コース 5回 44,000円→42,500円（税込）",
+     "count": 5,
+     "minutes": 60,
+     "price": 42500
+    },
+    {
+     "label": "チケット会員 60分コース 11回 96,800円→91,300円（税込）",
+     "count": 11,
+     "minutes": 60,
+     "price": 91300
+    },
+    {
+     "label": "チケット会員 90分コース 1回 12,800円（税込）",
+     "count": 1,
+     "minutes": 90,
+     "price": 12800
+    },
+    {
+     "label": "チケット会員 90分コース 5回 64,000円→62.500円（税込）",
+     "count": 5,
+     "minutes": 90,
+     "price": 62500
+    },
+    {
+     "label": "チケット会員 90分コース 11回 140,800円→135.300円（税込）",
+     "count": 11,
+     "minutes": 90,
+     "price": 135300
+    },
+    {
+     "label": "2ヶ月短期集中コース（60分×16回）190,000円→178,000円（税込）",
+     "count": 16,
+     "minutes": 60,
+     "price": 190000
+    }
+   ],
+   "plans_memo": "セミパーソナル（ペア・3名・4名）・ゴルフコンディショニング・酸素カプセル・ボディケア・回復屋は除外。90分チケットの公式表記は「￥62.500」「￥135.300」（ピリオド）→62,500円・135,300円として書き写し",
+   "payment": {
+    "text": "現金、クレジットカード、PayPayがご利用頂けます。（料金ページ）。入会案内ページは「お支払い方法は現金またはクレジットカードをお選びいただけます」",
+    "kinds": [
+     "現金",
+     "クレジットカード",
+     "PayPay"
+    ]
+   },
+   "payment_src": "https://sense-bodydesign.jp/musashi_kosugi_price.html",
+   "rental": {
+    "text": "プロテイン￥250、BCAA￥200、ウェアー上下、シューズ、タオル無料レンタル（手ぶらでお越しください。）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://sense-bodydesign.jp/musashi_kosugi_price.html"
+   },
+   "campaign": {
+    "text": "2ヶ月短期集中コース 190,000円→178,000円（税込）。モニター会員価格107,800円（掲載協力・週2回が条件）",
+    "src": "https://sense-bodydesign.jp/fastcourse.html",
+    "until": null
+   },
+   "access_memo": "公式の店舗ページ・店舗一覧に最寄り駅・徒歩分の記載なし",
+   "address_memo": "店舗ページ・店舗一覧は〒211-0004、入会案内ページは〒210-0004（番地・建物は同じ）"
+  }
+ }
+}

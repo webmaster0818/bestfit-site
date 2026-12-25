@@ -1,0 +1,183 @@
+{
+ "brand": "peace",
+ "list_url": "https://www.bodymakegympeace.com/lp/",
+ "common": {
+  "price_src": "https://www.bodymakegympeace.com/lp/",
+  "plans": [
+   {
+    "label": "ライトプラン（週1回50分）8回（2ヶ月）114,400円（税込）",
+    "count": 8,
+    "minutes": 50,
+    "price": 114400
+   },
+   {
+    "label": "ライトプラン（週1回50分）12回（3ヶ月）168,960円（税込）",
+    "count": 12,
+    "minutes": 50,
+    "price": 168960
+   },
+   {
+    "label": "ライトプラン（週1回50分）16回（4ヶ月）221,760円（税込）",
+    "count": 16,
+    "minutes": 50,
+    "price": 221760
+   },
+   {
+    "label": "ベーシックプラン（週2回50分）16回（2ヶ月）205,920円（税込）",
+    "count": 16,
+    "minutes": 50,
+    "price": 205920
+   },
+   {
+    "label": "ベーシックプラン（週2回50分）24回（3ヶ月）303,600円（税込）",
+    "count": 24,
+    "minutes": 50,
+    "price": 303600
+   },
+   {
+    "label": "ベーシックプラン（週2回50分）32回（4ヶ月）397,760円（税込）",
+    "count": 32,
+    "minutes": 50,
+    "price": 397760
+   },
+   {
+    "label": "コンプリートプラン（週2回80分）16回（2ヶ月）308,880円（税込）",
+    "count": 16,
+    "minutes": 80,
+    "price": 308880
+   },
+   {
+    "label": "コンプリートプラン（週2回80分）24回（3ヶ月）456,720円（税込）",
+    "count": 24,
+    "minutes": 80,
+    "price": 456720
+   },
+   {
+    "label": "コンプリートプラン（週2回80分）32回（4ヶ月）600,160円（税込）",
+    "count": 32,
+    "minutes": 80,
+    "price": 600160
+   },
+   {
+    "label": "ペア・ベーシックプラン（週2回50分）16回（2ヶ月）297,440円（税込）・2人分",
+    "count": 16,
+    "minutes": 50,
+    "price": 297440
+   },
+   {
+    "label": "ペア・ベーシックプラン（週2回50分）24回（3ヶ月）440,880円（税込）・2人分",
+    "count": 24,
+    "minutes": 50,
+    "price": 440880
+   },
+   {
+    "label": "ペア・ベーシックプラン（週2回50分）32回（4ヶ月）580,800円（税込）・2人分",
+    "count": 32,
+    "minutes": 50,
+    "price": 580800
+   },
+   {
+    "label": "ペア・コンプリートプラン（週2回80分）16回（2ヶ月）380,160円（税込）・2人分",
+    "count": 16,
+    "minutes": 80,
+    "price": 380160
+   },
+   {
+    "label": "ペア・コンプリートプラン（週2回80分）24回（3ヶ月）562,320円（税込）・2人分",
+    "count": 24,
+    "minutes": 80,
+    "price": 562320
+   },
+   {
+    "label": "ペア・コンプリートプラン（週2回80分）32回（4ヶ月）739,200円（税込）・2人分",
+    "count": 32,
+    "minutes": 80,
+    "price": 739200
+   }
+  ],
+  "fee": {
+   "text": "入会金 一律33,000円（税込）。ペアの場合はそれぞれに入会金。キャンペーン等でお得になる場合あり",
+   "prices": [
+    33000
+   ]
+  },
+  "trial": {
+   "text": "無料カウンセリングに合わせて無料体験も希望される場合は事前に申し込み（無料体験）",
+   "prices": [
+    0
+   ],
+   "src": "https://www.bodymakegympeace.com/lp/"
+  },
+  "trial_src": "https://www.bodymakegympeace.com/lp/",
+  "payment": {
+   "text": "原則 銀行振り込み・クレジット決済（分割もあり）。ほかに月謝払い・継続課金も相談可（Visa、Mastercard、JCB、American Express、Diners Club対応可能 ※分割はVISA、Mastercardのみ）",
+   "kinds": [
+    "銀行振込",
+    "クレジットカード",
+    "分割・ローン"
+   ]
+  },
+  "payment_src": "https://www.bodymakegympeace.com/lp/",
+  "rental": {
+   "text": "シューズとミネラルウォーターは無料、ウェアだけご持参でOK",
+   "items": {
+    "シューズ": "無料"
+   }
+  },
+  "campaign": {
+   "text": "各店舗5名様限定 入会キャンペーン実施中（内容・金額は料金ページの画像のみで、画面の文字では読めない）。LPにはモニター会員の特別価格（条件付き）もあり",
+   "src": "https://peace.hp.peraichi.com/price",
+   "until": null
+  }
+ },
+ "stores": {
+  "/gyms/peace/hakata": {
+   "src": "https://www.bodymakegympeace.com/lp/",
+   "name": "博多店",
+   "address": "福岡県福岡市博多区博多駅南1丁目7-14 ボイス博多ビル608号",
+   "access": "JR鹿児島本線 博多駅 徒歩6分／福岡市地下鉄空港線 博多駅 徒歩7分",
+   "hours": "朝7時～夜23時まで営業",
+   "closed": null,
+   "hours_memo": "公式LPの「通いやすさへのこだわり」に全店舗共通として「朝7時～夜23時まで営業」。店舗別の営業時間・定休日の記載なし",
+   "address_memo": "公式は「博多区博多駅南1丁目7-14 ボイス博多ビル608号」。当サイトは「博多駅前1-7-14」（区名なし・町名が駅前）。公式LPの他店に博多駅前1-7-14は無い"
+  },
+  "/gyms/peace/hiroshima": {
+   "src": "https://www.bodymakegympeace.com/lp/",
+   "name": "広島店",
+   "address": "広島県広島市東区光町1-17-9 飯田ビル103号",
+   "access": "JR山陽本線 広島駅 徒歩9分／広島電鉄本線 猿猴橋町駅 徒歩10分／広島電鉄本線 的場町駅 徒歩13分",
+   "hours": "朝7時～夜23時まで営業",
+   "closed": null,
+   "hours_memo": "公式LPの「通いやすさへのこだわり」に全店舗共通として「朝7時～夜23時まで営業」。店舗別の営業時間・定休日の記載なし"
+  },
+  "/gyms/peace/kurume": {
+   "src": "https://www.bodymakegympeace.com/lp/",
+   "name": "久留米店",
+   "address": "福岡県久留米市諏訪野町2300-7 小川ビル1階",
+   "access": "西鉄天神大牟田線 西鉄久留米駅 徒歩8分／西鉄天神大牟田線 花畑駅 徒歩13分",
+   "hours": "朝7時～夜23時まで営業",
+   "closed": null,
+   "hours_memo": "公式LPの「通いやすさへのこだわり」に全店舗共通として「朝7時～夜23時まで営業」。店舗別の営業時間・定休日の記載なし",
+   "access_memo": "公式に「※無料駐車場完備」"
+  },
+  "/gyms/peace/nakagawa": {
+   "src": "https://www.bodymakegympeace.com/lp/",
+   "name": "那珂川店",
+   "address": "福岡県那珂川市中原1-30 Link/F2",
+   "access": "博多南線 博多南駅 徒歩6分",
+   "hours": "朝7時～夜23時まで営業",
+   "closed": null,
+   "hours_memo": "公式LPの「通いやすさへのこだわり」に全店舗共通として「朝7時～夜23時まで営業」。店舗別の営業時間・定休日の記載なし",
+   "access_memo": "公式に「※無料駐車場完備」"
+  },
+  "/gyms/peace/tenjin": {
+   "src": "https://www.bodymakegympeace.com/lp/",
+   "name": "天神店",
+   "address": "福岡県福岡市中央区天神3丁目6－30 天神ふじビル102号、202号、301号",
+   "access": "西鉄大牟田線 福岡（天神）駅北口 徒歩6分／西鉄バス 天神北口 徒歩4分",
+   "hours": "朝7時～夜23時まで営業",
+   "closed": null,
+   "hours_memo": "公式LPの「通いやすさへのこだわり」に全店舗共通として「朝7時～夜23時まで営業」。店舗別の営業時間・定休日の記載なし"
+  }
+ }
+}

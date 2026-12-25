@@ -1,0 +1,26 @@
+{
+ "/gyms/palms/kyoto": {
+  "分類": "確認できない",
+  "要点": "公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）"
+ },
+ "/gyms/palms/roppongi": {
+  "分類": "確認できない",
+  "要点": "公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）"
+ },
+ "/gyms/palms/shibuya": {
+  "分類": "確認できない",
+  "要点": "公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）"
+ },
+ "/gyms/palms/shinjuku": {
+  "分類": "確認できない",
+  "要点": "公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）"
+ },
+ "/gyms/palms/shonan": {
+  "分類": "確認できない",
+  "要点": "公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）"
+ },
+ "/gyms/palms/takatsuki": {
+  "分類": "確認できない",
+  "要点": "公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）"
+ }
+}

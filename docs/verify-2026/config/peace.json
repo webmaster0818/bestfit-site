@@ -1,0 +1,17 @@
+{
+ "brand": "peace",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/peace/hakata": "https://www.bodymakegympeace.com/lp/",
+  "/gyms/peace/tenjin": "https://www.bodymakegympeace.com/lp/",
+  "/gyms/peace/nakagawa": "https://www.bodymakegympeace.com/lp/",
+  "/gyms/peace/kurume": "https://www.bodymakegympeace.com/lp/",
+  "/gyms/peace/hiroshima": "https://www.bodymakegympeace.com/lp/"
+ },
+ "extra": [
+  "https://peace.hp.peraichi.com/price"
+ ],
+ "list_url": "https://www.bodymakegympeace.com/lp/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（www.bodymakegympeace.com はトップが /lp/ へ301。LP内のアクセス欄に全5店の住所・最寄り）。robots.txt は存在せず（/robots.txt も /lp/ へ301）、AIエージェント・全体の不許可なし"
+}

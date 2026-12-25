@@ -30,7 +30,7 @@ def days(s):
     if not s: return None
     if "不定" in s: return {"不定休"}
     if re.search(r"なし|無休|無し", s): return set()
-    s = re.sub(r"(定休日?|休館日?|休業日?|休み)[:：]?", "", s).replace("平日", "月火水木金")
+    s = re.sub(r"(定休日?|休館日?|休業日?|休み)[:：]?", "", s).replace("平日", "月火水木金").replace("曜日", "").replace("曜", "")
     return {c for c in s if c in DOW}
 BRANDS = {"visa": ["visa"], "mast": ["master"], "jcb": ["jcb"], "amer": ["amex", "american", "アメックス", "アメリカン"],
           "amex": ["amex", "american", "アメックス", "アメリカン"], "dine": ["diners", "ダイナース"]}

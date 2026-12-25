@@ -1,0 +1,79 @@
+{
+ "brand": "chicken",
+ "list_url": "https://chicken-gym.jp/",
+ "common": {
+  "price_src": "https://chicken-gym.jp/",
+  "plans": [
+   {
+    "label": "月額制プラン 2回 / 月 ¥18,900（1回あたり ¥9,450・1回50分）",
+    "count": 2,
+    "minutes": 50,
+    "price": 18900,
+    "memo": "税込・税別の表記なし"
+   },
+   {
+    "label": "月額制プラン 4回 / 月 ¥29,700（1回あたり ¥7,425・1回50分）",
+    "count": 4,
+    "minutes": 50,
+    "price": 29700,
+    "memo": "税込・税別の表記なし"
+   },
+   {
+    "label": "月額制プラン 6回 / 月 ¥39,600（1回あたり ¥6,600・1回50分）",
+    "count": 6,
+    "minutes": 50,
+    "price": 39600,
+    "memo": "税込・税別の表記なし"
+   }
+  ],
+  "fee": {
+   "text": "入会金 ¥35,000（税込・税別の表記なし）",
+   "prices": [
+    35000
+   ],
+   "memo": "税込・税別の表記なし"
+  },
+  "trial": null,
+  "trial_src": "https://chicken-gym.jp/",
+  "payment": null,
+  "payment_src": "https://chicken-gym.jp/",
+  "rental": {
+   "text": "プランに含まれるもの：レンタル品（ウェア・シューズ・靴下）",
+   "items": {
+    "ウェア": "無料",
+    "シューズ": "無料"
+   },
+   "src": "https://chicken-gym.jp/"
+  },
+  "rental_src": "https://chicken-gym.jp/"
+ },
+ "stores": {
+  "/gyms/chicken/ikebukuro": {
+   "src": "https://chicken-gym.jp/",
+   "name": "池袋店",
+   "address": "東京都豊島区東池袋1-21-13 aune池袋 11F",
+   "access": "",
+   "hours": "",
+   "closed": null,
+   "hours_memo": "公式に池袋店のアクセス・営業時間・定休日の記載なし（店舗一覧は住所のみ）"
+  },
+  "/gyms/chicken/machida": {
+   "status": "closed",
+   "src": "https://chicken-gym.jp/",
+   "evidence": "公式の店舗一覧：池袋店",
+   "memo": "公式サイト（chicken-gym.jp・1ページのみ）の店舗一覧は池袋店だけで、町田店の記載が無い。閉店の告知も無い（2026-12-25確認）"
+  },
+  "/gyms/chicken/okayama": {
+   "status": "closed",
+   "src": "https://chicken-gym.jp/",
+   "evidence": "公式の店舗一覧：池袋店",
+   "memo": "公式サイト（chicken-gym.jp・1ページのみ）の店舗一覧は池袋店だけで、岡山店の記載が無い。閉店の告知も無い（2026-12-25確認）"
+  },
+  "/gyms/chicken/shinsaibashi": {
+   "status": "closed",
+   "src": "https://chicken-gym.jp/",
+   "evidence": "公式の店舗一覧：池袋店",
+   "memo": "公式サイト（chicken-gym.jp・1ページのみ）の店舗一覧は池袋店だけで、心斎橋店の記載が無い。閉店の告知も無い（2026-12-25確認）"
+  }
+ }
+}

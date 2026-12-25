@@ -7,7 +7,15 @@
   "/gyms/nextgymtokyo/yoyogi": "https://www.next-gym.com/"
  },
  "extra": [
-  "https://www.next-gym.com/course/"
+  "https://www.next-gym.com/course/",
+  "https://www.next-gym.com/14167/",
+  "https://www.next-gym.com/faq/",
+  "https://www.next-gym.com/flow/",
+  "https://www.next-gym.com/company/",
+  "https://www.next-gym.com/column/3155/",
+  "https://www.next-gym.com/column/1885/",
+  "https://www.next-gym.com/column/1893/",
+  "https://www.next-gym.com/3321/"
  ],
  "list_url": "https://www.next-gym.com/",
  "note": "robots.txt にAIエージェント・店舗ページの不許可なし（2026-12-25確認）"

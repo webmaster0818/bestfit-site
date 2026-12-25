@@ -2,14 +2,15 @@
  "brand": "nextbody",
  "kubun": "③その他",
  "stores": {
-  "/gyms/nextbody/hatsukaichi": "https://nextbody-gym.com/",
-  "/gyms/nextbody/hiroshimalect": "",
-  "/gyms/nextbody/hiroshima": "https://nextbody-gym.com/"
+  "/gyms/nextbody/hatsukaichi": "https://nextbody-gym.com/hatsukaichi-youme",
+  "/gyms/nextbody/hiroshimalect": "https://nextbody-gym.com/hiroshimalect/",
+  "/gyms/nextbody/hiroshima": "https://nextbody-gym.com/hiroshima-namiki"
  },
  "extra": [
+  "https://nextbody-gym.com/",
   "https://nextbody-gym.com/price/"
  ],
  "list_url": "https://nextbody-gym.com/",
- "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式トップの内部リンクから自動割当（スラッグ／番地／店名）",
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式トップの内部リンクから自動割当（スラッグ／番地／店名） ／2026-12-25 作業者修正：公式トップの店舗情報欄の「店舗ページを見る」リンクから各店ページを割当（廿日市→/hatsukaichi-youme、LECT→/hiroshimalect/、広島店（三川町5-15）→/hiroshima-namiki＝広島並木通り本店）",
  "skip_unmatched": true
 }
