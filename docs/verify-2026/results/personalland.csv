@@ -1,0 +1,19 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/personalland/takadanobaba,高田馬場本店,③その他,店舗名,高田馬場本店,,公式に記載なし,https://www.personalland.site/access/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/personalland/takadanobaba,高田馬場本店,③その他,住所,東京都新宿区下落合2丁目6-21 サンプロビル2階,新宿区下落合2-6-21,一致,https://www.personalland.site/access/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/personalland/takadanobaba,高田馬場本店,③その他,アクセス,"高田馬場駅（JR山手線）から徒歩7分
+下落合駅（西武新宿線）から徒歩7分
+目白駅（JR山手線）から徒歩14分
+学習院下駅（都電荒川線）から徒歩15分
+中井駅（西武新宿線）から徒歩18分",,公式に記載なし,https://www.personalland.site/access/,2026-12-25,本文に同じ駅・分数が見つからない：学習院下駅15分・中井駅18分
+/gyms/personalland/takadanobaba,高田馬場本店,③その他,営業時間,"平日:10:00~22:00
+土日祝:10:00~19:00
+定休日なし
+早朝深夜のご希望は応相談",,公式に記載なし,https://www.personalland.site/access/,2026-12-25,本文に見つからない時刻：10:00・19:00・22:00
+/gyms/personalland/takadanobaba,高田馬場本店,③その他,料金プラン,"月額プラン「月2回コース」30分：9,900円","9,900円",一致,https://www.personalland.site/access/ ／ https://www.personalland.site/planandplice/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/personalland/takadanobaba,高田馬場本店,③その他,料金プラン,"月額プラン「月2回コース」60分：17,600円","17,600円",一致,https://www.personalland.site/access/ ／ https://www.personalland.site/planandplice/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/personalland/takadanobaba,高田馬場本店,③その他,料金プラン,"月額プラン「月4回コース」30分：35,200円",,公式に記載なし,https://www.personalland.site/access/ ／ https://www.personalland.site/planandplice/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/personalland/takadanobaba,高田馬場本店,③その他,料金プラン,"月額プラン「月4回コース」60分：48,000円",,公式に記載なし,https://www.personalland.site/access/ ／ https://www.personalland.site/planandplice/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/personalland/takadanobaba,高田馬場本店,③その他,料金プラン,"月額プラン「月8回コース」60分：70,400円",,公式に記載なし,https://www.personalland.site/access/ ／ https://www.personalland.site/planandplice/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/personalland/takadanobaba,高田馬場本店,③その他,料金プラン,"月額プラン「月8回コース」90分：96,000円",,公式に記載なし,https://www.personalland.site/access/ ／ https://www.personalland.site/planandplice/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/personalland/takadanobaba,高田馬場本店,③その他,体験,0円,0円,一致,https://www.personalland.site/access/ ／ https://www.personalland.site/planandplice/,2026-12-25,0円は「無料」の記載で確認

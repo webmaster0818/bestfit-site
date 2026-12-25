@@ -1,0 +1,14 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/studioaunn/odawara,小田原店,③その他,店舗名,小田原店,小田原店,一致,https://aunnsport.com/access/,2026-12-25,
+/gyms/studioaunn/odawara,小田原店,③その他,住所,神奈川県小田原市荻窪314 正和ビルみなみ2F,小田原市荻窪314,一致,https://aunnsport.com/access/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/studioaunn/odawara,小田原店,③その他,アクセス,"小田原駅（小田急、東海道線）から徒歩12分
+井細田駅（大雄山線）から徒歩分",,公式に記載なし,https://aunnsport.com/access/,2026-12-25,本文に同じ駅・分数が見つからない：小田原駅12分
+/gyms/studioaunn/odawara,小田原店,③その他,営業時間,"月・水~金曜:9:30〜21:00
+火曜:9:30〜15:00
+土曜:8:00〜21:00
+定休日:日曜・祝日",,公式に記載なし,https://aunnsport.com/access/,2026-12-25,本文に見つからない時刻：15:00・8:00・9:30
+/gyms/studioaunn/odawara,小田原店,③その他,料金プラン,"スタンダードプラン：198,000円",,公式に記載なし,https://aunnsport.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studioaunn/odawara,小田原店,③その他,料金プラン,"プレミアムヘルスプラン：248,000円",,公式に記載なし,https://aunnsport.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studioaunn/odawara,小田原店,③その他,料金プラン,"継続サポート：22,000円",,公式に記載なし,https://aunnsport.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studioaunn/odawara,小田原店,③その他,入会金,"10,000円",,公式に記載なし,https://aunnsport.com/access/,2026-12-25,
+/gyms/studioaunn/odawara,小田原店,③その他,体験,0円,0円,一致,https://aunnsport.com/access/,2026-12-25,0円は「無料」の記載で確認

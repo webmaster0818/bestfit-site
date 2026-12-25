@@ -1,0 +1,13 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/lotusmoon/shimokita,下北沢店,③その他,店舗名,下北沢店,下北沢店,一致,https://lotusmoonstudio.stripper.jp/shimokitazawa/contact/,2026-12-25,
+/gyms/lotusmoon/shimokita,下北沢店,③その他,住所,東京都世田谷区代田6-4-19 レーヴ下北沢101,世田谷区代田6-4-19,一致,https://lotusmoonstudio.stripper.jp/shimokitazawa/contact/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/lotusmoon/shimokita,下北沢店,③その他,アクセス,"下北沢駅（京王井の頭線）から徒歩3分
+新代田駅（京王井の頭線）から徒歩6分",,公式に記載なし,https://lotusmoonstudio.stripper.jp/shimokitazawa/contact/,2026-12-25,本文に同じ駅・分数が見つからない：新代田駅6分
+/gyms/lotusmoon/shimokita,下北沢店,③その他,営業時間,"月?金 11:00〜21:00
+土日祝 9:00〜17:00
+変動する場合がありますので、詳しくはお問い合わせ下さい。",,公式に記載なし,https://lotusmoonstudio.stripper.jp/shimokitazawa/contact/,2026-12-25,本文に見つからない時刻：21:00
+/gyms/lotusmoon/shimokita,下北沢店,③その他,料金プラン,"美ボディダイエットコース（16回）：136,000円","136,000円",一致,https://lotusmoonstudio.stripper.jp/shimokitazawa/contact/ ／ https://lotusmoonstudio.stripper.jp/shimokitazawa/menu/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lotusmoon/shimokita,下北沢店,③その他,料金プラン,"美ボディダイエットコース（24回）：192,000円","192,000円",一致,https://lotusmoonstudio.stripper.jp/shimokitazawa/contact/ ／ https://lotusmoonstudio.stripper.jp/shimokitazawa/menu/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lotusmoon/shimokita,下北沢店,③その他,料金プラン,"リバウンド解消サポートコース：128,000円",,公式に記載なし,https://lotusmoonstudio.stripper.jp/shimokitazawa/contact/ ／ https://lotusmoonstudio.stripper.jp/shimokitazawa/menu/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lotusmoon/shimokita,下北沢店,③その他,料金プラン,"加圧トレーニングコース：72,000円",,公式に記載なし,https://lotusmoonstudio.stripper.jp/shimokitazawa/contact/ ／ https://lotusmoonstudio.stripper.jp/shimokitazawa/menu/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lotusmoon/shimokita,下北沢店,③その他,体験,"5,000円","5,000円",一致,https://lotusmoonstudio.stripper.jp/shimokitazawa/contact/ ／ https://lotusmoonstudio.stripper.jp/shimokitazawa/menu/,2026-12-25,

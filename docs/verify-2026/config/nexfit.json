@@ -1,0 +1,13 @@
+{
+ "brand": "nexfit",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/nexfit/centers": "https://personal.nexfit-yokohama.com/access/"
+ },
+ "extra": [
+  "https://personal.nexfit-yokohama.com/price/"
+ ],
+ "list_url": "https://personal.nexfit-yokohama.com/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+}

@@ -1,0 +1,8 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,③その他,店舗名,東山公園駅店,,公式に記載なし,https://wivo-c.com/lesson/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,③その他,住所,愛知県名古屋市千種区東山通５丁目１１３番地 オークラビル2F,名古屋市千種区東山通5-113,一致,https://wivo-c.com/lesson/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,③その他,アクセス,東山公園駅（地下鉄東山線）から徒歩1分,,公式に記載なし,https://wivo-c.com/lesson/,2026-12-25,本文に同じ駅・分数が見つからない：東山公園駅1分
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,③その他,営業時間,9:30~21:00 不定休,9:30~21:00 不定休,一致,https://wivo-c.com/lesson/,2026-12-25,
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,③その他,料金プラン,"ダイエット３ヶ月コース：204,000円",,公式に記載なし,https://wivo-c.com/lesson/ ／ https://wivo-c.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,③その他,料金プラン,"ダイエット６ヶ月コース：387,600円",,公式に記載なし,https://wivo-c.com/lesson/ ／ https://wivo-c.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,③その他,体験,"5,000円",,公式に記載なし,https://wivo-c.com/lesson/ ／ https://wivo-c.com/price/,2026-12-25,

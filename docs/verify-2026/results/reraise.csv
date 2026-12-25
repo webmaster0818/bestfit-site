@@ -1,0 +1,14 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/reraise/sapporo,札幌店,③その他,店舗名,札幌店,札幌店,一致,http://reraisepersonal.com/,2026-12-25,
+/gyms/reraise/sapporo,札幌店,③その他,住所,北海道札幌市中央区南１５条西７丁目２-１１ ラフィナート山鼻 102,札幌市中央区南15,一致,http://reraisepersonal.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/reraise/sapporo,札幌店,③その他,アクセス,"静修学園前駅から徒歩2分
+行啓通駅から徒歩4分",,公式に記載なし,http://reraisepersonal.com/,2026-12-25,本文に同じ駅・分数が見つからない：行啓通駅4分
+/gyms/reraise/sapporo,札幌店,③その他,営業時間,"月?土:10:00〜22:00
+定休日:日曜日",,公式に記載なし,http://reraisepersonal.com/,2026-12-25,本文に見つからない時刻：10:00・22:00
+/gyms/reraise/sapporo,札幌店,③その他,料金プラン,"クイックコース月4回：15,000円","15,000円",一致,http://reraisepersonal.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/reraise/sapporo,札幌店,③その他,料金プラン,"クイックコース月8回：35,000円","35,000円",一致,http://reraisepersonal.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/reraise/sapporo,札幌店,③その他,料金プラン,"クイックコース月12回：55,000円","55,000円",一致,http://reraisepersonal.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/reraise/sapporo,札幌店,③その他,料金プラン,"スタンダードコース月4回：35,000円","35,000円",一致,http://reraisepersonal.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/reraise/sapporo,札幌店,③その他,料金プラン,"スタンダードコース月8回：65,000円","65,000円",一致,http://reraisepersonal.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/reraise/sapporo,札幌店,③その他,料金プラン,"スタンダードコース月12回：95,000円","95,000円",一致,http://reraisepersonal.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/reraise/sapporo,札幌店,③その他,体験,0円,0円,一致,http://reraisepersonal.com/,2026-12-25,0円は「無料」の記載で確認

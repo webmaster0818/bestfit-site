@@ -1,0 +1,10 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/highness/nanba,難波店,③その他,店舗名,難波店,難波店,一致,https://hqf.osaka/access/,2026-12-25,
+/gyms/highness/nanba,難波店,③その他,住所,大阪府大阪市浪速区桜川1-2-6  Zen2 401号,大阪市浪速区桜川1-2-6,一致,https://hqf.osaka/access/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/highness/nanba,難波店,③その他,アクセス,難波駅（JR）から徒歩２分,,公式に記載なし,https://hqf.osaka/access/,2026-12-25,本文に同じ駅・分数が見つからない：難波駅2分
+/gyms/highness/nanba,難波店,③その他,営業時間,年中無休:9:00~22:00,年中無休:9:00~22:00,一致,https://hqf.osaka/access/,2026-12-25,
+/gyms/highness/nanba,難波店,③その他,料金プラン,"2ヶ月モニターコース：99,000円","99,000円",一致,https://hqf.osaka/access/ ／ https://hqf.osaka/course ／ https://hqf.osaka/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/highness/nanba,難波店,③その他,料金プラン,"スタンダードコース：176,000円","176,000円",一致,https://hqf.osaka/access/ ／ https://hqf.osaka/course ／ https://hqf.osaka/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/highness/nanba,難波店,③その他,料金プラン,"3ヶ月通い放題コース：110,000円","110,000円",一致,https://hqf.osaka/access/ ／ https://hqf.osaka/course ／ https://hqf.osaka/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/highness/nanba,難波店,③その他,料金プラン,"ハードゲイナーコース：231,000円","231,000円",一致,https://hqf.osaka/access/ ／ https://hqf.osaka/course ／ https://hqf.osaka/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/highness/nanba,難波店,③その他,体験,0円,0円,一致,https://hqf.osaka/access/ ／ https://hqf.osaka/course ／ https://hqf.osaka/course/,2026-12-25,0円は「無料」の記載で確認

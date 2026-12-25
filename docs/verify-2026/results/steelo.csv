@@ -1,0 +1,15 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/steelo/sakai,堺店,③その他,店舗名,堺店,堺店,一致,https://www.steelogym.jp/gym,2026-12-25,
+/gyms/steelo/sakai,堺店,③その他,住所,大阪府堺市東区草尾768-3 オニシビル3F,堺市東区草尾768-3,一致,https://www.steelogym.jp/gym,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/steelo/sakai,堺店,③その他,アクセス,北野田駅（南海高野線）から徒歩13分,北野田駅（南海高野線）から徒歩13分,一致,https://www.steelogym.jp/gym,2026-12-25,
+/gyms/steelo/sakai,堺店,③その他,営業時間,"平日:10:00~22:00
+土祝:10:00~22:00
+定休日:日曜日","平日:10:00~22:00
+土祝:10:00~22:00
+定休日:日曜日",一致,https://www.steelogym.jp/gym,2026-12-25,
+/gyms/steelo/sakai,堺店,③その他,料金プラン,"60分2ヶ月コース：159,500円","159,500円",一致,https://www.steelogym.jp/gym ／ https://www.steelogym.jp/menu,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/steelo/sakai,堺店,③その他,料金プラン,"80分2ヶ月コース：187,000円","187,000円",一致,https://www.steelogym.jp/gym ／ https://www.steelogym.jp/menu,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/steelo/sakai,堺店,③その他,料金プラン,"60分1ヶ月コース：79,750円","79,750円",一致,https://www.steelogym.jp/gym ／ https://www.steelogym.jp/menu,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/steelo/sakai,堺店,③その他,料金プラン,"80分1ヶ月コース：107,250円","107,250円",一致,https://www.steelogym.jp/gym ／ https://www.steelogym.jp/menu,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/steelo/sakai,堺店,③その他,入会金,"22,000円","22,000円",一致,https://www.steelogym.jp/gym ／ https://www.steelogym.jp/menu,2026-12-25,
+/gyms/steelo/sakai,堺店,③その他,体験,"3,300円","3,300円",一致,https://www.steelogym.jp/gym ／ https://www.steelogym.jp/menu,2026-12-25,

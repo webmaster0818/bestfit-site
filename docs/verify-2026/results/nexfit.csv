@@ -1,0 +1,14 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/nexfit/centers,センター南店,③その他,店舗名,センター南店,センター南店,一致,https://personal.nexfit-yokohama.com/access/,2026-12-25,
+/gyms/nexfit/centers,センター南店,③その他,住所,神奈川県横浜市都筑区荏田東4丁目8-3 バースシティ港北センター南202,横浜市都筑区荏田東4-8-3,一致,https://personal.nexfit-yokohama.com/access/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/nexfit/centers,センター南店,③その他,アクセス,センター南駅（横浜市営地下鉄）から徒歩5分,センター南駅（横浜市営地下鉄）から徒歩5分,一致,https://personal.nexfit-yokohama.com/access/,2026-12-25,
+/gyms/nexfit/centers,センター南店,③その他,営業時間,"平日:9:00~21:30
+土日祝:7:00~19:30
+定休日なし",,公式に記載なし,https://personal.nexfit-yokohama.com/access/,2026-12-25,本文に見つからない時刻：19:30・21:30・9:00
+/gyms/nexfit/centers,センター南店,③その他,料金プラン,"〈初回限定?〉お試し3回チケット：29,700円","29,700円",一致,https://personal.nexfit-yokohama.com/access/ ／ https://personal.nexfit-yokohama.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nexfit/centers,センター南店,③その他,料金プラン,"［5回プラン］ウエイトトレーニング基礎習得コース：44,000円",,公式に記載なし,https://personal.nexfit-yokohama.com/access/ ／ https://personal.nexfit-yokohama.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nexfit/centers,センター南店,③その他,料金プラン,"［5回コース］【小顔矯正フェイスリフト】オールハンド筋膜リリース：49,800円",,公式に記載なし,https://personal.nexfit-yokohama.com/access/ ／ https://personal.nexfit-yokohama.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nexfit/centers,センター南店,③その他,料金プラン,"［学生割引］5回チケット：35,200円",,公式に記載なし,https://personal.nexfit-yokohama.com/access/ ／ https://personal.nexfit-yokohama.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nexfit/centers,センター南店,③その他,料金プラン,"12回チケット：114,000円",,公式に記載なし,https://personal.nexfit-yokohama.com/access/ ／ https://personal.nexfit-yokohama.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nexfit/centers,センター南店,③その他,料金プラン,"20回チケット：180,000円",,公式に記載なし,https://personal.nexfit-yokohama.com/access/ ／ https://personal.nexfit-yokohama.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nexfit/centers,センター南店,③その他,体験,"2,970円","2,970円",一致,https://personal.nexfit-yokohama.com/access/ ／ https://personal.nexfit-yokohama.com/price/,2026-12-25,

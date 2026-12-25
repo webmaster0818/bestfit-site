@@ -1,0 +1,10 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/miurajuku/otsuka,大塚店,③その他,店舗名,大塚店,大塚店,一致,https://cmb-body.net/access,2026-12-25,
+/gyms/miurajuku/otsuka,大塚店,③その他,住所,東京都豊島区北大塚2-12-6 井上ビル２０１,豊島区北大塚2-12-6,一致,https://cmb-body.net/access,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/miurajuku/otsuka,大塚店,③その他,アクセス,大塚駅（山手線）から徒歩2分,大塚駅（山手線）から徒歩2分,一致,https://cmb-body.net/access,2026-12-25,
+/gyms/miurajuku/otsuka,大塚店,③その他,営業時間,"年中無休:9:00~21:00不定休
+できるだけ皆さんのご要望に対応したいと思っています。 出勤前の早朝などご相談ください。基本的なトレーニング時間は9時~21時までです。",,公式に記載なし,https://cmb-body.net/access,2026-12-25,本文に見つからない時刻：21:00
+/gyms/miurajuku/otsuka,大塚店,③その他,料金プラン,"スペシャルチェンジコース：220,000円",,公式に記載なし,https://cmb-body.net/access ／ https://cmb-body.net/course ／ https://cmb-body.net/wp/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/miurajuku/otsuka,大塚店,③その他,料金プラン,"キープコース：75,000円",,公式に記載なし,https://cmb-body.net/access ／ https://cmb-body.net/course ／ https://cmb-body.net/wp/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/miurajuku/otsuka,大塚店,③その他,料金プラン,"単発エクササイズ：9,000円",,公式に記載なし,https://cmb-body.net/access ／ https://cmb-body.net/course ／ https://cmb-body.net/wp/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/miurajuku/otsuka,大塚店,③その他,体験,0円,0円,一致,https://cmb-body.net/access ／ https://cmb-body.net/course ／ https://cmb-body.net/wp/course/,2026-12-25,0円は「無料」の記載で確認

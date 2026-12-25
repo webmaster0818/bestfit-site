@@ -1,0 +1,10 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/veatm/azabujuban,麻布十番店,③その他,店舗名,麻布十番店,麻布十番店,一致,https://gym.veatm.com/azabu/plan-e/,2026-12-25,
+/gyms/veatm/azabujuban,麻布十番店,③その他,住所,東京都港区麻布十番2-13-11 リバーレ麻布十番ビルB1F,港区麻布十番2-13-11,一致,https://gym.veatm.com/azabu/plan-e/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/veatm/azabujuban,麻布十番店,③その他,アクセス,"麻布十番駅（大江戸線（7番出口））から徒歩5分
+麻布十番駅（南北線（4番出口））から徒歩4分",,公式に記載なし,https://gym.veatm.com/azabu/plan-e/,2026-12-25,本文に同じ駅・分数が見つからない：麻布十番駅5分・麻布十番駅4分
+/gyms/veatm/azabujuban,麻布十番店,③その他,営業時間,年中無休:9:00~22:00 定休日なし,,公式に記載なし,https://gym.veatm.com/azabu/plan-e/,2026-12-25,本文に見つからない時刻：9:00
+/gyms/veatm/azabujuban,麻布十番店,③その他,料金プラン,"月4回コース：48,000円",,公式に記載なし,https://gym.veatm.com/azabu/plan-e/ ／ https://gym.veatm.com/azabu/plan-e/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/veatm/azabujuban,麻布十番店,③その他,料金プラン,"月8回コース：92,000円",,公式に記載なし,https://gym.veatm.com/azabu/plan-e/ ／ https://gym.veatm.com/azabu/plan-e/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/veatm/azabujuban,麻布十番店,③その他,入会金,"33,000円",,公式に記載なし,https://gym.veatm.com/azabu/plan-e/ ／ https://gym.veatm.com/azabu/plan-e/,2026-12-25,
+/gyms/veatm/azabujuban,麻布十番店,③その他,体験,"3,300円",,公式に記載なし,https://gym.veatm.com/azabu/plan-e/ ／ https://gym.veatm.com/azabu/plan-e/,2026-12-25,

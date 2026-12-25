@@ -1,0 +1,16 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/skillupgym/kawasaki,川崎店,③その他,店舗名,川崎店,川崎店,一致,https://skillup-gym.com/online/,2026-12-25,
+/gyms/skillupgym/kawasaki,川崎店,③その他,住所,神奈川県川崎市川崎区中島2-1-6 キヨマルビル101,川崎市川崎区中島2-1-6,一致,https://skillup-gym.com/online/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/skillupgym/kawasaki,川崎店,③その他,アクセス,"川崎駅（JR線）から徒歩20分
+（送迎あり）京急川崎駅（京急線）から徒歩15分
+港町駅（京急線）から徒歩8分
+中島交番前（市バス）から徒歩3分
+市立川崎高校前（市バス）から徒歩2分",,公式に記載なし,https://skillup-gym.com/online/,2026-12-25,本文に同じ駅・分数が見つからない：川崎駅15分・港町駅8分
+/gyms/skillupgym/kawasaki,川崎店,③その他,営業時間,"年中無休:7:00~23:00不定休
+完全予約制","年中無休:7:00~23:00不定休
+完全予約制",一致,https://skillup-gym.com/online/,2026-12-25,
+/gyms/skillupgym/kawasaki,川崎店,③その他,料金プラン,"シェイプコース：139,200円",,公式に記載なし,https://skillup-gym.com/online/ ／ https://skillup-gym.com/price-service ／ https://skillup-gym.com/price-service/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/skillupgym/kawasaki,川崎店,③その他,料金プラン,"ダイエットコース：174,000円",,公式に記載なし,https://skillup-gym.com/online/ ／ https://skillup-gym.com/price-service ／ https://skillup-gym.com/price-service/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/skillupgym/kawasaki,川崎店,③その他,料金プラン,"シェイプコース：69,600円",,公式に記載なし,https://skillup-gym.com/online/ ／ https://skillup-gym.com/price-service ／ https://skillup-gym.com/price-service/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/skillupgym/kawasaki,川崎店,③その他,料金プラン,"ダイエットコース：87,000円",,公式に記載なし,https://skillup-gym.com/online/ ／ https://skillup-gym.com/price-service ／ https://skillup-gym.com/price-service/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/skillupgym/kawasaki,川崎店,③その他,体験,0円,0円,一致,https://skillup-gym.com/online/ ／ https://skillup-gym.com/price-service ／ https://skillup-gym.com/price-service/,2026-12-25,0円は「無料」の記載で確認

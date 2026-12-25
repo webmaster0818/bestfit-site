@@ -1,0 +1,13 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/sinyou/gotanda,シンユー,③その他,店舗名,シンユー,,公式に記載なし,https://sin-you.skillup-gym.com/after-health-check-workweek-gotanda/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/sinyou/gotanda,シンユー,③その他,住所,東京都品川区東五反田1-8-3 ディーウィング島津山702,品川区東五反田1-8-3,一致,https://sin-you.skillup-gym.com/after-health-check-workweek-gotanda/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/sinyou/gotanda,シンユー,③その他,アクセス,五反田駅徒歩4分,五反田駅徒歩4分,一致,https://sin-you.skillup-gym.com/after-health-check-workweek-gotanda/,2026-12-25,
+/gyms/sinyou/gotanda,シンユー,③その他,営業時間,"年中無休:7:00~23:00 定休日なし
+予約制","年中無休:7:00~23:00 定休日なし
+予約制",一致,https://sin-you.skillup-gym.com/after-health-check-workweek-gotanda/,2026-12-25,
+/gyms/sinyou/gotanda,シンユー,③その他,料金プラン,"60分コース：139,200円",,公式に記載なし,https://sin-you.skillup-gym.com/after-health-check-workweek-gotanda/ ／ https://sin-you.skillup-gym.com/price-service ／ https://sin-you.skillup-gym.com/price-service/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sinyou/gotanda,シンユー,③その他,料金プラン,"75分コース：174,000円",,公式に記載なし,https://sin-you.skillup-gym.com/after-health-check-workweek-gotanda/ ／ https://sin-you.skillup-gym.com/price-service ／ https://sin-you.skillup-gym.com/price-service/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sinyou/gotanda,シンユー,③その他,料金プラン,"100分コース：232,000円",,公式に記載なし,https://sin-you.skillup-gym.com/after-health-check-workweek-gotanda/ ／ https://sin-you.skillup-gym.com/price-service ／ https://sin-you.skillup-gym.com/price-service/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sinyou/gotanda,シンユー,③その他,料金プラン,"延長60分コース：69,600円",,公式に記載なし,https://sin-you.skillup-gym.com/after-health-check-workweek-gotanda/ ／ https://sin-you.skillup-gym.com/price-service ／ https://sin-you.skillup-gym.com/price-service/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sinyou/gotanda,シンユー,③その他,料金プラン,"延長75分コース：87,000円",,公式に記載なし,https://sin-you.skillup-gym.com/after-health-check-workweek-gotanda/ ／ https://sin-you.skillup-gym.com/price-service ／ https://sin-you.skillup-gym.com/price-service/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sinyou/gotanda,シンユー,③その他,体験,0円,0円,一致,https://sin-you.skillup-gym.com/after-health-check-workweek-gotanda/ ／ https://sin-you.skillup-gym.com/price-service ／ https://sin-you.skillup-gym.com/price-service/,2026-12-25,0円は「無料」の記載で確認

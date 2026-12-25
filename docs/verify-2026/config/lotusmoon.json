@@ -1,0 +1,13 @@
+{
+ "brand": "lotusmoon",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/lotusmoon/shimokita": "https://lotusmoonstudio.stripper.jp/shimokitazawa/contact/"
+ },
+ "extra": [
+  "https://lotusmoonstudio.stripper.jp/shimokitazawa/menu/"
+ ],
+ "list_url": "https://lotusmoonstudio.stripper.jp/shimokitazawa",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+}

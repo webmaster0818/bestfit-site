@@ -1,0 +1,15 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/pearlfitness/oomiya,大宮店,③その他,店舗名,大宮店,大宮店,一致,https://www.pearl-fitness.com/,2026-12-25,
+/gyms/pearlfitness/oomiya,大宮店,③その他,住所,埼玉県さいたま市大宮区桜木町2-8-7 シャトルウエスト402,さいたま市大宮区桜木町2-8-7,一致,https://www.pearl-fitness.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/pearlfitness/oomiya,大宮店,③その他,アクセス,"大宮駅（ニューシャトル）から徒歩3分
+大宮駅（JR線）から徒歩4分
+大宮駅（東武野田線）から徒歩5分",,公式に記載なし,https://www.pearl-fitness.com/,2026-12-25,本文に同じ駅・分数が見つからない：大宮駅3分・大宮駅4分・大宮駅5分
+/gyms/pearlfitness/oomiya,大宮店,③その他,営業時間,"年中無休:07:00~23:00
+定休日なし","年中無休:07:00~23:00
+定休日なし",一致,https://www.pearl-fitness.com/,2026-12-25,
+/gyms/pearlfitness/oomiya,大宮店,③その他,料金プラン,"スタンダードコース2ヶ月：149,600円","149,600円",一致,https://www.pearl-fitness.com/ ／ https://www.pearl-fitness.com/menu,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/pearlfitness/oomiya,大宮店,③その他,料金プラン,"スタンダードコース3ヶ月：224,400円","224,400円",一致,https://www.pearl-fitness.com/ ／ https://www.pearl-fitness.com/menu,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/pearlfitness/oomiya,大宮店,③その他,料金プラン,"スタンダードコース4ヶ月：299,200円","299,200円",一致,https://www.pearl-fitness.com/ ／ https://www.pearl-fitness.com/menu,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/pearlfitness/oomiya,大宮店,③その他,入会金,"18,700円","18,700円",一致,https://www.pearl-fitness.com/ ／ https://www.pearl-fitness.com/menu,2026-12-25,
+/gyms/pearlfitness/oomiya,大宮店,③その他,入会金,"37,400円","37,400円",一致,https://www.pearl-fitness.com/ ／ https://www.pearl-fitness.com/menu,2026-12-25,
+/gyms/pearlfitness/oomiya,大宮店,③その他,体験,"5,500円","5,500円",一致,https://www.pearl-fitness.com/ ／ https://www.pearl-fitness.com/menu,2026-12-25,

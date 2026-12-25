@@ -1,0 +1,15 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/kayg/higashishinjuku,新宿御苑前店,③その他,店舗名,新宿御苑前店,新宿御苑前店,一致,https://kayg.jp/%e5%a5%b3%e6%80%a7%e5%b0%82%e7%94%a8%e3%82%b8%e3%83%a0%e3%81%af%e3%81%aa%e3%81%9c%e8%89%af%e3%81%84%e3%81%ae%ef%bc%9f/,2026-12-25,
+/gyms/kayg/higashishinjuku,新宿御苑前店,③その他,住所,東京都新宿区新宿1丁目15-4 Rimba Shinjuku Gyoen3F,新宿区新宿1-15-4,一致,https://kayg.jp/%e5%a5%b3%e6%80%a7%e5%b0%82%e7%94%a8%e3%82%b8%e3%83%a0%e3%81%af%e3%81%aa%e3%81%9c%e8%89%af%e3%81%84%e3%81%ae%ef%bc%9f/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/kayg/higashishinjuku,新宿御苑前店,③その他,アクセス,"新宿御苑駅から徒歩2分
+新宿三丁目駅から徒歩4分
+新宿駅から徒歩12分",,公式に記載なし,https://kayg.jp/%e5%a5%b3%e6%80%a7%e5%b0%82%e7%94%a8%e3%82%b8%e3%83%a0%e3%81%af%e3%81%aa%e3%81%9c%e8%89%af%e3%81%84%e3%81%ae%ef%bc%9f/,2026-12-25,本文に同じ駅・分数が見つからない：新宿御苑駅2分・新宿三丁目駅4分・新宿駅12分
+/gyms/kayg/higashishinjuku,新宿御苑前店,③その他,営業時間,年中無休:9:00〜23:00定休日あり,年中無休:9:00〜23:00定休日あり,一致,https://kayg.jp/%e5%a5%b3%e6%80%a7%e5%b0%82%e7%94%a8%e3%82%b8%e3%83%a0%e3%81%af%e3%81%aa%e3%81%9c%e8%89%af%e3%81%84%e3%81%ae%ef%bc%9f/,2026-12-25,
+/gyms/kayg/higashishinjuku,新宿御苑前店,③その他,料金プラン,"モニタープラン：29,800円",,公式に記載なし,https://kayg.jp/%e5%a5%b3%e6%80%a7%e5%b0%82%e7%94%a8%e3%82%b8%e3%83%a0%e3%81%af%e3%81%aa%e3%81%9c%e8%89%af%e3%81%84%e3%81%ae%ef%bc%9f/ ／ https://kayg.jp/plan-price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kayg/higashishinjuku,新宿御苑前店,③その他,料金プラン,"4回プラン：49,800円",,公式に記載なし,https://kayg.jp/%e5%a5%b3%e6%80%a7%e5%b0%82%e7%94%a8%e3%82%b8%e3%83%a0%e3%81%af%e3%81%aa%e3%81%9c%e8%89%af%e3%81%84%e3%81%ae%ef%bc%9f/ ／ https://kayg.jp/plan-price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kayg/higashishinjuku,新宿御苑前店,③その他,料金プラン,"8回プラン：79,800円","79,800円",一致,https://kayg.jp/%e5%a5%b3%e6%80%a7%e5%b0%82%e7%94%a8%e3%82%b8%e3%83%a0%e3%81%af%e3%81%aa%e3%81%9c%e8%89%af%e3%81%84%e3%81%ae%ef%bc%9f/ ／ https://kayg.jp/plan-price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/kayg/higashishinjuku,新宿御苑前店,③その他,料金プラン,"16回プラン：159,600円",,公式に記載なし,https://kayg.jp/%e5%a5%b3%e6%80%a7%e5%b0%82%e7%94%a8%e3%82%b8%e3%83%a0%e3%81%af%e3%81%aa%e3%81%9c%e8%89%af%e3%81%84%e3%81%ae%ef%bc%9f/ ／ https://kayg.jp/plan-price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kayg/higashishinjuku,新宿御苑前店,③その他,料金プラン,"24回プラン：224,400円",,公式に記載なし,https://kayg.jp/%e5%a5%b3%e6%80%a7%e5%b0%82%e7%94%a8%e3%82%b8%e3%83%a0%e3%81%af%e3%81%aa%e3%81%9c%e8%89%af%e3%81%84%e3%81%ae%ef%bc%9f/ ／ https://kayg.jp/plan-price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kayg/higashishinjuku,新宿御苑前店,③その他,料金プラン,"32回プラン：299,200円",,公式に記載なし,https://kayg.jp/%e5%a5%b3%e6%80%a7%e5%b0%82%e7%94%a8%e3%82%b8%e3%83%a0%e3%81%af%e3%81%aa%e3%81%9c%e8%89%af%e3%81%84%e3%81%ae%ef%bc%9f/ ／ https://kayg.jp/plan-price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kayg/higashishinjuku,新宿御苑前店,③その他,入会金,"30,000円","30,000円",一致,https://kayg.jp/%e5%a5%b3%e6%80%a7%e5%b0%82%e7%94%a8%e3%82%b8%e3%83%a0%e3%81%af%e3%81%aa%e3%81%9c%e8%89%af%e3%81%84%e3%81%ae%ef%bc%9f/ ／ https://kayg.jp/plan-price/,2026-12-25,
+/gyms/kayg/higashishinjuku,新宿御苑前店,③その他,体験,0円,0円,一致,https://kayg.jp/%e5%a5%b3%e6%80%a7%e5%b0%82%e7%94%a8%e3%82%b8%e3%83%a0%e3%81%af%e3%81%aa%e3%81%9c%e8%89%af%e3%81%84%e3%81%ae%ef%bc%9f/ ／ https://kayg.jp/plan-price/,2026-12-25,0円は「無料」の記載で確認

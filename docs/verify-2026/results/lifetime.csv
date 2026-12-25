@@ -1,0 +1,13 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/lifetime/takamatsu,高松店,③その他,店舗名,高松店,高松店,一致,https://gym-lifetime.com/store/,2026-12-25,
+/gyms/lifetime/takamatsu,高松店,③その他,住所,香川県高松市今里町1丁目8-11,高松市今里町1-8-11,一致,https://gym-lifetime.com/store/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/lifetime/takamatsu,高松店,③その他,アクセス,"JR栗林駅（高徳線）から徒歩10分
+琴電栗林駅（琴平線）から徒歩10分",,公式に記載なし,https://gym-lifetime.com/store/,2026-12-25,本文に同じ駅・分数が見つからない：栗林駅10分・琴電栗林駅10分
+/gyms/lifetime/takamatsu,高松店,③その他,営業時間,"9:00~22:30
+定休日:日曜日のみ","9:00~22:30
+定休日:日曜日のみ",一致,https://gym-lifetime.com/store/,2026-12-25,
+/gyms/lifetime/takamatsu,高松店,③その他,料金プラン,"美ボディメイクコース2ヶ月：240,000円","240,000円",一致,https://gym-lifetime.com/store/ ／ https://gym-lifetime.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lifetime/takamatsu,高松店,③その他,料金プラン,"美ボディメイクコース3ヶ月：330,000円","330,000円",一致,https://gym-lifetime.com/store/ ／ https://gym-lifetime.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lifetime/takamatsu,高松店,③その他,料金プラン,"美ボディキープコース：36,000円","36,000円",一致,https://gym-lifetime.com/store/ ／ https://gym-lifetime.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lifetime/takamatsu,高松店,③その他,料金プラン,"美ボディキープコース：66,000円","66,000円",一致,https://gym-lifetime.com/store/ ／ https://gym-lifetime.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lifetime/takamatsu,高松店,③その他,体験,"5,000円","5,000円",一致,https://gym-lifetime.com/store/ ／ https://gym-lifetime.com/course/,2026-12-25,

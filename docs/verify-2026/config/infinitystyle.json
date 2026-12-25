@@ -1,0 +1,11 @@
+{
+ "brand": "infinitystyle",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/infinitystyle/kokura": "https://infinitystyle-jack.jimdofree.com/アートギャラリー/"
+ },
+ "extra": [],
+ "list_url": "aperfect circle beauty (INFINITY☆STYLE) own jimdo site, 馬借3-3-37 4階4B",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+}

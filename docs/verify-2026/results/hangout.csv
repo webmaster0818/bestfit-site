@@ -1,0 +1,14 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/hangout/yokohama,横浜店,③その他,店舗名,横浜店,横浜店,一致,https://hangout-diet.com/service/,2026-12-25,
+/gyms/hangout/yokohama,横浜店,③その他,住所,神奈川県横浜市神奈川区台町1-10 ルグラン台町501,横浜市神奈川区台町1-10,一致,https://hangout-diet.com/service/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/hangout/yokohama,横浜店,③その他,アクセス,"神奈川駅（京急本線）から徒歩3分
+横浜駅（JR・私鉄各線）から徒歩5分",,公式に記載なし,https://hangout-diet.com/service/,2026-12-25,本文に同じ駅・分数が見つからない：神奈川駅3分・横浜駅5分
+/gyms/hangout/yokohama,横浜店,③その他,営業時間,"月土:9:00~22:00
+水木:15:00~22:00
+金:9:00~19:00
+定休日:日火祝",,公式に記載なし,https://hangout-diet.com/service/,2026-12-25,本文に見つからない時刻：15:00・19:00・22:00・9:00
+/gyms/hangout/yokohama,横浜店,③その他,料金プラン,"ダイエットコース（16回/2ヶ月間）：176,000円","176,000円",一致,https://hangout-diet.com/service/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/hangout/yokohama,横浜店,③その他,料金プラン,"美ボディメイクコース（16回/2ヶ月間）：176,000円","176,000円",一致,https://hangout-diet.com/service/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/hangout/yokohama,横浜店,③その他,料金プラン,"パーソナルトレーニングコース（月4プラン）：35,200円","35,200円",一致,https://hangout-diet.com/service/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/hangout/yokohama,横浜店,③その他,入会金,"5,500円","5,500円",一致,https://hangout-diet.com/service/,2026-12-25,
+/gyms/hangout/yokohama,横浜店,③その他,体験,"5,500円","5,500円",一致,https://hangout-diet.com/service/,2026-12-25,

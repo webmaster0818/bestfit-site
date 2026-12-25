@@ -1,0 +1,17 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/sante/numazu,沼津店,③その他,店舗名,沼津店,沼津店,一致,https://santedasuke.com/store/,2026-12-25,
+/gyms/sante/numazu,沼津店,③その他,住所,静岡県沼津市寿町26－24 メルヴェール1号室,沼津市寿町26-24,一致,https://santedasuke.com/store/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/sante/numazu,沼津店,③その他,アクセス,沼津駅（東海道線）から徒歩20分,沼津駅（東海道線）から徒歩20分,一致,https://santedasuke.com/store/,2026-12-25,
+/gyms/sante/numazu,沼津店,③その他,営業時間,"9:00~23:00
+【完全予約制】定休日:不定休最終受付22時
+突然のご来店には対応しかねます。 必ず前もってお問い合わせフォームからのご予約をお願い致します。","9:00~23:00
+【完全予約制】定休日:不定休最終受付22時
+突然のご来店には対応しかねます。 必ず前もってお問い合わせフォームからのご予約をお願い致します。",一致,https://santedasuke.com/store/,2026-12-25,
+/gyms/sante/numazu,沼津店,③その他,料金プラン,"短期集中コース8回：123,300円",,公式に記載なし,https://santedasuke.com/store/ ／ https://santedasuke.com/course-sindann/ ／ https://santedasuke.com/system/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sante/numazu,沼津店,③その他,料金プラン,"短期集中コース16回：242,000円","242,000円",一致,https://santedasuke.com/store/ ／ https://santedasuke.com/course-sindann/ ／ https://santedasuke.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/sante/numazu,沼津店,③その他,料金プラン,"短期集中コース24回：356,400円","356,400円",一致,https://santedasuke.com/store/ ／ https://santedasuke.com/course-sindann/ ／ https://santedasuke.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/sante/numazu,沼津店,③その他,料金プラン,"月額2回：27,500円","27,500円",一致,https://santedasuke.com/store/ ／ https://santedasuke.com/course-sindann/ ／ https://santedasuke.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/sante/numazu,沼津店,③その他,料金プラン,"月額4回：69,300円",,公式に記載なし,https://santedasuke.com/store/ ／ https://santedasuke.com/course-sindann/ ／ https://santedasuke.com/system/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sante/numazu,沼津店,③その他,料金プラン,"月額8回：88,000円","88,000円",一致,https://santedasuke.com/store/ ／ https://santedasuke.com/course-sindann/ ／ https://santedasuke.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/sante/numazu,沼津店,③その他,入会金,"22,000円","22,000円",一致,https://santedasuke.com/store/ ／ https://santedasuke.com/course-sindann/ ／ https://santedasuke.com/system/,2026-12-25,
+/gyms/sante/numazu,沼津店,③その他,体験,0円,0円,一致,https://santedasuke.com/store/ ／ https://santedasuke.com/course-sindann/ ／ https://santedasuke.com/system/,2026-12-25,0円は「無料」の記載で確認

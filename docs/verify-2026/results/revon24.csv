@@ -1,0 +1,18 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/revon24/gaienmae,外苑前店,③その他,店舗名,外苑前店,,公式に記載なし,https://beast-m.com/course/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/revon24/gaienmae,外苑前店,③その他,住所,東京都渋谷区神宮前2丁目5-4 SEIZAN外苑202,渋谷区神宮前2-5-4,一致,https://beast-m.com/course/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revon24/gaienmae,外苑前店,③その他,アクセス,"表参道駅（東京メトロ銀座線、千代田線、半蔵門線）から徒歩10分
+外苑前駅（東京メトロ銀座線）から徒歩4分",,公式に記載なし,https://beast-m.com/course/,2026-12-25,本文に同じ駅・分数が見つからない：外苑前駅4分
+/gyms/revon24/gaienmae,外苑前店,③その他,営業時間,"月・水~金:10:00~22:00
+土・日・祝:11:30~20:30
+定休日:火曜日","月・水~金:10:00~22:00
+土・日・祝:11:30~20:30
+定休日:火曜日",一致,https://beast-m.com/course/,2026-12-25,
+/gyms/revon24/gaienmae,外苑前店,③その他,料金プラン,"ボディメイク＆ダイエット8回コース：357,500円",,公式に記載なし,https://beast-m.com/course/ ／ https://beast-m.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/revon24/gaienmae,外苑前店,③その他,料金プラン,"ボディメイク＆ダイエット12回コース：511,500円",,公式に記載なし,https://beast-m.com/course/ ／ https://beast-m.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/revon24/gaienmae,外苑前店,③その他,料金プラン,"ボディメイク＆ダイエット16回コース：660,000円",,公式に記載なし,https://beast-m.com/course/ ／ https://beast-m.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/revon24/gaienmae,外苑前店,③その他,料金プラン,"ボディメイク＆ダイエット24回コース：965,600円",,公式に記載なし,https://beast-m.com/course/ ／ https://beast-m.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/revon24/gaienmae,外苑前店,③その他,料金プラン,"ビースト村山スペシャルサポートコース：7,138,000円",,公式に記載なし,https://beast-m.com/course/ ／ https://beast-m.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/revon24/gaienmae,外苑前店,③その他,料金プラン,"ブライダル24回コース：917,000円",,公式に記載なし,https://beast-m.com/course/ ／ https://beast-m.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/revon24/gaienmae,外苑前店,③その他,入会金,"30,000円",,公式に記載なし,https://beast-m.com/course/ ／ https://beast-m.com/course/,2026-12-25,
+/gyms/revon24/gaienmae,外苑前店,③その他,体験,0円,0円,一致,https://beast-m.com/course/ ／ https://beast-m.com/course/,2026-12-25,0円は「無料」の記載で確認

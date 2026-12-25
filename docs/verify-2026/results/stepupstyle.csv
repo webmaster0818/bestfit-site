@@ -1,0 +1,16 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/stepupstyle/umeda,梅田店,③その他,店舗名,梅田店,梅田店,一致,https://step-up-style.jp/lp/,2026-12-25,
+/gyms/stepupstyle/umeda,梅田店,③その他,住所,大阪府大阪市北区豊崎5丁目1-16 ミヤプラザ中津701,大阪市北区豊崎5-1-16,一致,https://step-up-style.jp/lp/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/stepupstyle/umeda,梅田店,③その他,アクセス,"中津駅（地下鉄御堂筋線）から徒歩3分
+大阪梅田駅（阪急全線）から徒歩10分
+JR大阪駅（JR全線）から徒歩13分",,公式に記載なし,https://step-up-style.jp/lp/,2026-12-25,本文に同じ駅・分数が見つからない：大阪駅13分
+/gyms/stepupstyle/umeda,梅田店,③その他,営業時間,"平日:10:00~22:00
+土日祝:10:00〜20:00
+不定休","平日:10:00~22:00
+土日祝:10:00〜20:00
+不定休",一致,https://step-up-style.jp/lp/,2026-12-25,
+/gyms/stepupstyle/umeda,梅田店,③その他,料金プラン,"定額制プラン（月10回）：59,800円",,公式に記載なし,https://step-up-style.jp/lp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/stepupstyle/umeda,梅田店,③その他,料金プラン,"トータルボディメイク：198,000円",,公式に記載なし,https://step-up-style.jp/lp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/stepupstyle/umeda,梅田店,③その他,料金プラン,"都度利用：15,000円",,公式に記載なし,https://step-up-style.jp/lp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/stepupstyle/umeda,梅田店,③その他,入会金,"10,000円",,公式に記載なし,https://step-up-style.jp/lp/,2026-12-25,
+/gyms/stepupstyle/umeda,梅田店,③その他,体験,"5,000円","5,000円",一致,https://step-up-style.jp/lp/,2026-12-25,

@@ -1,0 +1,11 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/rise/nakameguro,中目黒店,③その他,店舗名,中目黒店,中目黒店,一致,https://www.rise-personalgym.com/shop/nakameguro/,2026-12-25,
+/gyms/rise/nakameguro,中目黒店,③その他,住所,東京都目黒区東山1-4-13  ASA東山ビル6階,目黒区東山1-4-13,一致,https://www.rise-personalgym.com/shop/nakameguro/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/rise/nakameguro,中目黒店,③その他,アクセス,中目黒駅（東横線）から徒歩6分,中目黒駅（東横線）から徒歩6分,一致,https://www.rise-personalgym.com/shop/nakameguro/,2026-12-25,
+/gyms/rise/nakameguro,中目黒店,③その他,営業時間,年中無休:7:00~23:00,年中無休:7:00~23:00,一致,https://www.rise-personalgym.com/shop/nakameguro/,2026-12-25,
+/gyms/rise/nakameguro,中目黒店,③その他,料金プラン,"短期集中3ヶ月コース：296,600円",,公式に記載なし,https://www.rise-personalgym.com/shop/nakameguro/ ／ https://www.rise-personalgym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/rise/nakameguro,中目黒店,③その他,料金プラン,"短期集中2ヶ月コース：214,600円","214,600円",一致,https://www.rise-personalgym.com/shop/nakameguro/ ／ https://www.rise-personalgym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rise/nakameguro,中目黒店,③その他,料金プラン,"短期集中4ヶ月コース：366,800円","366,800円",一致,https://www.rise-personalgym.com/shop/nakameguro/ ／ https://www.rise-personalgym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rise/nakameguro,中目黒店,③その他,料金プラン,"Active 8：74,800円","74,800円",一致,https://www.rise-personalgym.com/shop/nakameguro/ ／ https://www.rise-personalgym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rise/nakameguro,中目黒店,③その他,料金プラン,"Simple 4：39,600円","39,600円",一致,https://www.rise-personalgym.com/shop/nakameguro/ ／ https://www.rise-personalgym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rise/nakameguro,中目黒店,③その他,体験,"5,500円","5,500円",一致,https://www.rise-personalgym.com/shop/nakameguro/ ／ https://www.rise-personalgym.com/course/,2026-12-25,

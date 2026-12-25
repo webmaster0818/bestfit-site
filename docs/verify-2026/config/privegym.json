@@ -1,0 +1,13 @@
+{
+ "brand": "privegym",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/privegym/tachikawa": "https://prive-gym.com/access"
+ },
+ "extra": [
+  "https://prive-gym.com/price/"
+ ],
+ "list_url": "https://prive-gym.com/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+}

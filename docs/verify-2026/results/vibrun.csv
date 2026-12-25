@@ -1,0 +1,14 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/vibrun/kinsichou,錦糸町・住吉店,③その他,店舗名,錦糸町・住吉店,錦糸町・住吉店,一致,https://vibrun-pg.com/comapny/,2026-12-25,
+/gyms/vibrun/kinsichou,錦糸町・住吉店,③その他,住所,東京都江東区毛利1-11-19 グリーンゲイブルズ401,江東区毛利1-11-19,一致,https://vibrun-pg.com/comapny/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/vibrun/kinsichou,錦糸町・住吉店,③その他,アクセス,"住吉駅（半蔵門線・都営新宿線）から徒歩2分
+錦糸町駅（JR総武線・JR総武線快速・半蔵門線）から徒歩12分",,公式に記載なし,https://vibrun-pg.com/comapny/,2026-12-25,本文に同じ駅・分数が見つからない：住吉駅2分
+/gyms/vibrun/kinsichou,錦糸町・住吉店,③その他,営業時間,年中無休:8:30~23:00 定休日なし,,公式に記載なし,https://vibrun-pg.com/comapny/,2026-12-25,本文に見つからない時刻：23:00
+/gyms/vibrun/kinsichou,錦糸町・住吉店,③その他,料金プラン,"ダイエット・ボディメイクコース16回：220,000円","220,000円",一致,https://vibrun-pg.com/comapny/ ／ https://vibrun-pg.com/course/ ／ https://vibrun-pg.com/monitor-plan/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/vibrun/kinsichou,錦糸町・住吉店,③その他,料金プラン,"ダイエット・ボディメイクコース24回：297,000円","297,000円",一致,https://vibrun-pg.com/comapny/ ／ https://vibrun-pg.com/course/ ／ https://vibrun-pg.com/monitor-plan/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/vibrun/kinsichou,錦糸町・住吉店,③その他,料金プラン,"整体付きボディメイクトレーニングコース：268,000円","268,000円",一致,https://vibrun-pg.com/comapny/ ／ https://vibrun-pg.com/course/ ／ https://vibrun-pg.com/monitor-plan/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/vibrun/kinsichou,錦糸町・住吉店,③その他,料金プラン,"2:2ペアトレーニングコース：440,000円",,公式に記載なし,https://vibrun-pg.com/comapny/ ／ https://vibrun-pg.com/course/ ／ https://vibrun-pg.com/monitor-plan/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/vibrun/kinsichou,錦糸町・住吉店,③その他,料金プラン,"ダイエット・ボディメイクコース：77,000円","77,000円",一致,https://vibrun-pg.com/comapny/ ／ https://vibrun-pg.com/course/ ／ https://vibrun-pg.com/monitor-plan/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/vibrun/kinsichou,錦糸町・住吉店,③その他,料金プラン,"整体付きボディメイクトレーニングコース：94,600円",,公式に記載なし,https://vibrun-pg.com/comapny/ ／ https://vibrun-pg.com/course/ ／ https://vibrun-pg.com/monitor-plan/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/vibrun/kinsichou,錦糸町・住吉店,③その他,入会金,"22,000円","22,000円",一致,https://vibrun-pg.com/comapny/ ／ https://vibrun-pg.com/course/ ／ https://vibrun-pg.com/monitor-plan/,2026-12-25,
+/gyms/vibrun/kinsichou,錦糸町・住吉店,③その他,体験,0円,0円,一致,https://vibrun-pg.com/comapny/ ／ https://vibrun-pg.com/course/ ／ https://vibrun-pg.com/monitor-plan/,2026-12-25,0円は「無料」の記載で確認

@@ -1,0 +1,14 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/marbellgym/hachiouji,八王子店,③その他,店舗名,八王子店,八王子店,一致,https://marbellgym.com/,2026-12-25,
+/gyms/marbellgym/hachiouji,八王子店,③その他,住所,東京都八王子市明神町4丁目1-2 ストーク八王子202,八王子市明神町4-1-2,一致,https://marbellgym.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/marbellgym/hachiouji,八王子店,③その他,アクセス,"京王八王子駅（京王線）から徒歩1分
+八王子駅（中央線・横浜線）から徒歩7分","京王八王子駅（京王線）から徒歩1分
+八王子駅（中央線・横浜線）から徒歩7分",一致,https://marbellgym.com/,2026-12-25,
+/gyms/marbellgym/hachiouji,八王子店,③その他,営業時間,年中無休:10:00~22:00 定休日なし,,公式に記載なし,https://marbellgym.com/,2026-12-25,本文に見つからない時刻：10:00
+/gyms/marbellgym/hachiouji,八王子店,③その他,料金プラン,"月12回コース：85,800円",,公式に記載なし,https://marbellgym.com/ ／ https://marbellgym.com/price,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/marbellgym/hachiouji,八王子店,③その他,料金プラン,"月8回コース：61,600円",,公式に記載なし,https://marbellgym.com/ ／ https://marbellgym.com/price,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/marbellgym/hachiouji,八王子店,③その他,料金プラン,"月4回コース：33,500円",,公式に記載なし,https://marbellgym.com/ ／ https://marbellgym.com/price,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/marbellgym/hachiouji,八王子店,③その他,料金プラン,"スタンダードコース：68,800円",,公式に記載なし,https://marbellgym.com/ ／ https://marbellgym.com/price,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/marbellgym/hachiouji,八王子店,③その他,料金プラン,"VIPコース：194,800円",,公式に記載なし,https://marbellgym.com/ ／ https://marbellgym.com/price,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/marbellgym/hachiouji,八王子店,③その他,入会金,"16,500円",,公式に記載なし,https://marbellgym.com/ ／ https://marbellgym.com/price,2026-12-25,
+/gyms/marbellgym/hachiouji,八王子店,③その他,体験,0円,0円,一致,https://marbellgym.com/ ／ https://marbellgym.com/price,2026-12-25,0円は「無料」の記載で確認

@@ -1,0 +1,13 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/grance/okayama,岡山店,③その他,店舗名,岡山店,岡山店,一致,https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/access,2026-12-25,
+/gyms/grance/okayama,岡山店,③その他,住所,岡山県岡山市北区十日市西町6-16,岡山市北区十日市西町6-16,一致,https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/access,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/grance/okayama,岡山店,③その他,アクセス,"清輝橋駅（岡山電軌清輝橋線）から徒歩22分
+東中央町駅（岡山電気軌道清輝橋線）から徒歩26分
+大元駅（宇野線）から徒歩26分",,公式に記載なし,https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/access,2026-12-25,本文に同じ駅・分数が見つからない：清輝橋駅22分・東中央町駅26分・大元駅26分
+/gyms/grance/okayama,岡山店,③その他,営業時間,"年中無休:6:00~24:00 定休日なし
+事前予約で24:00以降も出張可 年中無休",,公式に記載なし,https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/access,2026-12-25,本文に見つからない時刻：24:00・6:00
+/gyms/grance/okayama,岡山店,③その他,料金プラン,"レギュラーコース 計2ヶ月：176,000円",,公式に記載なし,https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/access ／ https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/grance/okayama,岡山店,③その他,料金プラン,"マスターコース 計3ヶ月：237,600円",,公式に記載なし,https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/access ／ https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/grance/okayama,岡山店,③その他,料金プラン,"ベーシックコース 計2ヶ月：123,200円","123,200円",一致,https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/access ／ https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/grance/okayama,岡山店,③その他,入会金,"38,500円",,公式に記載なし,https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/access ／ https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/price/,2026-12-25,
+/gyms/grance/okayama,岡山店,③その他,体験,"6,600円","6,600円",一致,https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/access ／ https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/price/,2026-12-25,

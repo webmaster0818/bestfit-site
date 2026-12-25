@@ -1,0 +1,15 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/rdcbodylab/meguro,目黒店,③その他,店舗名,目黒店,目黒店,一致,https://bodylab.rdc-run.com/,2026-12-25,
+/gyms/rdcbodylab/meguro,目黒店,③その他,住所,東京都目黒区目黒1-6-17 Daiwa目黒スクエア B1,目黒区目黒1-6-17,一致,https://bodylab.rdc-run.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/rdcbodylab/meguro,目黒店,③その他,アクセス,目黒駅（JR山手線・東急目黒線・都営地下鉄三田線・東京メトロ南北線）から徒歩5分,,照合できない,https://bodylab.rdc-run.com/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/rdcbodylab/meguro,目黒店,③その他,営業時間,"月木金日 9:00~17:20
+水 9:00~22:00
+土祝 10:00~21:00
+定休日:火曜日",,公式に記載なし,https://bodylab.rdc-run.com/,2026-12-25,本文に見つからない時刻：10:00・17:20・21:00・22:00・9:00
+/gyms/rdcbodylab/meguro,目黒店,③その他,料金プラン,"スーパークイックコース：88,000円","88,000円",一致,https://bodylab.rdc-run.com/ ／ https://bodylab.rdc-run.com/pages/feestructure,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rdcbodylab/meguro,目黒店,③その他,料金プラン,"クイックコース：171,600円","171,600円",一致,https://bodylab.rdc-run.com/ ／ https://bodylab.rdc-run.com/pages/feestructure,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rdcbodylab/meguro,目黒店,③その他,料金プラン,"スタンダードコース：250,800円","250,800円",一致,https://bodylab.rdc-run.com/ ／ https://bodylab.rdc-run.com/pages/feestructure,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rdcbodylab/meguro,目黒店,③その他,料金プラン,"スペシャルボディメイクコース：325,600円","325,600円",一致,https://bodylab.rdc-run.com/ ／ https://bodylab.rdc-run.com/pages/feestructure,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rdcbodylab/meguro,目黒店,③その他,料金プラン,"トライコース：19,800円","19,800円",一致,https://bodylab.rdc-run.com/ ／ https://bodylab.rdc-run.com/pages/feestructure,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rdcbodylab/meguro,目黒店,③その他,料金プラン,"ベーシックコース：37,400円","37,400円",一致,https://bodylab.rdc-run.com/ ／ https://bodylab.rdc-run.com/pages/feestructure,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rdcbodylab/meguro,目黒店,③その他,体験,"5,500円",,公式に記載なし,https://bodylab.rdc-run.com/ ／ https://bodylab.rdc-run.com/pages/feestructure,2026-12-25,
