@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ビーコンセプト（/gyms/bconcept/*）の公式照合。
+"""ビーコンセプト（/gyms/bconcept/*）の公式照合。 ※ /gyms/bconcpt/（表記ゆれの別ブランド枠・人形町店）も同じ公式で照合
 公式：店舗ページ b-concept.tokyo/clublist/<店>/（トップのリンク19件）、料金 /course/、よくある質問 /faq/
 規約：利用規約ページなし（メディアポリシー・プライバシーポリシーに取得禁止の記載なし）、robots.txt は /wp/wp-admin/ 以外許可（2026-12-25 確認）
 ※ 公式の中でも太ももダイエットプログラムの回数・時間の表記が揺れている（/course/「75分 2ヶ月16回／18回」、店舗ページ「18回」「1回60分×16回」）。金額 179,685円（税込）はどちらも同じ
@@ -35,7 +35,7 @@ for f in sorted(glob.glob(os.path.join(SRC, "pages/*.html"))):
     off[key] = {"url": f"{B}/clublist/{key}/", "name": name, "address": addr, "access": "\n".join(acc), "hours": hours, "stop_new": bool(stop)}
 json.dump(off, open(os.path.join(ROOT, "docs/verify-2026/official/bconcept.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-S = {k: v for k, v in stores().items() if k.startswith("/gyms/bconcept/")}
+S = {k: v for k, v in stores().items() if k.startswith(("/gyms/bconcept/", "/gyms/bconcpt/"))}
 by_core = {}
 for k, o in off.items(): by_core.setdefault(addr_core(o["address"]), []).append(k)
 used = set(); summary = {}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""GOODLIFE GYM（/gyms/goodlife/*）の公式照合。
+"""GOODLIFE GYM（/gyms/goodlife/*）の公式照合。 ※ /gyms/goodlifegym/（別ブランド枠・成増店）も同じ公式で照合
 公式：店舗ページ goodlifegym.jp/<店>/（トップのリンクから65件）、料金 /price/
 規約：/tos は会員規約。第19条は会員による情報の二次使用（著作権法違反の使用）の禁止で、閲覧・取得の禁止規定はない。robots.txt は /wp-admin/ 以外許可（2026-12-25 確認）
 ※ 店舗ページの「５つのコース」の料金表は画像（代替テキストなし）で、文字として確認できない。料金は /price/ の共通料金と照合する
@@ -44,7 +44,7 @@ def closed_days(t):
     t = t.replace("、", "・")
     return set(c for c in t if c in DOW)
 
-S = {k: v for k, v in stores().items() if k.startswith("/gyms/goodlife/")}
+S = {k: v for k, v in stores().items() if k.startswith(("/gyms/goodlife/", "/gyms/goodlifegym/"))}
 by_core = {}
 for k, o in off.items(): by_core.setdefault(addr_core(o["address"]), []).append(k)
 used = set(); summary = {}

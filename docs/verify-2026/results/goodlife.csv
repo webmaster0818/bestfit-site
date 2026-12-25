@@ -732,6 +732,41 @@
 /gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
 /gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
 /gyms/goodlife/yoyogi,代々木店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/yoyogi/,2026-12-25,公式の表現ではない
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,店舗名,成増店,成増店,一致,https://goodlifegym.jp/narimasu/,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,住所,東京都板橋区成増1-18-10 コーポ・ウチダ2階,東京都板橋区赤塚３丁目１５−６ 内田ビル 2階,不一致,https://goodlifegym.jp/narimasu/,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,アクセス,成増駅から徒歩5分,,公式に記載なし,https://goodlifegym.jp/narimasu/,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,営業時間・定休日,"月?金:10:00-22:00
+土祝:10:00-18:00",平日10:00～22:00 / 土日祝10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/narimasu/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/narimasu/,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,体験,料金0円・カウンセリング25分・トレーニング25分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/narimasu/,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/narimasu/,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,食事指導,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,完全個室,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,健康・体型維持,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,運動不足解消,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlifegym/narimasu,成増店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/narimasu/,2026-12-25,公式の表現ではない
 ,代田橋店,（公式のみ）,掲載なし,,東京都杉並区和泉１丁目４６−５スターホームズ代田橋102,公式に記載なし,https://goodlifegym.jp/daitabashi/,2026-12-25,公式にあり当サイトに無い店舗（参考）
 ,福岡大橋店,（公式のみ）,掲載なし,,福岡県福岡市南区大橋４丁目２−３ ライフビル 2階,公式に記載なし,https://goodlifegym.jp/fukuoka_ohashi/,2026-12-25,公式にあり当サイトに無い店舗（参考）
 ,五本木店,（公式のみ）,掲載なし,,東京都目黒区五本木２丁目５２−１４ 山本ビル2階,公式に記載なし,https://goodlifegym.jp/gohongi/,2026-12-25,公式にあり当サイトに無い店舗（参考）
@@ -750,7 +785,6 @@
 ,三鷹店,（公式のみ）,掲載なし,,東京都三鷹市下連雀4-14-20PLENDY三鷹2階,公式に記載なし,https://goodlifegym.jp/mitaka/,2026-12-25,公式にあり当サイトに無い店舗（参考）
 ,流山おおたかの森東店,（公式のみ）,掲載なし,,千葉県柏市豊四季135-73,公式に記載なし,https://goodlifegym.jp/nagareyamaootakanomorihigashi/,2026-12-25,公式にあり当サイトに無い店舗（参考）
 ,中井駅前店,（公式のみ）,掲載なし,,東京都新宿区中落合1-18-4中井ビル2階,公式に記載なし,https://goodlifegym.jp/nakai/,2026-12-25,公式にあり当サイトに無い店舗（参考）
-,成増店,（公式のみ）,掲載なし,,東京都板橋区赤塚３丁目１５−６ 内田ビル 2階,公式に記載なし,https://goodlifegym.jp/narimasu/,2026-12-25,公式にあり当サイトに無い店舗（参考）
 ,練馬店,（公式のみ）,掲載なし,,東京都練馬区豊玉北５丁目７−１５ Ysビル3階,公式に記載なし,https://goodlifegym.jp/nerima/,2026-12-25,公式にあり当サイトに無い店舗（参考）
 ,西新井店,（公式のみ）,掲載なし,,東京都足立区西新井栄町２丁目２６−１０,公式に記載なし,https://goodlifegym.jp/nishiarai-n/,2026-12-25,公式にあり当サイトに無い店舗（参考）
 ,綾瀬店,（公式のみ）,掲載なし,,東京都葛飾区西亀有2丁目３０−１　コープ野口２,公式に記載なし,https://goodlifegym.jp/nishikameari/,2026-12-25,公式にあり当サイトに無い店舗（参考）
