@@ -1,0 +1,13 @@
+{
+ "brand": "bodyhl",
+ "kubun": "②7/6移行後に追加",
+ "note": "robots.txt で取得禁止なし（2026-12-25確認）",
+ "list_url": "https://bodyhackerslab.com/",
+ "stores": {
+  "/gyms/bodyhl/fukutsu-fukuma": "https://bodyhackerslab.com/fukutsu-fukuma/",
+  "/gyms/bodyhl/ooe-suizenji": "https://bodyhackerslab.com/kumamoto-ooe-suizenji/"
+ },
+ "extra": [
+  "https://bodyhackerslab.com/"
+ ]
+}

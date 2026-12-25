@@ -1,0 +1,168 @@
+{
+ "brand": "repupgym",
+ "checked": "2026-12-25",
+ "list_url": "https://www.repgym.jp/",
+ "common": {
+  "price_src": "https://www.repgym.jp/",
+  "trial_src": "https://www.repgym.jp/",
+  "plans": [
+   {
+    "label": "コミットプラスコース（16回/2ヶ月）281,600円（税込）",
+    "count": 16,
+    "minutes": null,
+    "price": 281600,
+    "memo": "1回の時間が公式の中で食い違う：コース表は「16回 / 2ヶ月（1回50分）」、その下に「※時間は1回60分(トレーニング等)」"
+   },
+   {
+    "label": "フルコミットプラスコース（24回/3ヶ月）345,600円（税込）",
+    "count": 24,
+    "minutes": null,
+    "price": 345600,
+    "memo": "1回の時間が公式の中で食い違う：コース表は「24回 / 3ヶ月（1回50分）」、その下に「※時間は1回60分(トレーニング等)」"
+   }
+  ],
+  "plans_note": "3ヶ月目以降はコース加入者限定のサブスク4・6・8コースあり（金額は公式に記載なし・「詳しくはお問い合わせください」）",
+  "fee": {
+   "text": "入会金 39,800円（税込）",
+   "prices": [
+    39800
+   ]
+  },
+  "trial": {
+   "text": "体験 初回無料",
+   "prices": [
+    0
+   ],
+   "src": "https://www.repgym.jp/"
+  },
+  "payment": {
+   "text": "分割払い可能（支払い手段の記載なし）",
+   "kinds": [
+    "分割・ローン"
+   ],
+   "src": "https://www.repgym.jp/"
+  },
+  "rental": {
+   "text": "コースの特典にレンタルウェア・レンタルタオル・シャワー（シューズの記載なし）",
+   "items": {
+    "ウェア": "あり",
+    "タオル": "あり"
+   },
+   "src": "https://www.repgym.jp/"
+  }
+ },
+ "stores": {
+  "/gyms/repupgym/gotanda": {
+   "src": "https://www.repgym.jp/gotanda/",
+   "name": "五反田店",
+   "address": "東京都 品川区 東五反田5",
+   "hours": "9：00～24：00",
+   "closed": "年中無休",
+   "access": "",
+   "access_memo": "店舗ページのアクセス欄は「※詳細はお問い合わせください」（駅・徒歩分数の記載なし）",
+   "address_memo": "公式は番地以下を記載していない（丁目・町名まで）",
+   "minutes_omit_memo": "公式の中で1回の時間が食い違う（コース表「1回50分」／注記「※時間は1回60分(トレーニング等)」）",
+   "minutes_omit_re": "."
+  },
+  "/gyms/repupgym/iidabashi": {
+   "src": "https://www.repgym.jp/iidabashi/",
+   "name": "飯田橋・市ヶ谷店",
+   "address": "東京都新宿区市谷田町２丁目２０−１",
+   "hours": "9:00~24:00",
+   "closed": "年中無休",
+   "access": "飯田橋駅から徒歩で約8分／市ヶ谷駅から徒歩で約4分／牛込神楽坂駅から徒歩で約10分",
+   "minutes_omit_memo": "公式の中で1回の時間が食い違う（コース表「1回50分」／注記「※時間は1回60分(トレーニング等)」）",
+   "minutes_omit_re": "."
+  },
+  "/gyms/repupgym/meguro": {
+   "src": "https://www.repgym.jp/meguro/",
+   "name": "目黒店",
+   "address": "東京都品川区上大崎2",
+   "hours": "9：00～20：00",
+   "closed": "年中無休",
+   "access": "",
+   "access_memo": "店舗ページに「アクセス」欄が無い（HTMLコメント内の駅・徒歩分数は画面に出ないため採らない）",
+   "address_memo": "公式は番地以下を記載していない（丁目・町名まで）",
+   "minutes_omit_memo": "公式の中で1回の時間が食い違う（コース表「1回50分」／注記「※時間は1回60分(トレーニング等)」）",
+   "minutes_omit_re": "."
+  },
+  "/gyms/repupgym/monzennakacho": {
+   "src": "https://www.repgym.jp/monzennakatyo/",
+   "name": "門前仲町・木場店",
+   "address": "東京都江東区牡丹３丁目１７－３",
+   "hours": "9：00～24：00",
+   "closed": "年中無休",
+   "access": "門前仲町駅から徒歩6分",
+   "minutes_omit_memo": "公式の中で1回の時間が食い違う（コース表「1回50分」／注記「※時間は1回60分(トレーニング等)」）",
+   "minutes_omit_re": "."
+  },
+  "/gyms/repupgym/nakameguro": {
+   "src": "https://www.repgym.jp/nakameguro/",
+   "name": "中目黒店",
+   "address": "東京都目黒区上目黒3丁目",
+   "hours": "9：00～24：00",
+   "closed": "年中無休",
+   "access": "",
+   "access_memo": "店舗ページのアクセス欄は「※詳細はお問い合わせください」（駅・徒歩分数の記載なし）",
+   "address_memo": "公式は番地以下を記載していない（丁目・町名まで）",
+   "minutes_omit_memo": "公式の中で1回の時間が食い違う（コース表「1回50分」／注記「※時間は1回60分(トレーニング等)」）",
+   "minutes_omit_re": "."
+  },
+  "/gyms/repupgym/ryogoku": {
+   "src": "https://www.repgym.jp/ryogoku/",
+   "name": "両国店",
+   "address": "東京都墨田区両国2丁目21−5両国ダイカンプラザ 806号室",
+   "hours": "9：00～24：00",
+   "closed": "年中無休",
+   "access": "JR両国駅から徒歩1分／都営大江戸線両国駅から徒歩6分",
+   "minutes_omit_memo": "公式の中で1回の時間が食い違う（コース表「1回50分」／注記「※時間は1回60分(トレーニング等)」）",
+   "minutes_omit_re": "."
+  },
+  "/gyms/repupgym/shibuya": {
+   "src": "https://www.repgym.jp/shibuya/",
+   "name": "渋谷店",
+   "address": "東京都渋谷区宇田川町36",
+   "hours": "9:00～24:00",
+   "closed": "年中無休",
+   "access": "",
+   "access_memo": "店舗ページのアクセス欄は「※詳細はお問い合わせください」（駅・徒歩分数の記載なし）",
+   "minutes_omit_memo": "公式の中で1回の時間が食い違う（コース表「1回50分」／注記「※時間は1回60分(トレーニング等)」）",
+   "minutes_omit_re": "."
+  },
+  "/gyms/repupgym/shinjuku": {
+   "src": "https://www.repgym.jp/shinjuku/",
+   "name": "新宿店",
+   "address": "東京都新宿区西新宿7",
+   "hours": "9：00～24：00",
+   "closed": "年中無休",
+   "access": "",
+   "access_memo": "店舗ページのアクセス欄は「※詳細はお問い合わせください」（駅・徒歩分数の記載なし）",
+   "address_memo": "公式は番地以下を記載していない（丁目・町名まで）",
+   "minutes_omit_memo": "公式の中で1回の時間が食い違う（コース表「1回50分」／注記「※時間は1回60分(トレーニング等)」）",
+   "minutes_omit_re": "."
+  },
+  "/gyms/repupgym/shinsaibashi": {
+   "src": "https://www.repgym.jp/shinsaibashi/",
+   "name": "心斎橋店",
+   "address": "大阪府 大阪市中央区 南船場 4",
+   "hours": "9：00～24：00",
+   "closed": "年中無休",
+   "access": "",
+   "access_memo": "店舗ページのアクセス欄は「※詳細はお問い合わせください」（駅・徒歩分数の記載なし）",
+   "address_memo": "公式は番地以下を記載していない（丁目・町名まで）",
+   "minutes_omit_memo": "公式の中で1回の時間が食い違う（コース表「1回50分」／注記「※時間は1回60分(トレーニング等)」）",
+   "minutes_omit_re": "."
+  },
+  "/gyms/repupgym/umeda": {
+   "src": "https://www.repgym.jp/umeda/",
+   "name": "梅田店",
+   "address": "大阪府大阪市北区堂山町12",
+   "hours": "9:00～24:00",
+   "closed": "年中無休",
+   "access": "",
+   "access_memo": "店舗ページのアクセス欄は「※詳細はお問い合わせください」（駅・徒歩分数の記載なし）",
+   "minutes_omit_memo": "公式の中で1回の時間が食い違う（コース表「1回50分」／注記「※時間は1回60分(トレーニング等)」）",
+   "minutes_omit_re": "."
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "brand": "repupgym",
+ "kubun": "②7/6移行後に追加",
+ "note": "robots.txt で取得禁止なし（2026-12-25確認）",
+ "list_url": "https://www.repgym.jp/",
+ "stores": {
+  "/gyms/repupgym/gotanda": "https://www.repgym.jp/gotanda/",
+  "/gyms/repupgym/iidabashi": "https://www.repgym.jp/iidabashi/",
+  "/gyms/repupgym/meguro": "https://www.repgym.jp/meguro/",
+  "/gyms/repupgym/monzennakacho": "https://www.repgym.jp/monzennakatyo/",
+  "/gyms/repupgym/nakameguro": "https://www.repgym.jp/nakameguro/",
+  "/gyms/repupgym/ryogoku": "https://www.repgym.jp/ryogoku/",
+  "/gyms/repupgym/shibuya": "https://www.repgym.jp/shibuya/",
+  "/gyms/repupgym/shinjuku": "https://www.repgym.jp/shinjuku/",
+  "/gyms/repupgym/shinsaibashi": "https://www.repgym.jp/shinsaibashi/",
+  "/gyms/repupgym/umeda": "https://www.repgym.jp/umeda/"
+ },
+ "extra": [
+  "https://www.repgym.jp/"
+ ]
+}

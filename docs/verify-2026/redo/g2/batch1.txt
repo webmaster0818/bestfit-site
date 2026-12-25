@@ -1,0 +1,13 @@
+バッチ1：27店（beyond・bodyhl・dandyhouse・estretch・feerie・fitjaemi・gymgym・quickpersonal・repupgym）
+分類：公開候補 26／要確認（公開しない） 1
+項目の判定：一致 321／当サイト未掲載 40／公式に記載なし 38／不一致 29／修正案 22
+不一致の項目（行数）：料金プラン（1回の分数） 20／料金プラン 6／支払い方法 1／レンタル 1／定休日 1
+  beyond: 1店 公開候補1
+  bodyhl: 2店 公開候補2
+  dandyhouse: 3店 公開候補3
+  estretch: 4店 公開候補4
+  feerie: 1店 公開候補1
+  fitjaemi: 4店 要確認（公開しない）1／公開候補3
+  gymgym: 1店 公開候補1
+  quickpersonal: 1店 公開候補1
+  repupgym: 10店 公開候補10

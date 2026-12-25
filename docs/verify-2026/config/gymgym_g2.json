@@ -1,0 +1,13 @@
+{
+ "brand": "gymgym",
+ "kubun": "②7/6移行後に追加",
+ "note": "robots.txt で取得禁止なし（2026-12-25確認）",
+ "list_url": "https://gymgym.net/",
+ "stores": {
+  "/gyms/gymgym/roppongi": "https://gymgym.net/access/"
+ },
+ "extra": [
+  "https://gymgym.net/",
+  "https://gymgym.net/plan/"
+ ]
+}

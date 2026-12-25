@@ -48,6 +48,7 @@ for p, k in MAP.items():
                      "kinds": [{"分割払い": "分割・ローン"}.get(x, x) for x in kinds],
                      "memo": "料金ページのよくある質問は「" + faq_pay + "」で、交通系IC・PayPay は店舗ページに記載なし（公式の中で記載が違う）"}}
     out["stores"][p] = o
+out["common"]["plans_note"] = "料金や取扱コースは店舗により異なります"  # 公式の記載（tomomi-2 1585978165166211174：注記を料金表に添える）
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official1/rat.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(ctext)
 for p, o in out["stores"].items(): print(p, o["name"], "|", o["address"], "|", o["access"], "|", o["hours"], "|", o["closed"], "|", o["payment"]["text"])

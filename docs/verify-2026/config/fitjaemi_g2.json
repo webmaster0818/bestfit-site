@@ -1,0 +1,17 @@
+{
+ "brand": "fitjaemi",
+ "kubun": "②7/6移行後に追加",
+ "note": "robots.txt で取得禁止なし（2026-12-25確認）",
+ "list_url": "https://fitjaemi.jp/access/",
+ "stores": {
+  "/gyms/fitjaemi/bententyo": "https://fitjaemi.jp/access/bententyo/",
+  "/gyms/fitjaemi/himejima": "https://fitjaemi.jp/access/himejima/",
+  "/gyms/fitjaemi/nishikujo": "https://fitjaemi.jp/access/nishikujo/",
+  "/gyms/fitjaemi/tsukamoto": "https://fitjaemi.jp/access/tsukamoto/"
+ },
+ "extra": [
+  "https://fitjaemi.jp/",
+  "https://fitjaemi.jp/menu/",
+  "https://fitjaemi.jp/access/"
+ ]
+}

@@ -118,7 +118,7 @@ def counsel_only(t):
     return "カウンセリング" in t and not re.search(r"体験|トレーニング|ストレッチ|整体|レッスン|セッション|お試し|トライアル", t)
 DOW = "月火水木金土日祝"
 def closed_days(s):
-    s = nf(s)
+    s = re.sub(r"[（(][^）)]*営業[^）)]*[）)]", "", nf(s))  # 「なし（土日祝も営業）」の括弧は休みではない
     if not s: return set()
     if "不定" in s:  # 曜日も書いてあれば曜日と「不定休」の両方で比べる（「木曜・不定」と「月曜・不定」を一致にしない）
         rest = re.sub(r"不定休?日?|(定休|休館|休業|お休み|休み)日?", "", s).replace("平日", "月火水木金").replace("曜日", "").replace("曜", "")
@@ -226,7 +226,7 @@ def run(brand):
             po, pu = apar(oc), apar(our)
             dj = re.search(r"(\S+?)駅\S*直結", nf(our))
             if not pu and dj and re.search(re.escape(dj.group(1)) + r"駅[^／]*直結", pre(oc)): add(p, "アクセス", our, oc, "一致", "", src, "駅直結の表記が公式にもある")
-            elif not pu and (sts := re.findall(r"([^\s、,/・（）()]+?)駅", nf(our))) and all(re.sub(r"^.*[」「]", "", x) in nf(oc) for x in sts) and not re.search(r"徒歩\s*\d", nf(oc)):
+            elif not pu and (sts := re.findall(r"([^\s、,/・（）()：:]+?)駅", pre(our))) and all(re.sub(r"^.*[」「]", "", x) in nf(oc) for x in sts) and not re.search(r"徒歩\s*\d", nf(oc)):
                 add(p, "アクセス", our, oc, "一致", "", src, "公式は駅名のみ（直結・分の記載なし）")
             elif not pu: add(p, "アクセス", our, oc, "当サイト未掲載" if not re.search(r"徒歩|駅", our) else "不一致", f"アクセスを「{oc}」に直す", src)
             else:
@@ -257,7 +257,7 @@ def run(brand):
             okh = times(oh) == times(ours_h)
             add(p, "営業時間", ours_h.replace("\n", " / "), oh, "一致" if okh else "不一致", "" if okh else f"営業時間を「{oh}」に直す", src, o.get("hours_memo", "") if okh else "違い：時刻")
         _hn = nf(ours_h)
-        _um = re.search(r"(定休日?[:：]?\s*[^\n/／]*|年中無休|無休|不定休|休館日?[:：]?[^\n/／]*|休業日?[:：]?[^\n/／]*)", _hn)
+        _um = re.search(r"(定休日?[:：]?\s*[^\n/／]*|年中無休|無休|不定休|休館日?[:：]\s*[^\n/／]*|休館日\s*[月火水木金土日][^\n/／]*|休業日?[:：]?[^\n/／]*)", _hn)  # 「休館日などは営業時間が変わる場合があります」は定休日ではない
         ucl = _um.group(1).strip() if _um else ""
         _pre = re.search(r"([月火水木金土日祝][月火水木金土日祝、・,曜]*)\s*[:：]?\s*(?:曜日?)?\s*定休日?", _hn)  # 「月、木:定休日」型（曜日が前）
         if _pre: ucl = "定休日 " + _pre.group(1)
@@ -333,6 +333,20 @@ def run(brand):
             if rest or any(r[0] == p and r[2] == "料金プラン" and r[5] == "不一致" for r in rows):
                 full = [q["label"] for q in plans if not q.get("exclude")]
                 add(p, "料金表（載せ直し案）", "", "／".join(full), "修正案", "店舗ページの料金表を公式の表に合わせて丸ごと載せ直す：" + "／".join(full) + (("。料金表に添える：" + o.get("plans_note", C.get("plans_note"))) if o.get("plans_note", C.get("plans_note")) else ""), _ps([q for q in plans if not q.get("exclude")]), "ストレッチのみ・法人向け・物販・オプションは除外" + ("。" + C.get("plans_unlisted") if C.get("plans_unlisted") else "") + ("。" + _img if _img else ""))
+        # 料金が全部「一致」で載せ直し案の行が無い店にも、料金表の注記（人数限定・最低契約期間など）を付ける（tomomi-2 1585978165166211174）
+        _KW = r"人数限定|最低\s*\d+\s*[かヶケカ箇]?月|最低契約|契約期間|継続が必要|継続必須|店舗により|店舗によって|店舗ごと|一部の店舗|一部店舗|対応していない|定員|年会費"
+        _pl = [q for q in (o.get("plans", C.get("plans")) or []) if not q.get("exclude") or q.get("hide")]
+        _lab = list(dict.fromkeys(q["label"] for q in _pl if re.search(_KW, q.get("label", "")) and not q.get("hide")))  # 条件が書かれたプラン
+        _mt = [q.get("memo") or "" for q in _pl] + [str(o.get(k, C.get(k)) or "") for k in ("plans_memo", "plans_unlisted")]
+        _mem = list(dict.fromkeys(m.group(1).strip("※ ") for t in _mt for m in re.finditer(r"「([^」]*(?:" + _KW + r")[^」]*)」", t)))  # 公式の注記の引用
+        _pn = o.get("plans_note", C.get("plans_note"))
+        _notes = list(dict.fromkeys(([_pn] if _pn else []) + [x for x in _mem if not (_pn and re.sub(r"ございます", "あります", re.split(r"。", x)[0]) in _pn)]))
+        _rn = [r for r in rows if r[0] == p and r[2] == "料金表（載せ直し案）"]
+        if _rn:
+            _add = [x for x in _notes if x not in _rn[0][6]]
+            if _add: _rn[0][6] += "。料金表に添える：" + "／".join(_add)
+        elif _notes or _lab:
+            add(p, "料金表（添え書き）", "", "／".join(_notes + _lab), "修正案", "料金表に添える：" + "／".join(_notes + [f"「{x}」の条件" for x in _lab]), psrc, "料金は一致。公式の注記・条件を料金表に添える（tomomi-2 1585978165166211174）")
         # 入会金
         fee = o.get("fee", C.get("fee")); _askf = o.get("ask_fields", C.get("ask_fields")) or {}
         uf = sorted({pl.get("membershipFee") for pl in v.get("pricePlans") or [] if pl.get("membershipFee") is not None})
@@ -399,7 +413,7 @@ def run(brand):
         if cp and _st: add(p, "キャンペーン", "", cp["text"], "当サイト未掲載", f"載せない（{_st}）", cp.get("src", psrc), "季節・年月が過ぎたキャンペーンは載せない（tomomi-2 1585969230166233242）", cp.get("until") or "期限の記載なし")
         elif cp and (_sd := re.search(r"(20\d\d)[-/年.](\d{1,2})[-/月.](\d{1,2})日?(?:\([^)]*\))?\s*[〜~～]", nf(cp["text"]))) and tuple(int(x) for x in _sd.groups()) > tuple(int(x) for x in D.split("-")):
             add(p, "キャンペーン", "", cp["text"], "当サイト未掲載", f"まだ始まっていない（{_sd.group(1)}/{_sd.group(2)}/{_sd.group(3)}〜）。始まってから載せる", cp.get("src", psrc), "", cp.get("until") or "期限の記載なし")
-        elif cp: add(p, "キャンペーン", "", cp["text"], "当サイト未掲載", "通常価格を主にし、「" + short_text(cp["text"]) + f"（{D}確認・" + (cp.get("until") or "期限の記載なし") + "）」を添える。期限を過ぎていたら載せない", cp.get("src", psrc), "", cp.get("until") or "期限の記載なし")
+        elif cp: add(p, "キャンペーン", "", cp["text"], "当サイト未掲載", "通常価格を主にし、「" + short_text(cp["text"]) + f"（{D}確認・" + (cp.get("until") or "期限の記載なし") + "）」を添える。期限を過ぎていたら載せない", cp.get("src", psrc), cp.get("memo", ""), cp.get("until") or "期限の記載なし")
         # 住所を公式のものに更新する店は、判定が「一致」でもアクセスを公式の内容に丸ごと差し替える。公式に無ければ空欄（tomomi-2 1585969230166233242・①〜③共通）
         if any(r[0] == p and r[2] == "住所" and r[6].startswith("公式の住所に更新") for r in rows):
             _oc = o.get("access", "")

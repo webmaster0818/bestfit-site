@@ -1,0 +1,172 @@
+{
+ "brand": "feerie",
+ "checked": "2026-12-25",
+ "list_url": "https://feerie-gym.com/shimoakatsuka/",
+ "common": {},
+ "stores": {
+  "/gyms/feerie/shimoakatsuka": {
+   "src": "https://feerie-gym.com/shimoakatsuka/",
+   "price_src": "https://feerie-gym.com/shimoakatsuka/",
+   "trial_src": "https://feerie-gym.com/shimoakatsuka/",
+   "name": "パーソナルジム féerie(フェリ) 下赤塚店",
+   "address": "東京都板橋区赤塚新町1-22-6 下赤塚駅前ビル2F西",
+   "access": "下赤塚駅徒歩10秒／地下鉄赤塚駅徒歩1分",
+   "hours": "平日 11:00～21:00／土日祝 10:00～20:00",
+   "closed": "毎週月曜 / 金曜、お盆、年末年始",
+   "plans": [
+    {
+     "label": "定額プラン Right 月4回×30分 月額17,600円（税込）",
+     "count": 4,
+     "minutes": 30,
+     "price": 17600
+    },
+    {
+     "label": "定額プラン Lifestyle 月4回×60分 or 月8回×30分 月額30,800円（税込）",
+     "count": null,
+     "minutes": null,
+     "price": 30800
+    },
+    {
+     "label": "定額プラン Daytime 月4回×60分 or 月8回×30分 月額27,500円（税込）（平日10時〜17時までの時間限定）",
+     "count": null,
+     "minutes": null,
+     "price": 27500
+    },
+    {
+     "label": "定額プラン Féerie 月8回×60分 月額55,000円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 55000
+    },
+    {
+     "label": "プレミアムRight（LINE食事指導付き）2カ月/8回×30分 70,400円（税込）",
+     "count": 8,
+     "minutes": 30,
+     "price": 70400
+    },
+    {
+     "label": "プレミアムLifestyle（LINE食事指導付き）2カ月/8回×60分 105,600円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 105600
+    },
+    {
+     "label": "プレミアムDaytime（LINE食事指導付き）2カ月/8回×60分 99,000円（税込）（平日10時〜17時までの時間限定）",
+     "count": 8,
+     "minutes": 60,
+     "price": 99000
+    },
+    {
+     "label": "プレミアムFéerie（LINE食事指導付き）2カ月/16回×60分 154,000円（税込）",
+     "count": 16,
+     "minutes": 60,
+     "price": 154000
+    },
+    {
+     "label": "回数券プラン 1回都度 9,900円（税込・1回1時間）",
+     "count": 1,
+     "minutes": 60,
+     "price": 9900
+    },
+    {
+     "label": "回数券プラン 4回 35,200円（税込・1回1時間）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200
+    },
+    {
+     "label": "回数券プラン 8回 66,000円（税込・1回1時間）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000
+    },
+    {
+     "label": "回数券プラン 16回 123,200円（税込・1回1時間）",
+     "count": 16,
+     "minutes": 60,
+     "price": 123200
+    },
+    {
+     "label": "回数券プラン 24回 171,600円（税込・1回1時間）",
+     "count": 24,
+     "minutes": 60,
+     "price": 171600
+    },
+    {
+     "label": "回数券プラン 48回 316,800円（税込・1回1時間）",
+     "count": 48,
+     "minutes": 60,
+     "price": 316800
+    },
+    {
+     "label": "ペアチケットプラン 1回都度 13,200円（税込・2人で1時間）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    },
+    {
+     "label": "ペアチケットプラン 4回 46,200円（税込・2人で1時間）",
+     "count": 4,
+     "minutes": 60,
+     "price": 46200
+    },
+    {
+     "label": "ペアチケットプラン 8回 83,600円（税込・2人で1時間）",
+     "count": 8,
+     "minutes": 60,
+     "price": 83600
+    },
+    {
+     "label": "ペアチケットプラン 16回 162,800円（税込・2人で1時間）",
+     "count": 16,
+     "minutes": 60,
+     "price": 162800
+    },
+    {
+     "label": "ペアチケットプラン 24回 237,600円（税込・2人で1時間）",
+     "count": 24,
+     "minutes": 60,
+     "price": 237600
+    }
+   ],
+   "fee": {
+    "text": "入会金 22,000円（比較表に「22,000円 → 無料※」、ページ下部に「今だけ入会金が0円！」）。回数券の共有・ペアは1人当たり22,000円。入会時に入会金・登録手数料・2か月分会費を支払う",
+    "prices": [
+     22000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 通常5,500円が今だけ無料",
+    "prices": [
+     5500,
+     0
+    ],
+    "src": "https://feerie-gym.com/shimoakatsuka/"
+   },
+   "payment": {
+    "text": "入会時は入会金・登録料・2か月分会費を店頭で現金またはクレジットカードで支払い。月会費は前月の前払い制で、クレジットカード登録で毎月引き落とし",
+    "kinds": [
+     "現金",
+     "クレジットカード"
+    ],
+    "src": "https://feerie-gym.com/shimoakatsuka/"
+   },
+   "rental": {
+    "text": "ウェア、タオル、シューズ等のレンタルが無料（よくあるご質問：トレーニングウェア、シューズ、水すべて無料）",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://feerie-gym.com/shimoakatsuka/"
+   },
+   "campaign": {
+    "text": "年末ラストキャンペーン（先着3名様限定・12月31日まで）：体験トレーニング 通常5,500円→0円、入会金 通常22,000円→0円（キャンペーン適用条件あり）",
+    "src": "https://feerie-gym.com/shimoakatsuka/",
+    "until": "2026-12-31",
+    "memo": "画像から書き写し：https://feerie-gym.com/wp-content/uploads/2026/12/feerie-year-end-campaign-20261231.png"
+   }
+  }
+ }
+}

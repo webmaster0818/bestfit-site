@@ -35,7 +35,8 @@
     "タオル": "無料"
    },
    "src": "https://ratgym.jp/service/"
-  }
+  },
+  "plans_note": "料金や取扱コースは店舗により異なります"
  },
  "stores": {
   "/gyms/rat/shinjuku": {

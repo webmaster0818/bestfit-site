@@ -1,0 +1,20 @@
+{
+ "brand": "dandyhouse",
+ "kubun": "②7/6移行後に追加",
+ "note": "robots.txt で取得禁止なし（2026-12-25確認）",
+ "list_url": "https://www.dandy-house-dc.jp/salon/",
+ "stores": {
+  "/gyms/dandyhouse/ginza": "https://www.dandy-house-dc.jp/salon/",
+  "/gyms/dandyhouse/shinjuku": "https://www.dandy-house-dc.jp/salon/",
+  "/gyms/dandyhouse/umeda": "https://www.dandy-house-dc.jp/salon/"
+ },
+ "extra": [
+  "https://www.dandy-house-dc.jp/",
+  "https://www.dandy-house-dc.jp/price/",
+  "https://www.dandy-house-dc.jp/campaign/",
+  "https://www.dandy-house-dc.jp/campaign/diet/",
+  "https://www.dandy-house-dc.jp/guide/",
+  "https://www.dandy-house-dc.jp/qa/",
+  "https://www.dandy-house-dc.jp/trialform/index"
+ ]
+}

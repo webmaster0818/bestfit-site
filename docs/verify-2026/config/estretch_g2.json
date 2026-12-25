@@ -1,0 +1,17 @@
+{
+ "brand": "estretch",
+ "kubun": "②7/6移行後に追加",
+ "note": "robots.txt で取得禁止なし（2026-12-25確認）",
+ "list_url": "https://e-stretch.jp/shop",
+ "stores": {
+  "/gyms/estretch/daikanyama": "https://e-stretch.jp/shop/daikanyama",
+  "/gyms/estretch/otemachi": "https://e-stretch.jp/shop/otemachi",
+  "/gyms/estretch/shinsaibashi": "https://e-stretch.jp/shop/shinsaibashi",
+  "/gyms/estretch/shirokanedai": "https://e-stretch.jp/shop/shirokanedai"
+ },
+ "extra": [
+  "https://e-stretch.jp/",
+  "https://e-stretch.jp/price",
+  "https://e-stretch.jp/shop"
+ ]
+}

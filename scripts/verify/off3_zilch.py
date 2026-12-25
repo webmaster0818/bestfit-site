@@ -65,6 +65,7 @@ for p in sorted(json.load(open(os.path.join(ROOT, "docs/verify-2026/config/zilch
         o["plans_memo"] = "上野店の店舗ページの料金欄は月額会員コースが月4回・ペア月4回のみ（月8回の記載なし）。料金ページ（全店共通）の表を採った"
         o["access_memo"] = "公式は「徒歩の方：稲荷町駅より5分・上野駅・浅草駅より8分」"
     out["stores"][p] = o
+out["common"]["plans_note"] = "月額会員コースの最低契約期間は店舗にご確認ください（公式の中で「最低3ヶ月」と「最低2ヶ月」の表記がある）"  # tomomi-2 1585978165166211174
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/zilch.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print([(q["label"], q["price"]) for q in PL])
 for p, o in out["stores"].items(): print(p.split("/")[-1], o["name"], "|", o["address"], "|", o["access"], "|", o["hours"], "|", o["closed"], "|", o["closed_memo"], "|", o["rental"])

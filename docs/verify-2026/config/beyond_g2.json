@@ -1,0 +1,13 @@
+{
+ "brand": "beyond",
+ "kubun": "②7/6移行後に追加",
+ "note": "robots.txt で取得禁止なし（2026-12-25確認）",
+ "list_url": "https://beyond-gym.com/gym/",
+ "stores": {
+  "/gyms/beyond/kurashiki": "https://beyond-gym.com/gym/gym-kurashiki/"
+ },
+ "extra": [
+  "https://beyond-gym.com/price/",
+  "https://beyond-gym.com/gym/"
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "brand": "bodyhl",
+ "checked": "2026-12-25",
+ "list_url": "https://bodyhackerslab.com/",
+ "common": {},
+ "stores": {
+  "/gyms/bodyhl/fukutsu-fukuma": {
+   "src": "https://bodyhackerslab.com/fukutsu-fukuma/",
+   "name": "福津・福間店",
+   "address": "福岡県福津市中央1-19-7 福津中央ビル201号",
+   "access": "JR福間駅 徒歩11分／マクドナルド福津店から徒歩1分／（公式の店舗一覧）JR「福間駅」徒歩11分。「フィットイージー福津店」徒歩1分／「マクドナルド福津店」徒歩1分　■専用駐車場あり■",
+   "hours": "",
+   "closed": null,
+   "trial": {
+    "text": "通常体験 60分×1回無料（初回は相談と体験で90〜120分が目安）。ほかにレビューモニター体験 3回無料（完全新規・各店舗月5名限定・面談審査あり・1回60分）",
+    "prices": [
+     0
+    ],
+    "src": "https://bodyhackerslab.com/fukutsu-fukuma/"
+   },
+   "trial_src": "https://bodyhackerslab.com/fukutsu-fukuma/",
+   "price_src": "https://bodyhackerslab.com/fukutsu-fukuma/",
+   "plans": [
+    {
+     "label": "月2回・1回60分 最低7か月 月会費 21,890円（税込・税別19,900円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 21890
+    },
+    {
+     "label": "月2回・1回60分 最低3か月 月会費 26,290円（税込・税別23,900円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 26290
+    },
+    {
+     "label": "月2回・1回60分 継続条件なし 月会費 32,890円（税込・税別29,900円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 32890
+    }
+   ],
+   "fee": null,
+   "fee_memo": "「入会金は別途です」（金額の記載なし）",
+   "payment": {
+    "text": "月会費は初月は回数に応じて計算し、翌月から自動引き落とし。店頭での現金払い・銀行振込にも対応。各種クレジットカード（Visa・Mastercard・JCB・American Express・Diners Club・Discover）とPayPay",
+    "kinds": [
+     "口座振替",
+     "現金",
+     "銀行振込",
+     "クレジットカード",
+     "PayPay"
+    ],
+    "src": "https://bodyhackerslab.com/fukutsu-fukuma/"
+   },
+   "rental": {
+    "text": "持ち物：室内シューズ（有料レンタルは事前にサイズを連絡）。ウェア・タオルのレンタルの記載なし（店内の更衣室で着替え可・シャワー室なし）",
+    "items": {
+     "シューズ": "有料"
+    },
+    "src": "https://bodyhackerslab.com/fukutsu-fukuma/"
+   }
+  },
+  "/gyms/bodyhl/ooe-suizenji": {
+   "src": "https://bodyhackerslab.com/kumamoto-ooe-suizenji/",
+   "name": "熊本大江・水前寺店",
+   "address": "熊本県熊本市中央区大江6丁目20-6 T-areaビル４Ｆ",
+   "access": "JR水前寺駅 徒歩4分／味噌天神前駅 徒歩9分／（公式の店舗一覧）「水前寺駅」徒歩4分／「味噌天神前駅」徒歩9分／「イオン熊本中央店」徒歩15分",
+   "hours": "",
+   "closed": null,
+   "trial": {
+    "text": "通常体験 60分×1回無料（初回は相談と体験で90〜120分が目安）。ほかにレビューモニター体験 3回無料（完全新規・各店舗月5名限定・面談審査あり・1回60分）",
+    "prices": [
+     0
+    ],
+    "src": "https://bodyhackerslab.com/kumamoto-ooe-suizenji/"
+   },
+   "trial_src": "https://bodyhackerslab.com/kumamoto-ooe-suizenji/",
+   "name_memo": "公式の店舗一覧の表記は「大江・水前寺店（GLORIA）」",
+   "price_src": "https://bodyhackerslab.com/kumamoto-ooe-suizenji/",
+   "plans": [],
+   "fee": null,
+   "plans_unlisted": "大江・水前寺店の店舗ページは「パーソナルトレーニング料金（60分マンツーマン）」の見出しだけで料金表が無い。トップの料金表（月2回コース）が熊本の店に当てはまるかの記載が無く、返金保証も「店舗の契約書面でご確認ください」と福岡の店と書き方が違うため当てはめない",
+   "payment": {
+    "text": "月会費は初月は回数に応じて計算し、翌月から自動引き落とし。店頭での現金払い・銀行振込にも対応。各種クレジットカード（Visa・Mastercard・JCB・American Express・Diners Club・Discover）とPayPay",
+    "kinds": [
+     "口座振替",
+     "現金",
+     "銀行振込",
+     "クレジットカード",
+     "PayPay"
+    ],
+    "src": "https://bodyhackerslab.com/kumamoto-ooe-suizenji/"
+   },
+   "rental": {
+    "text": "持ち物：室内シューズ（有料レンタルは事前にサイズを連絡）。ウェア・タオルのレンタルの記載なし（店内の更衣室で着替え可・シャワー室なし）",
+    "items": {
+     "シューズ": "有料"
+    },
+    "src": "https://bodyhackerslab.com/kumamoto-ooe-suizenji/"
+   }
+  }
+ }
+}
