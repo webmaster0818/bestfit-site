@@ -24,13 +24,26 @@ for path in sorted(cfg["stores"]):
     raw = R(url)
     if not url and cfg.get("skip_unmatched"): continue  # 自動割当で見つからない店は「残り」のまま（手作業で再確認）
     if not raw:
-        W.add(path, nm, K, "店舗の特定", v.get("address", ""), "", "照合できない", url or cfg.get("list_url", ""), MEMO.get("nostore", "公式の店舗一覧に該当する店舗ページが無い") if not url else "公式の店舗ページを取得できない")
+        W.add(path, nm, K, "店舗の特定", v.get("address", ""), "", "照合できない", cfg.get("store_src", {}).get(path) or url or cfg.get("list_url", ""), cfg.get("store_memo", {}).get(path) or (MEMO.get("nostore", "公式の店舗一覧に該当する店舗ページが無い") if not url else "公式の店舗ページを取得できない"))
         summary[path] = "照合できない"; continue
     page = norm(raw); allraw = raw + EX; pool = page + norm(EX); srcs = " ／ ".join([url] + cfg.get("extra", []))
     base = re.sub(r"店$", "", nm.split("・")[0].split("（")[0]); hit = norm(base) in page
     W.add(path, nm, K, "店舗名", nm, nm if hit else "", "一致" if hit else "公式に記載なし", url, "" if hit else "公式ページ本文に店名が見つからない（要目視）")
-    a = v.get("address", ""); cut = re.sub(r"^.*?[都道府県]", "", addr_core(a)).split("(")[0]
-    if not a: W.add(path, nm, K, "住所", "", "", "照合できない", url, "当サイトに住所の記載なし")
+    oa = cfg.get("official_addr", {}).get(path)
+    if oa:  # 手作業で公式ページから写した住所がある店：番地まで比べて一致／不一致
+        strip = lambda x: re.sub(r"^.*?[市区町村郡]", "", re.sub(r"^.*?[都道府県]", "", addr_core(re.sub(r"〒?\s*\d{3}-?\d{4}", "", x)))).split("(")[0]
+        def key(x):  # (町名の末尾3字, 番地) 。漢数字の丁目・部首字・通り名・郵便番号の揺れを吸収
+            x = re.sub(r"〒?\s*\d{3}-?\d{4}", "", unicodedata.normalize("NFKC", x).replace("⻄", "西")); x = re.sub(r"(\d)\s+(\d)", r"\1-\2", x)
+            for i, k in enumerate("一二三四五六七八九", 1): x = x.replace(k + "丁目", f"{i}丁目")
+            n = norm(x); m = re.search(r"(\D{1,3}?)(\d+(?:-\d+)*)", re.sub(r"^.*?[都道府県]|^.*?[市郡](?=.)", "", n)) and re.search(r"([^\d-]{1,3})(\d+(?:-\d+)*)", n)
+            return (m.group(1)[-2:], m.group(2)) if m else (n, "")
+        ka, ko = key(v.get("address", "")), key(oa)
+        a = v.get("address", ""); same = ka[0] == ko[0] and (ka[1] == ko[1] or ka[1].startswith(ko[1] + "-") or ko[1].startswith(ka[1] + "-"))
+        onpage = norm(strip(oa))[:6] in page
+        W.add(path, nm, K, "住所", a, oa, "一致" if same else "不一致", url, ("番地まで一致" if same else "公式の所在地と番地が違う（移転の可能性）") + ("" if onpage else "（公式ページの表記揺れで機械照合は未確認・目視で転記）") + cfg.get("store_memo", {}).get(path, ""))
+    a = v.get("address", "") if not oa else ""; cut = re.sub(r"^.*?[都道府県]", "", addr_core(a)).split("(")[0]
+    if oa: pass
+    elif not a: W.add(path, nm, K, "住所", "", "", "照合できない", url, "当サイトに住所の記載なし")
     else:
         hit = bool(cut) and norm(cut) in page
         if not hit:  # 都道府県・市区町村を除いた町名＋番地でも探す
@@ -57,7 +70,7 @@ for path in sorted(cfg["stores"]):
     if tp not in (None, ""):
         tp = int(tp); hit = (tp == 0 and ("無料" in allraw or "0円" in allraw)) or (tp > 0 and any(y in allraw for y in yen(tp)))
         W.add(path, nm, K, "体験", f"{tp:,}円", f"{tp:,}円" if hit else "", "一致" if hit else "公式に記載なし", srcs, "0円は「無料」の記載で確認" if hit and tp == 0 else "")
-    if cfg.get("require_addr") and not any(r[0] == path and r[3] == "住所" and r[6] == "一致" for r in W.rows):
+    if cfg.get("require_addr") and not oa and not any(r[0] == path and r[3] == "住所" and r[6] == "一致" for r in W.rows):
         continue  # 住所が公式本文で確認できない店は店舗の同定が弱いので「残り」（手作業で確認）
     summary[path] = "照合済み"
 p = W.save(); json.dump(summary, open(os.path.join(ROOT, f"docs/verify-2026/results/{BR}.status.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

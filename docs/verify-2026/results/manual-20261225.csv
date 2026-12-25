@@ -1,0 +1,528 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/ales/kawasaki,川崎店,③その他,店舗の特定,神奈川県川崎市川崎区駅前本町18-2 金子ダイヤモンドビル4階,,照合できない,,,公式サイトまたは公式の店舗情報を特定できない（2026-12-25 検索・確認）。alesco.fit (Nagoya-area chain) has no Kawasaki store; no ALES official site found via search
+/gyms/allstargym/tenjin,天神南店,③その他,店舗の特定,福岡県福岡市中央区渡辺通5-24-37 天神JOEビル503,,照合できない,,,"公式サイトまたは公式の店舗情報を特定できない（2026-12-25 検索・確認）。nexus-gym.com (NEXUS chain, mentions 福岡天神) serves no store list in HTML; 天神南/天神JOEビル not confirmed; brand link uncertain"
+/gyms/bbody/shinjuku,ビーボディ,③その他,店舗名,ビーボディ,,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/bbody/shinjuku,ビーボディ,③その他,住所,東京都新宿区原町３丁目７－１,新宿区原町3-7-1,一致,https://bbodygym.com/shop.html,2026-12-25,番地まで一致。新宿店
+/gyms/bbody/shinjuku,ビーボディ,③その他,アクセス,"若松河田駅（都営大江戸線）から徒歩4分
+牛込柳町駅（都営大江戸線）から徒歩2分",,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,本文に同じ駅・分数が見つからない：若松河田駅4分・牛込柳町駅2分
+/gyms/bbody/shinjuku,ビーボディ,③その他,営業時間,"平日:00:00~24:00
+土日祝日:00:00〜24:00
+不定休24時間営業",,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,本文に見つからない時刻：00:00・24:00
+/gyms/bbody/shinjuku,ビーボディ,③その他,料金プラン,"月4回コース：37,400円",,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/bbody/shinjuku,ビーボディ,③その他,料金プラン,"月8回コース：67,320円",,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/bbody/shinjuku,ビーボディ,③その他,料金プラン,"月12回コース：95,436円",,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/bbody/shinjuku,ビーボディ,③その他,入会金,"11,000円",,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,
+/gyms/bbody/shinjuku,ビーボディ,③その他,体験,"6,600円",,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,
+/gyms/bbody/tamachisibaura,ビーボディ,③その他,店舗名,ビーボディ,,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/bbody/tamachisibaura,ビーボディ,③その他,住所,東京都港区芝浦2-14-13 セジュール田町?reversal gym TOKYO standout内?,港区芝浦2-14-13 セジュール田町1F,一致,https://bbodygym.com/shop.html,2026-12-25,番地まで一致。田町芝浦店
+/gyms/bbody/tamachisibaura,ビーボディ,③その他,アクセス,"田町駅（JR山の手線・京浜東北線）から徒歩8分
+三田駅（都営三田線・浅草線）から徒歩9分
+芝浦ふ頭駅（東京臨海新交通臨海線（ゆりかもめ））から徒歩9分",,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,本文に同じ駅・分数が見つからない：田町駅8分・三田駅9分
+/gyms/bbody/tamachisibaura,ビーボディ,③その他,営業時間,"平日:00:00~24:00
+土日祝日:00:00〜24:00
+不定休24時間営業",,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,本文に見つからない時刻：00:00・24:00
+/gyms/bbody/tamachisibaura,ビーボディ,③その他,料金プラン,"月4回コース：37,400円",,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/bbody/tamachisibaura,ビーボディ,③その他,料金プラン,"月8回コース：67,320円",,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/bbody/tamachisibaura,ビーボディ,③その他,料金プラン,"月12回コース：95,436円",,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/bbody/tamachisibaura,ビーボディ,③その他,入会金,"11,000円",,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,
+/gyms/bbody/tamachisibaura,ビーボディ,③その他,体験,"6,600円",,公式に記載なし,https://bbodygym.com/shop.html,2026-12-25,
+/gyms/beu/mita,三田店,③その他,店舗名,三田店,三田店,一致,https://beu.co.jp/tamachi/,2026-12-25,
+/gyms/beu/mita,三田店,③その他,住所,東京都港区芝5-29-25  三田広瀬ビル3階,〒108-0014 東京都港区芝４丁目６−７ SKビル 2階,不一致,https://beu.co.jp/tamachi/,2026-12-25,公式の所在地と番地が違う（移転の可能性）。田町三田店 (ours 芝5-29-25 三田広瀬ビル)
+/gyms/beu/mita,三田店,③その他,アクセス,"三田駅（都営浅草線）から徒歩3分
+三田駅（都営三田線）から徒歩3分
+田町駅（JR線山手）から徒歩5分",,公式に記載なし,https://beu.co.jp/tamachi/,2026-12-25,本文に同じ駅・分数が見つからない：三田駅3分・三田駅3分
+/gyms/beu/mita,三田店,③その他,営業時間,年中無休:10:00~22:00,年中無休:10:00~22:00,一致,https://beu.co.jp/tamachi/,2026-12-25,
+/gyms/beu/mita,三田店,③その他,料金プラン,"チケット8：75,000円","75,000円",一致,https://beu.co.jp/tamachi/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/beu/mita,三田店,③その他,料金プラン,"チケット16：140,000円","140,000円",一致,https://beu.co.jp/tamachi/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/beu/mita,三田店,③その他,料金プラン,"チケット24：198,000円",,公式に記載なし,https://beu.co.jp/tamachi/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/beu/mita,三田店,③その他,料金プラン,"月4回プラン：35,000円","35,000円",一致,https://beu.co.jp/tamachi/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/beu/mita,三田店,③その他,体験,0円,0円,一致,https://beu.co.jp/tamachi/,2026-12-25,0円は「無料」の記載で確認
+/gyms/blueoceangym/sannomiya,神戸三宮店,③その他,店舗の特定,兵庫県神戸市中央区加納町4丁目6-1 サンタックビル2階‐4階,,照合できない,https://www.blueocean-gym.com/,,公式サイトに閉店のお知らせあり（2026-11-30閉店）。official notice 2026.12.1: 神戸三宮店 closed on 2026-11-30
+/gyms/bosty/omiya,大宮スタジオ,③その他,店舗の特定,埼玉県さいたま市大宮区仲町1丁目48-2あひか第二ビル 402,,照合できない,https://bosty.jp/store/,,公式サイトの店舗一覧に該当店舗が無い（閉店告知は見当たらない。2026-12-25確認）。store list shows only 恵比寿/六本木/銀座; no 大宮
+/gyms/brillio/kawaguchi,西川口店,③その他,店舗名,西川口店,西川口店,一致,https://brillio-gym.com/,2026-12-25,
+/gyms/brillio/kawaguchi,西川口店,③その他,住所,埼玉県川口市西川口1丁目20-21西川口第一共同ビル2階,埼玉県川口市西川口1丁目20-21 西川口第一共同ビル2階一部,一致,https://brillio-gym.com/,2026-12-25,番地まで一致。西川口店
+/gyms/brillio/kawaguchi,西川口店,③その他,アクセス,西川口駅から徒歩2分,,公式に記載なし,https://brillio-gym.com/,2026-12-25,本文に同じ駅・分数が見つからない：西川口駅2分
+/gyms/brillio/kawaguchi,西川口店,③その他,営業時間,"月火水金土祝:10:00~22:00
+日:10:00~18:00
+定休日:木",,公式に記載なし,https://brillio-gym.com/,2026-12-25,本文に見つからない時刻：18:00
+/gyms/brillio/kawaguchi,西川口店,③その他,料金プラン,"月額2回コース：19,800円","19,800円",一致,https://brillio-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/kawaguchi,西川口店,③その他,料金プラン,"月額4回コース：37,400円","37,400円",一致,https://brillio-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/kawaguchi,西川口店,③その他,料金プラン,"月額6回コース：52,800円","52,800円",一致,https://brillio-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/kawaguchi,西川口店,③その他,料金プラン,"月額8回コース：66,000円","66,000円",一致,https://brillio-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/kawaguchi,西川口店,③その他,体験,0円,0円,一致,https://brillio-gym.com/,2026-12-25,0円は「無料」の記載で確認
+/gyms/brillio/urawa,浦和店,③その他,店舗の特定,埼玉県さいたま市浦和区東仲町25-11Spica303,,照合できない,https://brillio-gym.com/access,,"公式サイトの店舗一覧に該当店舗が無い（閉店告知は見当たらない。2026-12-25確認）。list of 5 stores (西川口/川口/大宮/所沢/南浦和) has no 浦和店 (南浦和店 is 南区, different)"
+/gyms/chancegym/gotanda,五反田店,③その他,店舗の特定,東京都品川区西五反田1-17-6 ユースクエア西五反田 4階,,照合できない,https://chance-gym.com/,,公式サイトの店舗一覧に該当店舗が無い（閉店告知は見当たらない。2026-12-25確認）。store list 中目黒/新宿/心斎橋 only; no 五反田
+/gyms/drfitplus/kakogawa,加古川店,③その他,店舗名,加古川店,加古川店,一致,https://drfit-plus.com/access/,2026-12-25,
+/gyms/drfitplus/kakogawa,加古川店,③その他,住所,兵庫県加古川市加古川町粟津819-5 ２F　Dr.Fit Plus,兵庫県加古川市加古川町粟津819-1,不一致,https://drfit-plus.com/access/,2026-12-25,"公式の所在地と番地が違う（移転の可能性）。single store; footer shows 粟津819-5-1; ours 819-5 (lot-number variant, no move notice)"
+/gyms/drfitplus/kakogawa,加古川店,③その他,アクセス,加古川駅（JR神戸線）から徒歩15分,,公式に記載なし,https://drfit-plus.com/access/,2026-12-25,本文に同じ駅・分数が見つからない：加古川駅15分
+/gyms/drfitplus/kakogawa,加古川店,③その他,営業時間,"平日:9:00~21:00
+土曜:9:00~21:00
+日祝:9:00~17:00
+定休日:水曜日、日曜日
+月・火・木・金・土曜日:最終受付20:00
+祝日:最終受付16:00",,公式に記載なし,https://drfit-plus.com/access/,2026-12-25,本文に見つからない時刻：17:00・9:00
+/gyms/drfitplus/kakogawa,加古川店,③その他,料金プラン,"メディカルダイエットプレミアコース：348,000円",,公式に記載なし,https://drfit-plus.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/drfitplus/kakogawa,加古川店,③その他,体験,0円,,公式に記載なし,https://drfit-plus.com/access/,2026-12-25,
+/gyms/globalfitness/ginza,銀座店,③その他,店舗名,銀座店,銀座店,一致,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,
+/gyms/globalfitness/ginza,銀座店,③その他,住所,東京都中央区銀座1-15-13　VORT銀座RESIDENCE 303,東京都中央区銀座3-11-19,不一致,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,公式の所在地と番地が違う（移転の可能性）。ours 銀座1-15-13 VORT銀座
+/gyms/globalfitness/ginza,銀座店,③その他,アクセス,"銀座駅（東京メトロ銀座線、丸の内線、日比谷線）から徒歩5分
+銀座一丁目駅（東京メトロ有楽町線）から徒歩5分",,公式に記載なし,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,本文に同じ駅・分数が見つからない：銀座一丁目駅5分
+/gyms/globalfitness/ginza,銀座店,③その他,営業時間,年中無休:7:00〜24:00,年中無休:7:00〜24:00,一致,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,
+/gyms/globalfitness/ginza,銀座店,③その他,料金プラン,"ファストコース（1ヶ月）：74,800円",,公式に記載なし,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/globalfitness/ginza,銀座店,③その他,料金プラン,"ファストコース（2ヶ月）：149,600円",,公式に記載なし,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/globalfitness/ginza,銀座店,③その他,入会金,"22,000円","22,000円",一致,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,
+/gyms/globalfitness/ginza,銀座店,③その他,入会金,"33,000円",,公式に記載なし,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,
+/gyms/globalfitness/ginza,銀座店,③その他,体験,0円,0円,一致,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,0円は「無料」の記載で確認
+/gyms/globalfitness/shibuya,渋谷店,③その他,店舗名,渋谷店,渋谷店,一致,https://globalfitness.co.jp/company/,2026-12-25,
+/gyms/globalfitness/shibuya,渋谷店,③その他,住所,東京都渋谷区松濤1-28-6　VORT渋谷松濤RESIDENCE 201,東京都渋谷区松濤1-28-6 VORT渋谷松濤RESIDENCE 201,一致,https://globalfitness.co.jp/company/,2026-12-25,番地まで一致。渋谷店 (company page footer)
+/gyms/globalfitness/shibuya,渋谷店,③その他,アクセス,渋谷駅（JR各線、東急各線、東京メトロ銀座線）から徒歩4分,,照合できない,https://globalfitness.co.jp/company/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/globalfitness/shibuya,渋谷店,③その他,営業時間,年中無休:7:00〜24:00,年中無休:7:00〜24:00,一致,https://globalfitness.co.jp/company/,2026-12-25,
+/gyms/globalfitness/shibuya,渋谷店,③その他,料金プラン,"ファストコース（1ヶ月）：74,800円",,公式に記載なし,https://globalfitness.co.jp/company/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/globalfitness/shibuya,渋谷店,③その他,料金プラン,"ファストコース（2ヶ月）：149,600円",,公式に記載なし,https://globalfitness.co.jp/company/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/globalfitness/shibuya,渋谷店,③その他,入会金,"22,000円",,公式に記載なし,https://globalfitness.co.jp/company/,2026-12-25,
+/gyms/globalfitness/shibuya,渋谷店,③その他,入会金,"33,000円",,公式に記載なし,https://globalfitness.co.jp/company/,2026-12-25,
+/gyms/globalfitness/shibuya,渋谷店,③その他,体験,0円,0円,一致,https://globalfitness.co.jp/company/,2026-12-25,0円は「無料」の記載で確認
+/gyms/grap/sakae,名古屋店,③その他,店舗名,名古屋店,名古屋店,一致,https://grap-gym.com/access/,2026-12-25,
+/gyms/grap/sakae,名古屋店,③その他,住所,愛知県名古屋市中区大須 3-5-13 ハセビル3F,愛知県名古屋市中区大須3-5-49 第二ハセビル4階北B号室,不一致,https://grap-gym.com/access/,2026-12-25,公式の所在地と番地が違う（移転の可能性）。ours 大須3-5-13 ハセビル3F
+/gyms/grap/sakae,名古屋店,③その他,アクセス,矢場町駅（地下鉄名城線）から徒歩10分,,公式に記載なし,https://grap-gym.com/access/,2026-12-25,本文に同じ駅・分数が見つからない：矢場町駅10分
+/gyms/grap/sakae,名古屋店,③その他,営業時間,"月~土:9:00~23:00
+日:9:00~18:00",,公式に記載なし,https://grap-gym.com/access/,2026-12-25,本文に見つからない時刻：18:00
+/gyms/grap/sakae,名古屋店,③その他,料金プラン,"スタンダードコース16回：158,400円",,公式に記載なし,https://grap-gym.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/grap/sakae,名古屋店,③その他,料金プラン,"スタンダードコース24回：211,200円",,公式に記載なし,https://grap-gym.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/grap/sakae,名古屋店,③その他,料金プラン,"プレミアムコース16回：281,600円",,公式に記載なし,https://grap-gym.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/grap/sakae,名古屋店,③その他,料金プラン,"プレミアムコース24回：330,000円",,公式に記載なし,https://grap-gym.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/grap/sakae,名古屋店,③その他,入会金,"29,800円",,公式に記載なし,https://grap-gym.com/access/,2026-12-25,
+/gyms/grap/sakae,名古屋店,③その他,体験,0円,0円,一致,https://grap-gym.com/access/,2026-12-25,0円は「無料」の記載で確認
+/gyms/gym/jiyugaoka,自由が丘店,③その他,店舗名,自由が丘店,自由が丘店,一致,https://jiyugaoka-gym.com/,2026-12-25,
+/gyms/gym/jiyugaoka,自由が丘店,③その他,住所,東京都世田谷区奥沢6丁目20-1,東京都世田谷区奥沢６丁目２０−１ ユタカフォレスト自由ケ丘 １０３,一致,https://jiyugaoka-gym.com/,2026-12-25,番地まで一致。site now titled PLAYGRAND (自由が丘)
+/gyms/gym/jiyugaoka,自由が丘店,③その他,アクセス,"東急東横線 自由ヶ丘駅 南口徒歩約６分
+東急東横線 田園調布駅 西口徒歩約１０分
+東急目黒線 奥沢駅徒歩約８分",,公式に記載なし,https://jiyugaoka-gym.com/,2026-12-25,本文に同じ駅・分数が見つからない：自由ヶ丘駅6分・田園調布駅10分・奥沢駅8分
+/gyms/gym/jiyugaoka,自由が丘店,③その他,営業時間,"10:00~22:00
+定休日:火曜日","10:00~22:00
+定休日:火曜日",一致,https://jiyugaoka-gym.com/,2026-12-25,
+/gyms/gym/jiyugaoka,自由が丘店,③その他,料金プラン,"BASIC PLAN：217,800円","217,800円",一致,https://jiyugaoka-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/gym/jiyugaoka,自由が丘店,③その他,料金プラン,"PAIR PLAN：327,800円",,公式に記載なし,https://jiyugaoka-gym.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gym/jiyugaoka,自由が丘店,③その他,体験,"6,600円","6,600円",一致,https://jiyugaoka-gym.com/,2026-12-25,
+/gyms/highlight/sendai,仙台店,③その他,店舗名,仙台店,仙台店,一致,https://highlight-sendai.com/access/odawara/,2026-12-25,
+/gyms/highlight/sendai,仙台店,③その他,住所,宮城県仙台市宮城野区小田原1-7-25 フェリシア小田原608,〒983-0803 仙台市宮城野区小田原1-7-23 ラフィーネ小田原101,不一致,https://highlight-sendai.com/access/odawara/,2026-12-25,公式の所在地と番地が違う（移転の可能性）。小田原本店 (ours 小田原1-7-25 フェリシア小田原608)
+/gyms/highlight/sendai,仙台店,③その他,アクセス,"仙台駅（仙山線）から徒歩13分
+榴ヶ岡駅（仙石線）から徒歩13分",,公式に記載なし,https://highlight-sendai.com/access/odawara/,2026-12-25,本文に同じ駅・分数が見つからない：榴ヶ岡駅13分
+/gyms/highlight/sendai,仙台店,③その他,営業時間,"火水木金土日祝:9:00〜22:00
+定休日あり",,公式に記載なし,https://highlight-sendai.com/access/odawara/,2026-12-25,本文に見つからない時刻：9:00
+/gyms/highlight/sendai,仙台店,③その他,料金プラン,"3ヶ月集中コース：237,600円",,公式に記載なし,https://highlight-sendai.com/access/odawara/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/highlight/sendai,仙台店,③その他,料金プラン,"2ヶ月集中コース：180,000円",,公式に記載なし,https://highlight-sendai.com/access/odawara/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/highlight/sendai,仙台店,③その他,料金プラン,"継続限定コース：30,800円","30,800円",一致,https://highlight-sendai.com/access/odawara/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/highlight/sendai,仙台店,③その他,料金プラン,"継続限定コース：184,800円",,公式に記載なし,https://highlight-sendai.com/access/odawara/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/highlight/sendai,仙台店,③その他,入会金,"33,000円","33,000円",一致,https://highlight-sendai.com/access/odawara/,2026-12-25,
+/gyms/highlight/sendai,仙台店,③その他,体験,"3,300円","3,300円",一致,https://highlight-sendai.com/access/odawara/,2026-12-25,
+/gyms/hirooplatinum/hiroo,広尾店,③その他,店舗の特定,東京都港区南麻布4-12-26 草間ビルB1F,,照合できない,,,"公式サイトまたは公式の店舗情報を特定できない（2026-12-25 検索・確認）。candidate kingplatinum-gym.jp is platina-GYM 麻布十番 (東京都港区東麻布3-5-15-B1), no 広尾 mention; no HIROO PLATINUM official site found"
+/gyms/improve/yokohama,保土ヶ谷店,③その他,店舗名,保土ヶ谷店,保土ヶ谷店,一致,https://hibiqa.com/location-hodogaya/,2026-12-25,
+/gyms/improve/yokohama,保土ヶ谷店,③その他,住所,神奈川県横浜市保土ヶ谷区西久保町53 植木第3ビル2階,〒240-0022 神奈川県横浜市保土ヶ谷区西久保町53 植木第3ビル2〜3階,一致,https://hibiqa.com/location-hodogaya/,2026-12-25,番地まで一致。improve now HIBIQA保土ヶ谷店 (improve-minamirinkan.com links to it)
+/gyms/improve/yokohama,保土ヶ谷店,③その他,アクセス,"保土ヶ谷駅（JR横須賀線）から徒歩5分
+天王町駅（相鉄線）から徒歩5分",,公式に記載なし,https://hibiqa.com/location-hodogaya/,2026-12-25,本文に同じ駅・分数が見つからない：保土ヶ谷駅5分・天王町駅5分
+/gyms/improve/yokohama,保土ヶ谷店,③その他,営業時間,"年中無休:10:00~22:00不定休
+店舗休日は、店頭またはホームページにてご確認ください。","年中無休:10:00~22:00不定休
+店舗休日は、店頭またはホームページにてご確認ください。",一致,https://hibiqa.com/location-hodogaya/,2026-12-25,
+/gyms/improve/yokohama,保土ヶ谷店,③その他,料金プラン,"ボディメイクプログラム2ヶ月コース：230,000円","230,000円",一致,https://hibiqa.com/location-hodogaya/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/improve/yokohama,保土ヶ谷店,③その他,料金プラン,"ボディメイクプログラム3ヶ月コース：320,000円",,公式に記載なし,https://hibiqa.com/location-hodogaya/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/improve/yokohama,保土ヶ谷店,③その他,料金プラン,"パーソナルトレーニング20回コース：195,000円",,公式に記載なし,https://hibiqa.com/location-hodogaya/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/improve/yokohama,保土ヶ谷店,③その他,料金プラン,"パーソナルトレーニング5回券：49,500円",,公式に記載なし,https://hibiqa.com/location-hodogaya/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/improve/yokohama,保土ヶ谷店,③その他,料金プラン,"パーソナルトレーニング20回券：195,000円",,公式に記載なし,https://hibiqa.com/location-hodogaya/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/improve/yokohama,保土ヶ谷店,③その他,入会金,"1,100円",,公式に記載なし,https://hibiqa.com/location-hodogaya/,2026-12-25,
+/gyms/improve/yokohama,保土ヶ谷店,③その他,体験,"3,980円","3,980円",一致,https://hibiqa.com/location-hodogaya/,2026-12-25,
+/gyms/inrc/oji,王子店,③その他,店舗名,王子店,王子店,一致,https://intlnrc.com/facility-information-and-access/,2026-12-25,
+/gyms/inrc/oji,王子店,③その他,住所,東京都北区王子1-6-11 春日ビル302,,公式に記載なし,https://intlnrc.com/facility-information-and-access/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）。official site gives no street address (王子駅徒歩3分・3階)
+/gyms/inrc/oji,王子店,③その他,アクセス,王子駅から徒歩3分,王子駅から徒歩3分,一致,https://intlnrc.com/facility-information-and-access/,2026-12-25,
+/gyms/inrc/oji,王子店,③その他,営業時間,"月・水・木・金:12:00~21:00
+土:9:00~18:00
+日・祝:10:00~19:00
+定休日:火・年末年始
+※平日20:00、土日・祝日17:00まで当日予約可能です。",,公式に記載なし,https://intlnrc.com/facility-information-and-access/,2026-12-25,本文に見つからない時刻：10:00・12:00・17:00・18:00・19:00・20:00・21:00・9:00
+/gyms/inrc/oji,王子店,③その他,料金プラン,"スタンダード60（月4回コース）：30,000円",,公式に記載なし,https://intlnrc.com/facility-information-and-access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/inrc/oji,王子店,③その他,料金プラン,"スタンダード60（月8回コース）：56,000円",,公式に記載なし,https://intlnrc.com/facility-information-and-access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/inrc/oji,王子店,③その他,料金プラン,"プレミアム90（月4回コース）：41,200円",,公式に記載なし,https://intlnrc.com/facility-information-and-access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/inrc/oji,王子店,③その他,料金プラン,"プレミアム90（月8回コース）：76,800円",,公式に記載なし,https://intlnrc.com/facility-information-and-access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/inrc/oji,王子店,③その他,入会金,"11,000円",,公式に記載なし,https://intlnrc.com/facility-information-and-access/,2026-12-25,
+/gyms/inrc/oji,王子店,③その他,体験,"5,500円",,公式に記載なし,https://intlnrc.com/facility-information-and-access/,2026-12-25,
+/gyms/kbt/yokonewman,横浜NEWoMan店,③その他,店舗名,横浜NEWoMan店,横浜NEWoMan店,一致,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,
+/gyms/kbt/yokonewman,横浜NEWoMan店,③その他,住所,神奈川県横浜市西区南幸1-1-1 JR横浜タワー NEWoMan横浜3F,〒220-0011 神奈川県横浜市西区高島2-18-1 横浜新都市ビル（そごう横浜店）9階,不一致,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,公式の所在地と番地が違う（移転の可能性）。NEWoMan page now shows 横浜店 in そごう横浜
+/gyms/kbt/yokonewman,横浜NEWoMan店,③その他,アクセス,横浜駅（JR、東急線）直結,,照合できない,https://beauty-terrace.jp/shop/yokohama-newoman/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/kbt/yokonewman,横浜NEWoMan店,③その他,営業時間,"10:00~20:00(受付19:00まで)
+不定休（休館日に準ずる）","10:00~20:00(受付19:00まで)
+不定休（休館日に準ずる）",一致,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,
+/gyms/kbt/yokonewman,横浜NEWoMan店,③その他,料金プラン,"短時間ダイエットコース：198,000円",,公式に記載なし,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kbt/yokonewman,横浜NEWoMan店,③その他,料金プラン,"集中短期間コース：396,000円",,公式に記載なし,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kbt/yokonewman,横浜NEWoMan店,③その他,入会金,"25,300円",,公式に記載なし,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,
+/gyms/kbt/yokonewman,横浜NEWoMan店,③その他,体験,"3,500円","3,500円",一致,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,
+/gyms/kbt/yurakucho,有楽町ルミネ店,③その他,店舗の特定,東京都千代田区有楽町2-5-1 ルミネ有楽町　ルミネ1・6F,,照合できない,https://beauty-terrace.jp/shop/,,公式サイトの店舗一覧に該当店舗が無い（閉店告知は見当たらない。2026-12-25確認）。store list 銀座マロニエゲート1/池袋/新宿/町田/横浜/うめだ; no 有楽町ルミネ
+/gyms/lim/ebisu,恵比寿店,③その他,店舗の特定,東京都渋谷区恵比寿4-11-8 グラン・ヌーノ501,,照合できない,https://lim-gym.jp/,,公式サイトの店舗一覧に該当店舗が無い（閉店告知は見当たらない。2026-12-25確認）。official LIM store list shows only 心斎橋本店
+/gyms/lim/shinsaibashi,心斎橋本店,③その他,店舗名,心斎橋本店,心斎橋本店,一致,https://lim-gym.jp/,2026-12-25,
+/gyms/lim/shinsaibashi,心斎橋本店,③その他,住所,大阪府大阪市中央区西心斎橋2丁目8-10 MU西心斎橋5階,〒542-0086 大阪府大阪市中央区西心斎橋2-8-10 MU西心斎橋5階,一致,https://lim-gym.jp/,2026-12-25,番地まで一致。store page /shinsaibasi/ redirects to THE SCULPT GYM LP (same address)
+/gyms/lim/shinsaibashi,心斎橋本店,③その他,アクセス,"心斎橋駅（御堂筋線）から徒歩5分
+なんば駅（御堂筋線）から徒歩4分
+四ツ橋駅（四ツ橋線）から徒歩6分",,公式に記載なし,https://lim-gym.jp/,2026-12-25,本文に同じ駅・分数が見つからない：心斎橋駅5分・なんば駅4分・四ツ橋駅6分
+/gyms/lim/shinsaibashi,心斎橋本店,③その他,営業時間,"月火水木金土祝:11:00~22:00
+定休日あり",,公式に記載なし,https://lim-gym.jp/,2026-12-25,本文に見つからない時刻：11:00・22:00
+/gyms/lim/shinsaibashi,心斎橋本店,③その他,料金プラン,"集中2ヵ月プラン：84,000円",,公式に記載なし,https://lim-gym.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lim/shinsaibashi,心斎橋本店,③その他,料金プラン,"集中3ヵ月プラン：82,667円",,公式に記載なし,https://lim-gym.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lim/shinsaibashi,心斎橋本店,③その他,料金プラン,"ショートプラン：32,780円",,公式に記載なし,https://lim-gym.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lim/shinsaibashi,心斎橋本店,③その他,料金プラン,"アフターDAYプラン：16,000円",,公式に記載なし,https://lim-gym.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lim/shinsaibashi,心斎橋本店,③その他,料金プラン,"アフターALLプラン：24,800円",,公式に記載なし,https://lim-gym.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lim/shinsaibashi,心斎橋本店,③その他,体験,"5,500円",,公式に記載なし,https://lim-gym.jp/,2026-12-25,
+/gyms/lim/umeda,大阪梅田店,③その他,店舗の特定,大阪府大阪市北区西天満4-15-18 プラザ梅新1402,,照合できない,https://lim-gym.jp/,,公式サイトの店舗一覧に該当店舗が無い（閉店告知は見当たらない。2026-12-25確認）。official LIM store list shows only 心斎橋本店
+/gyms/limit/shirokane,白金高輪店,③その他,店舗の特定,東京都港区白金3-9-8 鈴木ビル202,,照合できない,https://limit-fitness.com/,,公式サイトの店舗一覧に該当店舗が無い（閉店告知は見当たらない。2026-12-25確認）。list 目黒/目黒アネックス/府中/武蔵小山; no 白金高輪 (a LIMIT LINE page still names 白金高輪)
+/gyms/luxgym/mita,三田・田町店,③その他,店舗名,三田・田町店,三田・田町店,一致,https://luxgym-mita.com/,2026-12-25,
+/gyms/luxgym/mita,三田・田町店,③その他,住所,東京都港区三田4丁目13-18 三田ヒルズ102号室,〒 108-0073 東京都港区三田4丁目13-18 三田ヒルズ102号室,一致,https://luxgym-mita.com/,2026-12-25,番地まで一致
+/gyms/luxgym/mita,三田・田町店,③その他,アクセス,"三田駅（都営浅草線、都営三田線）から徒歩10分
+田町駅（JR山手線）から徒歩8分
+白金高輪駅（南北線）から徒歩10分
+泉岳寺駅（都営三田線、京浜急行）から徒歩10分",,公式に記載なし,https://luxgym-mita.com/,2026-12-25,本文に同じ駅・分数が見つからない：三田駅10分・田町駅8分・白金高輪駅10分・泉岳寺駅10分
+/gyms/luxgym/mita,三田・田町店,③その他,営業時間,8:00〜22:00 定休日なし,,公式に記載なし,https://luxgym-mita.com/,2026-12-25,本文に見つからない時刻：22:00・8:00
+/gyms/luxgym/mita,三田・田町店,③その他,料金プラン,"スタンダードプラン：59,000円","59,000円",一致,https://luxgym-mita.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/luxgym/mita,三田・田町店,③その他,料金プラン,"ライトプラン：32,000円","32,000円",一致,https://luxgym-mita.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/luxgym/mita,三田・田町店,③その他,料金プラン,"エグゼクティブプラン：99,000円","99,000円",一致,https://luxgym-mita.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/luxgym/mita,三田・田町店,③その他,体験,0円,0円,一致,https://luxgym-mita.com/,2026-12-25,0円は「無料」の記載で確認
+/gyms/m16tokyo/ouji,王子店,③その他,店舗名,王子店,王子店,一致,https://m16muaythaistyle.com/,2026-12-25,
+/gyms/m16tokyo/ouji,王子店,③その他,住所,東京都北区岸町1-2-10 岸町ビル3Ｆ/4F,東京都北区岸町1-2-10 岸町ビル4F,一致,https://m16muaythaistyle.com/,2026-12-25,番地まで一致（公式ページの表記揺れで機械照合は未確認・目視で転記）。address from page JSON-LD
+/gyms/m16tokyo/ouji,王子店,③その他,アクセス,"ＪＲ京浜東北線・東京メトロ南北線、各線王子駅より徒歩１分
+都電荒川線、王子駅前より徒歩３分",,公式に記載なし,https://m16muaythaistyle.com/,2026-12-25,本文に同じ駅・分数が見つからない：王子駅3分
+/gyms/m16tokyo/ouji,王子店,③その他,営業時間,詳しくはサポートデスクにお問い合わせください。,,照合できない,https://m16muaythaistyle.com/,,当サイトに時刻の記載なし
+/gyms/m16tokyo/ouji,王子店,③その他,料金プラン,"50分回数券（5回）：35,000円",,公式に記載なし,https://m16muaythaistyle.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/m16tokyo/ouji,王子店,③その他,料金プラン,"30分回数券（5回）：25,000円",,公式に記載なし,https://m16muaythaistyle.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/m16tokyo/ouji,王子店,③その他,体験,"5,000円","5,000円",一致,https://m16muaythaistyle.com/,2026-12-25,
+/gyms/miles/aoyama,南青山店,③その他,店舗名,南青山店,南青山店,一致,https://www.miles-life.jp/,2026-12-25,
+/gyms/miles/aoyama,南青山店,③その他,住所,東京都港区南青山7-10-9 バルビゾン54ビル,,公式に記載なし,https://www.miles-life.jp/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）。site is the 南青山 gym but JS-rendered (Studio.Design); address not retrievable
+/gyms/miles/aoyama,南青山店,③その他,アクセス,"広尾駅（日比谷線）から徒歩15分
+表参道駅（銀座線、半蔵門線、千代田線）から徒歩15分
+六本木駅（大江戸線）から徒歩15分",,公式に記載なし,https://www.miles-life.jp/,2026-12-25,本文に同じ駅・分数が見つからない：広尾駅15分・表参道駅15分・六本木駅15分
+/gyms/miles/aoyama,南青山店,③その他,営業時間,"月曜日?金曜日:8:00~23:00
+土日祝日:9:00~20:00
+定休日あり
+平日最終受付時間:21:30
+土日祝最終受付時間:18:30",,公式に記載なし,https://www.miles-life.jp/,2026-12-25,本文に見つからない時刻：18:30・20:00・21:30・23:00・8:00・9:00
+/gyms/miles/aoyama,南青山店,③その他,料金プラン,"Aコース トレーニング16回90分：220,000円",,公式に記載なし,https://www.miles-life.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/miles/aoyama,南青山店,③その他,料金プラン,"Aコース トレーニング24回90分：316,800円",,公式に記載なし,https://www.miles-life.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/miles/aoyama,南青山店,③その他,料金プラン,"Bコース トレーニング16回60分：184,800円",,公式に記載なし,https://www.miles-life.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/miles/aoyama,南青山店,③その他,料金プラン,"Bコース トレーニング8回60分：96,800円",,公式に記載なし,https://www.miles-life.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/miles/aoyama,南青山店,③その他,料金プラン,"月額通い放題プラン：65,780円",,公式に記載なし,https://www.miles-life.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/miles/aoyama,南青山店,③その他,体験,0円,,公式に記載なし,https://www.miles-life.jp/,2026-12-25,
+/gyms/miostile/ginza,4th店,③その他,店舗名,4th店,,公式に記載なし,https://mio-stile.jp/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/miostile/ginza,4th店,③その他,住所,※お客様のプライベートをお守りするため、詳細については 初回ご来店予約時にお伝えさせていただきます。,,公式に記載なし,https://mio-stile.jp/,2026-12-25,"公式ページ本文に同じ番地が見つからない（要目視）。details withheld until booking; no ""4th"" designation on site"
+/gyms/miostile/ginza,4th店,③その他,アクセス,"東銀座駅（5番出口）（都営浅草線）から徒歩3分
+新富町駅（1番出口）（東京メトロ有楽町線）から徒歩3分
+銀座駅（A12出口）（東京メトロ銀座線）から徒歩6分","東銀座駅（5番出口）（都営浅草線）から徒歩3分
+新富町駅（1番出口）（東京メトロ有楽町線）から徒歩3分
+銀座駅（A12出口）（東京メトロ銀座線）から徒歩6分",一致,https://mio-stile.jp/,2026-12-25,
+/gyms/miostile/ginza,4th店,③その他,営業時間,"年中無休:7:00〜23:30不定休あり
+電話・ご見学受付時間 平日・土曜･･･10:00~19:00 事前予約制","年中無休:7:00〜23:30不定休あり
+電話・ご見学受付時間 平日・土曜･･･10:00~19:00 事前予約制",一致,https://mio-stile.jp/,2026-12-25,
+/gyms/miostile/ginza,4th店,③その他,料金プラン,"ファンクショナルプラン：396,000円",,公式に記載なし,https://mio-stile.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/miostile/ginza,4th店,③その他,料金プラン,"ダイエットプラン：440,000円","440,000円",一致,https://mio-stile.jp/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/miostile/ginza,4th店,③その他,料金プラン,"ボディアップデートプラン：880,000円",,公式に記載なし,https://mio-stile.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/miostile/ginza,4th店,③その他,入会金,"55,000円",,公式に記載なし,https://mio-stile.jp/,2026-12-25,
+/gyms/miostile/ginza,4th店,③その他,体験,0円,0円,一致,https://mio-stile.jp/,2026-12-25,0円は「無料」の記載で確認
+/gyms/mp/date,伊達店,③その他,店舗の特定,福島県伊達市坂ノ上9-1  １F,,照合できない,,,公式サイトまたは公式の店舗情報を特定できない（2026-12-25 検索・確認）。no MP TRAINING official site found (job ads only)
+/gyms/mp/mfukushima,南福島店,③その他,店舗の特定,福島県福島市鳥谷野字舘７番C,,照合できない,,,公式サイトまたは公式の店舗情報を特定できない（2026-12-25 検索・確認）。no MP TRAINING official site found; 南福島店 not seen anywhere
+/gyms/myno/kagurazaka,神楽坂店,③その他,店舗名,神楽坂店,神楽坂店,一致,https://myno-gym.com/,2026-12-25,
+/gyms/myno/kagurazaka,神楽坂店,③その他,住所,東京都新宿区神楽坂3-36-1 神楽坂ビル4F,東京都新宿区神楽坂６丁目36−１ 神楽坂ビル 4F,不一致,https://myno-gym.com/,2026-12-25,公式の所在地と番地が違う（移転の可能性）。same bldg/floor; chome differs (ours 3-36-1) - probably our typo
+/gyms/myno/kagurazaka,神楽坂店,③その他,アクセス,"神楽坂駅（東西線）から徒歩1分
+牛込神楽坂駅（大江戸線）から徒歩4分
+飯田橋駅（JR中央・総武線）から徒歩9分
+江戸川橋駅（有楽町線）から徒歩10分
+市ヶ谷駅（JR総武線）から徒歩13分",,公式に記載なし,https://myno-gym.com/,2026-12-25,本文に同じ駅・分数が見つからない：牛込神楽坂駅4分・飯田橋駅9分・江戸川橋駅10分・市ヶ谷駅13分
+/gyms/myno/kagurazaka,神楽坂店,③その他,営業時間,"土日祝日:10:00~19:00
+平日:10:00~22:00
+定休日あり深夜など営業時間外のご希望があれば個別ご相談下さい。",,公式に記載なし,https://myno-gym.com/,2026-12-25,本文に見つからない時刻：19:00・22:00
+/gyms/myno/kagurazaka,神楽坂店,③その他,料金プラン,"通い放題コース：36,080円","36,080円",一致,https://myno-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/myno/kagurazaka,神楽坂店,③その他,料金プラン,"週1コース：19,580円","19,580円",一致,https://myno-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/myno/kagurazaka,神楽坂店,③その他,料金プラン,"通い放題コース：36,080円","36,080円",一致,https://myno-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/myno/kagurazaka,神楽坂店,③その他,料金プラン,"週1コース：19,580円","19,580円",一致,https://myno-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/myno/kagurazaka,神楽坂店,③その他,入会金,"22,000円","22,000円",一致,https://myno-gym.com/,2026-12-25,
+/gyms/myno/kagurazaka,神楽坂店,③その他,体験,0円,0円,一致,https://myno-gym.com/,2026-12-25,0円は「無料」の記載で確認
+/gyms/nextbody/hiroshimalect,広島レクト店,③その他,店舗名,広島レクト店,,公式に記載なし,https://nextbody-gym.com/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/nextbody/hiroshimalect,広島レクト店,③その他,住所,広島県広島市西区扇二丁目１-４５　LECT２F,広島市西区 扇2-1-45 LECT2階,一致,https://nextbody-gym.com/,2026-12-25,番地まで一致。LECT店
+/gyms/nextbody/hiroshimalect,広島レクト店,③その他,アクセス,草津駅から徒歩15分,,公式に記載なし,https://nextbody-gym.com/,2026-12-25,本文に同じ駅・分数が見つからない：草津駅15分
+/gyms/nextbody/hiroshimalect,広島レクト店,③その他,営業時間,"月~土:10:00〜22:00
+日:10:00〜18:00
+定休日なし
+お盆・年末年始はカウンセリングのみ受け付けしております。",,公式に記載なし,https://nextbody-gym.com/,2026-12-25,本文に見つからない時刻：18:00・22:00
+/gyms/nextbody/hiroshimalect,広島レクト店,③その他,料金プラン,"2週間トライアルコース：29,800円","29,800円",一致,https://nextbody-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextbody/hiroshimalect,広島レクト店,③その他,料金プラン,"シェイプアップコース16回：174,240円","174,240円",一致,https://nextbody-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextbody/hiroshimalect,広島レクト店,③その他,料金プラン,"シェイプアップコース24回：255,552円","255,552円",一致,https://nextbody-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextbody/hiroshimalect,広島レクト店,③その他,料金プラン,"スロウシェイプアップコース12回：145,200円",,公式に記載なし,https://nextbody-gym.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextbody/hiroshimalect,広島レクト店,③その他,料金プラン,"ウエディングコース16回：174,240円","174,240円",一致,https://nextbody-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextbody/hiroshimalect,広島レクト店,③その他,体験,0円,0円,一致,https://nextbody-gym.com/,2026-12-25,0円は「無料」の記載で確認
+/gyms/nexusfitness/urawa,ネクサスフィットネス,③その他,店舗名,ネクサスフィットネス,ネクサスフィットネス,一致,https://www.nexusurawa.com/,2026-12-25,
+/gyms/nexusfitness/urawa,ネクサスフィットネス,③その他,住所,埼玉県さいたま市浦和区仲町2-6-1 202号室,埼玉県さいたま市浦和区東仲町8-22 LEON URAWA 1st 4F,不一致,https://www.nexusurawa.com/,2026-12-25,公式の所在地と番地が違う（移転の可能性）。ours 仲町2-6-1
+/gyms/nexusfitness/urawa,ネクサスフィットネス,③その他,アクセス,浦和駅（ＪＲ京浜東北・根岸線 ）から徒歩5分,,公式に記載なし,https://www.nexusurawa.com/,2026-12-25,本文に同じ駅・分数が見つからない：浦和駅5分
+/gyms/nexusfitness/urawa,ネクサスフィットネス,③その他,営業時間,"平日:10:00~22:30
+土祝:10:00~22:30
+定休日:日曜日
+受付は21:00迄","平日:10:00~22:30
+土祝:10:00~22:30
+定休日:日曜日
+受付は21:00迄",一致,https://www.nexusurawa.com/,2026-12-25,
+/gyms/nexusfitness/urawa,ネクサスフィットネス,③その他,料金プラン,"劇的改造コース：264,000円",,公式に記載なし,https://www.nexusurawa.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nexusfitness/urawa,ネクサスフィットネス,③その他,料金プラン,"劇的改造コース：137,500円",,公式に記載なし,https://www.nexusurawa.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nexusfitness/urawa,ネクサスフィットネス,③その他,料金プラン,"入門コース：211,200円",,公式に記載なし,https://www.nexusurawa.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nexusfitness/urawa,ネクサスフィットネス,③その他,料金プラン,"入門コース：110,000円",,公式に記載なし,https://www.nexusurawa.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nexusfitness/urawa,ネクサスフィットネス,③その他,入会金,"33,000円",,公式に記載なし,https://www.nexusurawa.com/,2026-12-25,
+/gyms/nexusfitness/urawa,ネクサスフィットネス,③その他,体験,"11,000円",,公式に記載なし,https://www.nexusurawa.com/,2026-12-25,
+/gyms/oxwm/setagaya,上目黒5丁目店,③その他,店舗名,上目黒5丁目店,上目黒5丁目店,一致,https://oxwm.net/,2026-12-25,
+/gyms/oxwm/setagaya,上目黒5丁目店,③その他,住所,東京都目黒区上目黒5丁目27,,公式に記載なし,https://oxwm.net/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）。上目黒5丁目店 address not published; news: 世田谷公園店は上目黒５丁目店へ移転
+/gyms/oxwm/setagaya,上目黒5丁目店,③その他,アクセス,祐天寺駅から徒歩11分,,公式に記載なし,https://oxwm.net/,2026-12-25,本文に同じ駅・分数が見つからない：祐天寺駅11分
+/gyms/oxwm/setagaya,上目黒5丁目店,③その他,営業時間,"年中無休:7:00~23:00 定休日なし
+完全予約制になります。",,公式に記載なし,https://oxwm.net/,2026-12-25,本文に見つからない時刻：23:00・7:00
+/gyms/oxwm/setagaya,上目黒5丁目店,③その他,料金プラン,"【60分8回コース】：96,000円",,公式に記載なし,https://oxwm.net/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/setagaya,上目黒5丁目店,③その他,料金プラン,"【90分8回コース】：112,000円",,公式に記載なし,https://oxwm.net/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/setagaya,上目黒5丁目店,③その他,料金プラン,"1ヶ月延長コース（60分）：44,000円",,公式に記載なし,https://oxwm.net/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/setagaya,上目黒5丁目店,③その他,料金プラン,"1ヶ月延長コース（90分）：52,000円",,公式に記載なし,https://oxwm.net/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/setagaya,上目黒5丁目店,③その他,入会金,"10,000円",,公式に記載なし,https://oxwm.net/,2026-12-25,
+/gyms/oxwm/setagaya,上目黒5丁目店,③その他,体験,0円,0円,一致,https://oxwm.net/,2026-12-25,0円は「無料」の記載で確認
+/gyms/oz/omiya,大宮店,③その他,店舗名,大宮店,大宮店,一致,https://www.oz-kaatsu.com/store/omiyaten,2026-12-25,
+/gyms/oz/omiya,大宮店,③その他,住所,埼玉県さいたま市大宮区仲町1丁目7-2 HOKUSHINビル 2F,埼玉県さいたま市大宮区桜木町１丁目１７５ KGビル ３F,不一致,https://www.oz-kaatsu.com/store/omiyaten,2026-12-25,公式の所在地と番地が違う（移転の可能性）。ours 仲町1-7-2
+/gyms/oz/omiya,大宮店,③その他,アクセス,大宮から徒歩1分,,照合できない,https://www.oz-kaatsu.com/store/omiyaten,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/oz/omiya,大宮店,③その他,営業時間,"平日:11:00~21:00（最終受付20:00）
+土日祝:10:00~20:00（最終受付19:00）
+ ※年中無休（年末年始除く）",,公式に記載なし,https://www.oz-kaatsu.com/store/omiyaten,2026-12-25,本文に見つからない時刻：19:00
+/gyms/oz/omiya,大宮店,③その他,料金プラン,"プレミアムコース：16,500円","16,500円",一致,https://www.oz-kaatsu.com/store/omiyaten,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/oz/omiya,大宮店,③その他,料金プラン,"ロイヤリティコース：78,790円",,公式に記載なし,https://www.oz-kaatsu.com/store/omiyaten,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oz/omiya,大宮店,③その他,体験,"7,875円","7,875円",一致,https://www.oz-kaatsu.com/store/omiyaten,2026-12-25,
+/gyms/playgrand/motosumiyoshi,元住吉店,③その他,店舗名,元住吉店,元住吉店,一致,https://playgrand.jp/,2026-12-25,
+/gyms/playgrand/motosumiyoshi,元住吉店,③その他,住所,神奈川県川崎市中原区木月1-30-31 清田ビル2F,木月1-30-31 清田ビル2F,一致,https://playgrand.jp/,2026-12-25,番地まで一致（公式ページの表記揺れで機械照合は未確認・目視で転記）。JSON-LD (川崎市中原区)
+/gyms/playgrand/motosumiyoshi,元住吉店,③その他,アクセス,元住吉駅（ 東急東横線）から徒歩5分,,公式に記載なし,https://playgrand.jp/,2026-12-25,本文に同じ駅・分数が見つからない：元住吉駅5分
+/gyms/playgrand/motosumiyoshi,元住吉店,③その他,営業時間,年中無休:10:00~23:00不定休,,公式に記載なし,https://playgrand.jp/,2026-12-25,本文に見つからない時刻：10:00・23:00
+/gyms/playgrand/motosumiyoshi,元住吉店,③その他,料金プラン,"BASIC PLAN：217,800円",,公式に記載なし,https://playgrand.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/playgrand/motosumiyoshi,元住吉店,③その他,料金プラン,"PAIR PLAN：327,800円",,公式に記載なし,https://playgrand.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/playgrand/motosumiyoshi,元住吉店,③その他,体験,"6,600円",,公式に記載なし,https://playgrand.jp/,2026-12-25,
+/gyms/prest/misotenjin,味噌天神店,③その他,店舗名,味噌天神店,,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/prest/misotenjin,味噌天神店,③その他,住所,熊本県熊本市中央区大江5丁目3-33 シティネットビル 2F A号室,熊本県熊本市中央区大江3丁目2-40,不一致,https://lamua-fit.com/kumamoto/,2026-12-25,公式の所在地と番地が違う（移転の可能性）。prest-fit.com redirects to LAMUA水前寺・大江店 (rebrand?); ours 大江5-3-33
+/gyms/prest/misotenjin,味噌天神店,③その他,アクセス,"味噌天神駅（熊本市電）から徒歩3分
+交通局前駅（熊本市電）から徒歩3分",,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,本文に同じ駅・分数が見つからない：味噌天神駅3分・交通局前駅3分
+/gyms/prest/misotenjin,味噌天神店,③その他,営業時間,年中無休:9:00〜22:30定休日あり,,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,本文に見つからない時刻：22:30
+/gyms/prest/misotenjin,味噌天神店,③その他,料金プラン,"チケット2：7,480円",,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/prest/misotenjin,味噌天神店,③その他,料金プラン,"チケット4：14,520円",,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/prest/misotenjin,味噌天神店,③その他,料金プラン,"チケット6：21,780円",,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/prest/misotenjin,味噌天神店,③その他,料金プラン,"チケット8：28,160円",,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/prest/misotenjin,味噌天神店,③その他,料金プラン,"チケット12：42,240円",,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/prest/misotenjin,味噌天神店,③その他,料金プラン,"チケット16：56,320円",,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/prest/misotenjin,味噌天神店,③その他,入会金,"11,000円","11,000円",一致,https://lamua-fit.com/kumamoto/,2026-12-25,
+/gyms/prest/misotenjin,味噌天神店,③その他,体験,0円,0円,一致,https://lamua-fit.com/kumamoto/,2026-12-25,0円は「無料」の記載で確認
+/gyms/pulse/yokohama,横浜店,③その他,店舗名,横浜店,,公式に記載なし,https://www.fit-studio-pulse.com/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/pulse/yokohama,横浜店,③その他,住所,神奈川県横浜市港北区菊名4-2-8　菊名ビル2階,〒222-0011 神奈川県横浜市港北区菊名4-2-8 菊名ビル２階,一致,https://www.fit-studio-pulse.com/,2026-12-25,番地まで一致（公式ページの表記揺れで機械照合は未確認・目視で転記）
+/gyms/pulse/yokohama,横浜店,③その他,アクセス,菊名駅(JR横浜線/東急東横線)東口から徒歩2分,,公式に記載なし,https://www.fit-studio-pulse.com/,2026-12-25,本文に同じ駅・分数が見つからない：菊名駅2分
+/gyms/pulse/yokohama,横浜店,③その他,営業時間,年中無休:9:00〜23:00  お客様のご都合に合わせて調整あり,,公式に記載なし,https://www.fit-studio-pulse.com/,2026-12-25,本文に見つからない時刻：23:00・9:00
+/gyms/pulse/yokohama,横浜店,③その他,料金プラン,"ボディメイクステップ：202,400円",,公式に記載なし,https://www.fit-studio-pulse.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/pulse/yokohama,横浜店,③その他,料金プラン,"ボディメイクコンプリート：242,000円",,公式に記載なし,https://www.fit-studio-pulse.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/pulse/yokohama,横浜店,③その他,料金プラン,"ボディメイクコース：7,700円",,公式に記載なし,https://www.fit-studio-pulse.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/pulse/yokohama,横浜店,③その他,体験,0円,,公式に記載なし,https://www.fit-studio-pulse.com/,2026-12-25,
+/gyms/qualitas/kagurazaka,神楽坂店,③その他,店舗名,神楽坂店,神楽坂店,一致,https://qualitas-kagurazaka.com/access/,2026-12-25,
+/gyms/qualitas/kagurazaka,神楽坂店,③その他,住所,東京都新宿区矢来町80-14 KAGURA'S 1F,東京都新宿区神楽坂3-6 丸岡ビル 3,不一致,https://qualitas-kagurazaka.com/access/,2026-12-25,公式の所在地と番地が違う（移転の可能性）。ours 矢来町80-14
+/gyms/qualitas/kagurazaka,神楽坂店,③その他,アクセス,"神楽坂駅（東京メトロ東西線）から徒歩4分
+牛込神楽坂駅（都営大江戸線）から徒歩3分",,公式に記載なし,https://qualitas-kagurazaka.com/access/,2026-12-25,本文に同じ駅・分数が見つからない：牛込神楽坂駅3分
+/gyms/qualitas/kagurazaka,神楽坂店,③その他,営業時間,年中無休:7:00~22:00年末年始のみ休業,,公式に記載なし,https://qualitas-kagurazaka.com/access/,2026-12-25,本文に見つからない時刻：22:00・7:00
+/gyms/qualitas/kagurazaka,神楽坂店,③その他,料金プラン,"Premiumプラン：100,800円",,公式に記載なし,https://qualitas-kagurazaka.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/qualitas/kagurazaka,神楽坂店,③その他,料金プラン,"Advanceプラン：84,000円",,公式に記載なし,https://qualitas-kagurazaka.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/qualitas/kagurazaka,神楽坂店,③その他,料金プラン,"Basicプラン：58,000円",,公式に記載なし,https://qualitas-kagurazaka.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/qualitas/kagurazaka,神楽坂店,③その他,料金プラン,"2Timesプラン：30,000円",,公式に記載なし,https://qualitas-kagurazaka.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/qualitas/kagurazaka,神楽坂店,③その他,入会金,"33,000円",,公式に記載なし,https://qualitas-kagurazaka.com/access/,2026-12-25,
+/gyms/qualitas/kagurazaka,神楽坂店,③その他,体験,"8,800円",,公式に記載なし,https://qualitas-kagurazaka.com/access/,2026-12-25,
+/gyms/qualitas/minamiaoyama,青山外苑前店,③その他,店舗の特定,東京都港区南青山2-27-11 Hilltop南青山2F,,照合できない,,,公式サイトまたは公式の店舗情報を特定できない（2026-12-25 検索・確認）。qualitas-kagurazaka.com covers 神楽坂 only; no official page for 青山外苑前 found
+/gyms/qualitas/waseda,早稲田店,③その他,店舗の特定,東京都新宿区馬場下町61-4 長谷部第11ビル5階,,照合できない,,,公式サイトまたは公式の店舗情報を特定できない（2026-12-25 検索・確認）。qualitas-kagurazaka.com covers 神楽坂 only; job ads call it Kirei by QUALITAS 早稲田店; no official page found
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,店舗名,武蔵小杉店,武蔵小杉店,一致,https://rashikukosugi.com/,2026-12-25,
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,住所,神奈川県川崎市中原区小杉町3-260-9 101,〒211-0063 神奈川県川崎市中原区小杉町3-260-9-101,一致,https://rashikukosugi.com/,2026-12-25,番地まで一致
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,アクセス,武蔵小杉（東急東横線）から徒歩３分,,照合できない,https://rashikukosugi.com/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,営業時間,"年中無休:11:00－24:00 定休日なし
+各お客様の希望日程をご提出していただき日程を決定しているので安心してご予約が可能です。",,公式に記載なし,https://rashikukosugi.com/,2026-12-25,本文に見つからない時刻：11:00
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,料金プラン,"月2回：22,000円","22,000円",一致,https://rashikukosugi.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,料金プラン,"月4回：39,600円","39,600円",一致,https://rashikukosugi.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,料金プラン,"月5回：45,000円","45,000円",一致,https://rashikukosugi.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,料金プラン,"月6回：51,000円","51,000円",一致,https://rashikukosugi.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,料金プラン,"継続16：176,000円",,公式に記載なし,https://rashikukosugi.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,料金プラン,"継続32：281,600円",,公式に記載なし,https://rashikukosugi.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,入会金,"11,000円","11,000円",一致,https://rashikukosugi.com/,2026-12-25,
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,体験,"5,500円","5,500円",一致,https://rashikukosugi.com/,2026-12-25,
+/gyms/rebornmyself/kyoto,京都駅店,③その他,店舗名,京都駅店,京都駅店,一致,https://reborn-myself.com/,2026-12-25,
+/gyms/rebornmyself/kyoto,京都駅店,③その他,住所,京都府京都市下京区東洞院通七条下る東塩小路町547-3 明石屋ビル6F,京都府京都市下京区東塩小路町５４７−３ 明石屋ビル 6階,一致,https://reborn-myself.com/,2026-12-25,番地まで一致
+/gyms/rebornmyself/kyoto,京都駅店,③その他,アクセス,"京都駅（中央口出口）から徒歩4分
+近鉄京都駅（近鉄改札口）から徒歩8分",,公式に記載なし,https://reborn-myself.com/,2026-12-25,本文に同じ駅・分数が見つからない：京都駅8分
+/gyms/rebornmyself/kyoto,京都駅店,③その他,営業時間,"平日・祝日:10:00~22:00（最終受付21:00）
+土日:9:00~19:00（最終受付18:00）
+定休日：日曜","平日・祝日:10:00~22:00（最終受付21:00）
+土日:9:00~19:00（最終受付18:00）
+定休日：日曜",一致,https://reborn-myself.com/,2026-12-25,
+/gyms/rebornmyself/kyoto,京都駅店,③その他,料金プラン,"ショートコース：202,400円","202,400円",一致,https://reborn-myself.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rebornmyself/kyoto,京都駅店,③その他,料金プラン,"ベーシックコース：277,200円",,公式に記載なし,https://reborn-myself.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/rebornmyself/kyoto,京都駅店,③その他,入会金,"22,000円",,公式に記載なし,https://reborn-myself.com/,2026-12-25,
+/gyms/rebornmyself/kyoto,京都駅店,③その他,体験,0円,0円,一致,https://reborn-myself.com/,2026-12-25,0円は「無料」の記載で確認
+/gyms/rinorise/yokohama,横浜店,③その他,店舗名,横浜店,横浜店,一致,https://www.rino-rise.com/,2026-12-25,
+/gyms/rinorise/yokohama,横浜店,③その他,住所,神奈川県横浜市西区伊勢町3-133-32 Isecho Nest 1F,〒220-0045 神奈川県横浜市⻄区伊勢町3-133-32 Isecho Nest 1F,一致,https://www.rino-rise.com/,2026-12-25,番地まで一致
+/gyms/rinorise/yokohama,横浜店,③その他,アクセス,"戸部駅（京急線）から徒歩6分
+平沼橋（相鉄線）から徒歩8分","戸部駅（京急線）から徒歩6分
+平沼橋（相鉄線）から徒歩8分",一致,https://www.rino-rise.com/,2026-12-25,
+/gyms/rinorise/yokohama,横浜店,③その他,営業時間,"10:00-22:00
+定休日:月曜日最終セッションは 21:00スタートになります。",,公式に記載なし,https://www.rino-rise.com/,2026-12-25,本文に見つからない時刻：10:00・21:00
+/gyms/rinorise/yokohama,横浜店,③その他,料金プラン,"ダイエットコース：160,000円",,公式に記載なし,https://www.rino-rise.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/rinorise/yokohama,横浜店,③その他,料金プラン,"筋肉UPコース：270,000円",,公式に記載なし,https://www.rino-rise.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/rinorise/yokohama,横浜店,③その他,料金プラン,"ブライダルコース：180,000円",,公式に記載なし,https://www.rino-rise.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/rinorise/yokohama,横浜店,③その他,料金プラン,"健康維持コース：90,000円",,公式に記載なし,https://www.rino-rise.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/rinorise/yokohama,横浜店,③その他,料金プラン,"ダイエットコース：150,000円",,公式に記載なし,https://www.rino-rise.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/rinorise/yokohama,横浜店,③その他,入会金,"30,000円",,公式に記載なし,https://www.rino-rise.com/,2026-12-25,
+/gyms/rinorise/yokohama,横浜店,③その他,体験,"3,300円",,公式に記載なし,https://www.rino-rise.com/,2026-12-25,
+/gyms/soragym/chitosekarasuyama,千歳烏山店,③その他,店舗名,千歳烏山店,千歳烏山店,一致,https://soragym.com/,2026-12-25,
+/gyms/soragym/chitosekarasuyama,千歳烏山店,③その他,住所,東京都世田谷区南烏山３丁目９-９  グランドストーリー烏山 5F,,公式に記載なし,https://soragym.com/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）。千歳烏山店 listed in ACCESS; no street address on page
+/gyms/soragym/chitosekarasuyama,千歳烏山店,③その他,アクセス,"千歳烏山駅（京王線）から徒歩8分
+芦花公園（京王線）から徒歩4分",,公式に記載なし,https://soragym.com/,2026-12-25,本文に同じ駅・分数が見つからない：千歳烏山駅8分
+/gyms/soragym/chitosekarasuyama,千歳烏山店,③その他,営業時間,9:00~21:00 不定休,,公式に記載なし,https://soragym.com/,2026-12-25,本文に見つからない時刻：21:00
+/gyms/soragym/chitosekarasuyama,千歳烏山店,③その他,料金プラン,"2か月コース：176,000円","176,000円",一致,https://soragym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/soragym/chitosekarasuyama,千歳烏山店,③その他,入会金,"55,000円","55,000円",一致,https://soragym.com/,2026-12-25,
+/gyms/soragym/chitosekarasuyama,千歳烏山店,③その他,体験,"5,000円","5,000円",一致,https://soragym.com/,2026-12-25,
+/gyms/studiobalance/tenma,天満店,③その他,店舗名,天満店,天満店,一致,https://sss-balance.com/access/,2026-12-25,
+/gyms/studiobalance/tenma,天満店,③その他,住所,大阪府大阪市北区池田町9-7 3階,〒530-0041 大阪市北区天神橋4-7-11 KAISEI HIGASHI UMEDA（6F）,不一致,https://sss-balance.com/access/,2026-12-25,公式の所在地と番地が違う（移転の可能性）。listed as 天満店（準備中）; ours 池田町9-7
+/gyms/studiobalance/tenma,天満店,③その他,アクセス,"天満駅（JR環状線）から徒歩5分
+天神橋筋六丁目駅（谷町線・堺筋線）から徒歩7分
+扇町駅（堺筋線）から徒歩7分",,公式に記載なし,https://sss-balance.com/access/,2026-12-25,本文に同じ駅・分数が見つからない：天満駅5分・天神橋筋六丁目駅7分・扇町駅7分
+/gyms/studiobalance/tenma,天満店,③その他,営業時間,"月火木金 11:00~19:00
+土祝 11:00~19:00
+定休日:水曜・日曜
+水曜・日曜のご予約についてはご相談可能",,公式に記載なし,https://sss-balance.com/access/,2026-12-25,本文に見つからない時刻：11:00・19:00
+/gyms/studiobalance/tenma,天満店,③その他,料金プラン,"月８回コース：76,000円",,公式に記載なし,https://sss-balance.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiobalance/tenma,天満店,③その他,料金プラン,"チケット８回コース：80,000円",,公式に記載なし,https://sss-balance.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiobalance/tenma,天満店,③その他,料金プラン,"月４回コース：38,000円",,公式に記載なし,https://sss-balance.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiobalance/tenma,天満店,③その他,料金プラン,"チケット４回コース：40,000円",,公式に記載なし,https://sss-balance.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiobalance/tenma,天満店,③その他,料金プラン,"モニター2ヶ月間コース：155,000円",,公式に記載なし,https://sss-balance.com/access/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiobalance/tenma,天満店,③その他,入会金,"15,000円",,公式に記載なし,https://sss-balance.com/access/,2026-12-25,
+/gyms/studiobalance/tenma,天満店,③その他,体験,"7,000円",,公式に記載なし,https://sss-balance.com/access/,2026-12-25,
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,店舗名,三軒茶屋店,,公式に記載なし,https://studio-jplus.com/access,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,住所,東京都世田谷区太子堂2丁目8-17 88.SANGENJAYA 101,〒155-0032 東京都世田谷区代沢5-30-2 AG下北沢6F,不一致,https://studio-jplus.com/access,2026-12-25,公式の所在地と番地が違う（移転の可能性）。only one studio now (下北沢); 三軒茶屋 address not shown
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,アクセス,"三軒茶屋駅（東急田園都市線）から徒歩6分
+三軒茶屋駅（東急世田谷線）から徒歩6分
+池尻大橋駅（東急田園都市線）から徒歩16分
+下北沢駅（京王井の頭線）から徒歩25分
+下北沢駅（小田急小田原線）から徒歩25分",,公式に記載なし,https://studio-jplus.com/access,2026-12-25,本文に同じ駅・分数が見つからない：三軒茶屋駅6分・三軒茶屋駅6分・池尻大橋駅16分・下北沢駅25分・下北沢駅25分
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,営業時間,"平日10:00~22:00
+土日・祝10:00~22:00
+定休日:木曜・不定","平日10:00~22:00
+土日・祝10:00~22:00
+定休日:木曜・不定",一致,https://studio-jplus.com/access,2026-12-25,
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,料金プラン,"ベーシックセッション（8回券）：83,600円",,公式に記載なし,https://studio-jplus.com/access,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,料金プラン,"ベーシックセッション（12回券）：118,800円",,公式に記載なし,https://studio-jplus.com/access,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,料金プラン,"ベーシックセッション（4回券）：44,000円",,公式に記載なし,https://studio-jplus.com/access,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,体験,0円,0円,一致,https://studio-jplus.com/access,2026-12-25,0円は「無料」の記載で確認
+/gyms/studiou/fuchu,府中店,③その他,店舗名,府中店,府中店,一致,https://p-studio-u-fuchu.com/,2026-12-25,
+/gyms/studiou/fuchu,府中店,③その他,住所,東京都府中市寿町2丁目2-48フェリシア府中101,〒183-0056 東京都府中市寿町２丁目２−４８ フェリシア府中 １０１,一致,https://p-studio-u-fuchu.com/,2026-12-25,番地まで一致。府中女性専用店
+/gyms/studiou/fuchu,府中店,③その他,アクセス,府中駅から徒歩3分,府中駅から徒歩3分,一致,https://p-studio-u-fuchu.com/,2026-12-25,
+/gyms/studiou/fuchu,府中店,③その他,営業時間,"年中無休:9:00~23:00 定休日なし
+ご予約が入っていない時間は営業しておりません。","年中無休:9:00~23:00 定休日なし
+ご予約が入っていない時間は営業しておりません。",一致,https://p-studio-u-fuchu.com/,2026-12-25,
+/gyms/studiou/fuchu,府中店,③その他,料金プラン,"16回コース：158,400円",,公式に記載なし,https://p-studio-u-fuchu.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/fuchu,府中店,③その他,料金プラン,"24回コース：237,600円",,公式に記載なし,https://p-studio-u-fuchu.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/fuchu,府中店,③その他,料金プラン,"32回コース：316,800円",,公式に記載なし,https://p-studio-u-fuchu.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/fuchu,府中店,③その他,料金プラン,"月2回50分コース：19,800円",,公式に記載なし,https://p-studio-u-fuchu.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/fuchu,府中店,③その他,料金プラン,"月4回50分コース：39,600円","39,600円",一致,https://p-studio-u-fuchu.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/studiou/fuchu,府中店,③その他,体験,"5,500円",,公式に記載なし,https://p-studio-u-fuchu.com/,2026-12-25,
+/gyms/studiou/mejiro,高田馬場店,③その他,店舗名,高田馬場店,高田馬場店,一致,https://p-studio-arg.com/,2026-12-25,
+/gyms/studiou/mejiro,高田馬場店,③その他,住所,東京都新宿区下落合2-10-15 斎藤ビル101,〒161-0033 東京都新宿区下落合２丁目１０−１５ 斎藤ビル １０１,一致,https://p-studio-arg.com/,2026-12-25,番地まで一致。高田馬場店 (linked from p-studio-u.com/locations/)
+/gyms/studiou/mejiro,高田馬場店,③その他,アクセス,"下落合駅（新宿線）から徒歩5分
+高田馬場駅（山手線）から徒歩7分
+目白駅（山手線）から徒歩10分",,公式に記載なし,https://p-studio-arg.com/,2026-12-25,本文に同じ駅・分数が見つからない：下落合駅5分
+/gyms/studiou/mejiro,高田馬場店,③その他,営業時間,"年中無休:9:00〜21:00 定休日なし
+ご予約がない際は営業しておりません。",,公式に記載なし,https://p-studio-arg.com/,2026-12-25,本文に見つからない時刻：21:00
+/gyms/studiou/mejiro,高田馬場店,③その他,料金プラン,"16回コース：158,400円","158,400円",一致,https://p-studio-arg.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/studiou/mejiro,高田馬場店,③その他,料金プラン,"24回コース：237,600円",,公式に記載なし,https://p-studio-arg.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/mejiro,高田馬場店,③その他,料金プラン,"32回コース：316,800円",,公式に記載なし,https://p-studio-arg.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/mejiro,高田馬場店,③その他,料金プラン,"月2回50分コース：19,800円",,公式に記載なし,https://p-studio-arg.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/mejiro,高田馬場店,③その他,料金プラン,"月4回50分コース：39,600円",,公式に記載なし,https://p-studio-arg.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/mejiro,高田馬場店,③その他,体験,"5,500円",,公式に記載なし,https://p-studio-arg.com/,2026-12-25,
+/gyms/studiou/musashishinjou,武蔵新城店,③その他,店舗名,武蔵新城店,武蔵新城店,一致,https://p-studio-u-musashishinjou.com/,2026-12-25,
+/gyms/studiou/musashishinjou,武蔵新城店,③その他,住所,神奈川県川崎市中原区上新城1丁目2番35号 Nハウス102号,〒211-0045 神奈川県川崎市中原区上新城２丁目７−１６ ダイアパレスステーション１１３,不一致,https://p-studio-u-musashishinjou.com/,2026-12-25,公式の所在地と番地が違う（移転の可能性）。ours 上新城1-2-35
+/gyms/studiou/musashishinjou,武蔵新城店,③その他,アクセス,武蔵新城駅から徒歩3分,,公式に記載なし,https://p-studio-u-musashishinjou.com/,2026-12-25,本文に同じ駅・分数が見つからない：武蔵新城駅3分
+/gyms/studiou/musashishinjou,武蔵新城店,③その他,営業時間,"年中無休:9:00~23:00 定休日なし
+ご予約が入っていない時間は営業しておりません。","年中無休:9:00~23:00 定休日なし
+ご予約が入っていない時間は営業しておりません。",一致,https://p-studio-u-musashishinjou.com/,2026-12-25,
+/gyms/studiou/musashishinjou,武蔵新城店,③その他,料金プラン,"16回コース：158,400円",,公式に記載なし,https://p-studio-u-musashishinjou.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/musashishinjou,武蔵新城店,③その他,料金プラン,"24回コース：237,600円",,公式に記載なし,https://p-studio-u-musashishinjou.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/musashishinjou,武蔵新城店,③その他,料金プラン,"32回コース：316,800円",,公式に記載なし,https://p-studio-u-musashishinjou.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/musashishinjou,武蔵新城店,③その他,料金プラン,"月2回50分コース：19,800円",,公式に記載なし,https://p-studio-u-musashishinjou.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/musashishinjou,武蔵新城店,③その他,料金プラン,"月4回50分コース：39,600円","39,600円",一致,https://p-studio-u-musashishinjou.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/studiou/musashishinjou,武蔵新城店,③その他,体験,"5,500円",,公式に記載なし,https://p-studio-u-musashishinjou.com/,2026-12-25,
+/gyms/studiou/sengawa,仙川店,③その他,店舗名,仙川店,仙川店,一致,https://p-studio-u-sengawa.com/,2026-12-25,
+/gyms/studiou/sengawa,仙川店,③その他,住所,東京都調布市仙川町1-11-17中江店舗102,〒182-0002 東京都調布市仙川町１丁目１１−１７ 中江店舗 １０２号,一致,https://p-studio-u-sengawa.com/,2026-12-25,番地まで一致
+/gyms/studiou/sengawa,仙川店,③その他,アクセス,"仙川駅から徒歩1分
+つつじヶ丘駅から徒歩14分",,公式に記載なし,https://p-studio-u-sengawa.com/,2026-12-25,本文に同じ駅・分数が見つからない：仙川駅1分・つつじヶ丘駅14分
+/gyms/studiou/sengawa,仙川店,③その他,営業時間,"年中無休:9:00~23:00 定休日なし
+ご予約が入っていない時間は営業しておりません。","年中無休:9:00~23:00 定休日なし
+ご予約が入っていない時間は営業しておりません。",一致,https://p-studio-u-sengawa.com/,2026-12-25,
+/gyms/studiou/sengawa,仙川店,③その他,料金プラン,"16回コース：158,400円",,公式に記載なし,https://p-studio-u-sengawa.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/sengawa,仙川店,③その他,料金プラン,"24回コース：237,600円",,公式に記載なし,https://p-studio-u-sengawa.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/sengawa,仙川店,③その他,料金プラン,"32回コース：316,800円",,公式に記載なし,https://p-studio-u-sengawa.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/sengawa,仙川店,③その他,料金プラン,"月2回50分コース：19,800円",,公式に記載なし,https://p-studio-u-sengawa.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/sengawa,仙川店,③その他,料金プラン,"月4回50分コース：39,600円","39,600円",一致,https://p-studio-u-sengawa.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/studiou/sengawa,仙川店,③その他,体験,"5,500円",,公式に記載なし,https://p-studio-u-sengawa.com/,2026-12-25,
+/gyms/studiou/shinyurigaoka,新百合ヶ丘店,③その他,店舗名,新百合ヶ丘店,新百合ヶ丘店,一致,https://p-studio-u-shinyuri.com/,2026-12-25,
+/gyms/studiou/shinyurigaoka,新百合ヶ丘店,③その他,住所,神奈川県川崎市麻生区万福寺1-12-1 クロスアベニュー新百合301,〒215-0004 神奈川県川崎市麻生区万福寺１丁目１２−１ クロスアベニュー新百合 ２階C号室,一致,https://p-studio-u-shinyuri.com/,2026-12-25,"番地まで一致。same bldg, unit differs (ours 301)"
+/gyms/studiou/shinyurigaoka,新百合ヶ丘店,③その他,アクセス,新百合ヶ丘駅（小田急線）から徒歩２分,新百合ヶ丘駅（小田急線）から徒歩２分,一致,https://p-studio-u-shinyuri.com/,2026-12-25,
+/gyms/studiou/shinyurigaoka,新百合ヶ丘店,③その他,営業時間,"年中無休:9:00〜23:00 定休日なし
+ご予約がない際は営業しておりません。","年中無休:9:00〜23:00 定休日なし
+ご予約がない際は営業しておりません。",一致,https://p-studio-u-shinyuri.com/,2026-12-25,
+/gyms/studiou/shinyurigaoka,新百合ヶ丘店,③その他,料金プラン,"16回コース：158,400円","158,400円",一致,https://p-studio-u-shinyuri.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/studiou/shinyurigaoka,新百合ヶ丘店,③その他,料金プラン,"24回コース：237,600円",,公式に記載なし,https://p-studio-u-shinyuri.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/shinyurigaoka,新百合ヶ丘店,③その他,料金プラン,"32回コース：316,800円",,公式に記載なし,https://p-studio-u-shinyuri.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/shinyurigaoka,新百合ヶ丘店,③その他,料金プラン,"月2回50分コース：19,800円",,公式に記載なし,https://p-studio-u-shinyuri.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/shinyurigaoka,新百合ヶ丘店,③その他,料金プラン,"月4回50分コース：39,600円",,公式に記載なし,https://p-studio-u-shinyuri.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiou/shinyurigaoka,新百合ヶ丘店,③その他,体験,"5,500円",,公式に記載なし,https://p-studio-u-shinyuri.com/,2026-12-25,
+/gyms/switchbody/fukuyama,福山駅前店,③その他,店舗名,福山駅前店,福山駅前店,一致,https://switchbody-dietgym.com/,2026-12-25,
+/gyms/switchbody/fukuyama,福山駅前店,③その他,住所,広島県福山市東桜町1-1 アイネス福山ビルB1F,〒720-0065 広島県福山市東桜町1-1 アイネス福山ビル B1F,一致,https://switchbody-dietgym.com/,2026-12-25,番地まで一致
+/gyms/switchbody/fukuyama,福山駅前店,③その他,アクセス,福山駅（JR福塩線）から徒歩2分,,公式に記載なし,https://switchbody-dietgym.com/,2026-12-25,本文に同じ駅・分数が見つからない：福山駅2分
+/gyms/switchbody/fukuyama,福山駅前店,③その他,営業時間,"月~土:10:00〜22:00
+日:10:00〜18:00
+定休日なし
+お盆・年末年始はカウンセリングのみ受け付けしております。",,公式に記載なし,https://switchbody-dietgym.com/,2026-12-25,本文に見つからない時刻：18:00
+/gyms/switchbody/fukuyama,福山駅前店,③その他,料金プラン,"2週間トライアルコース：29,800円",,公式に記載なし,https://switchbody-dietgym.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/switchbody/fukuyama,福山駅前店,③その他,料金プラン,"シェイプアップコース16回：174,240円",,公式に記載なし,https://switchbody-dietgym.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/switchbody/fukuyama,福山駅前店,③その他,料金プラン,"シェイプアップコース24回：255,552円",,公式に記載なし,https://switchbody-dietgym.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/switchbody/fukuyama,福山駅前店,③その他,料金プラン,"スロウシェイプアップコース12回：145,200円",,公式に記載なし,https://switchbody-dietgym.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/switchbody/fukuyama,福山駅前店,③その他,料金プラン,"ウエディングコース16回：174,240円",,公式に記載なし,https://switchbody-dietgym.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/switchbody/fukuyama,福山駅前店,③その他,料金プラン,"スタイルキープコース：211,200円",,公式に記載なし,https://switchbody-dietgym.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/switchbody/fukuyama,福山駅前店,③その他,体験,0円,0円,一致,https://switchbody-dietgym.com/,2026-12-25,0円は「無料」の記載で確認
+/gyms/tonedbody/mie,三重店,③その他,店舗名,三重店,三重店,一致,https://tonedbody-mie.crayonsite.net/,2026-12-25,
+/gyms/tonedbody/mie,三重店,③その他,住所,三重県桑名郡木曽岬町西対海地270-2,〒498-0807 三重県桑名郡木曽岬町田代201,不一致,https://tonedbody-mie.crayonsite.net/,2026-12-25,公式の所在地と番地が違う（移転の可能性）。ours 西対海地270-2
+/gyms/tonedbody/mie,三重店,③その他,アクセス,"弥富駅より10分
+桑名駅より15分",,公式に記載なし,https://tonedbody-mie.crayonsite.net/,2026-12-25,本文に同じ駅・分数が見つからない：弥富駅10分・桑名駅15分
+/gyms/tonedbody/mie,三重店,③その他,営業時間,"月?土:08:00~22:00
+定休日:日曜、祝日","月?土:08:00~22:00
+定休日:日曜、祝日",一致,https://tonedbody-mie.crayonsite.net/,2026-12-25,
+/gyms/tonedbody/mie,三重店,③その他,料金プラン,"Aプラン：22,000円",,公式に記載なし,https://tonedbody-mie.crayonsite.net/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/tonedbody/mie,三重店,③その他,料金プラン,"Bプラン：31,500円",,公式に記載なし,https://tonedbody-mie.crayonsite.net/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/tonedbody/mie,三重店,③その他,料金プラン,"Cプラン：40,000円",,公式に記載なし,https://tonedbody-mie.crayonsite.net/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/tonedbody/mie,三重店,③その他,体験,0円,0円,一致,https://tonedbody-mie.crayonsite.net/,2026-12-25,0円は「無料」の記載で確認
+/gyms/ver/umesima,西新井店,③その他,店舗の特定,東京都足立区栗原3-10-14,,照合できない,,,公式サイトまたは公式の店舗情報を特定できない（2026-12-25 検索・確認）。whoever.jp lists 横浜/武蔵小杉/新横浜/綱島 only (not this brand); no 身体新変論VER official site found
+/gyms/w/roppongi,六本木店,③その他,店舗の特定,東京都港区六本木3-17-12朝日サテライト六本木302,,照合できない,,,公式サイトまたは公式の店舗情報を特定できない（2026-12-25 検索・確認）。whoever.jp has no 六本木; no official site for パーソナルトレーニング W found
+/gyms/waple/nakano,中野店,③その他,店舗名,中野店,中野店,一致,https://waple.jp/nakano.php,2026-12-25,
+/gyms/waple/nakano,中野店,③その他,住所,東京都中野区中野5丁目24-20 ニュー中野マンション303,164-0001 東京都中野区中野5丁目24−20 ニュー中野マンション303,一致,https://waple.jp/nakano.php,2026-12-25,番地まで一致
+/gyms/waple/nakano,中野店,③その他,アクセス,"中野駅（JR）から徒歩9分
+新井薬師駅（西武新宿線）から徒歩9分
+沼袋駅（西武新宿線）から徒歩11分",,公式に記載なし,https://waple.jp/nakano.php,2026-12-25,本文に同じ駅・分数が見つからない：新井薬師駅9分・沼袋駅11分
+/gyms/waple/nakano,中野店,③その他,営業時間,"日?月:09:00~23:00
+定休日:土曜日","日?月:09:00~23:00
+定休日:土曜日",一致,https://waple.jp/nakano.php,2026-12-25,
+/gyms/waple/nakano,中野店,③その他,料金プラン,"月額4回コース：39,200円",,公式に記載なし,https://waple.jp/nakano.php,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/waple/nakano,中野店,③その他,料金プラン,"月額8回コース：68,800円",,公式に記載なし,https://waple.jp/nakano.php,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/waple/nakano,中野店,③その他,料金プラン,"16回コース：169,600円",,公式に記載なし,https://waple.jp/nakano.php,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/waple/nakano,中野店,③その他,料金プラン,"24回コース：242,400円",,公式に記載なし,https://waple.jp/nakano.php,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/waple/nakano,中野店,③その他,料金プラン,"32回コース：307,200円",,公式に記載なし,https://waple.jp/nakano.php,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/waple/nakano,中野店,③その他,料金プラン,"48回コース：412,800円",,公式に記載なし,https://waple.jp/nakano.php,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/waple/nakano,中野店,③その他,体験,0円,0円,一致,https://waple.jp/nakano.php,2026-12-25,0円は「無料」の記載で確認
+/gyms/waple/totsuka,戸塚店,③その他,店舗名,戸塚店,戸塚店,一致,https://waple.jp/totsuka.php,2026-12-25,
+/gyms/waple/totsuka,戸塚店,③その他,住所,神奈川県横浜市戸塚区上倉田町507-3 吉倉橋ビル201,〒244-0816 神奈川県横浜市戸塚区上倉田町507-3 吉倉橋ビル2-1,一致,https://waple.jp/totsuka.php,2026-12-25,番地まで一致
+/gyms/waple/totsuka,戸塚店,③その他,アクセス,JR戸塚駅から徒歩2分,JR戸塚駅から徒歩2分,一致,https://waple.jp/totsuka.php,2026-12-25,
+/gyms/waple/totsuka,戸塚店,③その他,営業時間,"日?月:09:00~22:00
+定休日:土曜日",,公式に記載なし,https://waple.jp/totsuka.php,2026-12-25,本文に見つからない時刻：22:00
+/gyms/waple/totsuka,戸塚店,③その他,料金プラン,"月額4回コース：39,200円",,公式に記載なし,https://waple.jp/totsuka.php,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/waple/totsuka,戸塚店,③その他,料金プラン,"月額8回コース：68,800円",,公式に記載なし,https://waple.jp/totsuka.php,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/waple/totsuka,戸塚店,③その他,料金プラン,"16回コース：169,600円",,公式に記載なし,https://waple.jp/totsuka.php,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/waple/totsuka,戸塚店,③その他,料金プラン,"24回コース：242,400円",,公式に記載なし,https://waple.jp/totsuka.php,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/waple/totsuka,戸塚店,③その他,料金プラン,"32回コース：307,200円",,公式に記載なし,https://waple.jp/totsuka.php,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/waple/totsuka,戸塚店,③その他,料金プラン,"48回コース：412,800円",,公式に記載なし,https://waple.jp/totsuka.php,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/waple/totsuka,戸塚店,③その他,体験,0円,0円,一致,https://waple.jp/totsuka.php,2026-12-25,0円は「無料」の記載で確認
