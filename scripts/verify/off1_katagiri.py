@@ -179,7 +179,7 @@ def store(u):
         o["rental"] = {"text": tx, "items": it, "src": u}
     else: o["rental"] = None
     if o.get("_ask"): o["plans_ask_re"] = "|".join(o.pop("_ask"))
-    if o.get("payment"): o["payment"]["no_cards"] = "クレジットカード・コンビニ払い"  # tomomi-2：かたぎり塾は全店この表記にそろえる
+    if o.get("payment"): o["payment"]["no_cards"] = "クレジットカード・コンビニ払い" + ("・銀行振込" if "銀行振込" in o["payment"]["kinds"] else "")  # 稲毛・豊田市は店舗ページに「お振込」（tomomi-2 1585976820086603887）  # tomomi-2：かたぎり塾は全店この表記にそろえる
     if hold: o["hold"] = "／".join(hold)
     o.update(memo)
     return o

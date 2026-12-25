@@ -1,5 +1,5 @@
 バッチ7：51店（outline・rexer・habit・ritastyle・1to1・gymcube・runway・arisanfit・lastyle・deatworkout・hakogym・nine・exe・triplem・baysfit・linou・racine・vase）
-分類：公開候補 32／確認できない 10／閉店・移転の疑い 6／要確認（公開しない） 3
+分類：公開候補 35／確認できない 10／閉店・移転の疑い 6
 項目の判定：一致 234／不一致 207／当サイト未掲載 52／修正案 29／公式に記載なし 13／照合できない 10
 不一致の項目（行数）：料金プラン 72／支払い方法 24／体験 21／アクセス 19／入会金 17／定休日 16／営業時間 11／住所 9／店舗の状態 6／レンタル 5／料金プラン（店舗にご確認ください） 4／店舗名 3
   outline: 14店 公開候補10／閉店・移転の疑い4
@@ -7,7 +7,7 @@
   habit: 5店 公開候補5
   ritastyle: 4店 公開候補4
   1to1: 3店 公開候補3
-  gymcube: 3店 要確認（公開しない）3
+  gymcube: 3店 公開候補3
   runway: 2店 確認できない2
   arisanfit: 1店 公開候補1
   lastyle: 1店 公開候補1

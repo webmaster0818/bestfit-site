@@ -724,7 +724,7 @@
 /gyms/drtraining/jiyugaoka,自由が丘店,体験,0円,"店舗ページ 体験トレーニング 0円（/price/ では通常7,100円→今なら0円・期限の記載なし）",一致,"通常7,100円を主にし、「今なら0円（キャンペーン中・2026-12-25確認・期限の記載なし）」を添える",https://drtraining.jp/location/jiyugaoka/#price,2026-12-25,,
 /gyms/drtraining/jiyugaoka,自由が丘店,支払い方法,銀行振込・VISA・JCB・American Express,,不一致,空欄にする（公式に支払い方法の記載なし）,https://drtraining.jp/price/,2026-12-25,公式に記載のない支払い方法は載せない,
 /gyms/drtraining/jiyugaoka,自由が丘店,レンタル,ウェア:有料・シューズ:レンタル不可・タオル:有料,ウェア上下500円・タオル大300円／小200円（税込）。シューズは不要（裸足でトレーニング）,一致,,https://drtraining.jp/location/jiyugaoka/#price,2026-12-25,,
-/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,店舗名,吉祥寺店ANNEX店,吉祥寺ANNEX店,不一致,店名の欄を空にして、ジム名だけを表示する（公式に店名の記載なし）,https://drtraining.jp/location/kichijoji-annex/,2026-12-25,店名が公式と違う,
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,店舗名,吉祥寺店ANNEX店,吉祥寺ANNEX店,不一致,店名を「吉祥寺ANNEX店」に直す,https://drtraining.jp/location/kichijoji-annex/,2026-12-25,店名が公式と違う,
 /gyms/drtraining/kichijoji,吉祥寺店ANNEX店,住所,東京都武蔵野市御殿山1-3-9御殿山フラット2F,東京都武蔵野市御殿山1-3-9 御殿山フラット2F,一致,,https://drtraining.jp/location/kichijoji-annex/,2026-12-25,番地まで一致,
 /gyms/drtraining/kichijoji,吉祥寺店ANNEX店,アクセス,吉祥寺駅徒歩5分,吉祥寺駅徒歩5分,一致,,https://drtraining.jp/location/kichijoji-annex/,2026-12-25,,
 /gyms/drtraining/kichijoji,吉祥寺店ANNEX店,営業時間,9:00~22:00,9:00-22:00,一致,,https://drtraining.jp/location/kichijoji-annex/,2026-12-25,,

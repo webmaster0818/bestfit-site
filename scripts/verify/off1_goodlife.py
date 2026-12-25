@@ -124,6 +124,9 @@ def run(brand, cfgname):
     out = {"brand": brand, "checked": "2026-12-25", "list_url": LIST, "common": {}, "stores": {}}
     for p, u in sorted(CFG["stores"].items()):
         out["stores"][p] = store(u, S[p].get("address", ""))
+    # tomomi-2 1585976820086603887：通い放題は公式の画像に「人数限定」→ 料金表に添える
+    for _o in [out["common"]] + list(out["stores"].values()):
+        if _o.get("plans") is not None or _o is out["common"]: _o["plans_note"] = "通い放題は人数限定"
     json.dump(out, open(os.path.join(ROOT, f"docs/verify-2026/official1/{brand}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for p, o in out["stores"].items():
         print(p.split("/")[-1], "|", o["name"], "|", o["address"], "|", o["access"][:40], "|", o["hours"], o["closed"], "|", [q["price"] for q in o["plans"]], "|", (o.get("campaign") or {}).get("text", "")[:40], "|", o.get("name_memo", ""), o.get("address_memo", ""))

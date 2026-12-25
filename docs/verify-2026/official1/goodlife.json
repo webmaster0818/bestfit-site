@@ -2,7 +2,9 @@
  "brand": "goodlife",
  "checked": "2026-12-25",
  "list_url": "https://goodlifegym.jp/store/",
- "common": {},
+ "common": {
+  "plans_note": "通い放題は人数限定"
+ },
  "stores": {
   "/gyms/goodlife/asakusa": {
    "src": "https://goodlifegym.jp/asakusa/",
@@ -89,7 +91,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/asakusa/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/ebisu": {
    "src": "https://goodlifegym.jp/store/ebisu/",
@@ -176,7 +179,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/store/ebisu/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/gotanno": {
    "src": "https://goodlifegym.jp/gotanno/",
@@ -263,7 +267,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/gotanno/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/hachoubori": {
    "src": "https://goodlifegym.jp/hatchobori/",
@@ -350,7 +355,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/hatchobori/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/higashinihonbashi": {
    "src": "https://goodlifegym.jp/higashinihonbashi/",
@@ -437,7 +443,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/higashinihonbashi/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/hiratsuka": {
    "src": "https://goodlifegym.jp/hiratsuka_akashicho/",
@@ -524,7 +531,8 @@
     "text": "限定人数に達した時点で終了!お早めにお申し込みください。初回体験料¥3,300がなんと無料!!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/hiratsuka_akashicho/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/iriya": {
    "src": "https://goodlifegym.jp/taitoiriya/",
@@ -611,7 +619,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/taitoiriya/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/kohoku": {
    "src": "https://goodlifegym.jp/adachikouhoku/",
@@ -693,7 +702,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/adachikouhoku/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/kouzu": {
    "src": "https://goodlifegym.jp/kozu/",
@@ -780,7 +790,8 @@
     "text": "限定人数に達した時点で終了!お早めにお申し込みください。初回体験料¥3,300がなんと無料!!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/kozu/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/minamisenju": {
    "src": "https://goodlifegym.jp/minamisenju/",
@@ -867,7 +878,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/minamisenju/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/nakano": {
    "src": "https://goodlifegym.jp/nakanoarai/",
@@ -954,7 +966,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/nakanoarai/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/nippori": {
    "src": "https://goodlifegym.jp/nippori/",
@@ -1041,7 +1054,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/nippori/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/nishiaraidaishi": {
    "src": "https://goodlifegym.jp/nishiarai/",
@@ -1123,7 +1137,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/nishiarai/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/nishiazabu": {
    "src": "https://goodlifegym.jp/nishiazabu/",
@@ -1210,7 +1225,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/nishiazabu/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/nishiogikubo": {
    "src": "https://goodlifegym.jp/nishiogikubo/",
@@ -1297,7 +1313,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/nishiogikubo/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/nogata": {
    "src": "https://goodlifegym.jp/nogata/",
@@ -1385,7 +1402,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/nogata/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/odawara": {
    "src": "https://goodlifegym.jp/odawarahigashi/",
@@ -1472,7 +1490,8 @@
     "text": "限定人数に達した時点で終了!お早めにお申し込みください。初回体験料¥3,300がなんと無料!!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/odawarahigashi/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/rokucho": {
    "src": "https://goodlifegym.jp/rokucho/",
@@ -1554,7 +1573,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/rokucho/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/shinokachimachi": {
    "src": "https://goodlifegym.jp/shinokachimachi/",
@@ -1641,7 +1661,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/shinokachimachi/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/suruga": {
    "src": "https://goodlifegym.jp/shizuoka_surugaku/",
@@ -1728,7 +1749,8 @@
     "text": "限定人数に達した時点で終了!お早めにお申し込みください。初回体験料¥3,300がなんと無料!!入会金¥33,000が¥22,000OFF初月会費が¥10,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/shizuoka_surugaku/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/togoshi": {
    "src": "https://goodlifegym.jp/togoshikouen/",
@@ -1815,7 +1837,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/togoshikouen/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   },
   "/gyms/goodlife/yoyogi": {
    "src": "https://goodlifegym.jp/yoyogi/",
@@ -1902,7 +1925,8 @@
     "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/yoyogi/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   }
  }
 }

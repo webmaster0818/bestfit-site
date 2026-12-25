@@ -2,7 +2,9 @@
  "brand": "goodlifegym",
  "checked": "2026-12-25",
  "list_url": "https://goodlifegym.jp/store/",
- "common": {},
+ "common": {
+  "plans_note": "通い放題は人数限定"
+ },
  "stores": {
   "/gyms/goodlifegym/narimasu": {
    "src": "https://goodlifegym.jp/narimasu/",
@@ -90,7 +92,8 @@
     "text": "限定人数に達した時点で終了!お早めにお申し込みください。初回体験料¥3,300がなんと無料!!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
     "src": "https://goodlifegym.jp/narimasu/",
     "until": null
-   }
+   },
+   "plans_note": "通い放題は人数限定"
   }
  }
 }

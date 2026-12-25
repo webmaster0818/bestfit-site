@@ -91,7 +91,7 @@ def name_fix(ours, off):
     """店名の修正案。ジム名を店名の欄に入れると「HIGHNESS プライベートジムHighness」のように重なるため（tomomi-2 1585966832647413781）
     公式の名前に「〇〇店」があればその部分だけ、なければ店名の欄を空にしてジム名だけを表示する"""
     o2 = re.sub(r"[（(][^）)]*[）)]", "", nf(off)).strip()
-    m = re.search(r"([^\s　A-Za-z0-9＋+&\-|｜/／]+(?:本店|店))$", o2)
+    m = re.search(r"([^\s　A-Za-z0-9＋+&\-|｜/／]+[A-Za-z0-9]+(?:本店|店))$", o2) or re.search(r"([^\s　A-Za-z0-9＋+&\-|｜/／]+(?:本店|店))$", o2)  # 「五反田ANNEX店」も店名（tomomi-2 1585976820086603887）
     if m and m.group(1) not in ("店", "本店"): return f"店名を「{m.group(1)}」に直す" + ("（ジム名と重ねない）" if m.group(1) != o2 else "")
     return "店名の欄を空にして、ジム名だけを表示する（公式に店名の記載なし）"
 def stale_campaign(cp, today):
@@ -262,7 +262,8 @@ def run(brand):
         _pre = re.search(r"([月火水木金土日祝][月火水木金土日祝、・,曜]*)\s*[:：]?\s*(?:曜日?)?\s*定休日?", _hn)  # 「月、木:定休日」型（曜日が前）
         if _pre: ucl = "定休日 " + _pre.group(1)
         if ocl is None or (not oh and ocl is None):
-            if ucl: add(p, "定休日", ucl, "", "不一致", "定休日の記載を外す（公式に記載なし）", src, "公式に定休日の記載が無いため載せない")
+            if ucl and "店舗回答" in ucl: add(p, "定休日", ucl, "", "公式に記載なし", "", src, "店舗から直接もらった回答のため残す（tomomi-2 1585976820086603887・①〜③共通）")
+            elif ucl: add(p, "定休日", ucl, "", "不一致", "定休日の記載を外す（公式に記載なし）", src, "公式に定休日の記載が無いため載せない")
             else: add(p, "定休日", "（記載なし）", "", "公式に記載なし", "", src)
         elif not ucl:
             add(p, "定休日", "（記載なし）", ocl, "当サイト未掲載", f"足す：定休日 {ocl}", src)
@@ -306,7 +307,8 @@ def run(brand):
                 cnt = pl.get("sessionCount"); cnt = int(cnt) if cnt is not None and str(cnt).isdigit() else None; mn = pl.get("minutes")
                 if (_ask or _askc is not None) and _isask(pl["name"], cnt): continue
                 if _omit and mn and re.search(_omit, pl["name"]):
-                    add(p, "料金プラン（1回の分数）", f'{pl["name"]}：{mn}分', "1回の分数は公式の中で食い違う", "不一致", "1回の分数は書かない（金額と回数だけ載せる）", psrc, o.get("minutes_omit_memo", C.get("minutes_omit_memo", ""))); mn = None
+                    add(p, "料金プラン（1回の分数）", f'{pl["name"]}：{mn}分' + (f"・{cnt}回" if cnt and o.get("count_omit") else ""), "1回の分数は公式の中で食い違う", "不一致", o.get("minutes_omit_fix") or "1回の分数は書かない（金額と回数だけ載せる）", psrc, o.get("minutes_omit_memo", C.get("minutes_omit_memo", ""))); mn = None
+                    if o.get("count_omit"): cnt = None
                 ours_s = f'{pl["name"]}：' + (f'{pl["price"]:,}円' if pl.get("price") is not None else "金額の記載なし") + (f"・{cnt}回" if cnt else "") + (f"・{mn}分" if mn else "")
                 cand = [] if pl.get("price") is None else [i for i, q in enumerate(plans) if q["price"] == pl["price"] or (q.get("range") and q["range"][0] <= pl["price"] <= q["range"][1])]
                 cand = [i for i in cand if not plans[i].get("name_re") or re.search(plans[i]["name_re"], pl["name"])]
@@ -371,7 +373,7 @@ def run(brand):
             if pay.get("no_cards"):  # 公式の中でカード名だけが食い違う → カード名を載せない（tomomi-2 1585972849712046132）
                 _nc = pay["no_cards"]; _hasc = [n for n in un if nf(n) in CARDS or nf(n).lower() in ("visa", "mastercard", "jcb", "amex", "diners", "american express", "diners club")]
                 _ok = bool(un) and not _hasc and pu_ == pay_norm(_nc.split("・"))
-                add(p, "支払い方法", "・".join(un) or "（記載なし）", pay["text"], "一致" if _ok else ("当サイト未掲載" if not un else "不一致"), "" if _ok else f"支払い方法を「{_nc}」に直す（カード名は載せない：公式の中でカード名が食い違う）", pay.get("src", psrc), pay.get("memo", ""))
+                add(p, "支払い方法", "・".join(un) or "（記載なし）", pay["text"], "一致" if _ok else ("当サイト未掲載" if not un else "不一致"), "" if _ok else f"支払い方法を「{_nc}」に直す（" + pay.get("no_cards_reason", "カード名は載せない：公式の中でカード名が食い違う") + "）", pay.get("src", psrc), pay.get("memo", ""))
             elif not un: add(p, "支払い方法", "（記載なし）", pay["text"], "当サイト未掲載", f"足す：{short_pay(pay['text'], pay.get('kinds'))}", pay.get("src", psrc))
             else:
                 extra = pu_ - po_

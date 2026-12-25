@@ -1,0 +1,36 @@
+﻿バッチ,ブランド,店舗URL,店舗名,分類,理由・要点,不一致の項目
+batch6,katagiri,/gyms/katagiri/nakano,中野店,閉店（公式で確認）,公式の店舗ページに「2026年3月末をもって閉業とさせて頂きました」と記載,店舗の状態
+batch1,rizap,/gyms/rizap/kawasaki,川崎店,閉店（公式で確認）,閉店・移転（公式で確認）。移転先は横浜東口店と同じ場所で、横浜東口店のページが別にあるため川崎のページは公開しない,店舗の状態
+batch2,247workout,/gyms/247workout/shinmaruko,新丸子店,閉店・移転の疑い,新丸子店（神奈川県川崎市中原区小杉御殿町2丁目173 TMAコスギ 301号室）は公式の店舗一覧・全店舗ページ（97件）に無い。料金ページ下の店舗一覧にも無い（2026-12-25確認）,店舗の状態
+batch6,aspi,/gyms/aspi/kannai,関内店,閉店・移転の疑い,公式の店舗一覧に「関内」の店は無く「関内馬車道」のみ。関内馬車道店の店舗ページ（/access/kanagawa/kannai/）の住所は「神奈川県横浜市中区住吉町3-36-5 ジオエント横浜関内 5階北」で、当サイトの関内店の住所（扇町3-8-6）と違う。移転か別店舗かは公式から判断できない,店舗の状態
+batch6,aspi,/gyms/aspi/roppongi,六本木店,閉店・移転の疑い,公式の店舗一覧に「六本木」の店は無い。/access/tokyo/roppongi/ は南青山店のページ（/access/tokyo/minami-aoyama/）へ転送される（2026-12-25 curl で301を確認）。移転か閉店かは公式から判断できない,店舗の状態
+batch6,aspi,/gyms/aspi/ueno,上野店,閉店・移転の疑い,公式の店舗一覧に「上野」の店は無く「上野御徒町」のみ。上野御徒町店の店舗ページ（/access/tokyo/ueno/）の住所は「東京都台東区元浅草1丁目8-7 元浅草SKビル B1F」で、当サイトの上野店の住所（上野6丁目7-16）と違う。移転か別店舗かは公式から判断できない,店舗の状態
+batch3,beyond,/gyms/beyond/kakuozan,覚王山本山店,閉店・移転の疑い,公式の店舗一覧に覚王山の店舗が無い。/gym/gym-kakuozan/ は404。閉店の告知はお知らせ（/news/）に見当たらない,店舗の状態
+batch3,beyond,/gyms/beyond/kawaguchinishi,川口西口店,閉店・移転の疑い,公式の店舗一覧に川口西口店（川口4丁目5-9）が無い。閉店の告知はお知らせ（/news/）に見当たらない,店舗の状態
+batch4,beyond,/gyms/beyond/tokorozawa,所沢プロペ通り店,閉店・移転の疑い,公式の店舗一覧に所沢プロペ通り店（日吉町10-18）が無い。公式の所沢店は住所が違う（くすのき台1-2-1）。閉店の告知はお知らせ（/news/）に見当たらない,店舗の状態
+batch4,beyond,/gyms/beyond/tokorozawaaki,所沢秋津店,閉店・移転の疑い,公式の店舗一覧に所沢秋津店（東村山市秋津町）が無い。旧店舗ページのURL /gym/gym-tokorozawa/ は今は「所沢店（くすのき台）」の店舗ページになっており、移転の可能性もある（公式に移転の告知は見当たらない）,店舗の状態
+batch7,nine,/gyms/nine/hamamatsu,浜松店,閉店・移転の疑い,公式の店舗は浜松の4店で、当サイトの「浜松店（西浅田2-6-25）」と同じ店名・住所の店は無い（公式の全取得ページに「西浅田」の記載なし）,店舗の状態
+batch7,outline,/gyms/outline/fujisawa,藤沢店,閉店・移転の疑い,店舗ページ https://www.outline-gym.com/gym/fujisawa は存在しない（HTTP 404/410）。公式の店舗一覧（/gym）とフッターの店舗一覧に無い,店舗の状態
+batch7,outline,/gyms/outline/kinshicho,錦糸町店,閉店・移転の疑い,店舗ページ https://www.outline-gym.com/gym/kinshicho は存在しない（HTTP 404/410）。公式の店舗一覧（/gym）とフッターの店舗一覧に無い,店舗の状態
+batch7,outline,/gyms/outline/nanba,なんば・心斎橋店,閉店・移転の疑い,店舗ページ https://www.outline-gym.com/gym/nanba は存在しない（HTTP 404/410）。公式の店舗一覧（/gym）とフッターの店舗一覧に無い,店舗の状態
+batch7,outline,/gyms/outline/totuka,戸塚店,閉店・移転の疑い,店舗ページ https://www.outline-gym.com/gym/totuka は存在しない（HTTP 404/410）。公式の店舗一覧（/gym）とフッターの店舗一覧に無い,店舗の状態
+batch7,rexer,/gyms/rexer/honmachi,本町店,閉店・移転の疑い,店舗ページ https://personal.rexer-group.com/store/honmachi は 404。公式の店舗一覧（6店）に本町店は無い,店舗の状態
+batch1,rizap,/gyms/rizap/kyotoshijo,京都四条店,閉店・移転の疑い,公式の店舗一覧（都道府県ページ）とサイトマップの店舗ページ97件に「京都四条店」も当サイトの住所（京都府京都市下京区四条通富小路西入立売東町14 イシズミビル 7F・8F）も無い,店舗の状態
+batch1,rizap,/gyms/rizap/sasebo,佐世保店,閉店・移転の疑い,公式の店舗一覧（都道府県ページ）とサイトマップの店舗ページ97件に「佐世保店」も当サイトの住所（長崎県佐世保市島瀬町3-11 森塚第15マンション1F）も無い,店舗の状態
+batch1,rizap,/gyms/rizap/tenjin,天神店,閉店・移転の疑い,公式の店舗一覧（都道府県ページ）とサイトマップの店舗ページ97件に「天神店」も当サイトの住所（福岡県福岡市中央区大名2-6-28 九勧大名ビル6F）も無い,店舗の状態
+batch2,accept,/gyms/accept/ginza,銀座店,確認できない,公式サイトを特定できない（2026-12-25 再検索）。当サイトのデータに公式URLなし。同じ住所（銀座2-12-4 アジリア銀座）の「ACCEPT」はレンタルジム予約サイト（instabase・spacemarket）に時間貸しのレンタルジムとして載っているだけで、パーソナルジムとしての運営者の公式ページは見当たらない。予約サイトは公式ではないため値は採らない,
+batch7,baysfit,/gyms/baysfit/yokohama,横浜みなとみらい店,確認できない,公式サイトを特定できない（2026-12-25 検索。結果は比較サイトのみで、比較サイトの間でも所在地が野毛町・元町など食い違う）,
+batch7,exe,/gyms/exe/komazawadaigaku,駒沢大学店,確認できない,公式サイトを特定できない（2026-12-25 検索。結果は比較サイト・口コミサイトのみ）,
+batch7,exe,/gyms/exe/toritsuuniv,都立大学店,確認できない,公式サイトを特定できない（2026-12-25 検索。結果は比較サイト・口コミサイトのみ）,
+batch7,linou,/gyms/linou/esaka,江坂店,確認できない,公式サイトを特定できない（2026-12-25 検索。結果は比較サイトのみ）,
+batch7,racine,/gyms/racine/shijokarasuma,四条烏丸店,確認できない,公式サイトを特定できない（2026-12-25 検索。結果は比較サイト・紹介記事のみで、公式HPのURLを確認できない）,
+batch7,runway,/gyms/runway/akasaka,赤坂店,確認できない,robots.txt に「User-agent: GPTBot」「Disallow: /」（2026-12-25確認）。AIエージェントの取得を断っているため公式ページを取得していない,
+batch7,runway,/gyms/runway/ebisu,恵比寿店,確認できない,robots.txt に「User-agent: GPTBot」「Disallow: /」（2026-12-25確認）。AIエージェントの取得を断っているため公式ページを取得していない,
+batch7,triplem,/gyms/triplem/omotesando,表参道店,確認できない,公式サイトを特定できない（2026-12-25 検索。結果は比較サイト・口コミサイトのみ）,
+batch7,triplem,/gyms/triplem/roppongi,六本木店,確認できない,公式サイトを特定できない（2026-12-25 検索。結果は比較サイト・口コミサイトのみ）,
+batch7,vase,/gyms/vase/fujisawa,藤沢店,確認できない,公式サイトを特定できない（2026-12-25 検索。同じ住所の施設はレンタルスペース予約サイトに時間貸しのレンタルジムとして掲載されているのみ）,
+batch5,element,/gyms/element/itabashi,板橋店,要確認（公開しない）,公式の中で住所が食い違う（店舗ページと一覧）,アクセス・定休日・支払い方法・料金プラン
+batch5,element,/gyms/element/otsuka,大塚店,要確認（公開しない）,公式の中で住所が食い違う（当サイトの住所（大塚3-45-7）が公式の別ページ（element-gym_com_element-top_all_to）／公式の中で住所が食い違う（店舗ページと一覧）,住所・定休日・支払い方法・料金プラン
+batch5,element,/gyms/element/sengoku,千石・巣鴨店,要確認（公開しない）,公式の中で住所が食い違う（当サイトの住所（駒込6-3-3）が公式の別ページ（element-gym_com_element-top_all_tok）／公式の中で住所が食い違う（店舗ページと一覧）,住所・定休日・支払い方法・料金プラン
+batch5,element,/gyms/element/toyosu,豊洲店,要確認（公開しない）,公式の中で住所が食い違う（当サイトの住所（豊洲2-1-14）が公式の別ページ（element-gym_com_element-top_all_to）／公式の中で住所が食い違う（店舗ページと一覧）,住所・定休日・支払い方法・料金プラン
+batch5,element,/gyms/element/tsurumichuo,鶴見中央店,要確認（公開しない）,鶴見中央店は店舗ページが無い（一覧のリンク先は鶴見店）。開業前か閉店か公式で判断できない,定休日・支払い方法・料金プラン

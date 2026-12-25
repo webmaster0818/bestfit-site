@@ -91,6 +91,12 @@ def store(u):
 out = {"brand": "miyazakigym", "checked": "2026-12-25", "list_url": LIST, "common": {}, "stores": {}}
 for p, u in sorted(CFG["stores"].items()):
     out["stores"][p] = store(u)
+# tomomi-2 1585976820086603887：「月額プラン準備中の店舗：回数券8回」は一部の店だけの案内 → 料金表の行にせず注記。30分プラン非対応の店舗もある旨も添える
+for _o in [out["common"]] + list(out["stores"].values()):
+    for _q in _o.get("plans") or []:
+        if _q["label"].startswith("月額プラン準備中の店舗"): _q["exclude"] = True; _q["hide"] = True
+    if _o.get("plans") is not None or _o is out["common"]:
+        _o["plans_note"] = "月額プラン準備中の店舗は回数券8回 70,400円（税込・有効期限6か月）。30分プランに対応していない店舗もあります"
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official1/miyazakigym.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for p, o in out["stores"].items():
     print(p.split("/")[-1], "|", o["name"], "|", o["address"], "|", o["access"][:70], "|", o["hours"], o["closed"], "|", o.get("address_memo", ""), o.get("access_memo", ""), o.get("name_memo", ""))

@@ -52,6 +52,13 @@ def store(p, u):
 out = {"brand": "gymcube", "checked": "2026-12-25", "list_url": G, "common": {}, "stores": {}}
 for p, u in sorted(CFG["stores"].items()):
     out["stores"][p] = store(p, u)
+# tomomi-2 1585976820086603887：店舗情報と特商法が食い違うときは店舗情報を採る → 公開候補。入会金・体験の0円は 2026/7/31 で期限切れ → 通常価格だけ
+for _o in out["stores"].values():
+    if (_o.get("hold") or "").startswith("公式の中で営業時間が食い違う"):
+        _o.pop("hold"); _o["hours_memo"] = "店舗情報（/gym）の「10:00 – 22:00（最終受付21:00）」を採る（特商法の 9:00～21:00 は運営者の表記。店舗情報と特商法が食い違うときは店舗情報：tomomi-2 1585976820086603887）"
+    for _k, _n in (("fee", 22000), ("trial", 5500)):
+        if _o.get(_k) and _n in _o[_k].get("prices", []):
+            _o[_k]["prices"] = [_n]; _o[_k]["text"] = re.sub(r"→0円（当日入会されたお客様に適用）", "", _o[_k]["text"]); _o[_k]["memo"] = "0円のキャンペーンは2026年7月31日までで期限切れ（通常価格だけ載せる）"
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official1/gymcube.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for p, o in out["stores"].items():
     print(p.split("/")[-1], "|", o["name"], "|", o["address"], "|", o["access"], "|", o["hours"], "|", o["payment"]["text"])

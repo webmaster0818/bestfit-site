@@ -94,6 +94,23 @@ def run(brand, cfgname):
     out = {"brand": brand, "checked": "2026-12-25", "list_url": LIST, "common": {}, "stores": {}}
     for p, u in sorted(CFG["stores"].items()):
         out["stores"][p] = store(u)
+    # tomomi-2 1585976820086603887：料金表はコース名と金額だけ（分数・回数は書かない、「詳しい内容は店舗にご確認ください」を添える）／ウェアは店舗に要確認／支払いはクレジットカード・銀行振込・分割払い（現金は載せない）→ 公開候補
+    _LB = {179685: "太ももダイエットプログラム 2ヶ月コース 179,685円（税込）", 221760: "リバウンド防止付プログラム（アフターフォロー6か月付） 221,760円（税込）", 44000: "トライアルプラン 月額44,000円（税込）"}
+    for _o in out["stores"].values():
+        _o.pop("hold", None)
+        for _q in _o.get("plans") or []:
+            if _q["price"] in _LB: _q["label"] = _LB[_q["price"]]
+            _q["count"] = None; _q["minutes"] = None
+        _o["plans_note"] = "詳しい内容は店舗にご確認ください"
+        _o["minutes_omit_re"] = "."; _o["count_omit"] = True
+        _o["minutes_omit_fix"] = "1回の分数と回数は書かない（コース名と金額だけ載せ、「詳しい内容は店舗にご確認ください」を添える）"
+        _o["minutes_omit_memo"] = "時間（/course/ は75分、店舗ページは60分）と回数（16回／18回）が公式の中で食い違う"
+        if _o.get("rental"):
+            _o["rental"]["items"]["ウェア"] = "店舗に要確認"
+            _o["rental"]["fix"] = "レンタルを「ウェア:店舗に要確認・シューズ:無料・タオル:無料」にそろえる（ウェアは無料レンタルの表示と、持参したウェアを預かる説明が公式の中で食い違う）"
+        if _o.get("payment"):
+            _o["payment"]["no_cards"] = "クレジットカード・銀行振込・分割払い"
+            _o["payment"]["no_cards_reason"] = "現金は載せない：現金払いは店舗ページだけにあり /course/ に無い"
     json.dump(out, open(os.path.join(ROOT, f"docs/verify-2026/official1/{brand}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for p, o in out["stores"].items():
         print(p.split("/")[-1], "|", o["name"], "|", o["address"], "|", o["access"], "|", o["hours"][:20], "|", (o.get("notice") or {}).get("text", ""), o.get("address_memo", ""))

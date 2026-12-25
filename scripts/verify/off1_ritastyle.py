@@ -103,6 +103,10 @@ def store(p, u):
 out = {"brand": "ritastyle", "checked": "2026-12-25", "list_url": LIST, "common": {}, "stores": {}}
 for p, u in sorted(CFG["stores"].items()):
     out["stores"][p] = store(p, u)
+# tomomi-2 1585976820086603887：入会金と全8回は「店舗にご確認ください」なので、料金表の案は入会金と合計を外してコース料金だけ
+for _o in out["stores"].values():
+    for _q in _o.get("plans") or []:
+        _q["label"] = re.sub(r"\s*コース料金([\d,]+円)＋入会金[\d,]+円＝合計[\d,]+円（税込）", r" \1（税込）", _q["label"])
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official1/ritastyle.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for p, o in out["stores"].items():
     print(p.split("/")[-1], "|", o["name"], "|", o["address"], "|", o["access"], "|", o["hours"], o["closed"], "|", [q["price"] for q in o["plans"]], "|", o.get("trial"), "|", o.get("campaign"), "|", o.get("hold", ""), o.get("address_memo", ""))

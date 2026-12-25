@@ -1382,7 +1382,7 @@
     ],
     "src": "https://katagirijuku.jp/gyms/inage ／ https://katagirijuku.jp/price",
     "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
-    "no_cards": "クレジットカード・コンビニ払い"
+    "no_cards": "クレジットカード・コンビニ払い・銀行振込"
    },
    "_cardconf": true,
    "rental": {
@@ -3561,7 +3561,7 @@
     ],
     "src": "https://katagirijuku.jp/gyms/toyotashi ／ https://katagirijuku.jp/price",
     "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
-    "no_cards": "クレジットカード・コンビニ払い"
+    "no_cards": "クレジットカード・コンビニ払い・銀行振込"
    },
    "_cardconf": true,
    "rental": {

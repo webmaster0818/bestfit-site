@@ -949,7 +949,7 @@
 /gyms/nextbody/hiroshima,広島店,体験,0円,無料体験 0円（所要時間 約60分・計測・カウンセリング・体験トレーニング）,一致,,https://nextbody-gym.com/price/,2026-12-25,,
 /gyms/nextbody/hiroshima,広島店,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,クレジットカード・お振込み・分割払い（2〜36回）に対応。分割は毎月5日の引き落としで、申込みの翌々月から始まります,不一致,支払い方法を「クレジットカード・銀行振込・分割払い（分割は最大36回）」に直す（カード名 VISA・JCB・American Express・Diners Club は公式に無い）,https://nextbody-gym.com/price/,2026-12-25,公式にカード名の記載なし,
 /gyms/nextbody/hiroshima,広島店,レンタル,ウェア:無料・シューズ:無料・タオル:無料,ウェア・お水・プロテイン無料（/price/）。店舗FAQ：ウェアやタオルをご用意していて、シューズもお預かりできるので、手ぶらでお越しいただけます,一致,,https://nextbody-gym.com/hiroshima-namiki,2026-12-25,,
-/gyms/nextbody/hiroshimalect,広島レクト店,店舗名,広島レクト店,広島LECT店,不一致,店名の欄を空にして、ジム名だけを表示する（公式に店名の記載なし）,https://nextbody-gym.com/hiroshimalect/,2026-12-25,店名が公式と違う,
+/gyms/nextbody/hiroshimalect,広島レクト店,店舗名,広島レクト店,広島LECT店,不一致,店名を「広島LECT店」に直す,https://nextbody-gym.com/hiroshimalect/,2026-12-25,店名が公式と違う,
 /gyms/nextbody/hiroshimalect,広島レクト店,住所,広島県広島市西区扇二丁目１-４５　LECT２F,広島県広島市西区扇2-1-45 LECT 2階,一致,,https://nextbody-gym.com/hiroshimalect/,2026-12-25,番地まで一致,
 /gyms/nextbody/hiroshimalect,広島レクト店,アクセス,草津駅から徒歩15分,JR新井口駅・広島電鉄 商工センター入口電停から、LECTへの直通バスで約5分,不一致,アクセスを「JR新井口駅・広島電鉄 商工センター入口電停から、LECTへの直通バスで約5分」に直す,https://nextbody-gym.com/hiroshimalect/,2026-12-25,公式と違う：草津駅15分,
 /gyms/nextbody/hiroshimalect,広島レクト店,営業時間,月~土:10:00〜22:00 / 日:10:00〜18:00 / 定休日なし / お盆・年末年始はカウンセリングのみ受け付けしております。,10:00〜21:00,不一致,営業時間を「10:00〜21:00」に直す,https://nextbody-gym.com/hiroshimalect/,2026-12-25,違い：時刻,
