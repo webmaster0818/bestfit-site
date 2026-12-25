@@ -19,7 +19,9 @@ for v in S.values():
     for m in v.get("paymentMethods") or []:
         if m.get("paymentMethod"): PM[m["paymentMethodId"]] = m["paymentMethod"]["name"]
 CARDS = {"VISA", "MasterCard", "JCB", "American Express", "Diners Club"}
-H = ["店舗URL", "店舗名", "項目", "当サイトの値", "公式の値", "判定", "修正案", "出典URL", "確認日", "メモ"]
+H = ["店舗URL", "店舗名", "項目", "当サイトの値", "公式の値", "判定", "修正案", "出典URL", "確認日", "メモ", "期限"]
+# 料金表に入れない条件つき価格（tomomi-2 1585955201142095963：モニター・学生限定などはキャンペーン欄へ）
+CAMP_RE = r"モニター|学生|学割|初回限定|期間限定|キャンペーン"
 
 def nf(s): return unicodedata.normalize("NFKC", s or "")
 def akey(x):
@@ -95,9 +97,9 @@ if os.path.exists(_af):
 def run(brand):
     O = json.load(open(os.path.join(OFF, brand + ".json"), encoding="utf-8")); C = O.get("common", {})
     rows = []; cat = {}
-    def add(p, item, ours, off, judge, fix, src, memo=""):
+    def add(p, item, ours, off, judge, fix, src, memo="", until=""):
         assert judge in ("一致", "不一致", "公式に記載なし", "当サイト未掲載", "照合できない", "修正案"), judge
-        rows.append([p, S[p]["name"], item, ours, off, judge, fix, src, D if judge != "照合できない" else "", memo])
+        rows.append([p, S[p]["name"], item, ours, off, judge, fix, src, D if judge != "照合できない" else "", memo, until])
     for p in sorted(O["stores"]):
         o = O["stores"][p]; v = S[p]; src = o.get("src", "")
         st = o.get("status", "ok")
@@ -106,7 +108,7 @@ def run(brand):
             cat[p] = ("確認できない", o.get("memo", "")); continue
         if st == "closed":
             add(p, "店舗の状態", v.get("address", ""), o.get("evidence", ""), "不一致", "", src, o.get("memo", ""))
-            cat[p] = ("閉店・移転の疑い", o.get("memo", "")); continue
+            cat[p] = ("閉店（公式で確認）" if o.get("closed_confirmed") else "閉店・移転の疑い", o.get("memo", "")); continue
         need = []  # 未転記の主要項目
         hold = []  # 要確認（公開しない）の理由
         # 店舗名
@@ -179,6 +181,14 @@ def run(brand):
             add(p, "定休日", ucl, ocl, "一致" if okc else "不一致", "" if okc else f"定休日を「{ocl}」に直す", src)
         # 料金
         plans = o.get("plans", C.get("plans")); psrc = o.get("price_src", C.get("price_src", src))
+        if plans:
+            _cp = [q for q in plans if re.search(CAMP_RE, q.get("label", ""))]
+            plans = [q for q in plans if not re.search(CAMP_RE, q.get("label", ""))]
+            for q in _cp:
+                add(p, "キャンペーン（条件つき料金）", "", q["label"], "当サイト未掲載", "料金表には入れない。載せるならキャンペーン欄に条件と一緒に書く", q.get("src", psrc), "モニター・学生限定・初回限定・期間限定などの条件つき価格", q.get("until", ""))
+        # 受付状況など、公開時に載せる公式のお知らせ
+        if o.get("notice"):
+            add(p, "受付状況（公開時に載せる）", "", o["notice"]["text"], "当サイト未掲載", "載せる：" + o["notice"]["text"] + f"（{D}確認）", o["notice"].get("src", src), "利用者に大事な情報")
         if plans is None: add(p, "料金プラン", "", "", "公式に記載なし", "", psrc, C.get("plans_memo", "")); 
         else:
             used = set()
@@ -257,7 +267,7 @@ def run(brand):
             else: add(p, "レンタル", us, rn["text"], "一致" if not bad else "不一致", "" if not bad else "レンタルを公式どおり（" + "・".join(f"{k}:{rn['items'][k]}" for k in bad) + "）に直す", rn.get("src", psrc))
         # キャンペーン
         cp = o.get("campaign", C.get("campaign"))
-        if cp: add(p, "キャンペーン", "", cp["text"], "当サイト未掲載", "通常価格を主にし、「" + cp["text"] + f"（{D}確認・" + (cp.get("until") or "期限の記載なし") + "）」を添える", cp.get("src", psrc))
+        if cp: add(p, "キャンペーン", "", cp["text"], "当サイト未掲載", "通常価格を主にし、「" + cp["text"] + f"（{D}確認・" + (cp.get("until") or "期限の記載なし") + "）」を添える。期限を過ぎていたら載せない", cp.get("src", psrc), "", cp.get("until") or "期限の記載なし")
         mine = [r for r in rows if r[0] == p]
         nm = sum(r[5] == "不一致" for r in mine)
         if o.get("hold"): hold.append(o["hold"])

@@ -34,7 +34,8 @@
    "status": "closed",
    "src": "https://www.blueocean-gym.com/",
    "evidence": "公式の店舗一覧：新町店・玉出・帝塚山店・箕面豊中店／トップのお知らせ「2026.12.1 神戸三宮店 閉店のお知らせ」",
-   "memo": "公式トップのお知らせに「当店舗は【2026年11月30日（月）】をもちまして閉店いたしました」（2026-12-25確認）。店舗一覧・メニューにも神戸三宮店が無い（サイト名の【…神戸三宮】だけ残る）"
+   "memo": "公式トップのお知らせに「当店舗は【2026年11月30日（月）】をもちまして閉店いたしました」（2026-12-25確認）。店舗一覧・メニューにも神戸三宮店が無い（サイト名の【…神戸三宮】だけ残る）",
+   "closed_confirmed": true
   },
   "/gyms/blueoceangym/shinmachi": {
    "src": "https://www.blueocean-gym.com/store_shopinfo/shinmachistore/",

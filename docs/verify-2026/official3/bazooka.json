@@ -74,7 +74,11 @@
     "until": null
    },
    "hours_memo": "店舗ページのキャンペーン欄に「現在、中野店は新規のお客様の受付を制限しております」「ご入会はキャンセル待ち」とある",
-   "access_memo": "店舗一覧（/access）では「JR線「中野駅」 徒歩7分」"
+   "access_memo": "店舗一覧（/access）では「JR線「中野駅」 徒歩7分」",
+   "notice": {
+    "text": "現在、新規のお客様の受付を制限中（入会はキャンセル待ちでの案内）",
+    "src": "https://www.studiobazooka.com/nakano-kita"
+   }
   },
   "/gyms/bazooka/shibuya": {
    "src": "https://www.studiobazooka.com/shibuya",

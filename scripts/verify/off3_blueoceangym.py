@@ -71,5 +71,7 @@ for p in sorted(json.load(open(os.path.join(ROOT, "docs/verify-2026/config/blueo
         o["trial"] = {"text": "ビジター体験（初回のみ）3,300円（税込）", "prices": [3300], "src": u,
                       "memo": "店舗ページに「今ならお得な無料キャンペーン中です」「期間：2026年12月1日～12月28日」の文はあるが、同じ枠の金額は「3,300円で体験できます」「体験料金3,300円」で0円の記載なし"}
     out["stores"][p] = o
+# 公式のお知らせで閉店を確認（tomomi-2 も 1585955201142095963 で確認）→「閉店（公式で確認）」
+out["stores"]["/gyms/blueoceangym/sannomiya"]["closed_confirmed"] = True
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/blueoceangym.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for p, o in out["stores"].items(): print(p.split("/")[-1], o.get("status", ""), o.get("name"), "|", o.get("address"), "|", o.get("access"), "|", o.get("hours"), "|", o.get("closed"), "|", len(o.get("plans", [])), o.get("evidence", "")[:60])

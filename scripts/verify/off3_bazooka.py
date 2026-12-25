@@ -39,5 +39,9 @@ for p in sorted(json.load(open(os.path.join(ROOT, "docs/verify-2026/config/bazoo
         o["hours_memo"] = "店舗ページのキャンペーン欄に「現在、中野店は新規のお客様の受付を制限しております」「ご入会はキャンセル待ち」とある"
     if k == "nakano-kita_": o["access_memo"] = "店舗一覧（/access）では「JR線「中野駅」 徒歩7分」"
     out["stores"][p] = o
+# 受付状況（tomomi-2 1585955201142095963：公開時に載せる）
+_n = " | ".join(text(open(os.path.join(SRC, "pages", "www_studiobazooka_com_nakano-kita_.html"), encoding="utf-8", errors="ignore").read()).split("\n"))
+assert "中野店は新規のお客様の受付を制限" in _n and "キャンセル待ち" in _n
+out["stores"]["/gyms/bazooka/nakano"]["notice"] = {"text": "現在、新規のお客様の受付を制限中（入会はキャンセル待ちでの案内）", "src": "https://www.studiobazooka.com/nakano-kita"}
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/bazooka.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for p, o in out["stores"].items(): print(p.split("/")[-1], o["name"], "|", o["address"], "|", o["access"], "|", o["hours"], "|", o["closed"], "|", o["campaign"]["text"][:30])
