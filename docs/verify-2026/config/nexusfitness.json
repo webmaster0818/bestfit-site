@@ -4,7 +4,9 @@
  "stores": {
   "/gyms/nexusfitness/urawa": "https://www.nexusurawa.com/"
  },
- "extra": [],
+ "extra": [
+  "https://nexusurawa.com/2026/12/24/%e3%80%90%e5%8b%9f%e9%9b%86%e5%86%8d%e9%96%8b%e3%80%91%e3%83%91%e3%83%bc%e3%82%bd%e3%83%8a%e3%83%ab%e3%83%88%e3%83%ac%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0%e3%83%bb%e6%96%b0%e8%a6%8f%e3%83%ac%e3%82%ae/"
+ ],
  "list_url": "https://www.nexusurawa.com/",
  "skip_unmatched": true,
  "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",

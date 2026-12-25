@@ -1,0 +1,132 @@
+{
+ "brand": "personalland",
+ "list_url": "https://www.personalland.site/access/",
+ "common": {},
+ "stores": {
+  "/gyms/personalland/takadanobaba": {
+   "src": "https://www.personalland.site/access/",
+   "price_src": "https://www.personalland.site/planandplice/",
+   "trial_src": "https://www.personalland.site/planandplice/",
+   "name": "パーソナルランド（PERSONALLAND）高田馬場",
+   "address": "東京都新宿区下落合２丁目６−２１ サンプロビル 2階",
+   "access": "山手線「高田馬場駅」徒歩7分／西武新宿線「下落合駅」徒歩7分／山手線「目白駅」徒歩14分",
+   "hours": "平日10〜22時／土日祝10〜19時",
+   "closed": null,
+   "plans": [
+    {
+     "label": "月額プラン 【月2回】ライトコース 30分 9,900円/月（税込）",
+     "count": 2,
+     "minutes": 30,
+     "price": 9900
+    },
+    {
+     "label": "月額プラン 【月2回】ライトコース 60分 17,600円/月（税込）",
+     "count": 2,
+     "minutes": 60,
+     "price": 17600
+    },
+    {
+     "label": "月額プラン 【月2回】ライトコース 90分 24,000円/月（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 24000
+    },
+    {
+     "label": "月額プラン 【月4回】スタンダードコース 30分 19,800円/月（税込）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800
+    },
+    {
+     "label": "月額プラン 【月4回】スタンダードコース 60分 33,440円/月（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33440
+    },
+    {
+     "label": "月額プラン 【月4回】スタンダードコース 90分 43,200円/月（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 43200
+    },
+    {
+     "label": "月額プラン 【月4回】デイタイム（平日13時～18時限定） 30分 19,000円/月（税込）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19000
+    },
+    {
+     "label": "月額プラン 【月4回】デイタイム（平日13時～18時限定） 60分 32,240円/月（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 32240
+    },
+    {
+     "label": "月額プラン 【月4回】デイタイム（平日13時～18時限定） 90分 41,600円/月（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 41600
+    },
+    {
+     "label": "月額プラン 【月8回】プレミアムコース 60分 59,840円/月（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59840
+    },
+    {
+     "label": "月額プラン 【月8回】プレミアムコース 90分 76,800円/月（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 76800
+    },
+    {
+     "label": "月額プラン 【月8回】デイタイム（平日13時～18時限定） 60分 57,840円/月（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 57840
+    },
+    {
+     "label": "月額プラン 【月8回】デイタイム（平日13時～18時限定） 90分 74,400円/月（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 74400
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常11,000円（税込）→体験当日のご入会で無料（今だけの限定特典）",
+    "prices": [
+     11000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "初回体験トレーニング60分（トレーニング60分＋カウンセリング30分）通常8,800円→2,200円、当日入会で無料",
+    "prices": [
+     8800,
+     2200,
+     0
+    ],
+    "src": "https://www.personalland.site/planandplice/"
+   },
+   "payment": {
+    "text": "カード決済（初月・2ヶ月目は申込時にまとめて決済、3ヶ月目以降は毎月20日に翌月分を決済）",
+    "kinds": [
+     "クレジットカード"
+    ],
+    "src": "https://www.personalland.site/planandplice/"
+   },
+   "rental": {
+    "text": "レンタルシューズ無料。ウェア・タオルの記載なし",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://www.personalland.site/planandplice/"
+   },
+   "campaign": {
+    "text": "体験当日のご入会で体験料・入会金（通常11,000円）が無料（今だけの限定特典）",
+    "src": "https://www.personalland.site/planandplice/",
+    "until": null
+   }
+  }
+ }
+}

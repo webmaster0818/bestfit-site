@@ -38,5 +38,12 @@ o = {"src": B + "access", "price_src": B + "course", "trial_src": B + "faq",
      "campaign": {"text": "女性限定お弁当付きプラン：今ならオーガニックマルチミネラルビタミン2ヶ月分プレゼント（画像の表記）", "src": B + "ladies-plan", "until": None},
      "notice": {"text": "新規入会は概ね3カ月～1年待ち（2026年1月現在、全営業日が満員。無料カウンセリング・無料体験はweb予約の受付可能枠で受付）", "src": B + "info/20210828"}}
 out = {"brand": "lamuda", "list_url": B, "common": {}, "stores": {"/gyms/lamuda/utsunomiya": o}}
+# 画像を目で読んだ行のメモに画像URLを残す（tomomi-2 1585959540984258611）。2026-12-25 saburo-2 も画像を開いて値を確認済み
+_IMGS = [('399,800', 'https://lamuda.co/img/ladies-price_pc.png')]
+for _o in [out.get("common", {})] + list(out["stores"].values()):
+    for _q in _o.get("plans") or []:
+        for _k, _u in _IMGS:
+            if _k in _q["label"] and "画像から書き写し" not in (_q.get("memo") or ""):
+                _q["memo"] = ("画像から書き写し：" + _u + "　" + (_q.get("memo") or "")).strip(); break
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/lamuda.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("lamuda ok", [(q["label"][:20], q["price"]) for q in o["plans"]])

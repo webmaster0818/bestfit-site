@@ -2,10 +2,14 @@
  "brand": "infinitystyle",
  "kubun": "③その他",
  "stores": {
-  "/gyms/infinitystyle/kokura": "https://infinitystyle-jack.jimdofree.com/アートギャラリー/"
+  "/gyms/infinitystyle/kokura": "https://infinitystyle-jack.jimdofree.com/"
  },
- "extra": [],
- "list_url": "aperfect circle beauty (INFINITY☆STYLE) own jimdo site, 馬借3-3-37 4階4B",
+ "extra": [
+  "https://infinitystyle-jack.jimdofree.com/%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%BC%E3%82%B9-%E6%96%99%E9%87%91/",
+  "https://infinitystyle-jack.jimdofree.com/%E5%BD%93%E3%82%B8%E3%83%A0%E8%A6%8F%E7%B4%84/",
+  "https://infinitystyle-jack.jimdofree.com/%E4%BD%93%E9%A8%93%E3%81%94%E4%BA%88%E7%B4%84-%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B/"
+ ],
+ "list_url": "https://infinitystyle-jack.jimdofree.com/",
  "skip_unmatched": true,
  "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
 }

@@ -1,6 +1,6 @@
 {
  "/gyms/playgrand/motosumiyoshi": {
-  "分類": "確認できない",
-  "要点": "公式サイト playgrand.jp はトップ・/price/・/access/ とも本文を JavaScript で描画し、curl で得た HTML の画面の文字（text()）は記事一覧（PLAYGRAND JOURNAL）だけ。住所・料金・営業時間を画面の文字で照合できない。HTML 内の構造化データ（JSON-LD）には「PLAYGRAND 元住吉」木月1-30-31 清田ビル2F（当サイトと同じ）・月水木金土日 10:00〜22:00 があるが、画面の文字ではないため転記していない。robots.txt は許可（2026-12-25）"
+  "分類": "公開候補",
+  "要点": "不一致3件の修正案あり"
  }
 }

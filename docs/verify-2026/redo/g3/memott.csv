@@ -1,0 +1,2 @@
+﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
+/gyms/memott/nakano,メモット,店舗の特定,東京都中野区新井一丁目9-4 S-fit中野ビル3F,,照合できない,,https://me-mott-gym.com/,,公式サイトが読めない（2026-12-25）。me-mott-gym.com が robots.txt・トップとも HTTP 403（Xserver のアクセス拒否画面）を返す（http・https とも）。公式の値を確認できない,

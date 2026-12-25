@@ -1,0 +1,108 @@
+{
+ "brand": "marbellgym",
+ "list_url": "https://marbellgym.com/price",
+ "common": {},
+ "stores": {
+  "/gyms/marbellgym/hachiouji": {
+   "src": "https://marbellgym.com/hachioji/",
+   "price_src": "https://marbellgym.com/price",
+   "trial_src": "https://marbellgym.com/",
+   "name": "MARBELL GYM 八王子店",
+   "address": "東京都八王子市明神町4丁目1-2 ストーク八王子 202",
+   "access": "京王線「京王八王子駅」徒歩1分／JR中央線・横浜線「八王子駅」徒歩7分",
+   "hours": "8:00 - 22:00",
+   "closed": "不定休",
+   "hours_memo": "店舗一覧（/price）の「【営業時間】8:00 - 22:00 【定休日】不定休」",
+   "plans": [
+    {
+     "label": "ボディメイク集中コース 2ヶ月（16回）199,800円（税込）",
+     "count": 16,
+     "minutes": null,
+     "price": 199800
+    },
+    {
+     "label": "ボディメイク集中コース 3ヶ月（24回）284,000円（税込）",
+     "count": 24,
+     "minutes": null,
+     "price": 284000
+    },
+    {
+     "label": "ボディメイク集中コース 4ヶ月（32回）368,000円（税込）",
+     "count": 32,
+     "minutes": null,
+     "price": 368000
+    },
+    {
+     "label": "チケット制 10回分 99,800円（有効期限6ヶ月）（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99800
+    },
+    {
+     "label": "チケット制 20回分 193,200円（有効期限6ヶ月）（税込）",
+     "count": 20,
+     "minutes": null,
+     "price": 193200
+    },
+    {
+     "label": "チケット制 30回分 279,800円（有効期限6ヶ月）（税込）",
+     "count": 30,
+     "minutes": null,
+     "price": 279800
+    },
+    {
+     "label": "チケット制 40回分 359,800円（有効期限6ヶ月）（税込）",
+     "count": 40,
+     "minutes": null,
+     "price": 359800
+    },
+    {
+     "label": "定額コース 50分 月4回コース 37,800円（有効期限1ヶ月）（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 37800
+    },
+    {
+     "label": "定額コース 50分 月8回コース 71,800円（有効期限1ヶ月）（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 71800
+    },
+    {
+     "label": "定額コース 50分 月12回コース 101,800円（有効期限1ヶ月）（税込）",
+     "count": 12,
+     "minutes": 50,
+     "price": 101800
+    }
+   ],
+   "fee": {
+    "text": "入会金（初回のみ）11,000円（税込）",
+    "prices": [
+     11000
+    ]
+   },
+   "trial": {
+    "text": "無料カウンセリング（30分）＆無料体験トレーニング（20分）",
+    "prices": [
+     0
+    ],
+    "src": "https://marbellgym.com/"
+   },
+   "payment": {
+    "text": "クレジットカードまたは銀行口座振替のみ（現金の取り扱いなし）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://marbellgym.com/faq"
+   },
+   "rental": {
+    "text": "シューズレンタル（1回）500円（定額コースのオプション）。ボディメイク集中コースは付属オプションに「シューズ貸出」。ウェア・タオルの記載なし",
+    "items": {
+     "シューズ": "有料"
+    },
+    "src": "https://marbellgym.com/price"
+   }
+  }
+ }
+}

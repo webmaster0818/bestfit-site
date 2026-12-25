@@ -1,0 +1,95 @@
+{
+ "brand": "oz",
+ "list_url": "https://oz-kaatsu.com/store/omiyaten",
+ "common": {},
+ "stores": {
+  "/gyms/oz/omiya": {
+   "src": "https://oz-kaatsu.com/store/omiyaten",
+   "price_src": "https://oz-kaatsu.com/studiomenu",
+   "trial_src": "https://oz-kaatsu.com/store/omiyaten",
+   "name": "大宮店",
+   "address": "埼玉県さいたま市大宮区桜木町１丁目１７５ KGビル ３F",
+   "address_memo": "公式の店舗ページは桜木町1丁目175 KGビル3F（大宮駅西口徒歩3分・そごう大宮店の裏手）。当サイトの「仲町1-7-2 HOKUSHINビル2F」は公式に無い（Oz の大宮の店舗はこの1店のみ）",
+   "access": "大宮駅西口から徒歩3分",
+   "hours": "平日 11:00～21:00（最終受付 20:30）／土日祝 10:00～20:00（最終受付 19:30）",
+   "closed": "年末年始（1/1~1/3・12/31）、各月15日（1月・2月・4月・6月・9月・11月・12月を除く）",
+   "plans": [
+    {
+     "label": "通い放題プラン（プレミアムトレーニングコース）パーソナル30分＋有酸素運動30分 月額16,500円（税込）",
+     "count": null,
+     "minutes": 60,
+     "price": 16500,
+     "memo": "料金表は「¥22,000 / ¥16,500（税込）」の2つ並び。店舗ページ・12月キャンペーン（月額15,000円税抜）は16,500円"
+    },
+    {
+     "label": "ロイヤリティコース（都度利用パーソナル60分・使用期限無期限） 1回 7,875円（税込）",
+     "count": 1,
+     "minutes": 60,
+     "price": 7875
+    },
+    {
+     "label": "ロイヤリティコース（都度利用パーソナル60分・使用期限無期限） 11回 78,790円（税込）",
+     "count": 11,
+     "minutes": 60,
+     "price": 78790
+    },
+    {
+     "label": "ロイヤリティコース（都度利用パーソナル60分・使用期限無期限） 25回 174,930円（税込）",
+     "count": 25,
+     "minutes": 60,
+     "price": 174930
+    },
+    {
+     "label": "ロイヤリティコース（都度利用パーソナル60分・使用期限無期限） 50回 336,400円（税込）",
+     "count": 50,
+     "minutes": 60,
+     "price": 336400
+    },
+    {
+     "label": "ロイヤリティコース（都度利用パーソナル60分・使用期限無期限） 100回 630,360円（税込）",
+     "count": 100,
+     "minutes": 60,
+     "price": 630360
+    }
+   ],
+   "fee": {
+    "text": "入会金22,000円（当日入会で0円・各店舗毎月先着20名様限定）",
+    "prices": [
+     22000,
+     0
+    ],
+    "memo": "12月限定キャンペーンでは登録手数料 通常15,000円→7,500円の記載もある"
+   },
+   "trial": {
+    "text": "新規体験トレーニング 7,500円→0円（無料キャンペーン実施中・各店舗毎月先着20名様限定）",
+    "prices": [
+     7500,
+     0
+    ],
+    "src": "https://oz-kaatsu.com/store/omiyaten"
+   },
+   "payment": {
+    "text": "クレジットカード決済（Visa, MasterCard, JCB, Amex, Diners）。入会手続き時の2か月分は現金またはクレジットカード",
+    "kinds": [
+     "クレジットカード",
+     "現金"
+    ],
+    "src": "https://oz-kaatsu.com/law"
+   },
+   "rental": {
+    "text": "タオル・ウォーターサーバーは無料レンタル・無料提供。トレーニングウェア・シューズのレンタルは店舗ごと（大宮店のページに「ウェアやタオルのレンタルもございます」「ウェア・シューズのレンタルもあるので手ぶらで体験が可能」）",
+    "items": {
+     "ウェア": "あり",
+     "シューズ": "あり",
+     "タオル": "無料"
+    },
+    "src": "https://oz-kaatsu.com/flow"
+   },
+   "campaign": {
+    "text": "大宮店 2026年12月限定キャンペーン：体験トレーニング料 通常7,500円→0円、プレミアム加圧コース即日入会で入会金 通常22,000円→0円・登録手数料 通常15,000円→7,500円",
+    "src": "https://oz-kaatsu.com/news/campaign/oz-omiyaten-2026nen11tsukigenteikyampen--taikenryo-nyukaikingamuryo--tojitsuyoyakudaikangei--kuwashikuwakochira-048-871-9700/",
+    "until": "2026年12月"
+   }
+  }
+ }
+}

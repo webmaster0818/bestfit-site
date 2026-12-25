@@ -1,0 +1,63 @@
+{
+ "brand": "miurajuku",
+ "list_url": "https://cmb-body.net/access",
+ "common": {},
+ "stores": {
+  "/gyms/miurajuku/otsuka": {
+   "src": "https://cmb-body.net/access",
+   "price_src": "https://cmb-body.net/course",
+   "trial_src": "https://cmb-body.net/post-2150/",
+   "name_memo": "公式は「三浦塾」の1店のみで、店名（大塚店）の表記なし",
+   "address": "東京都豊島区北大塚2-12-6 INOUE BLD",
+   "address_memo": "公式は「豊島区北大塚２－１２－６ INOUE BLD」（部屋番号なし）",
+   "access": "大塚駅から徒歩2分",
+   "access_memo": "同じページ下部の案内カードは「豊島区・大塚駅より徒歩5分」と食い違う",
+   "hours": "9:00〜19:00（応相談）",
+   "closed": "不定休",
+   "plans": [
+    {
+     "label": "【A】ガチでごめん！三浦塾丸ごとコース 全20回 320,000円（税込）※画像の表記（2026-12-25目視）",
+     "count": 20,
+     "minutes": null,
+     "price": 320000,
+     "memo": "画像から書き写し：https://cmb-body.net/wp/wp-content/uploads/price_new-1.jpg"
+    },
+    {
+     "label": "【B】スペシャルチェンジコース 全20回 280,000円（税込・スポーツマッサージ含む・1セッション60分・食事指導つき）※画像の表記（2026-12-25目視）",
+     "count": 20,
+     "minutes": 60,
+     "price": 280000,
+     "memo": "画像から書き写し：https://cmb-body.net/wp/wp-content/uploads/407237291_234153386369931_9159435167051680966_n.png"
+    },
+    {
+     "label": "【C】キープコース 月8回 60,000円（税込・1セッション60分・食事指導なし）※画像の表記（2026-12-25目視）",
+     "count": 8,
+     "minutes": 60,
+     "price": 60000,
+     "memo": "画像から書き写し：https://cmb-body.net/wp/wp-content/uploads/price2.png"
+    },
+    {
+     "label": "単発 1回 9,500円（税込・1セッション60分・食事指導なし）※画像の表記（2026-12-25目視）",
+     "count": 1,
+     "minutes": 60,
+     "price": 9500,
+     "memo": "画像から書き写し：https://cmb-body.net/wp/wp-content/uploads/e6bfbd8aebd64a856da565ea5ec86081-e1740577442979.png"
+    },
+    {
+     "label": "6ヶ月有効 10回チケット 88,000円（税込・1セッション60分）※画像の表記（2026-12-25目視）",
+     "count": 10,
+     "minutes": 60,
+     "price": 88000,
+     "memo": "画像から書き写し：https://cmb-body.net/wp/wp-content/uploads/price04-2_88.jpg"
+    }
+   ],
+   "fee": null,
+   "trial": null,
+   "trial_memo": "1回の有料お試し体験はなし。スペシャルチェンジコースの最初の4回を受けるトライアルコースあり（金額の記載なし）",
+   "payment": null,
+   "payment_src": "https://cmb-body.net/course",
+   "rental": null,
+   "rental_src": "https://cmb-body.net/course"
+  }
+ }
+}

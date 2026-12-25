@@ -1,0 +1,12 @@
+{
+ "brand": "makeinbody",
+ "list_url": "https://www.make-inbody.com/",
+ "common": {},
+ "stores": {
+  "/gyms/makeinbody/fukuoka": {
+   "status": "nostore",
+   "src": "https://www.make-inbody.com/",
+   "memo": "公式サイトが読めない（2026-12-25）。make-inbody.com・www.make-inbody.com とも名前解決できず接続不可。プレスリリースで運営会社が当サイトと同じ住所（天神4-4-18 ヒット天神ビル）にあることは確認できるが、ジムの営業時間・料金を公式で確認できない"
+  }
+ }
+}

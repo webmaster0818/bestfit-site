@@ -1,0 +1,11 @@
+{
+ "brand": "kenz",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/kenz/shinjyuku": ""
+ },
+ "extra": [],
+ "list_url": "",
+ "skip_unmatched": true,
+ "note": "公式サイトを特定できない（2026-12-25）。kenz-gym.com は名前解決できない（NXDOMAIN）、kenz.tokyo は江戸川区の別会社、www.kenz-gym.jp は Xserver の初期ページ（中身なし）。検索で見つかるのはポータル掲載のみ。店舗ページなし（off3_nostore5.py）"
+}

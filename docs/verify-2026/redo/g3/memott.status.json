@@ -1,0 +1,6 @@
+{
+ "/gyms/memott/nakano": {
+  "分類": "確認できない",
+  "要点": "公式サイトが読めない（2026-12-25）。me-mott-gym.com が robots.txt・トップとも HTTP 403（Xserver のアクセス拒否画面）を返す（http・https とも）。公式の値を確認できない"
+ }
+}

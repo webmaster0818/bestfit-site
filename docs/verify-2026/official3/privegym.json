@@ -1,0 +1,91 @@
+{
+ "brand": "privegym",
+ "list_url": "https://prive-gym.com/",
+ "common": {
+  "price_src": "https://prive-gym.com/price/",
+  "plans": [
+   {
+    "label": "パーソナルトレーニング ブロンズ 19,540円/月（2回/月）",
+    "count": 2,
+    "minutes": null,
+    "price": 19540
+   },
+   {
+    "label": "パーソナルトレーニング シルバー 38,000円/月（4回/月）",
+    "count": 4,
+    "minutes": null,
+    "price": 38000
+   },
+   {
+    "label": "パーソナルトレーニング ゴールド 55,132円/月（6回/月）",
+    "count": 6,
+    "minutes": null,
+    "price": 55132
+   },
+   {
+    "label": "パーソナルトレーニング プラチナ 71,000円/月（8回/月）",
+    "count": 8,
+    "minutes": null,
+    "price": 71000
+   },
+   {
+    "label": "トレーニング＋整体 メンテナンス 28,500円/月（パーソナルトレーニング2回/月＋整体1回/月）",
+    "count": 2,
+    "minutes": null,
+    "price": 28500
+   },
+   {
+    "label": "トレーニング＋整体 コンディショニング 44,000円/月（パーソナルトレーニング4回/月＋整体1回/月）",
+    "count": 4,
+    "minutes": null,
+    "price": 44000
+   },
+   {
+    "label": "トレーニング＋整体 パフォーマンス 61,132円/月（パーソナルトレーニング6回/月＋整体1回/月）",
+    "count": 6,
+    "minutes": null,
+    "price": 61132
+   },
+   {
+    "label": "トレーニング＋整体 トータルケア 77,000円/月（パーソナルトレーニング8回/月＋整体1回/月）",
+    "count": 8,
+    "minutes": null,
+    "price": 77000
+   }
+  ],
+  "plans_memo": "金額は /price/ の「通常」。税込／税別・1回の時間の記載なし。トップの月額コース欄はパーソナル14,655／28,500／41,350／53,250円（＝/price/ の初月25%OFF）、トレーニング＋整体28,500／33,000／45,850／57,750円（/price/ の通常・初月と対応がずれる）",
+  "fee": {
+   "text": "入会金0円（入会者全員特典：入会金無料）",
+   "prices": [
+    0
+   ]
+  },
+  "trial": null,
+  "trial_src": "https://prive-gym.com/",
+  "trial_memo": "体験の料金の記載なし（お客様の体験談に「無料体験」の語があるのみ）",
+  "payment": null,
+  "payment_src": "https://prive-gym.com/",
+  "rental": {
+   "text": "トレーニングウェアや水など、必要なものはPRIVE GYMで用意（料金の記載なし）",
+   "items": {
+    "ウェア": "あり"
+   }
+  },
+  "rental_src": "https://prive-gym.com/",
+  "campaign": {
+   "text": "入会者全員特典：入会金無料・初月25%オフ（パーソナル 初月 ブロンズ14,655円／シルバー28,500円／ゴールド41,350円／プラチナ53,250円）",
+   "src": "https://prive-gym.com/price/",
+   "until": null
+  }
+ },
+ "stores": {
+  "/gyms/privegym/tachikawa": {
+   "src": "https://prive-gym.com/",
+   "name": "PRIVE GYM",
+   "address": "東京都立川市錦町1丁目4-28 NK第1ビル4F",
+   "access": "立川駅徒歩5分",
+   "hours": "平日：7:00~23:00／土日：7:00~23:00",
+   "closed": "なし"
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "brand": "mizukamigym",
+ "list_url": "https://mizukamigym.com/",
+ "common": {},
+ "stores": {
+  "/gyms/mizukamigym/fukui": {
+   "src": "https://mizukamigym.com/",
+   "price_src": "https://mizukamigym.com/#price",
+   "trial_src": "https://mizukamigym.com/#price",
+   "name_memo": "公式は「MIZUKAMI GYM」の1店のみで、店名（舞屋店）の表記なし",
+   "address": "福井県福井市大島町1-102 アールレジデンス舞屋1F",
+   "access": "",
+   "access_memo": "公式に最寄駅の記載なし",
+   "hours": "11:00-21:00",
+   "closed": "日曜日、祝日",
+   "plans": [
+    {
+     "label": "ダイエットコース パーソナルトレーニング16回＋食事指導＋生活習慣指導＋LINEサポート＋サプリメント込 197,600円（税込）",
+     "count": 16,
+     "minutes": 50,
+     "price": 197600
+    },
+    {
+     "label": "パーソナルコース パーソナルトレーニング8回＋サプリメント込 82,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 82800
+    },
+    {
+     "label": "産後リカバリーコース パーソナルトレーニング8回＋食事指導（要相談）＋生活習慣指導（要相談）＋LINEサポート 72,000円~（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 72000
+    }
+   ],
+   "fee": {
+    "text": "入会金（初期事務管理費）33,000円（税込）",
+    "prices": [
+     33000
+    ]
+   },
+   "trial": {
+    "text": "体験コース（カウンセリング＆パーソナルトレーニング数種目）5,000円（お一人様1回限り）",
+    "prices": [
+     5000
+    ],
+    "src": "https://mizukamigym.com/#price"
+   },
+   "payment": null,
+   "payment_src": "https://mizukamigym.com/",
+   "rental": null,
+   "rental_src": "https://mizukamigym.com/"
+  }
+ }
+}

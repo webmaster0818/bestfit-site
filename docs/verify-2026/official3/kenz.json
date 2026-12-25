@@ -1,0 +1,12 @@
+{
+ "brand": "kenz",
+ "list_url": "",
+ "common": {},
+ "stores": {
+  "/gyms/kenz/shinjyuku": {
+   "status": "nostore",
+   "src": "",
+   "memo": "公式サイトを特定できない（2026-12-25）。kenz-gym.com は名前解決できない（NXDOMAIN）、kenz.tokyo は江戸川区の別会社、www.kenz-gym.jp は Xserver の初期ページ（中身なし）。検索（「KENZ 新宿」「新宿2-5-11 千寿新宿ビル」）で見つかるのはポータル（fitmap）掲載のみで、店名と住所が一致する公式ページなし"
+  }
+ }
+}

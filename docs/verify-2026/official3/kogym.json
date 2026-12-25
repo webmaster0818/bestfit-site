@@ -1,0 +1,12 @@
+{
+ "brand": "kogym",
+ "list_url": "",
+ "common": {},
+ "stores": {
+  "/gyms/kogym/yokohama": {
+   "status": "nostore",
+   "src": "",
+   "memo": "公式サイトを特定できない（2026-12-25）。検索（「K.O.GYM 横浜」「山下町28-2 ライオンズプラザ山下公園」）で見つかるのはポータル（住所のみ）と予約サイト（reserva.be）だけ。ko-gym.com は調布・高幡不動のキックボクシングジム「KNOCK OUT GYM」で別のジム"
+  }
+ }
+}

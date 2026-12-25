@@ -1,0 +1,73 @@
+{
+ "brand": "kayg",
+ "list_url": "https://kayg.jp/",
+ "common": {},
+ "stores": {
+  "/gyms/kayg/higashishinjuku": {
+   "src": "https://kayg.jp/plan-price/",
+   "name": "KayG＋ 新宿御苑前店",
+   "name_memo": "料金ページは「KayG＋ 新宿御苑前店」、トップの店舗欄は「KayG 新宿御苑前店」",
+   "address": "東京都新宿区新宿1丁目15番4 Rimba Shinjuku Gyoen 3階",
+   "access": "",
+   "access_memo": "公式に最寄駅の記載なし（「新宿御苑前」の店名のみ）",
+   "hours": "9:00-23:00",
+   "closed": null,
+   "hours_memo": "公式に定休日の記載なし（「24時間受付/年中無休」は電話受付の文言）",
+   "price_src": "https://kayg.jp/plan-price/",
+   "plans": [
+    {
+     "label": "ライトコース 超短期間プラン 8回 59,800円（「今なら10％OFF」の表示あり）",
+     "count": 8,
+     "minutes": null,
+     "price": 59800
+    },
+    {
+     "label": "スタンダード コース お試しプラン 8回 79,800円（「今なら10％OFF」の表示あり）",
+     "count": 8,
+     "minutes": null,
+     "price": 79800
+    },
+    {
+     "label": "プレミアム コース 超短期間プラン 8回 109,800円（「今なら10％OFF」の表示あり）",
+     "count": 8,
+     "minutes": null,
+     "price": 109800
+    }
+   ],
+   "plans_memo": "各コースに「今なら10％OFF」と表示。表示の金額が割引後か通常価格かは書かれていない。税込・税別の記載なし。オプション（パーソナルストレッチ30分 8回39,800円）は除いた。「※長期割引あります」の金額表は無し",
+   "fee": {
+    "text": "入会金 ¥30,000",
+    "prices": [
+     30000
+    ],
+    "src": "https://kayg.jp/plan-price/"
+   },
+   "trial": {
+    "text": "初回体験レッスン・カウンセリング無料",
+    "prices": [
+     0
+    ],
+    "src": "https://kayg.jp/"
+   },
+   "trial_src": "https://kayg.jp/",
+   "payment": {
+    "text": "クレジットカード各社と当社指定の信販会社によるローン（月々9,800円〜）。現金の分割もあり",
+    "kinds": [
+     "クレジットカード",
+     "分割・ローン",
+     "現金"
+    ],
+    "src": "https://kayg.jp/"
+   },
+   "rental": {
+    "text": "ウェア・シューズ・靴下・タオルを無料レンタル（ミネラルウォーターも無料）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://kayg.jp/"
+   }
+  }
+ }
+}

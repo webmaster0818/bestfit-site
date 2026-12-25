@@ -1,0 +1,120 @@
+{
+ "brand": "rizapwoman",
+ "list_url": "https://www.rizap.jp/studios",
+ "common": {
+  "price_src": "https://www.rizap.jp/plan",
+  "plans": [
+   {
+    "label": "BASICプラン 16回 327,800円（税込）（1回50分）",
+    "count": 16,
+    "minutes": 50,
+    "price": 327800
+   },
+   {
+    "label": "BASICプラン 24回 491,700円（税込）（1回50分）",
+    "count": 24,
+    "minutes": 50,
+    "price": 491700
+   },
+   {
+    "label": "BASICプラン 32回 655,600円（税込）（1回50分）",
+    "count": 32,
+    "minutes": 50,
+    "price": 655600
+   },
+   {
+    "label": "BASICプラン 40回 819,500円（税込）（1回50分）",
+    "count": 40,
+    "minutes": 50,
+    "price": 819500
+   },
+   {
+    "label": "BASICプラン 48回 983,400円（税込）（1回50分）",
+    "count": 48,
+    "minutes": 50,
+    "price": 983400
+   },
+   {
+    "label": "BASICプラン 56回 1,147,300円（税込）（1回50分）",
+    "count": 56,
+    "minutes": 50,
+    "price": 1147300
+   },
+   {
+    "label": "BASICプラン 64回 1,311,200円（税込）（1回50分）",
+    "count": 64,
+    "minutes": 50,
+    "price": 1311200
+   },
+   {
+    "label": "BASICプラン 72回 1,475,100円（税込）（1回50分）",
+    "count": 72,
+    "minutes": 50,
+    "price": 1475100
+   },
+   {
+    "label": "BASICプラン 80回 1,639,000円（税込）（1回50分）",
+    "count": 80,
+    "minutes": 50,
+    "price": 1639000
+   },
+   {
+    "label": "BASICプラン 88回 1,802,900円（税込）（1回50分）",
+    "count": 88,
+    "minutes": 50,
+    "price": 1802900
+   },
+   {
+    "label": "BASICプラン 96回 1,966,800円（税込）（1回50分）",
+    "count": 96,
+    "minutes": 50,
+    "price": 1966800
+   },
+   {
+    "label": "PRIMEプラン 月8回 77,000円（税込）/月（別途PRIMEプラン登録料440,000円（税込））",
+    "count": 8,
+    "minutes": null,
+    "price": 77000
+   }
+  ],
+  "plans_memo": "1回50分は /guide/payment の例（1回50分×16回／2ヶ月）による。PRIMEプランの1回の時間は料金ページに記載なし",
+  "fee": {
+   "text": "入会金 50,000円（税込55,000円）。PRIMEプランは別途登録料400,000円（税込440,000円）",
+   "prices": [
+    55000
+   ]
+  },
+  "trial": null,
+  "trial_src": "https://www.rizap.jp/guide/flow",
+  "trial_memo": "体験トレーニングの記載なし（無料カウンセリングのみ）",
+  "payment": {
+   "text": "一括：銀行お振込み（前払い）・Jデビットカード／分割（最大60回）：口座引落とし・Jデビットカード。クレジットカードは物販・トレーニングオプション（1回）のみ",
+   "kinds": [
+    "銀行振込",
+    "デビットカード",
+    "口座振替",
+    "分割・ローン"
+   ]
+  },
+  "payment_src": "https://www.rizap.jp/guide/payment",
+  "rental": {
+   "text": "料金に含まれるもの：トレーニングウェア・タオル貸出（シューズの記載なし・シューズ保管対応）",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "無料"
+   }
+  },
+  "rental_src": "https://www.rizap.jp/guide/payment"
+ },
+ "stores": {
+  "/gyms/rizapwoman/ginza": {
+   "src": "https://www.rizap.jp/studios/studio143",
+   "name": "ライザップ銀座(女性専用)店",
+   "address": "東京都中央区銀座6-13-6 ヒューリック銀座ウォールビル2階",
+   "access": "銀座駅 徒歩5分／東京メトロ日比谷線 東銀座駅 徒歩4分",
+   "hours": "7:00～23:00",
+   "closed": null,
+   "hours_memo": "店舗ページに定休日の記載なし"
+  }
+ }
+}

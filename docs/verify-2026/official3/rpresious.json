@@ -1,0 +1,70 @@
+{
+ "brand": "rpresious",
+ "list_url": "https://rprecious.com/",
+ "common": {
+  "price_src": "https://rprecious.com/kasukabe/",
+  "plans": [
+   {
+    "label": "クイックコース 87,120円（50分/8回・1ヶ月。入会金22,000円が別途）",
+    "count": 8,
+    "minutes": 50,
+    "price": 87120
+   },
+   {
+    "label": "ダイエットコース 174,240円（50分/16回・2ヶ月・リバウンドサポート3ヶ月付き）",
+    "count": 16,
+    "minutes": 50,
+    "price": 174240
+   },
+   {
+    "label": "ボディメイクコース 251,240円（50分/24回・3ヶ月・リバウンドサポート3ヶ月付き）",
+    "count": 24,
+    "minutes": 50,
+    "price": 251240
+   }
+  ],
+  "plans_memo": "税込／税別の表記なし（rprecious 照合と同じ金額）",
+  "fee": {
+   "text": "クイックコースは入会金22,000円。ダイエット・ボディメイクコースは入会金の記載なし（「春日部店入会キャンペーン 入会金」の見出しのみで金額は画面の文字に無い）",
+   "prices": [
+    22000
+   ]
+  },
+  "trial": {
+   "text": "カウンセリング＆体験トレーニング（所要時間2時間）料金5,000円（当日入会で無料）",
+   "prices": [
+    5000,
+    0
+   ],
+   "src": "https://rprecious.com/kasukabe/",
+   "memo": "同じページの予約フォーム見出しは「無料カウンセリング&体験トレーニング(¥5,500/所要時間2時間程度)」で金額が食い違う"
+  },
+  "payment": {
+   "text": "銀行振込、クレジットカード（VISA、masterのみ、分割も可能）、ローン分割",
+   "kinds": [
+    "銀行振込",
+    "クレジットカード",
+    "分割・ローン"
+   ]
+  },
+  "rental": {
+   "text": "ウェア・タオルレンタル 500円/回・3,000円/月（シューズの記載なし）",
+   "items": {
+    "ウェア": "有料",
+    "タオル": "有料"
+   }
+  }
+ },
+ "stores": {
+  "/gyms/rpresious/kasukabe": {
+   "src": "https://rprecious.com/kasukabe/",
+   "name": "Rprecious 春日部店",
+   "address": "埼玉県春日部市粕壁1-7-6 Gran Cordon 501",
+   "access": "春日部駅東口徒歩1分",
+   "hours": "9:00〜23:00",
+   "closed": null,
+   "hours_memo": "公式に定休日の記載なし",
+   "name_memo": "当サイトのブランドslug「rpresious」は綴り違い（公式 Rprecious）。/gyms/rprecious/* の7店に春日部店は無く、重複ではない"
+  }
+ }
+}

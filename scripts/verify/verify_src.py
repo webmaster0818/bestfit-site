@@ -17,16 +17,25 @@ def fn(u): return re.sub(r"[^A-Za-z0-9_-]", "_", re.sub(r"^https?://", "", u.spl
 IDX = {}
 for p in glob.glob(f"{S}/*/pages*/*.html"): IDX.setdefault(os.path.basename(p)[:-5], p)
 IDXT = {}
+for p in glob.glob(f"{S}/*/rendered/*.html"): IDXT.setdefault(os.path.basename(p)[:-5], []).append(p)  # ブラウザで描画した HTML（miles など）
 for p in glob.glob(f"{S}/*/pages*/*.txt"): IDXT.setdefault(os.path.basename(p)[:-4], []).append(p)  # 本文の写し（ブラウザで描画した crategym など）も合わせて読む
 IDX2 = {}
 for k, p in IDX.items(): IDX2.setdefault(re.sub(r"[^A-Za-z0-9]", "", k), p)
 _T = {}
+def _read(p):
+    """文字コードを meta charset から判定して読む（Shift_JIS のページを UTF-8 として読まない）"""
+    b = open(p, "rb").read()
+    m = re.search(rb'charset=["\']?([A-Za-z0-9_-]+)', b[:3000])
+    enc = (m.group(1).decode().lower() if m else "utf-8")
+    enc = {"shift_jis": "cp932", "x-sjis": "cp932", "sjis": "cp932", "windows-31j": "cp932", "euc-jp": "euc_jp"}.get(enc, enc)
+    try: return b.decode(enc, errors="ignore")
+    except LookupError: return b.decode("utf-8", errors="ignore")
 def page_text(key):
     if key not in _T:
         p = IDX.get(key) or IDX.get(key + "_") or IDX.get(key.rstrip("_")) or IDX2.get(re.sub(r"[^A-Za-z0-9]", "", key))
-        t = text(open(p, encoding="utf-8", errors="ignore").read()) if p else ""
+        t = text(_read(p)) if p else ""
         for k2 in (key, key + "_", key.rstrip("_")):
-            for q in IDXT.get(k2, []): t += "\n" + open(q, encoding="utf-8", errors="ignore").read()
+            for q in IDXT.get(k2, []): t += "\n" + (text(_read(q)) if q.endswith(".html") else _read(q))
         _T[key] = unicodedata.normalize("NFKC", t).replace(",", "") if t else None
     return _T[key]
 def url_of(key, host_urls):
@@ -52,7 +61,7 @@ def candidates(urls):
         for h in hosts:
             if k.startswith(re.sub(r"[^A-Za-z0-9_-]", "_", h)): out[k] = URLMAP.get(k) or ("https://" + h + "/" + k[len(re.sub(r"[^A-Za-z0-9_-]", "_", h)):].strip("_").replace("_", "/") + "/（推定）")
     return out
-KW = {"入会金": r"入会|事務手数料|登録費|会員登録", "体験": r"体験|トライアル|お試し|カウンセリング", "レンタル": r"レンタル|タオル|ウェア|シューズ|アメニティ|手ぶら",
+KW = {"入会金": r"入会|事務手数料|登録費|会員登録|年会費", "体験": r"体験|トライアル|お試し|カウンセリング", "レンタル": r"レンタル|タオル|ウェア|シューズ|アメニティ|手ぶら",
       "支払い方法": r"支払|決済|カード|振込", "キャンペーン": r"キャンペーン|OFF|割|無料|限定|お試し|今だけ|先着|モニター|→|周年|通常"}
 def has(k, n, item):
     t = page_text(k)
@@ -75,11 +84,13 @@ def run(brand):
         item = r[ix["項目"]]
         ns = nums(r[ix["公式の値"]])
         if not ns: continue
-        if "画像から書き写し" in r[ix["メモ"]]: continue  # 画像を目で読んだ値（メモに画像URL。tomomi-2 が画像で確かめる）
+        if "画像から書き写し" in r[ix["メモ"]] or "画像の表記" in r[ix["公式の値"]] or "で計算" in r[ix["メモ"]]: continue  # 画像を目で読んだ値・計算した税込額  # 画像を目で読んだ値（メモに画像URL。tomomi-2 が画像で確かめる）
         srcs = [u.strip() for u in r[ix["出典URL"]].split("／") if u.strip()]
         keys = [fn(u) for u in srcs]
         if not any(page_text(k) for k in keys): continue  # 出典を保存していない（判定できない）
         lack = [n for n in ns if not any(has(k, n, item) for k in keys)]
+        if item.startswith("キャンペーン"):  # 旧→新の組で出る金額は、引いた出典ページにあればよい（取り消し線の表など語が離れる）
+            lack = [n for n in lack if not any(n in (page_text(k) or "") for k in keys)]
         if not lack: continue
         own = list(dict.fromkeys(store_urls.get(r[0], [])))
         order = [k for k in own if k in cand or page_text(k)] + [k for k in cand if k not in own and k in URLMAP] + [k for k in cand if k not in own and k not in URLMAP]

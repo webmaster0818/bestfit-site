@@ -1,2 +1,11 @@
 ﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
-/gyms/playgrand/motosumiyoshi,元住吉店,店舗の特定,神奈川県川崎市中原区木月1-30-31 清田ビル2F,,照合できない,,https://playgrand.jp/,,公式サイト playgrand.jp はトップ・/price/・/access/ とも本文を JavaScript で描画し、curl で得た HTML の画面の文字（text()）は記事一覧（PLAYGRAND JOURNAL）だけ。住所・料金・営業時間を画面の文字で照合できない。HTML 内の構造化データ（JSON-LD）には「PLAYGRAND 元住吉」木月1-30-31 清田ビル2F（当サイトと同じ）・月水木金土日 10:00〜22:00 があるが、画面の文字ではないため転記していない。robots.txt は許可（2026-12-25）,
+/gyms/playgrand/motosumiyoshi,元住吉店,住所,神奈川県川崎市中原区木月1-30-31 清田ビル2F,〒211-0025 神奈川県川崎市中原区木月1-30-31 清田ビル2F,一致,,https://playgrand.jp/,2026-12-25,番地まで一致,
+/gyms/playgrand/motosumiyoshi,元住吉店,アクセス,元住吉駅（ 東急東横線）から徒歩5分,東急東横線 元住吉駅 南口より徒歩約5分,一致,,https://playgrand.jp/,2026-12-25,,
+/gyms/playgrand/motosumiyoshi,元住吉店,営業時間,年中無休:10:00~23:00不定休,月・水〜日 10:00〜22:00,不一致,営業時間を「月・水〜日 10:00〜22:00」に直す,https://playgrand.jp/,2026-12-25,違い：時刻,
+/gyms/playgrand/motosumiyoshi,元住吉店,定休日,年中無休,火曜定休,不一致,定休日を「火曜定休」に直す,https://playgrand.jp/,2026-12-25,,
+/gyms/playgrand/motosumiyoshi,元住吉店,料金プラン,"BASIC PLAN：217,800円・16回・60分","60DAYS PROGRAM 全16回 198,000円（税別）＝税込217,800円",一致,,https://playgrand.jp/,2026-12-25,"公式は税別198,000円のみ表示。税込は198,000×1.1で計算",
+/gyms/playgrand/motosumiyoshi,元住吉店,料金プラン,"PAIR PLAN：327,800円・16回・60分",,公式に記載なし,,https://playgrand.jp/,2026-12-25,"MONTHLY PLAN 26,000円〜/月（税別）・TICKET PLAN 1回8,000円〜（税別）は「〜」表示で回数・内訳の記載なし",
+/gyms/playgrand/motosumiyoshi,元住吉店,入会金,0円,,公式に記載なし,,https://playgrand.jp/,2026-12-25,,
+/gyms/playgrand/motosumiyoshi,元住吉店,体験,"6,600円","体験トレーニング 税込6,600円（税別6,000円）",一致,,https://playgrand.jp/,2026-12-25,,
+/gyms/playgrand/motosumiyoshi,元住吉店,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,,不一致,空欄にする（公式に支払い方法の記載なし）,https://playgrand.jp/,2026-12-25,公式に記載のない支払い方法は載せない,
+/gyms/playgrand/motosumiyoshi,元住吉店,レンタル,ウェア:無料・シューズ:レンタル不可・タオル:無料,,公式に記載なし,,https://playgrand.jp/,2026-12-25,,

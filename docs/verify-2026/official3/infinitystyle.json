@@ -1,0 +1,104 @@
+{
+ "brand": "infinitystyle",
+ "list_url": "https://infinitystyle-jack.jimdofree.com/",
+ "common": {},
+ "stores": {
+  "/gyms/infinitystyle/kokura": {
+   "src": "https://infinitystyle-jack.jimdofree.com/",
+   "name": "aperfect circle beauty",
+   "name_memo": "公式は1店舗のみで「小倉店」の表記なし（北九州市小倉北区のパーソナルジム）",
+   "address": "福岡県北九州市小倉北区馬借３-３-３７ StudieⅦ 馬借４階４B",
+   "address_memo": "公式の中で建物名が違う：トップ下部「福岡県北九州市小倉北区馬借３-３-３７ StudieⅦ 馬借４階４B」／体験予約ページのアクセス欄「福岡県北九州市小倉北区馬借3－3－37 ジャパンクリエイトビル4階4B」。番地（馬借3-3-37・4階4B）は同じ",
+   "access": "",
+   "access_memo": "公式に最寄駅の記載なし",
+   "hours": "１１時〜２４時／朝活早朝トレーニング枠 ６時〜８時",
+   "closed": null,
+   "hours_memo": "公式に定休日の記載なし",
+   "price_src": "https://infinitystyle-jack.jimdofree.com/トレーニングコース-料金/",
+   "plans": [
+    {
+     "label": "美ボディダイエット2ヶ月コース 週2回80分＋20分（筋膜リリース付き）192,160円（税込）",
+     "count": 16,
+     "minutes": 80,
+     "price": 192160
+    },
+    {
+     "label": "美ボディダイエット3ヶ月コース 週2回80分＋20分（筋膜リリース付き）266,740円（税込）",
+     "count": 24,
+     "minutes": 80,
+     "price": 266740
+    },
+    {
+     "label": "美ボディレギュラー週2回50分コース（＋筋膜リリース20分・月8回）41,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 41600
+    },
+    {
+     "label": "美ボディレギュラー週2回80分コース（＋筋膜リリース20分・月8回）66,560円（税込）",
+     "count": 8,
+     "minutes": 80,
+     "price": 66560
+    },
+    {
+     "label": "美ボディレギュラー週1回50分コース（＋筋膜リリース20分・月4回）22,000円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 22000
+    },
+    {
+     "label": "美ボディレギュラー週1回80分コース（＋筋膜リリース20分・月4回）35,200円（税込）",
+     "count": 4,
+     "minutes": 80,
+     "price": 35200
+    },
+    {
+     "label": "美尻シェイプペアトレ週1回50分コース（3名様まで・月4回・お1人様分）18,000円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 18000,
+     "name_re": "ペア"
+    },
+    {
+     "label": "美尻シェイプペアトレ週2回50分コース（3名様まで・月8回・お1人様分）35,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 35200,
+     "name_re": "ペア"
+    },
+    {
+     "label": "ビジター基本料金 50分＋20分（筋膜リリース付き）7,000円（税込）",
+     "count": 1,
+     "minutes": 50,
+     "price": 7000
+    }
+   ],
+   "fee": {
+    "text": "入会金 ￥8,000（税込）。レギュラーコースは初回プロテイン、サプリメント代 ￥7,000",
+    "prices": [
+     8000
+    ],
+    "src": "https://infinitystyle-jack.jimdofree.com/トレーニングコース-料金/"
+   },
+   "trial": {
+    "text": "無料カウンセリング付き 約120分 超体験パーソナル（筋膜リリース付き）￥3,000（税込）",
+    "prices": [
+     3000
+    ],
+    "src": "https://infinitystyle-jack.jimdofree.com/トレーニングコース-料金/"
+   },
+   "trial_src": "https://infinitystyle-jack.jimdofree.com/トレーニングコース-料金/",
+   "payment": {
+    "text": "料金は当日現金入金または前払い制（前払いはお振込み）。トレーニング料金は当日現金一括払い",
+    "kinds": [
+     "現金",
+     "銀行振込"
+    ],
+    "src": "https://infinitystyle-jack.jimdofree.com/トレーニングコース-料金/"
+   },
+   "rental": null,
+   "rental_memo": "レンタルの記載なし（体験の持ち物：ヨガウェア（なければ運動着）・運動時に履く靴下・室内シューズ）",
+   "plans_memo": "学生特別割引（学割10%OFF）あり・金額の表は無し"
+  }
+ }
+}

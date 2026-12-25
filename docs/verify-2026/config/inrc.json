@@ -2,10 +2,12 @@
  "brand": "inrc",
  "kubun": "③その他",
  "stores": {
-  "/gyms/inrc/oji": "https://intlnrc.com/"
+  "/gyms/inrc/oji": "https://intlnrc.com/facility-information-and-access/"
  },
  "extra": [
-  "https://intlnrc.com/price/"
+  "https://intlnrc.com/price/",
+  "https://intlnrc.com/",
+  "https://intlnrc.com/trial/"
  ],
  "list_url": "https://intlnrc.com/",
  "skip_unmatched": true,

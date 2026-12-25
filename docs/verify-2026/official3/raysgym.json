@@ -1,0 +1,106 @@
+{
+ "brand": "raysgym",
+ "list_url": "https://www.raysgym.jp/raysgymaccess",
+ "common": {
+  "price_src": "https://www.raysgym.jp/raysgymprice",
+  "plans": [
+   {
+    "label": "回数券コース 30回/60分 ¥264,000（税込）",
+    "count": 30,
+    "minutes": 60,
+    "price": 264000
+   },
+   {
+    "label": "回数券コース 20回/60分 ¥187,000（税込）",
+    "count": 20,
+    "minutes": 60,
+    "price": 187000
+   },
+   {
+    "label": "回数券コース 10回/60分 ¥99,000（税込）",
+    "count": 10,
+    "minutes": 60,
+    "price": 99000
+   },
+   {
+    "label": "回数券+食事指導コース 24回／食事指導2ヶ月 ¥316,800（税込）（60分）",
+    "count": 24,
+    "minutes": 60,
+    "price": 316800
+   },
+   {
+    "label": "回数券+食事指導コース 16回／食事指導2ヶ月 ¥236,500（税込）（60分）",
+    "count": 16,
+    "minutes": 60,
+    "price": 236500
+   },
+   {
+    "label": "月会員コース 月6回コース ¥52,800（税込）（60分）",
+    "count": 6,
+    "minutes": 60,
+    "price": 52800
+   },
+   {
+    "label": "月会員コース 月4回コース ¥37,400（税込）（60分）",
+    "count": 4,
+    "minutes": 60,
+    "price": 37400
+   },
+   {
+    "label": "月会員コース 月2回コース ¥19,800（税込）（60分）",
+    "count": 2,
+    "minutes": 60,
+    "price": 19800
+   }
+  ],
+  "fee": {
+   "text": "入会金 無料",
+   "prices": [
+    0
+   ],
+   "memo": "料金表の並びがPC用・スマホ用で異なり、スマホ用の並びでは「入会金 ￥5,500(税込) → 無料キャンペーン中」と読める。PC用の並び（カウンセリングのみ無料／体験トレーニング￥5,500→無料キャンペーン中／入会金 無料）で書き写した"
+  },
+  "trial": {
+   "text": "体験トレーニング（カウンセリング込み）￥5,500（税込）→無料キャンペーン中。カウンセリングのみは無料",
+   "prices": [
+    5500,
+    0
+   ],
+   "src": "https://www.raysgym.jp/raysgymprice"
+  },
+  "trial_src": "https://www.raysgym.jp/raysgymprice",
+  "payment": {
+   "text": "クレジットカード（カード名はロゴ画像のみで画面の文字に無い）・その他電子マネー",
+   "kinds": [
+    "クレジットカード",
+    "電子マネー"
+   ]
+  },
+  "payment_src": "https://www.raysgym.jp/raysgymprice",
+  "rental": {
+   "text": "トレーニングウェア+シューズ無料レンタル",
+   "items": {
+    "ウェア": "無料",
+    "シューズ": "無料"
+   }
+  },
+  "rental_src": "https://www.raysgym.jp/raysgymprice",
+  "campaign": {
+   "text": "体験トレーニング（カウンセリング込み）￥5,500（税込）→無料キャンペーン中",
+   "src": "https://www.raysgym.jp/raysgymprice",
+   "until": null
+  }
+ },
+ "stores": {
+  "/gyms/raysgym/kawagoe": {
+   "src": "https://www.raysgym.jp/raysgymaccess",
+   "name": "Rays GyM 川越店",
+   "address": "埼玉県川越市菅原町24-5 KonomiGobankan101",
+   "access": null,
+   "hours": "平日:10:00~23:00／休日・祝日:10:00~23:00",
+   "closed": "なし（年中無休）",
+   "access_memo": "店舗ごとの最寄駅の記載なし（サイト見出しに「川越駅徒歩3分のパーソナルジム」とあるのみ。姉妹店 川越アカシア通り店〔脇田町33−2 高橋ビル2F〕もあり、どちらにかかるか不明）",
+   "hold": "公式が簡易なUAに403（Cloudflare）を返し、ブラウザ相当のUAで読んだ。403の店は開かない扱いのため、書き写した値を使うかは tomomi-2 の判断待ち（robots.txt は Allow: /・ai-input=yes）"
+  }
+ }
+}

@@ -220,8 +220,8 @@ def run(brand):
             used = set()
             for pl in v.get("pricePlans") or []:
                 cnt = pl.get("sessionCount"); cnt = int(cnt) if cnt is not None and str(cnt).isdigit() else None; mn = pl.get("minutes")
-                ours_s = f'{pl["name"]}：{pl["price"]:,}円' + (f"・{cnt}回" if cnt else "") + (f"・{mn}分" if mn else "")
-                cand = [i for i, q in enumerate(plans) if q["price"] == pl["price"] or (q.get("range") and q["range"][0] <= pl["price"] <= q["range"][1])]
+                ours_s = f'{pl["name"]}：' + (f'{pl["price"]:,}円' if pl.get("price") is not None else "金額の記載なし") + (f"・{cnt}回" if cnt else "") + (f"・{mn}分" if mn else "")
+                cand = [] if pl.get("price") is None else [i for i, q in enumerate(plans) if q["price"] == pl["price"] or (q.get("range") and q["range"][0] <= pl["price"] <= q["range"][1])]
                 cand = [i for i in cand if not plans[i].get("name_re") or re.search(plans[i]["name_re"], pl["name"])]
                 exact = [i for i in cand if (q := plans[i]) and (q.get("count") in (None, cnt) or cnt is None) and (q.get("minutes") in (None, mn) or mn is None)]
                 if exact:

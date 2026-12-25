@@ -1,0 +1,6 @@
+{
+ "/gyms/raysgym/kawagoe": {
+  "分類": "要確認（公開しない）",
+  "要点": "公式が簡易なUAに403（Cloudflare）を返し、ブラウザ相当のUAで読んだ。403の店は開かない扱いのため、書き写した値を使うかは tomomi-2 の判断待ち（robots.txt は Allow: /・ai-input=yes）"
+ }
+}

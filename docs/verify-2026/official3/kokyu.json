@@ -1,0 +1,12 @@
+{
+ "brand": "kokyu",
+ "list_url": "https://kokyu.life/",
+ "common": {},
+ "stores": {
+  "/gyms/kokyu/osaka": {
+   "status": "nostore",
+   "src": "https://kokyu.life/shop/base_info",
+   "memo": "公式の店舗ページなし（2026-12-25）。kokyu.life は運営会社（株式会社KOKYU）の化粧品通販サイトで、会社所在地（福島区福島3-14-29 アルティジア新福島ビル4F）は当サイトの住所と一致し、パーソナルトレーニング事業の記載もあるが、ジムの店舗ページ・営業時間・料金の記載なし。照合できる値がない"
+  }
+ }
+}

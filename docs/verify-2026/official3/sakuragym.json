@@ -1,0 +1,107 @@
+{
+ "brand": "sakuragym",
+ "list_url": "https://sakura-gym.com/",
+ "common": {
+  "price_src": "https://sakura-gym.com/#price",
+  "plans": [
+   {
+    "label": "月額プラン 2回 17,600円（税込）（パーソナルトレーニング50分）",
+    "count": 2,
+    "minutes": 50,
+    "price": 17600
+   },
+   {
+    "label": "月額プラン 4回 30,800円（税込）（パーソナルトレーニング50分）",
+    "count": 4,
+    "minutes": 50,
+    "price": 30800
+   },
+   {
+    "label": "月額プラン 8回 52,800円（税込）（パーソナルトレーニング50分）",
+    "count": 8,
+    "minutes": 50,
+    "price": 52800
+   },
+   {
+    "label": "回数券プラン 1回 9,900円（税込）（50分・有効期限1年間）",
+    "count": 1,
+    "minutes": 50,
+    "price": 9900
+   },
+   {
+    "label": "回数券プラン 5回 44,000円（税込）（50分・有効期限1年間）",
+    "count": 5,
+    "minutes": 50,
+    "price": 44000
+   },
+   {
+    "label": "回数券プラン 10回 77,000円（税込）（50分・有効期限1年間）",
+    "count": 10,
+    "minutes": 50,
+    "price": 77000
+   },
+   {
+    "label": "VIP 月額プレミアム 2回 52,800円（税込）（パーソナルトレーニング170分）",
+    "count": 2,
+    "minutes": 170,
+    "price": 52800
+   },
+   {
+    "label": "VIP 月額プレミアム 4回 92,400円（税込）（パーソナルトレーニング170分）",
+    "count": 4,
+    "minutes": 170,
+    "price": 92400
+   },
+   {
+    "label": "VIP 月額プレミアム 8回 144,000円（税込158,000円／同じページの別の表では税込158,400円）（170分）",
+    "count": 8,
+    "minutes": 170,
+    "price": null,
+    "memo": "公式ページ内で税込額が2通り（158,000円・158,400円）。税抜144,000円の1.1倍は158,400円だが、どちらが正かは公式に確認が必要"
+   }
+  ],
+  "plans_memo": "追加トレーニング1回8,800円（税込）、VIP単発26,400円（税込）。VIP 8回の税込額が公式ページ内で食い違う（158,000円／158,400円）",
+  "fee": {
+   "text": "入会金：0円",
+   "prices": [
+    0
+   ]
+  },
+  "trial": null,
+  "trial_src": "https://sakura-gym.com/",
+  "trial_memo": "体験トレーニングの記載なし（無料カウンセリングのみ）",
+  "payment": {
+   "text": "クレジットカード：Visa、Master、JCB、AMEX、Diners（その他の支払い方法の記載なし）",
+   "kinds": [
+    "クレジットカード"
+   ],
+   "cards": [
+    "VISA",
+    "MasterCard",
+    "JCB",
+    "American Express",
+    "Diners Club"
+   ]
+  },
+  "payment_src": "https://sakura-gym.com/#faq",
+  "rental": {
+   "text": "レンタルウェア等全て無料（AMENITY：レンタルウェア・レンタルタオル・シューズ預かり）",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "無料"
+   }
+  },
+  "rental_src": "https://sakura-gym.com/"
+ },
+ "stores": {
+  "/gyms/sakuragym/jiyugaoka": {
+   "src": "https://sakura-gym.com/",
+   "name": "SAKURA GYM 自由が丘",
+   "address": "東京都目黒区自由が丘1-3-22 自由が丘アッシュ303",
+   "access": "東急東横線 自由が丘駅 北口 徒歩3分／東急大井町 自由が丘駅 北口 徒歩3分／東急目黒線 奥沢駅 徒歩8分",
+   "hours": "10:00〜22:00",
+   "closed": "火曜・金曜 ※年末年始など時期により変更となる場合がございます。",
+   "hours_memo": "お知らせ「12月予定」（2026-11-30）：12月の定休日は火曜1,8,15,22,29・金曜4,11,18,25"
+  }
+ }
+}

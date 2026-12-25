@@ -1,0 +1,11 @@
+{
+ "brand": "kogym",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/kogym/yokohama": ""
+ },
+ "extra": [],
+ "list_url": "",
+ "skip_unmatched": true,
+ "note": "公式サイトを特定できない（2026-12-25）。見つかるのはポータル（住所のみ）と予約サイト（reserva.be）だけ。ko-gym.com は調布・高幡不動のキックボクシングジム（KNOCK OUT GYM）で別。店舗ページなし（off3_nostore5.py）"
+}

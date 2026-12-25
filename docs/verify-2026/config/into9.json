@@ -5,7 +5,9 @@
   "/gyms/into9/omotesando": "https://into9.jp/shop/omotesando"
  },
  "extra": [
-  "https://into9.jp/planprice"
+  "https://into9.jp/planprice",
+  "https://into9.jp/trial",
+  "https://into9.jp/faq"
  ],
  "list_url": "https://into9.jp/",
  "skip_unmatched": true,

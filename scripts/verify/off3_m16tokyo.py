@@ -30,5 +30,12 @@ o = {"src": B, "price_src": B, "trial_src": B,
      "payment": None, "payment_src": B, "rental": None, "rental_src": B,
      "campaign": {"text": "おかげさまで8周年 特別キャンペーン価格：5回コース（30分×5回）25,000円・体験した日に5回コース購入なら体験料無料" + IMG, "src": B, "until": None}}
 out = {"brand": "m16tokyo", "list_url": B, "common": {}, "stores": {"/gyms/m16tokyo/ouji": o}}
+# 画像を目で読んだ行のメモに画像URLを残す（tomomi-2 1585959540984258611）。2026-12-25 saburo-2 も画像を開いて値を確認済み
+_IMGS = [('VISITOR', 'https://m16muaythaistyle.com/lp/images/sp/menu_img.png'), ('キャンペーン', 'https://m16muaythaistyle.com/lp/images/pc/campaign_img.png')]
+for _o in [out.get("common", {})] + list(out["stores"].values()):
+    for _q in _o.get("plans") or []:
+        for _k, _u in _IMGS:
+            if _k in _q["label"] and "画像から書き写し" not in (_q.get("memo") or ""):
+                _q["memo"] = ("画像から書き写し：" + _u + "　" + (_q.get("memo") or "")).strip(); break
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/m16tokyo.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("m16tokyo ok")

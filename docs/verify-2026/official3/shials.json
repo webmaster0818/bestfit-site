@@ -1,0 +1,59 @@
+{
+ "brand": "shials",
+ "list_url": "https://www.shials.net/",
+ "common": {
+  "price_src": "https://www.shials.net/",
+  "plans": [
+   {
+    "label": "都度払い 9,900円／回",
+    "count": 1,
+    "minutes": null,
+    "price": 9900
+   },
+   {
+    "label": "月4回プラン 35,200円／月（1回あたり8,800円）",
+    "count": 4,
+    "minutes": null,
+    "price": 35200
+   },
+   {
+    "label": "月8回プラン 66,400円／月（1回あたり8,300円）",
+    "count": 8,
+    "minutes": null,
+    "price": 66400
+   }
+  ],
+  "plans_memo": "税込／税別の表記なし。セッション時間はプランごとの記載なし（「週1回50分から始めてみませんか？」のみ）",
+  "fee": {
+   "text": "入会金22,000円。無料カウンセリング・体験当日のご入会で入会金0円",
+   "prices": [
+    22000,
+    0
+   ]
+  },
+  "trial": null,
+  "trial_src": "https://www.shials.net/",
+  "trial_memo": "体験トレーニングの料金の記載なし（無料カウンセリングは所要30分・費用は一切かからない）",
+  "payment": null,
+  "payment_src": "https://www.shials.net/",
+  "rental": {
+   "text": "シューズも無料レンタル（私服のままで大丈夫）",
+   "items": {
+    "シューズ": "無料"
+   }
+  },
+  "rental_src": "https://www.shials.net/"
+ },
+ "stores": {
+  "/gyms/shials/shinsaibashi": {
+   "src": "https://www.shials.net/",
+   "name": "シアルズ／パーソナルジム",
+   "address": "大阪府大阪市中央区東心斎橋1-9-6 藤和シティコープ105",
+   "access": "大阪メトロ心斎橋駅から徒歩5分／長堀橋駅から徒歩3分",
+   "hours": "7:00〜23:00",
+   "closed": null,
+   "hours_memo": "公式に定休日の記載なし",
+   "name_memo": "公式のページタイトルは「シアルズ｜パーソナルジム LP プレビュー」（プレビュー版の可能性）"
+  }
+ }
+}

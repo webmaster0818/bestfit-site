@@ -1,0 +1,63 @@
+{
+ "brand": "miles",
+ "list_url": "https://www.miles-life.jp/",
+ "common": {
+  "price_src": "https://www.miles-life.jp/#service",
+  "plans": [
+   {
+    "label": "60min：トレーニングコース（トレーニング50分＋着替え10分）￥12,100～",
+    "count": null,
+    "minutes": 60,
+    "price": 12100,
+    "memo": "税込・税別の表記なし。回数ごとの金額は画面の文字に無い"
+   },
+   {
+    "label": "60min：ピラティスコース（トレーニング50分＋着替え10分）￥12,100～",
+    "count": null,
+    "minutes": 60,
+    "price": 12100,
+    "memo": "税込・税別の表記なし。回数ごとの金額は画面の文字に無い"
+   },
+   {
+    "label": "60min：トレーニング/ピラティスコース（トレーニング50分＋着替え10分）￥13,200～",
+    "count": null,
+    "minutes": 60,
+    "price": 13200,
+    "memo": "税込・税別の表記なし。回数ごとの金額は画面の文字に無い"
+   }
+  ],
+  "fee": {
+   "text": "入会金30,000円",
+   "prices": [
+    30000
+   ],
+   "memo": "税込・税別の表記なし"
+  },
+  "trial": null,
+  "trial_src": "https://www.miles-life.jp/#contact",
+  "payment": {
+   "text": "銀行振り込み・現金一括・クレジットカード決済（特定商取引法に基づく表記）",
+   "kinds": [
+    "銀行振込",
+    "現金",
+    "クレジットカード"
+   ],
+   "src": "https://www.miles-life.jp/law"
+  },
+  "rental": null,
+  "rental_src": "https://www.miles-life.jp/#service"
+ },
+ "stores": {
+  "/gyms/miles/aoyama": {
+   "src": "https://www.miles-life.jp/#access",
+   "name_memo": "公式は「MILES」（MILES と MILES WOMANS を同じページ・同じ住所で案内）で、店名（南青山店）の表記なし",
+   "address": "東京都港区南青山7丁目10-9 2・3F",
+   "address_memo": "公式は建物名なし・「2・3F」。1Fはカフェ（LAIDBACKSCOFFEE・バルビゾン54ビル1F）",
+   "access": "",
+   "access_memo": "公式に最寄駅・徒歩分数の記載なし（Google Map のみ）",
+   "hours": "",
+   "closed": null,
+   "hours_memo": "公式に営業時間の記載なし（特商法の電話受付 10:00-20:00 のみ）"
+  }
+ }
+}

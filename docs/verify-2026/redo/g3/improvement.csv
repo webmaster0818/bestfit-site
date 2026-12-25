@@ -1,0 +1,2 @@
+﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
+/gyms/improvement/nakano,中野店,店舗の特定,東京都中野区中央2-58-10 ラックスタービル１F＆B1F,,照合できない,,https://improvementstudio.jp/,,公式サイト improvementstudio.jp（ポータル fitmap の掲載で公式とされるURL）が読めない（2026-12-25：ドメインはムームードメインのネームサーバーに登録されているがアドレス（Aレコード）が無く、https/http/www いずれも接続不可）。robots.txt も取得不可。閉店の可能性はあるが公式の告知を確認できないため closed にはしない,

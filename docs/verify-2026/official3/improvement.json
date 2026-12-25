@@ -1,0 +1,12 @@
+{
+ "brand": "improvement",
+ "list_url": "https://improvementstudio.jp/",
+ "common": {},
+ "stores": {
+  "/gyms/improvement/nakano": {
+   "status": "nostore",
+   "src": "https://improvementstudio.jp/",
+   "memo": "公式サイト improvementstudio.jp（ポータル fitmap の掲載で公式とされるURL）が読めない（2026-12-25：ドメインはムームードメインのネームサーバーに登録されているがアドレス（Aレコード）が無く、https/http/www いずれも接続不可）。robots.txt も取得不可。閉店の可能性はあるが公式の告知を確認できないため closed にはしない"
+  }
+ }
+}
