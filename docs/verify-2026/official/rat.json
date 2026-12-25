@@ -1,0 +1,29 @@
+{
+ "shinjuku": {
+  "url": "https://ratgym.jp/shop/tokyo/shinjukuminami/",
+  "name": "新宿南口店",
+  "access": "新宿駅 南口 徒歩3分",
+  "hours": "07:00〜23:00",
+  "address": "東京都渋谷区代々木2丁目7-4 天間ビル 202",
+  "closed": "年中無休",
+  "tel": "03-4405-6553"
+ },
+ "nakano": {
+  "url": "https://ratgym.jp/shop/tokyo/nakano/",
+  "name": "中野店",
+  "access": "中野駅 徒歩8分",
+  "hours": "07:00〜23:00",
+  "address": "東京都中野区新井1-15-15 第3四国ハイム105",
+  "closed": "年中無休",
+  "tel": "070-6511-1803"
+ },
+ "kasukabe": {
+  "url": "https://ratgym.jp/shop/saitama/kasukabe/",
+  "name": "春日部店",
+  "access": "春日部駅 徒歩7分",
+  "hours": "07:00〜23:00",
+  "address": "埼玉県春日部市中央1-56-9 ライフピア春日部第二302",
+  "closed": "年中無休",
+  "tel": "070-6511-1752"
+ }
+}
