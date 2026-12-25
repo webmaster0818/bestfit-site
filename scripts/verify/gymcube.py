@@ -16,7 +16,7 @@ OFF = {
 }
 HOURS = "10:00 – 22:00（最終受付21:00）"
 PLANS = {2: 17600, 4: 30800, 8: 52800, 12: 66000}
-json.dump({"stores": OFF, "hours": HOURS, "plans_60min_taxin": PLANS, "fee": "55,000円→22,000円（キャンペーン表記）", "trial": "体験レッスン+カウンセリング(60分) 5,500円",
+json.dump({"stores": OFF, "hours": HOURS, "plans_60min_taxin": PLANS, "fee": "22,000円（当日入会で0円の特典は「2026年7月31日まで」と記載）", "trial": "体験レッスン+カウンセリング(60分) 5,500円",
            "payment": "クレジットカード（VISA/MasterCard/JCB/AmericanExpress）・銀行振込", "rental": "ウェア・タオル・お水は無料貸し出し。シャワーなし"},
           open(os.path.join(ROOT, "docs/verify-2026/official/gymcube.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 summary = {}
@@ -37,7 +37,7 @@ for path, v in sorted(stores().items()):
         n = int(p.get("sessionCount") or 0); ours = f'{p["name"]}：{p["price"]:,}円・{n}回・{p.get("minutes")}分'
         if n in PLANS: W.add(path, nm, K, "料金プラン", ours, f"月額{n}回 60分 {PLANS[n]:,}円（税込）", "一致" if p["price"] == PLANS[n] and p.get("minutes") == 60 else "不一致", PR, "公式は料金表が画像（目視で確認）。同ページの本文には「1セッションは45分」との記載もある")
         else: W.add(path, nm, K, "料金プラン", ours, "", "公式に記載なし", PR)
-    W.add(path, nm, K, "入会金", "記載なし", "55,000円→22,000円（キャンペーン表記）。当日入会で0円の特典は「2026年7月31日まで」と記載", "不一致", PR, "当サイトに入会金の記載なし（公式にはあり）")
+    W.add(path, nm, K, "入会金", "記載なし", "22,000円。当日入会で0円の特典は「2026年7月31日まで」と記載（期限切れの表示のまま）", "不一致", PR, "当サイトに入会金の記載なし（公式にはあり）。旧版の「55,000円→」はHTMLコメント内で画面に出ないため外した（12/25）")
     W.add(path, nm, K, "体験", f'料金{v.get("trialPlan1Price")}円', "体験レッスン+カウンセリング(60分) 5,500円", "一致" if str(v.get("trialPlan1Price")) == "5500" else "不一致", PR)
     pms = [x["paymentMethod"]["name"] for x in v.get("paymentMethods") or [] if x.get("paymentMethod")]
     extra = [x for x in pms if x not in ("VISA", "JCB", "American Express", "Mastercard", "銀行振込")]

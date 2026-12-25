@@ -17,8 +17,56 @@ def stores():
     return json.load(open(os.path.join(ROOT, "data/stores.json"), encoding="utf-8"))
 
 
+_VOID = {"area","base","br","col","embed","hr","img","input","link","meta","param","source","track","wbr"}
+_HID = re.compile(r"display\s*:\s*none|visibility\s*:\s*hidden", re.I)
+
+
+def strip_hidden(h):
+    """HTMLコメントと、画面に出ない要素（hidden属性・style の display:none / visibility:hidden・template）を除く。
+    2026-12-25 tomomi-2 指摘：REP UP のコメント内の「目黒駅から徒歩3分」を公式の値として拾っていた。"""
+    from html.parser import HTMLParser
+    h = re.sub(r"<!--.*?-->", "<wbr>", h, flags=re.S)  # 中身は捨て、区切りは残す（React の <!-- --> 区切り）
+    out = []; stack = []; skip = [0]
+
+    class P(HTMLParser):
+        def handle_starttag(self, tag, attrs):
+            if tag in _VOID:
+                if not skip[0]: out.append(self.get_starttag_text())
+                return
+            a = dict(attrs)
+            hid = "hidden" in a or tag == "template" or _HID.search(a.get("style") or "")
+            stack.append((tag, bool(hid)))
+            if hid: skip[0] += 1
+            elif not skip[0]: out.append(self.get_starttag_text())
+        def handle_startendtag(self, tag, attrs):
+            if not skip[0]: out.append(self.get_starttag_text())
+        def handle_endtag(self, tag):
+            if tag in _VOID: return
+            if not skip[0]: out.append(f"</{tag}>")  # 対応が取れなくても区切りとして残す
+            # 対応する開始タグまで戻す（閉じ忘れの多いHTMLに備える）
+            for i in range(len(stack) - 1, -1, -1):
+                if stack[i][0] == tag:
+                    for t, hid in stack[i:]:
+                        if hid: skip[0] -= 1
+                    del stack[i:]
+                    return
+        def handle_data(self, d):
+            if not skip[0]: out.append(d)
+        def handle_entityref(self, n):
+            if not skip[0]: out.append(f"&{n};")
+        def handle_charref(self, n):
+            if not skip[0]: out.append(f"&#{n};")
+    pr = P(convert_charrefs=False); pr.feed(h); pr.close()
+    return "".join(out)
+
+
+_DROP = re.compile(r"<!--.*?-->|<script\b.*?</script\s*>|<style\b.*?</style\s*>", re.S | re.I)
+
+
 def text(h):
-    h = re.sub(r"<script.*?</script>|<style.*?</style>", "", h, flags=re.S)
+    # 左から順に1回で処理する（コメント内の <style> がコメント外まで食うのを防ぐ。hacogym で発生）
+    h = _DROP.sub(lambda m: "<wbr>" if m.group(0).startswith("<!--") else "", h)
+    h = strip_hidden(h)
     h = _html.unescape(re.sub(r"<[^>]+>", "\n", h))
     return "\n".join(l.strip() for l in h.split("\n") if l.strip())
 
