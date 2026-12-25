@@ -2,6 +2,9 @@ import fs from "fs";
 import path from "path";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { notFound } from "next/navigation";
+import { isStoreHidden } from "@/lib/store-visibility";
+import StoreLink from "@/components/StoreLink";
 import { stores, metaFor, brands, storeReviews, brandPrice, listPaths, articleHtml } from "@/lib/data";
 import { IcoPin, IcoTrain, IcoYen, IcoClock, IcoPhone, IcoStore, IcoChevron } from "@/components/Ico";
 import PageHero from "@/components/PageHero";
@@ -43,9 +46,12 @@ const RENTAL_TYPES: { key: string; label: string }[] = [
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return Object.keys(stores())
+  const ps = Object.keys(stores())
+    .filter((p) => !isStoreHidden(p))
     .map((p) => p.split("/"))
     .map((seg) => ({ brand: seg[2], store: seg[3] }));
+  // 全店舗を非公開にすると0件になり output: export のビルドが止まるため、中身の無い仮ページを1つだけ作る（notFound・postbuild.sh で削除）
+  return ps.length ? ps : [{ brand: "_hidden", store: "_hidden" }];
 }
 
 function pagePath(params: { brand: string; store: string }) {
@@ -92,6 +98,7 @@ const yen = (n: number | null | undefined) =>
 export default async function StorePage({ params }: { params: Promise<{ brand: string; store: string }> }) {
   const prm = await params;
   const p = pagePath(prm);
+  if (isStoreHidden(p) || !stores()[p]) notFound(); // 一時非公開(data/store-visibility.json)
   const s = stores()[p];
   const m = metaFor(p);
   const brand = Object.values(brands()).find((b) => b.slug.toLowerCase() === prm.brand.toLowerCase());
@@ -373,7 +380,7 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
                 <tbody>
                   {cmpRows.map((r) => (
                     <tr key={r.path} style={r.self ? { background: "var(--bf-primary-soft)" } : undefined}>
-                      <td className="font-bold min-w-[10em]">{r.self ? <>{r.label}<span className="ml-1 text-xs" style={{ color: "var(--bf-primary)" }}>（このページ）</span></> : <Link href={r.path} className="hover:underline" style={{ color: "var(--bf-primary)" }}>{r.label}</Link>}</td>
+                      <td className="font-bold min-w-[10em]">{r.self ? <>{r.label}<span className="ml-1 text-xs" style={{ color: "var(--bf-primary)" }}>（このページ）</span></> : <StoreLink href={r.path} className="hover:underline" style={{ color: "var(--bf-primary)" }}>{r.label}</StoreLink>}</td>
                       <td className="whitespace-nowrap">{r.minPrice != null ? <><span className="bf-price">{yen(r.minPrice)}</span><span className="block text-[11px]" style={{ color: "var(--bf-muted)" }}>{r.minLabel}</span></> : "要問い合わせ"}</td>
                       <td className="whitespace-nowrap">{r.perSession != null ? `約${yen(r.perSession)}` : "—"}</td>
                       <td className="whitespace-nowrap">{r.fee}</td>
@@ -497,11 +504,11 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
         </section>
       )}
 
-      {nearby.length > 0 && (
+      {nearby.filter((n) => !isStoreHidden(n.path)).length > 0 && (
         <section>
           <h2 className="bf-h2">近隣の店舗</h2>
           <ul className="grid sm:grid-cols-2 gap-2 text-sm">
-            {nearby.map((n) => (
+            {nearby.filter((n) => !isStoreHidden(n.path)).map((n) => (
               <li key={n.path} className="bf-card bf-card-hover">
                 <Link href={n.path} className="block px-4 py-3">
                   <span className="flex items-center justify-between font-semibold" style={{ color: "var(--bf-primary)" }}>
@@ -515,11 +522,11 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
         </section>
       )}
 
-      {sameBrand.length > 0 && (
+      {sameBrand.filter((n) => !isStoreHidden(n.path)).length > 0 && (
         <section className="mt-8">
           <h2 className="bf-h2">{brand?.name}の他の店舗</h2>
           <ul className="grid sm:grid-cols-2 gap-2 text-sm">
-            {sameBrand.map((n) => (
+            {sameBrand.filter((n) => !isStoreHidden(n.path)).map((n) => (
               <li key={n.path} className="bf-card bf-card-hover">
                 <Link href={n.path} className="flex items-center justify-between px-4 py-3 font-semibold" style={{ color: "var(--bf-primary)" }}>
                   <span>{brand?.name} {n.name}{n.city ? `（${n.city}）` : ""}</span><IcoChevron className="text-xs shrink-0" />

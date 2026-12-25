@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import StoreLink from "@/components/StoreLink";
 import { IcoPin, IcoTrain, IcoYen, IcoClock } from "@/components/Ico";
 
 type Plan = { name: string; price: number; sessionCount: number | null; minutes: number | null; membershipFee: number | null; perSession: number | null; isMonthly: boolean; note: string };
@@ -50,7 +51,7 @@ export default function AreaGymCard({ card, index }: { card: AreaCard; index: nu
       <div className="flex items-start justify-between gap-3 mb-2 flex-wrap">
         <div>
           <h3 className="font-extrabold text-base">
-            {index + 1}. <Link href={card.path} style={{ color: "var(--bf-primary)" }} className="hover:underline">{card.brandName} {card.name}</Link>
+            {index + 1}. <StoreLink href={card.path} style={{ color: "var(--bf-primary)" }} className="hover:underline">{card.brandName} {card.name}</StoreLink>
           </h3>
           {card.reviews?.rating != null && (
             <button onClick={() => setTab("review")} className="mt-0.5 text-xs flex items-center gap-1 hover:underline" style={{ color: "var(--bf-muted)" }}>
@@ -157,7 +158,7 @@ export default function AreaGymCard({ card, index }: { card: AreaCard; index: nu
       </div>
 
       <div className="flex flex-wrap gap-2">
-        <Link href={card.path} className="bf-cta-sub">詳細・料金プランを見る</Link>
+        <StoreLink dropWhenHidden href={card.path} className="bf-cta-sub">詳細・料金プランを見る</StoreLink>
         {card.affiliateLink && (
           <a href={card.affiliateLink} rel="sponsored nofollow" target="_blank" className="bf-cta-sub" style={{ background: "var(--bf-primary)", color: "#fff" }}>公式サイトで無料カウンセリング予約</a>
         )}

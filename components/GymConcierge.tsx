@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef, useMemo } from "react";
 import Link from "next/link";
+import StoreLink from "@/components/StoreLink";
 
 type Store = {
   path: string; brand: string; name: string; pref: string; city: string; access: string;
@@ -222,14 +223,14 @@ export default function GymConcierge() {
                 {results.map((s) => (
                   <div key={s.path} className="rounded-xl p-3" style={{ border: "1px solid var(--bf-line)" }}>
                     <div className="flex items-start justify-between gap-2">
-                      <Link href={s.path} className="font-bold text-sm hover:underline" style={{ color: "var(--bf-primary)" }}>{s.brand} {s.name}</Link>
+                      <StoreLink href={s.path} className="font-bold text-sm hover:underline" style={{ color: "var(--bf-primary)" }}>{s.brand} {s.name}</StoreLink>
                       {s.rating != null && <span className="text-xs whitespace-nowrap" style={{ color: "#f59e0b" }}>★{s.rating.toFixed(1)}<span style={{ color: "var(--bf-muted)" }}>（{s.count}）</span></span>}
                     </div>
                     <p className="text-[11px] mt-0.5" style={{ color: "var(--bf-muted)" }}>
                       {s.access}{geo ? `　約${dist(geo.lat, geo.lng, s).toFixed(1)}km` : ""}{s.per ? `　1回あたり${s.per.toLocaleString()}円〜` : ""}{s.join0 ? "　入会金無料" : ""}
                     </p>
                     <div className="flex gap-2 mt-1.5">
-                      <Link href={s.path} className="text-[11px] underline" style={{ color: "var(--bf-muted)" }}>詳細を見る</Link>
+                      <StoreLink dropWhenHidden href={s.path} className="text-[11px] underline" style={{ color: "var(--bf-muted)" }}>詳細を見る</StoreLink>
                       {s.aff && <a href={s.aff} rel="sponsored nofollow" target="_blank" className="text-[11px] font-bold underline" style={{ color: "var(--bf-primary)" }}>公式サイトで無料カウンセリング予約 →</a>}
                     </div>
                   </div>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import StoreLink from "@/components/StoreLink";
 import AreaGymCard, { type AreaCard } from "@/components/AreaGymCard";
 
 // エリア記事のデータ駆動本文（biyori型の構造化・自社店舗データ由来）
@@ -67,7 +68,7 @@ export default function DataAreaArticle({
             <tbody>
               {cards.map((c) => (
                 <tr key={c.path}>
-                  <td className="px-3 py-2.5 font-bold"><Link href={c.path} style={{ color: "var(--bf-primary)" }} className="hover:underline">{c.brandName} {c.name}</Link></td>
+                  <td className="px-3 py-2.5 font-bold"><StoreLink href={c.path} style={{ color: "var(--bf-primary)" }} className="hover:underline">{c.brandName} {c.name}</StoreLink></td>
                   <td className="px-3 py-2.5">
                     {c.minPerSession ? (
                       <span className="inline-block">

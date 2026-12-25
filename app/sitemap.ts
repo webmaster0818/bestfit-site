@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { articleGyms, listCanonicalMap, listSameAsParent, LIST_PAGE_UPDATED, resolveListPage, stores, urlMeta } from "@/lib/data";
 // 記事の本文データの最終コミット日(scripts/gen-article-lastmod.py で生成・2026-10-17)
 import articleLastmod from "@/data/article-lastmod.json";
+import { isStoreHidden } from "@/lib/store-visibility";
 
 // ローンチ後の本番ドメイン基準でサイトマップを生成（urls-meta.json＝全公開ページ）。
 // robotsがnoindexのものは除外（現状noindexは/gyms/searchの動的ルートのみでurls-meta外のため実質全件index）。
@@ -15,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];
   for (const [p, v] of Object.entries(um)) {
     if ((v?.robots || "").includes("noindex")) continue;
+    if (isStoreHidden(p)) continue; // 一時非公開の店舗詳細(data/store-visibility.json)
     if (/^\/gyms\/list\/(.+\/)?tag-\w+$/.test(p)) continue;
     // 掲載0件(noindex)は除外。掲載4件以下の一覧も、クロールの枠を記事・店舗に回すため載せない(ページ自体は残す・MediaXAI 11/8承認)
     if (p.startsWith("/gyms/list/") && resolveListPage(p.slice("/gyms/list/".length).split("/")).stores.length < SITEMAP_MIN_LIST_STORES) continue;
@@ -42,7 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
   // urls-meta.json に無い店舗ページ(後から足した店舗)と /gyms/list も載せる(2026-10-15・公開前チェック[6c])
   for (const p of [...Object.keys(stores()), "/gyms/list"]) {
-    if (um[p]) continue;
+    if (um[p] || isStoreHidden(p)) continue;
     entries.push({ url: `${BASE}${p}`, changeFrequency: "weekly", priority: 0.6 });
   }
   // エリア記事掲載ジムの詳細ページ(記事由来・/gyms/listed/)

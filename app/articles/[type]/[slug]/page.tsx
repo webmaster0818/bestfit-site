@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import StoreLink from "@/components/StoreLink";
+import { unlinkHiddenStores } from "@/lib/store-visibility";
 import { articleHtml, metaFor, urlMeta, brandPrice, brandPriceSlugs, areaArticleSiblings, areaArticleData, articleGyms, brands, stores, taxonomies, fit24Stores, brandSupplements, featurePathForTag, brandArticleForGymName } from "@/lib/data";
 
 // brand-price.json に料金データの無い 2026-10-15 新設のブランド記事
@@ -617,7 +619,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
           <h2 className="bf-h2 mb-3">{bsup.lead.title}</h2>
           <ul className="space-y-2 text-sm leading-7" style={{ color: "var(--bf-ink)" }}>
             {bsup.lead.items.map((it: string, i: number) => (
-              <li key={i} dangerouslySetInnerHTML={{ __html: "・" + it }} />
+              <li key={i} dangerouslySetInnerHTML={{ __html: "・" + unlinkHiddenStores(it) }} />
             ))}
           </ul>
         </section>
@@ -640,7 +642,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
       )}
       {body ? (
         <>
-          <ArticleEnhancer /><div className="article-body" dangerouslySetInnerHTML={{ __html: body }} />
+          <ArticleEnhancer /><div className="article-body" dangerouslySetInnerHTML={{ __html: unlinkHiddenStores(body) }} />
           {bsup && (
             <div className="mt-12">
               {bsup.sections.map((sec: any) => (
@@ -648,7 +650,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
                   <h2 className="bf-h2 mb-4">{sec.title}</h2>
                   <ul className="text-sm leading-8" style={{ color: "var(--bf-muted)" }}>
                     {sec.items.map((it: string, i: number) => (
-                      <li key={i} dangerouslySetInnerHTML={{ __html: "・" + it }} />
+                      <li key={i} dangerouslySetInnerHTML={{ __html: "・" + unlinkHiddenStores(it) }} />
                     ))}
                   </ul>
                 </section>
@@ -933,7 +935,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
                   <ul className="px-4 pb-4 flex flex-wrap gap-2">
                     {byPref[pref].map((st) => (
                       <li key={st.path}>
-                        <Link href={st.path} className="bf-chip-link">{st.name}{typeof st.rating === "number" ? ` ★${st.rating.toFixed(1)}` : ""}</Link>
+                        <StoreLink href={st.path} className="bf-chip-link">{st.name}{typeof st.rating === "number" ? ` ★${st.rating.toFixed(1)}` : ""}</StoreLink>
                       </li>
                     ))}
                   </ul>
@@ -968,7 +970,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
           <ul className="grid sm:grid-cols-2 gap-2 text-sm">
             {siblings.map((sib) => (
               <li key={sib.path}>
-                <Link href={sib.path} className="font-semibold hover:underline" style={{ color: "var(--bf-primary)" }}>{sib.name}</Link>
+                <StoreLink href={sib.path} className="font-semibold hover:underline" style={{ color: "var(--bf-primary)" }}>{sib.name}</StoreLink>
               </li>
             ))}
           </ul>

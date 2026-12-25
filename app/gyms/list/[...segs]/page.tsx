@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import StoreLink from "@/components/StoreLink";
+import { isStoreHidden } from "@/lib/store-visibility";
 import { listPaths, metaFor, resolveListPage, brands, refineLinks, listCanonicalMap, storeReviews, listSameAsParent, LIST_PAGE_UPDATED } from "@/lib/data";
 import { IcoSprite } from "@/components/Ico";
 import PageHero from "@/components/PageHero";
@@ -82,7 +84,7 @@ export default async function ListPage({ params }: { params: Promise<{ segs: str
         "@type": "ListItem",
         position: i + 1,
         name: `${b?.name || ""} ${s.name}`.trim(),
-        url: `https://fit-best.com${path}`,
+        ...(isStoreHidden(path) ? {} : { url: `https://fit-best.com${path}` }),
       };
     }),
   };
@@ -209,7 +211,7 @@ export default async function ListPage({ params }: { params: Promise<{ segs: str
           const activeCond = [labels.feature, labels.tag].filter(Boolean) as string[];
           const sortedFeats = [...featNames].sort((a, b) => (activeCond.includes(b) ? 1 : 0) - (activeCond.includes(a) ? 1 : 0));
           return (
-            <Link key={path} href={path} className="bf-card bf-card-hover group glc" data-lat={rev?.lat ?? undefined} data-lng={rev?.lng ?? undefined}>
+            <StoreLink as="div" key={path} href={path} className="bf-card bf-card-hover group glc" data-lat={rev?.lat ?? undefined} data-lng={rev?.lng ?? undefined}>
               {/* 軽量化(2026-11-08): class/styleはglobals.cssの.glc-*に集約・アイコンはSVGスプライト参照(表示内容・見た目は不変) */}
               <div className="glc-top">
                 <div className="min-w-0">
@@ -266,7 +268,7 @@ export default async function ListPage({ params }: { params: Promise<{ segs: str
                 </div>
               )}
               <span className="glc-arr"><svg className="glc-i" aria-hidden><use href="#bfi-chev" /></svg></span>
-            </Link>
+            </StoreLink>
           );
         })}
         {hits.length === 0 && (

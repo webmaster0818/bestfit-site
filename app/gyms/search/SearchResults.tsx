@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
+import StoreLink from "@/components/StoreLink";
 import { IcoYen, IcoChevron } from "@/components/Ico";
 import PageHero from "@/components/PageHero";
 
@@ -57,7 +58,7 @@ export default function SearchResults({ features, areas }: { features: Feature[]
       <div className="max-w-4xl mx-auto px-4 py-8">
       <div className="space-y-4">
         {hits.map((r) => (
-          <Link key={r.p} href={r.p} className="bf-card bf-card-hover p-5 block group relative">
+          <StoreLink as="div" key={r.p} href={r.p} className="bf-card bf-card-hover p-5 block group relative">
             <div className="flex items-start justify-between gap-3">
               <h2 className="font-extrabold text-lg group-hover:underline" style={{ color: "var(--bf-primary)" }}>
                 {r.b} {r.n}
@@ -73,7 +74,7 @@ export default function SearchResults({ features, areas }: { features: Feature[]
               {r.f.slice(0, 6).map((f) => fname(f) && <span key={f} className="bf-chip">{fname(f)}</span>)}
             </p>
             <span className="absolute bottom-4 right-4 w-7 h-7 rounded-full flex items-center justify-center text-white text-sm group-hover:translate-x-0.5 transition-transform" style={{ background: "var(--bf-primary)" }}><IcoChevron /></span>
-          </Link>
+          </StoreLink>
         ))}
         {loaded && hits.length === 0 && (
           <div className="bf-card p-8 text-center">
