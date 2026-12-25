@@ -7,7 +7,9 @@ import sys, os, csv, json
 from collections import Counter
 sys.path.insert(0, os.path.dirname(__file__))
 from common import ROOT
-G = os.path.join(ROOT, "docs/verify-2026/redo/g3"); n = sys.argv[1]; B = sys.argv[2:]
+G1 = "--g1" in sys.argv
+if G1: sys.argv.remove("--g1")
+G = os.path.join(ROOT, "docs/verify-2026/redo/g1" if G1 else "docs/verify-2026/redo/g3"); n = sys.argv[1]; B = sys.argv[2:]
 rows = []; st = []; H = None
 for b in B:
     R = list(csv.reader(open(f"{G}/{b}.csv", encoding="utf-8-sig"))); H = R[0]; rows += R[1:]

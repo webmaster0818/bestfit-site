@@ -13,7 +13,10 @@ import sys, os, re, csv, json, unicodedata
 sys.path.insert(0, os.path.dirname(__file__))
 from common import *
 from shortval import short_pay, short_text, short_where
-D = "2026-12-25"; OUT = os.path.join(ROOT, "docs/verify-2026/redo/g3"); OFF = os.path.join(ROOT, "docs/verify-2026/official3")
+G1 = "--g1" in sys.argv  # 区分①のやり直し：official1/<brand>.json → redo/g1/<brand>.csv（③のファイルと混ぜない）
+if G1: sys.argv.remove("--g1")
+D = "2026-12-25"; OUT = os.path.join(ROOT, "docs/verify-2026/redo/g1" if G1 else "docs/verify-2026/redo/g3"); OFF = os.path.join(ROOT, "docs/verify-2026/official1" if G1 else "docs/verify-2026/official3")
+os.makedirs(OUT, exist_ok=True)
 S = stores()
 PM = {}
 for v in S.values():
@@ -115,7 +118,9 @@ if os.path.exists(_af):
     for _r in csv.DictReader(open(_af, encoding="utf-8-sig")): ASR[_r["店舗URL"]] = _r["メモ"]
 
 def run(brand):
+    global D
     O = json.load(open(os.path.join(OFF, brand + ".json"), encoding="utf-8")); C = O.get("common", {})
+    D = O.get("checked", "2026-12-25")  # 確認日＝公式を書き写した日（official*.json の "checked"）
     rows = []; cat = {}
     def add(p, item, ours, off, judge, fix, src, memo="", until=""):
         assert judge in ("一致", "不一致", "公式に記載なし", "当サイト未掲載", "照合できない", "修正案"), judge

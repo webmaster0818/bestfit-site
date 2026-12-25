@@ -12,7 +12,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import ROOT, text
 import unicodedata
 S = "/private/tmp/claude-501/s/998897644518/scratchpad"
-G = os.path.join(ROOT, "docs/verify-2026/redo/g3")
+G1 = "--g1" in sys.argv
+if G1: sys.argv.remove("--g1")
+G = os.path.join(ROOT, "docs/verify-2026/redo/g1" if G1 else "docs/verify-2026/redo/g3")
 def fn(u): return re.sub(r"[^A-Za-z0-9_-]", "_", re.sub(r"^https?://", "", u.split("#")[0]))
 IDX = {}
 for p in glob.glob(f"{S}/*/pages*/*.html"): IDX.setdefault(os.path.basename(p)[:-5], p)
@@ -51,7 +53,7 @@ def _walk(x):
     elif isinstance(x, list): [ _walk(v) for v in x ]
     elif isinstance(x, str):
         for u in re.findall(r"https?://[^\s\"'）)、，,|]+", x): URLMAP.setdefault(fn(u), u)
-for jf in glob.glob(os.path.join(ROOT, "docs/verify-2026/config/*.json")) + glob.glob(os.path.join(ROOT, "docs/verify-2026/official3/*.json")):
+for jf in glob.glob(os.path.join(ROOT, "docs/verify-2026/config/*.json")) + glob.glob(os.path.join(ROOT, "docs/verify-2026/official3/*.json")) + glob.glob(os.path.join(ROOT, "docs/verify-2026/official1/*.json")):
     try: _walk(json.load(open(jf, encoding="utf-8")))
     except Exception: pass
 def candidates(urls):
