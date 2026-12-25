@@ -46,12 +46,10 @@ const RENTAL_TYPES: { key: string; label: string }[] = [
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  const ps = Object.keys(stores())
-    .filter((p) => !isStoreHidden(p))
+  // 非公開の店舗も同じURLに「非公開の案内」だけのページを出す（Cloudflare Pages が削除済みページを最大1週間出し続けるため上書きする・12/25）
+  return Object.keys(stores())
     .map((p) => p.split("/"))
     .map((seg) => ({ brand: seg[2], store: seg[3] }));
-  // 全店舗を非公開にすると0件になり output: export のビルドが止まるため、中身の無い仮ページを1つだけ作る（notFound・postbuild.sh で削除）
-  return ps.length ? ps : [{ brand: "_hidden", store: "_hidden" }];
 }
 
 function pagePath(params: { brand: string; store: string }) {
@@ -68,8 +66,26 @@ function storeDesc(p: string, brandSlug: string) {
   return `${name}${addr}の料金プラン・体験・アクセス・設備をまとめた店舗ページです。近くのパーソナルジムとも比較できます。`;
 }
 
+const HIDDEN_TITLE = "このページは現在非公開です";
+
+function HiddenStorePage() {
+  return (
+    <div className="max-w-2xl mx-auto px-4 py-16 text-center">
+      <h1 className="text-xl font-bold mb-4">{HIDDEN_TITLE}</h1>
+      <p className="mb-8">このページは、掲載内容の確認のため、現在非公開にしています。</p>
+      <p className="flex flex-wrap justify-center gap-4">
+        <Link href="/" className="underline" style={{ color: "var(--bf-primary)" }}>トップページへ</Link>
+        <Link href="/gyms/list" className="underline" style={{ color: "var(--bf-primary)" }}>ジムを探す（一覧）へ</Link>
+      </p>
+    </div>
+  );
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ brand: string; store: string }> }): Promise<Metadata> {
   const prm = await params;
+  if (isStoreHidden(pagePath(prm))) {
+    return { title: HIDDEN_TITLE, description: "このページは、掲載内容の確認のため、現在非公開にしています。", robots: { index: false, follow: true }, openGraph: { title: HIDDEN_TITLE, description: "このページは、掲載内容の確認のため、現在非公開にしています。" } };
+  }
   const p = pagePath(prm);
   const m = metaFor(p);
   if (!m) return {};
@@ -98,7 +114,8 @@ const yen = (n: number | null | undefined) =>
 export default async function StorePage({ params }: { params: Promise<{ brand: string; store: string }> }) {
   const prm = await params;
   const p = pagePath(prm);
-  if (isStoreHidden(p) || !stores()[p]) notFound(); // 一時非公開(data/store-visibility.json)
+  if (isStoreHidden(p)) return <HiddenStorePage />; // 一時非公開(data/store-visibility.json)：店舗データは一切出さない
+  if (!stores()[p]) notFound();
   const s = stores()[p];
   const m = metaFor(p);
   const brand = Object.values(brands()).find((b) => b.slug.toLowerCase() === prm.brand.toLowerCase());
