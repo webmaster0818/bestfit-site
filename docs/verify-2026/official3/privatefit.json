@@ -1,0 +1,76 @@
+{
+ "brand": "privatefit",
+ "list_url": "https://raisepg.com/",
+ "common": {
+  "price_src": "https://raisepg.com/overview/",
+  "plans": [
+   {
+    "label": "プレミア会員 16,500円（税込）/月（オールタイム・無料セミパーソナルトレーニング通い放題）",
+    "count": null,
+    "minutes": null,
+    "price": 16500
+   },
+   {
+    "label": "ウエディングプラン 3ヵ月コース 55,000円（税込）（セミパーソナル、食事指導付き）",
+    "count": null,
+    "minutes": null,
+    "price": 55000
+   },
+   {
+    "label": "ウエディングプラン 6ヶ月コース 99,000円（税込）（セミパーソナル、食事指導付き）",
+    "count": null,
+    "minutes": null,
+    "price": 99000
+   },
+   {
+    "label": "ウエディングプラン ペア割 3ヵ月コース 99,000円（税込）",
+    "count": null,
+    "minutes": null,
+    "price": 99000
+   },
+   {
+    "label": "ウエディングプラン ペア割 6ヶ月コース 188,000円（税込）",
+    "count": null,
+    "minutes": null,
+    "price": 188000
+   }
+  ],
+  "plans_memo": "デイ会員・ナイト会員（各6,600円・無料セミパーソナルなし＝施設利用のみ）と法人プランは除いた。公式に都度払いのパーソナル料金（当サイトの5,500円／3,300円）の記載なし",
+  "fee": {
+   "text": "登録手数料/年会費 無料",
+   "prices": [
+    0
+   ]
+  },
+  "trial": {
+   "text": "セミパーソナル無料体験(60分)",
+   "prices": [
+    0
+   ],
+   "src": "https://raisepg.com/overview/"
+  },
+  "trial_src": "https://raisepg.com/overview/",
+  "payment": {
+   "text": "月会費：弊社の発行するサイトにてオンライン決済。決済方法は口座振替及びクレジットカード（カード名の記載なし）",
+   "kinds": [
+    "口座振替",
+    "クレジットカード"
+   ]
+  },
+  "payment_src": "https://raisepg.com/terms_of_servise/",
+  "rental": null,
+  "rental_src": "https://raisepg.com/equipment/"
+ },
+ "stores": {
+  "/gyms/privatefit/takamatsu": {
+   "src": "https://raisepg.com/",
+   "name": "Private Fit（プライベートフィット）",
+   "address": "高松市松縄町1003-7 レインボータウン2階",
+   "access": null,
+   "hours": "月曜日～土曜日・祝日 9：00～23：00／日曜日 9：00～18：00",
+   "closed": null,
+   "address_memo": "公式は「レインボータウン2階」。当サイトの「2F-C」の区画記号は公式に無い",
+   "access_memo": "公式に最寄駅・徒歩分数の記載なし"
+  }
+ }
+}

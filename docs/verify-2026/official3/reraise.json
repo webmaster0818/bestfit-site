@@ -1,0 +1,129 @@
+{
+ "brand": "reraise",
+ "list_url": "http://reraisepersonal.com/",
+ "common": {
+  "price_src": "http://reraisepersonal.com/",
+  "plans": [
+   {
+    "label": "クイックコース 月4回 19,000円（税込）（1回30分・利用期限1ヶ月）",
+    "count": 4,
+    "minutes": 30,
+    "price": 19000
+   },
+   {
+    "label": "クイックコース 月8回 35,000円（税込）（1回30分・利用期限1ヶ月）",
+    "count": 8,
+    "minutes": 30,
+    "price": 35000
+   },
+   {
+    "label": "クイックコース 月12回 55,000円（税込）（1回30分・利用期限1ヶ月）",
+    "count": 12,
+    "minutes": 30,
+    "price": 55000
+   },
+   {
+    "label": "スタンダードコース 月4回 35,000円（税込）（1回60分・利用期限1ヶ月）",
+    "count": 4,
+    "minutes": 60,
+    "price": 35000
+   },
+   {
+    "label": "スタンダードコース 月8回 65,000円（税込）（1回60分・利用期限1ヶ月）",
+    "count": 8,
+    "minutes": 60,
+    "price": 65000
+   },
+   {
+    "label": "スタンダードコース 月12回 95,000円（税込）（1回60分・利用期限1ヶ月）",
+    "count": 12,
+    "minutes": 60,
+    "price": 95000
+   },
+   {
+    "label": "ペア・出張コース 月4回 40,000円（税込）（1回60分・利用期限1ヶ月）",
+    "count": 4,
+    "minutes": 60,
+    "price": 40000
+   },
+   {
+    "label": "ペア・出張コース 月8回 80,000円（税込）（1回60分・利用期限1ヶ月）",
+    "count": 8,
+    "minutes": 60,
+    "price": 80000
+   },
+   {
+    "label": "ペア・出張コース 月12回 120,000円（税込）（1回60分・利用期限1ヶ月）",
+    "count": 12,
+    "minutes": 60,
+    "price": 120000
+   },
+   {
+    "label": "メンテナンスコース 月1回 30分 5,000円（税込）（食事サポートなし）",
+    "count": 1,
+    "minutes": 30,
+    "price": 5000
+   },
+   {
+    "label": "メンテナンスコース 月1回 60分 10,000円（税込）（食事サポートなし）",
+    "count": 1,
+    "minutes": 60,
+    "price": 10000
+   },
+   {
+    "label": "メンテナンスコース 月2回 30分 10,000円（税込）（食事サポートなし）",
+    "count": 2,
+    "minutes": 30,
+    "price": 10000
+   },
+   {
+    "label": "メンテナンスコース 月2回 60分 20,000円（税込）（食事サポートなし）",
+    "count": 2,
+    "minutes": 60,
+    "price": 20000
+   },
+   {
+    "label": "メンテナンスコース 月3回 30分 15,000円（税込）（食事サポートなし）",
+    "count": 3,
+    "minutes": 30,
+    "price": 15000
+   },
+   {
+    "label": "メンテナンスコース 月3回 60分 30,000円（税込）（食事サポートなし）",
+    "count": 3,
+    "minutes": 60,
+    "price": 30000
+   }
+  ],
+  "fee": {
+   "text": "通常入会金 20,000円（税込）。体験当日のご入会で入会金0円",
+   "prices": [
+    20000,
+    0
+   ]
+  },
+  "trial": {
+   "text": "初回体験トレーニング 2,500円（税込）",
+   "prices": [
+    2500
+   ],
+   "src": "http://reraisepersonal.com/"
+  },
+  "trial_src": "http://reraisepersonal.com/",
+  "payment": null,
+  "payment_src": "http://reraisepersonal.com/",
+  "rental": null,
+  "rental_src": "http://reraisepersonal.com/"
+ },
+ "stores": {
+  "/gyms/reraise/sapporo": {
+   "src": "http://reraisepersonal.com/",
+   "name": "美骨格パーソナルジム re:)Raise【リレイズ】札幌店",
+   "address": "北海道札幌市中央区南15条西7丁目2-11 ラフィナート山鼻102",
+   "access": "市電：静修学園前停留場から徒歩2分／地下鉄南北線：幌平橋駅から徒歩7分",
+   "hours": null,
+   "closed": null,
+   "hours_memo": "公式に営業時間・定休日の記載なし"
+  }
+ }
+}

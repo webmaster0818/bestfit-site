@@ -1,0 +1,76 @@
+{
+ "brand": "rashiku",
+ "list_url": "https://rashikukosugi.com/",
+ "common": {
+  "price_src": "https://rashikukosugi.com/",
+  "plans": [
+   {
+    "label": "5回お試しプログラム 33,000円（税込）（有効期間60日・初回75〜90分カウンセリング込み、2回目以降1回40分）",
+    "count": 5,
+    "minutes": null,
+    "price": 33000
+   },
+   {
+    "label": "36回おまとめ 296,820円（税込）（1回あたり8,245円・有効期間300日・1回40分）",
+    "count": 36,
+    "minutes": 40,
+    "price": 296820
+   },
+   {
+    "label": "月額コース 月2回 22,000円（税込）/月（1回40分）",
+    "count": 2,
+    "minutes": 40,
+    "price": 22000
+   },
+   {
+    "label": "月額コース 月4回 39,600円（税込）/月（1回40分）",
+    "count": 4,
+    "minutes": 40,
+    "price": 39600
+   },
+   {
+    "label": "月額コース 月5回 45,000円（税込）/月（1回40分）",
+    "count": 5,
+    "minutes": 40,
+    "price": 45000
+   },
+   {
+    "label": "月額コース 月6回 51,000円（税込）/月（1回40分）",
+    "count": 6,
+    "minutes": 40,
+    "price": 51000
+   }
+  ],
+  "fee": {
+   "text": "入会金 11,000円（税込）。平日12:00〜18:00を中心に通える方は本コース入会時の入会金が無料（0円）",
+   "prices": [
+    11000,
+    0
+   ]
+  },
+  "trial": {
+   "text": "1回体験 5,500円（税込）カウンセリング込み75〜90分",
+   "prices": [
+    5500
+   ],
+   "src": "https://rashikukosugi.com/"
+  },
+  "trial_src": "https://rashikukosugi.com/",
+  "payment": null,
+  "payment_src": "https://rashikukosugi.com/",
+  "payment_memo": "月額コースの条件に「カード自動決済」とあるのみ。よくある質問「支払い方法は何がありますか？」の回答は折りたたみ（hidden）で画面の文字に出ないため転記していない（HTML上の回答：体験・5回お試しは現金またはクレジットカード、月額コースはクレジットカード、おまとめは現金・クレジットカード・銀行振込）",
+  "rental": null,
+  "rental_src": "https://rashikukosugi.com/",
+  "rental_memo": "レンタルの記載なし（よくある質問の持ち物の回答は折りたたみで画面の文字に出ない。HTML上は「ウェアもご自身でご用意」）"
+ },
+ "stores": {
+  "/gyms/rashiku/musashikosugi": {
+   "src": "https://rashikukosugi.com/",
+   "name": "Rashiku",
+   "address": "神奈川県川崎市中原区小杉町3-260-9-101",
+   "access": "武蔵小杉駅 徒歩3分",
+   "hours": "8:00〜24:00",
+   "closed": "なし"
+  }
+ }
+}

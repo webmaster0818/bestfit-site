@@ -1,0 +1,74 @@
+{
+ "brand": "hangout",
+ "list_url": "https://hangout-diet.com/",
+ "common": {},
+ "stores": {
+  "/gyms/hangout/yokohama": {
+   "src": "https://hangout-diet.com/",
+   "name": "Hang out",
+   "name_memo": "公式は1店舗のみで「横浜店」の表記なし",
+   "address": "神奈川県横浜市神奈川区台町 1-10ルグラン台町501",
+   "access": "横浜駅から徒歩５分／神奈川駅から徒歩３分",
+   "access_memo": "公式は「横浜駅から徒歩５分。神奈川駅から徒歩３分。」",
+   "hours": "月 9:00～22:00／水 15:00～22:00／木 15:00～22:00／金 9:00～19:00／土 9:00～22:00／日 9:00～19:00",
+   "closed": "火",
+   "hours_memo": "年末年始休業 2026年12月30日（水）～2027年1月3日（日）（公式のお知らせ）",
+   "price_src": "https://hangout-diet.com/service/",
+   "plans": [
+    {
+     "label": "ダイエットコース（16回/2ヶ月間・1回60分）176,000円（税込）",
+     "count": 16,
+     "minutes": 60,
+     "price": 176000,
+     "name_re": "^(?!.*美ボディ).*ダイエット"
+    },
+    {
+     "label": "美ボディメイクコース（16回/2ヶ月間・1回60分）176,000円（税込）",
+     "count": 16,
+     "minutes": 60,
+     "price": 176000,
+     "name_re": "美ボディ"
+    },
+    {
+     "label": "パーソナルトレーニングコース（月8プラン）61,600円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 61600
+    },
+    {
+     "label": "パーソナルトレーニングコース（月4プラン）35,200円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 35200
+    },
+    {
+     "label": "パーソナルトレーニングコース（月2プラン）19,800円（税込）",
+     "count": 2,
+     "minutes": null,
+     "price": 19800
+    }
+   ],
+   "plans_memo": "オンラインダイエットコース・オンライン美ボディメイクコース（各17,600円）はオンラインのため除いた",
+   "fee": null,
+   "fee_memo": "美ボディメイクコースの注記に「初期費用として入会時に入会金 +88,000円 /2ヵ月分」とあるが、入会金そのものの金額の記載なし",
+   "trial": {
+    "text": "体験コース（1回75分）5,500円（税込）",
+    "prices": [
+     5500
+    ],
+    "src": "https://hangout-diet.com/service/"
+   },
+   "trial_src": "https://hangout-diet.com/service/",
+   "payment": {
+    "text": "基本的なお支払方法はクレジットカード払い。お申し出があれば銀行振込など柔軟に対応",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込"
+    ],
+    "src": "https://hangout-diet.com/"
+   },
+   "rental": null,
+   "rental_memo": "レンタルの記載なし（体験コースは「手ぶらでのご来店もOK」「私服でもご参加いただけます」）"
+  }
+ }
+}

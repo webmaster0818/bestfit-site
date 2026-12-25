@@ -1,0 +1,2 @@
+﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
+/gyms/playgrand/motosumiyoshi,元住吉店,店舗の特定,神奈川県川崎市中原区木月1-30-31 清田ビル2F,,照合できない,,https://playgrand.jp/,,公式サイト playgrand.jp はトップ・/price/・/access/ とも本文を JavaScript で描画し、curl で得た HTML の画面の文字（text()）は記事一覧（PLAYGRAND JOURNAL）だけ。住所・料金・営業時間を画面の文字で照合できない。HTML 内の構造化データ（JSON-LD）には「PLAYGRAND 元住吉」木月1-30-31 清田ビル2F（当サイトと同じ）・月水木金土日 10:00〜22:00 があるが、画面の文字ではないため転記していない。robots.txt は許可（2026-12-25）,

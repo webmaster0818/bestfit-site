@@ -1,0 +1,43 @@
+{
+ "brand": "lore",
+ "list_url": "https://lore.tokyo/",
+ "common": {
+  "plans_memo": "公式サイトにコース料金の記載なし（体験2,200円のみ）。※LORE 自由が丘から10/17にコース料金を載せないよう依頼あり"
+ },
+ "stores": {
+  "/gyms/lore/jiyuugaoka": {
+   "src": "https://lore.tokyo/",
+   "price_src": "https://lore.tokyo/",
+   "trial_src": "https://lore.tokyo/",
+   "name_memo": "公式は「LORE Personal Training」の1店のみで、店名（自由が丘店）の表記なし",
+   "address": "東京都世田谷区奥沢5-41-8 ソルパティオ自由が丘101",
+   "access": "自由が丘駅 徒歩3分／奥沢駅 徒歩7分",
+   "hours": "平日 10:00〜22:30（最終受付21:00）／土日祝 10:00〜20:30（最終受付19:00）",
+   "closed": "不定休",
+   "plans": null,
+   "fee": {
+    "text": "入会金・事務手数料 無料",
+    "prices": [
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング & カウンセリング 90分 2,200円",
+    "prices": [
+     2200
+    ],
+    "src": "https://lore.tokyo/"
+   },
+   "payment": null,
+   "payment_src": "https://lore.tokyo/",
+   "rental": {
+    "text": "ウェア・タオル・ミネラルウォーター完備（料金の記載なし）。シューズの記載なし",
+    "items": {
+     "ウェア": "あり",
+     "タオル": "あり"
+    },
+    "src": "https://lore.tokyo/"
+   }
+  }
+ }
+}

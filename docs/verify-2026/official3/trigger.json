@@ -1,0 +1,83 @@
+{
+ "brand": "trigger",
+ "list_url": "https://trigger0301.com/#accses",
+ "common": {
+  "price_src": "https://trigger0301.com/#price",
+  "plans": [
+   {
+    "label": "50分コース 都度払い 10,000円",
+    "count": 1,
+    "minutes": 50,
+    "price": 10000,
+    "memo": "税込・税別の表記なし。25分コースは50分コースの半額"
+   },
+   {
+    "label": "50分コース 月4回コース 32,000円/月",
+    "count": 4,
+    "minutes": 50,
+    "price": 32000,
+    "memo": "税込・税別の表記なし。25分コースは50分コースの半額"
+   },
+   {
+    "label": "50分コース 月6回コース 48,000円/月",
+    "count": 6,
+    "minutes": 50,
+    "price": 48000,
+    "memo": "税込・税別の表記なし。25分コースは50分コースの半額"
+   },
+   {
+    "label": "50分コース 月8回コース 64,000円/月",
+    "count": 8,
+    "minutes": 50,
+    "price": 64000,
+    "memo": "税込・税別の表記なし。25分コースは50分コースの半額"
+   },
+   {
+    "label": "50分コース 6ヶ月集中コース（月8回）55,000円/月",
+    "count": 8,
+    "minutes": 50,
+    "price": 55000,
+    "memo": "税込・税別の表記なし。25分コースは50分コースの半額"
+   }
+  ],
+  "fee": {
+   "text": "入会金15,000円（税込／税別の表記なし）",
+   "prices": [
+    15000
+   ],
+   "memo": "税込・税別の表記なし"
+  },
+  "trial": null,
+  "trial_src": "https://trigger0301.com/#price",
+  "trial_memo": "初回体験（約60分）の案内はあるが料金は画面の文字に無い（「期間限定クーポン」の表示のみ）",
+  "payment": {
+   "text": "クレジットカード（スクエア決済）。※札幌駅のみ現金可能",
+   "kinds": [
+    "クレジットカード",
+    "現金"
+   ],
+   "src": "https://trigger0301.com/#faq"
+  },
+  "payment_src": "https://trigger0301.com/#faq",
+  "rental": {
+   "text": "ウェア・タオルは無料でお貸しします",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "無料"
+   },
+   "src": "https://trigger0301.com/"
+  },
+  "rental_src": "https://trigger0301.com/"
+ },
+ "stores": {
+  "/gyms/trigger/sapporo": {
+   "src": "https://trigger0301.com/#accses",
+   "name": "Relaxation Gym TRIGGER 札幌駅前店",
+   "address": "北海道札幌市北区北７条西５丁目6番地1 ストークマンション札幌 704号室",
+   "access": "札幌駅北口徒歩1分",
+   "hours": "10:00 - 22:00",
+   "closed": "不定休",
+   "address_memo": "公式の部屋番号は704号室（当サイトは702号室）。公式の店舗一覧は札幌駅前店・北24条店・麻生店（＋系列HODOKU）"
+  }
+ }
+}

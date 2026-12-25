@@ -1,0 +1,78 @@
+{
+ "brand": "pulse",
+ "list_url": "https://www.fit-studio-pulse.com/",
+ "common": {
+  "price_src": "https://www.fit-studio-pulse.com/price.html",
+  "plans": [
+   {
+    "label": "短期ボディメイク集中コース 143,100円（税込）（1回60分×16回）",
+    "count": 16,
+    "minutes": 60,
+    "price": 143100
+   },
+   {
+    "label": "５回チケットコース 42,000円（税込）（1回60分×5回）",
+    "count": 5,
+    "minutes": 60,
+    "price": 42000
+   },
+   {
+    "label": "11回チケットコース 88,000円（税込）（1回60分×11回）",
+    "count": 11,
+    "minutes": 60,
+    "price": 88000
+   },
+   {
+    "label": "有酸素コース 24,000円（税込）（1回30分×5回・有酸素トレーニングのみ）",
+    "count": 5,
+    "minutes": 30,
+    "price": 24000
+   },
+   {
+    "label": "ビジタートレーニング（入会金なし）30分 5,000円（税込）",
+    "count": 1,
+    "minutes": 30,
+    "price": 5000
+   },
+   {
+    "label": "ビジタートレーニング（入会金なし）60分 9,500円（税込）",
+    "count": 1,
+    "minutes": 60,
+    "price": 9500
+   }
+  ],
+  "fee": {
+   "text": "入会金11,000円（税込）。体験・カウンセリング当日の入会で入会金無料or各種コースに1セッションプラス",
+   "prices": [
+    11000,
+    0
+   ]
+  },
+  "trial": {
+   "text": "体験トレーニング60分 4,400円（税込）。SNS投稿で体験トレーニングが無料",
+   "prices": [
+    4400,
+    0
+   ],
+   "src": "https://www.fit-studio-pulse.com/price.html"
+  },
+  "trial_src": "https://www.fit-studio-pulse.com/price.html",
+  "payment": null,
+  "payment_src": "https://www.fit-studio-pulse.com/price.html",
+  "rental": null,
+  "rental_src": "https://www.fit-studio-pulse.com/price.html"
+ },
+ "stores": {
+  "/gyms/pulse/yokohama": {
+   "src": "https://www.fit-studio-pulse.com/",
+   "name": "FIT STUDIO PULSE",
+   "address": "神奈川県横浜市港北区菊名4-2-8 菊名ビル２階",
+   "access": null,
+   "hours": null,
+   "closed": null,
+   "access_memo": "公式に最寄駅・徒歩分数の記載なし（/access.html は住所・電話・LINE・Instagramのみ）",
+   "hours_memo": "公式に営業時間の記載なし",
+   "address_memo": "/access.html は「菊名4-2-8　2F」（ビル名なし）"
+  }
+ }
+}

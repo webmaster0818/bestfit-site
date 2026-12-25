@@ -1,0 +1,80 @@
+{
+ "brand": "rinorise",
+ "list_url": "https://www.rino-rise.com/",
+ "common": {
+  "price_src": "https://www.rino-rise.com/price/",
+  "plans": [
+   {
+    "label": "ダイエットコース 16万円（税込）（週1〜2回／50分／合計16回）",
+    "count": 16,
+    "minutes": 50,
+    "price": 160000
+   },
+   {
+    "label": "筋⾁UPコース 27万円（税込）（週2〜3回／60分／合計24回）",
+    "count": 24,
+    "minutes": 60,
+    "price": 270000
+   },
+   {
+    "label": "ブライダルコース 18万円（税込）（週2回／60分／合計16回）",
+    "count": 16,
+    "minutes": 60,
+    "price": 180000
+   },
+   {
+    "label": "健康維持コース 9万円（税込）（週1回／50分／合計8回）",
+    "count": 8,
+    "minutes": 50,
+    "price": 90000
+   },
+   {
+    "label": "⾼齢者コース 5万円（税込）（週1回／30分／合計8回）",
+    "count": 8,
+    "minutes": 30,
+    "price": 50000
+   }
+  ],
+  "plans_memo": "ボディメンテナンスコース（ストレッチ・マッサージ1回5,000円）・LINEお食事サポートは除いた",
+  "fee": null,
+  "fee_memo": "公式に入会金の記載なし（ご継続割引：更新の際1万円OFF）",
+  "trial": {
+   "text": "体験トレーニング30分3,000円（カウンセリング込み）。当日のご入会者様に限り体験費用をキャッシュバック",
+   "prices": [
+    3000,
+    0
+   ],
+   "src": "https://www.rino-rise.com/price/"
+  },
+  "trial_src": "https://www.rino-rise.com/price/",
+  "payment": {
+   "text": "現金、クレジットカード払い、PayPay、銀行振込（カード名の記載なし）",
+   "kinds": [
+    "現金",
+    "クレジットカード",
+    "PayPay",
+    "銀行振込"
+   ]
+  },
+  "payment_src": "https://www.rino-rise.com/faq/",
+  "rental": {
+   "text": "入会特典：トレーニングウェア・スポーツタオル・バスタオル・アミノ酸ドリンク・天然水がご自由にご利用OK（体験もウェア、タオル付き）",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "無料"
+   }
+  },
+  "rental_src": "https://www.rino-rise.com/price/"
+ },
+ "stores": {
+  "/gyms/rinorise/yokohama": {
+   "src": "https://www.rino-rise.com/",
+   "name": "RinoRise",
+   "address": "神奈川県横浜市西区伊勢町3-133-32 Isecho Nest 1F",
+   "access": "戸部駅から徒歩6分",
+   "hours": "9:00〜23:00（最終受付：22:00）※コースによって営業時間が異なります。",
+   "closed": null,
+   "hours_memo": "公式に定休日の記載なし"
+  }
+ }
+}

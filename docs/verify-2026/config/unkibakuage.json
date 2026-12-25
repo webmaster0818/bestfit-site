@@ -1,0 +1,15 @@
+{
+ "brand": "unkibakuage",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/unkibakuage/yokohama": ""
+ },
+ "extra": [],
+ "list_url": "",
+ "skip_unmatched": false,
+ "note": "2026-12-25作成。公式サイトを特定できない：「運気爆上げジム 横浜」「台町13-20 カーサブランカ」の検索とドメイン推測（unkibakuage.com 等）で、店名「運気爆上げジムって」と当サイトの住所が一致する公式ページが見つからない",
+ "memo": {
+  "nostore": "公式サイトを特定できない（2026-12-25）"
+ },
+ "require_addr": true
+}

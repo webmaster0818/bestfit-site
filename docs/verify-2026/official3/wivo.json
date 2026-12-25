@@ -1,0 +1,48 @@
+{
+ "brand": "wivo",
+ "list_url": "https://wivo-c.com/",
+ "common": {
+  "price_src": "https://wivo-c.com/price/",
+  "plans": [],
+  "plans_unlisted": "公式の料金ページ（/price/）にコース名・時間・回数はあるが金額の表示が無い（2026-12-25）",
+  "fee": {
+   "text": "パーソナルトレーニングは入会金不要（年会員コースは入会費あり・金額の表示なし）",
+   "prices": [
+    0
+   ]
+  },
+  "trial": {
+   "text": "60分体験レッスン5,000円（ダイエットコースのプランを選ぶと体験レッスン料をキャッシュバック）",
+   "prices": [
+    5000,
+    0
+   ],
+   "src": "https://wivo-c.com/trial/"
+  },
+  "trial_src": "https://wivo-c.com/trial/",
+  "payment": {
+   "text": "現金・カード・PAYPAY。月額制はカード引き落とし。姿勢改善コース・ダイエットコースは銀行振込",
+   "kinds": [
+    "現金",
+    "クレジットカード",
+    "PayPay",
+    "銀行振込"
+   ],
+   "src": "https://wivo-c.com/company/"
+  },
+  "payment_src": "https://wivo-c.com/company/",
+  "rental": null,
+  "rental_src": "https://wivo-c.com/company/"
+ },
+ "stores": {
+  "/gyms/wivo/higashiyamakoeneki": {
+   "src": "https://wivo-c.com/company/",
+   "name": "wivo conditioning",
+   "address": "愛知県名古屋市千種区東山通５丁目113番地オークラビル2階",
+   "hours": "7:00～22:00",
+   "hours_memo": "公式の表記：7:00～22:00（受付時間9:30～21:00）",
+   "closed": "不定休",
+   "access": "地下鉄東山線「東山公園駅」4番出口徒歩30秒"
+  }
+ }
+}

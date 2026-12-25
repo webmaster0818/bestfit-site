@@ -5,9 +5,11 @@
   "/gyms/highlight/sendai": "https://highlight-sendai.com/access/odawara/"
  },
  "extra": [
-  "https://highlight-sendai.com/menu/"
+  "https://highlight-sendai.com/menu/",
+  "https://highlight-sendai.com/access/",
+  "https://highlight-sendai.com/%e7%89%b9%e5%ae%9a%e5%95%86%e5%8f%96%e5%bc%95%e6%b3%95%e3%81%ab%e5%9f%ba%e3%81%a5%e3%81%8f%e8%a1%a8%e8%a8%98/"
  ],
- "list_url": "https://highlight-sendai.com/",
+ "list_url": "https://highlight-sendai.com/access/",
  "skip_unmatched": true,
  "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
  "store_memo": {

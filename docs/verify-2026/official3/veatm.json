@@ -1,0 +1,117 @@
+{
+ "brand": "veatm",
+ "list_url": "https://gym.veatm.com/azabu/",
+ "common": {
+  "price_src": "https://gym.veatm.com/azabu/#price",
+  "plans": [
+   {
+    "label": "個室ルームのパーソナルトレーニング 月4回 50分 48,000円（税込）",
+    "count": 4,
+    "minutes": 50,
+    "price": 48000
+   },
+   {
+    "label": "個室ルームのパーソナルトレーニング 月8回 50分 92,000円（税込）",
+    "count": 8,
+    "minutes": 50,
+    "price": 92000
+   },
+   {
+    "label": "個室ルームのパーソナルトレーニング 月12回 50分 132,000円（税込）",
+    "count": 12,
+    "minutes": 50,
+    "price": 132000
+   },
+   {
+    "label": "VIPプラン（VIPルーム貸切）月2回 50分 59,500円（税込）",
+    "count": 2,
+    "minutes": 50,
+    "price": 59500
+   },
+   {
+    "label": "VIPプラン（VIPルーム貸切）月4回 50分 115,000円（税込）",
+    "count": 4,
+    "minutes": 50,
+    "price": 115000
+   },
+   {
+    "label": "VIPプラン（VIPルーム貸切）月8回 50分 220,000円（税込）",
+    "count": 8,
+    "minutes": 50,
+    "price": 220000
+   },
+   {
+    "label": "VIPプラン（VIPルーム貸切）月12回 50分 316,800円（税込）",
+    "count": 12,
+    "minutes": 50,
+    "price": 316800
+   },
+   {
+    "label": "選手育成プラン（コンテスト出場者限定）チケット1枚 8,800円（税込・50分/回）",
+    "count": 1,
+    "minutes": 50,
+    "price": 8800
+   },
+   {
+    "label": "選手育成プラン（コンテスト出場者限定）チケット4枚 33,200円（税込・50分/回）",
+    "count": 4,
+    "minutes": 50,
+    "price": 33200
+   },
+   {
+    "label": "選手育成プラン（コンテスト出場者限定）チケット8枚 58,000円（税込・50分/回）",
+    "count": 8,
+    "minutes": 50,
+    "price": 58000
+   }
+  ],
+  "plans_memo": "トレーナー指名料1,100円/1セッションが別途",
+  "fee": {
+   "text": "入会金33,000円（税込）",
+   "prices": [
+    33000
+   ]
+  },
+  "trial": {
+   "text": "カウンセリング＆体験トレーニング60分：スタンダードルーム3,300円・VIPルーム5,500円（税込）",
+   "prices": [
+    3300,
+    5500
+   ],
+   "src": "https://gym.veatm.com/azabu/#price"
+  },
+  "trial_src": "https://gym.veatm.com/azabu/#price",
+  "payment": {
+   "text": "カード決済・現金決済・口座振替（月会費はカード決済、都度利用はカード・現金）",
+   "kinds": [
+    "クレジットカード",
+    "現金",
+    "口座振替"
+   ],
+   "src": "https://gym.veatm.com/azabu/commercial-law"
+  },
+  "payment_src": "https://gym.veatm.com/azabu/commercial-law",
+  "rental": {
+   "text": "ウェア一式（上下・靴下）、シューズ、フェイスタオル、シャワー＆バスタオルセット等が無料（体験も無料レンタル）",
+   "items": {
+    "ウェア": "無料",
+    "シューズ": "無料",
+    "タオル": "無料"
+   },
+   "src": "https://gym.veatm.com/azabu/#faq"
+  },
+  "rental_src": "https://gym.veatm.com/azabu/#faq"
+ },
+ "stores": {
+  "/gyms/veatm/azabujuban": {
+   "src": "https://gym.veatm.com/azabu/",
+   "name": "VEATM GYM AZABU",
+   "address": "東京都港区麻布十番2-13-11 リバーレ麻布十番ビルB1F",
+   "hours": "10:00～22:00",
+   "hours_memo": "スタッフアワー 10:00～19:00",
+   "closed": null,
+   "access": null,
+   "access_memo": "公式のアクセス欄は地図のみで最寄駅・徒歩分の文字なし"
+  }
+ }
+}

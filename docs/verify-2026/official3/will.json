@@ -1,0 +1,110 @@
+{
+ "brand": "will",
+ "list_url": "https://will-pg.com/",
+ "common": {
+  "price_src": "https://will-pg.com/menu-price/",
+  "plans": [
+   {
+    "label": "ダイエットコース 2ヶ月コース トレーニング16回（55分・食事サポート付き）248,000円（税込）",
+    "count": 16,
+    "minutes": 55,
+    "price": 248000
+   },
+   {
+    "label": "ダイエットコース 3ヶ月コース トレーニング24回（55分・食事サポート付き）348,000円（税込）",
+    "count": 24,
+    "minutes": 55,
+    "price": 348000
+   },
+   {
+    "label": "ダイエットコース 5ヶ月コース トレーニング40回（55分・食事サポート付き）548,000円（税込）",
+    "count": 40,
+    "minutes": 55,
+    "price": 548000
+   },
+   {
+    "label": "月額コース 月4回（1回55分・食事サポートなし）38,000円（税込）",
+    "count": 4,
+    "minutes": 55,
+    "price": 38000
+   },
+   {
+    "label": "月額コース 月6回（1回55分・食事サポートなし）54,000円（税込）",
+    "count": 6,
+    "minutes": 55,
+    "price": 54000
+   },
+   {
+    "label": "月額コース 月8回（1回55分・食事サポートなし）68,000円（税込）",
+    "count": 8,
+    "minutes": 55,
+    "price": 68000
+   },
+   {
+    "label": "チケットコース 通常チケット 5回×55分 55,000円（税込・有効期限1年）",
+    "count": 5,
+    "minutes": 55,
+    "price": 55000
+   },
+   {
+    "label": "チケットコース 通常チケット 5回×85分 77,000円（税込・有効期限1年）",
+    "count": 5,
+    "minutes": 85,
+    "price": 77000
+   },
+   {
+    "label": "チケットコース ペアチケット（2名1組・1人あたり） 5回×55分 33,000円（税込・有効期限1年）",
+    "count": 5,
+    "minutes": 55,
+    "price": 33000
+   },
+   {
+    "label": "チケットコース ペアチケット（2名1組・1人あたり） 5回×85分 48,000円（税込・有効期限1年）",
+    "count": 5,
+    "minutes": 85,
+    "price": 48000
+   }
+  ],
+  "plans_memo": "ピラティスコース（5回チケット44,000円）は除外",
+  "fee": {
+   "text": "入会金22,000円（税込）。体験当日のご入会でダイエットコースは無料、月額・チケットコースは11,000円",
+   "prices": [
+    22000,
+    11000,
+    0
+   ]
+  },
+  "trial": {
+   "text": "体験トレーニング5,500円（税込）（ピラティス体験は3,300円）",
+   "prices": [
+    5500
+   ],
+   "src": "https://will-pg.com/menu-price/"
+  },
+  "trial_src": "https://will-pg.com/menu-price/",
+  "payment": null,
+  "payment_src": "https://will-pg.com/faq/",
+  "payment_memo": "支払い方法の記載はFAQの折りたたみ（非表示要素）内のみ",
+  "rental": {
+   "text": "ウェア・タオルの無料レンタルあり",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "無料"
+   },
+   "src": "https://will-pg.com/facility-flow/"
+  },
+  "rental_src": "https://will-pg.com/facility-flow/"
+ },
+ "stores": {
+  "/gyms/will/befu": {
+   "src": "https://will-pg.com/company/",
+   "name": "Privategym WiLL",
+   "address": "福岡市城南区別府3-3-14 第2三勇ビル201",
+   "hours": null,
+   "closed": null,
+   "hours_memo": "公式に営業時間・定休日の記載なし",
+   "access": "地下鉄七隈線「別府駅」で、駅から徒歩1分",
+   "address_memo": "FAQの表記は「福岡県福岡市城南区別府3丁目3-14 第2三勇ビル2F」"
+  }
+ }
+}

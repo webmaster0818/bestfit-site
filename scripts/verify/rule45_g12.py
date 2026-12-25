@@ -11,6 +11,7 @@ import os, re, csv, glob, sys
 from collections import Counter
 sys.path.insert(0, os.path.dirname(__file__))
 from common import ROOT
+from shortval import short_pay
 import unicodedata
 def nf(s): return unicodedata.normalize("NFKC", s or "")
 V = os.path.join(ROOT, "docs/verify-2026")
@@ -79,7 +80,7 @@ for f, g in srcs:
                 if ex: why.append("公式に記載が無い手段：" + "・".join(ex))
                 if cond: why.append("公式はクレジットカードの使える範囲に条件あり")
                 if not why: why.append("元の判定が不一致")
-                out.append(base + ["支払い方法", ours.replace("\n", " "), off, j, "不一致", f"支払い方法の欄を公式の内容に丸ごと差し替える：{concise(off)}", r.get("出典URL", ""), r.get("確認日", ""), "／".join(why) + "（条件・カード名は公式の記載どおり。公式に無いカード名は載せない）"])
+                out.append(base + ["支払い方法", ours.replace("\n", " "), off, j, "不一致", f"支払い方法を「{short_pay(off)}」に直す", r.get("出典URL", ""), r.get("確認日", ""), "／".join(why) + "（公式に無いカード名は載せない。公式の文章は「公式の値」の欄）"])
 os.makedirs(os.path.join(V, "redo"), exist_ok=True)
 with open(os.path.join(V, "redo/rule45-g12.csv"), "w", newline="", encoding="utf-8-sig") as fo:
     w = csv.writer(fo, lineterminator="\n"); w.writerow(H); w.writerows(out)

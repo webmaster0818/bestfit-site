@@ -1,0 +1,105 @@
+{
+ "brand": "lifetime",
+ "list_url": "https://gym-lifetime.com/store/",
+ "common": {},
+ "stores": {
+  "/gyms/lifetime/takamatsu": {
+   "src": "https://gym-lifetime.com/store/",
+   "price_src": "https://gym-lifetime.com/course/",
+   "trial_src": "https://gym-lifetime.com/",
+   "name_memo": "公式は「LIFE TIME」の1店のみで、店名（高松店）の表記なし",
+   "address": "香川県高松市今里町1丁目8-11",
+   "access": "",
+   "access_memo": "公式の店舗概要に最寄駅の記載なし（地図のみ）",
+   "hours": "9:00〜22:30",
+   "closed": "日曜",
+   "plans": [
+    {
+     "label": "ボディメイクコース（120分・月8回・食事管理付き）1か月 140,000円（税込・個人）",
+     "count": 8,
+     "minutes": 120,
+     "price": 140000
+    },
+    {
+     "label": "ボディメイクコース（120分・月8回・食事管理付き）2か月 240,000円（税込・個人）",
+     "count": 16,
+     "minutes": 120,
+     "price": 240000
+    },
+    {
+     "label": "ボディメイクコース（120分・月8回・食事管理付き）3か月 330,000円（税込・個人）",
+     "count": 24,
+     "minutes": 120,
+     "price": 330000
+    },
+    {
+     "label": "ボディメイクコース（60分・月8回・食事管理付き）2か月 165,000円（税込・個人）",
+     "count": 16,
+     "minutes": 60,
+     "price": 165000
+    },
+    {
+     "label": "ボディメイクコース（60分・月8回・食事管理付き）3か月 231,000円（税込・個人）",
+     "count": 24,
+     "minutes": 60,
+     "price": 231000
+    },
+    {
+     "label": "ボディキープコース（コース修了者のみ）月4回 36,000円（税込・個人）",
+     "count": 4,
+     "minutes": null,
+     "price": 36000
+    },
+    {
+     "label": "ボディキープコース（コース修了者のみ）月8回 66,000円（税込・個人）",
+     "count": 8,
+     "minutes": null,
+     "price": 66000
+    },
+    {
+     "label": "月極コース 月4回 46,000円（入会金15,000円）（税込・個人）",
+     "count": 4,
+     "minutes": null,
+     "price": 46000
+    },
+    {
+     "label": "月極コース 月8回 87,000円（入会金15,000円）（税込・個人）",
+     "count": 8,
+     "minutes": null,
+     "price": 87000
+    },
+    {
+     "label": "単発トレーニング（コース修了者のみ）13,000円（税込・個人）",
+     "count": 1,
+     "minutes": null,
+     "price": 13000
+    }
+   ],
+   "fee": {
+    "text": "入会金15,000円（月極コース・テニスフィットネスの欄に記載）。ボディメイクコースの欄に入会金の記載なし",
+    "prices": [
+     15000
+    ],
+    "memo": "入会金は月極コース・テニスフィットネスの表にだけある。ボディメイクコースに入会金がかかるかは公式に記載なし"
+   },
+   "trial": {
+    "text": "体験 120分5,000円（体験料はご入会時にご返金）",
+    "prices": [
+     5000,
+     0
+    ],
+    "src": "https://gym-lifetime.com/"
+   },
+   "payment": null,
+   "payment_src": "https://gym-lifetime.com/course/",
+   "rental": {
+    "text": "ウェア・タオル・アメニティをすべて用意（※シューズはご持参ください）。料金の記載なし",
+    "items": {
+     "ウェア": "あり",
+     "タオル": "あり"
+    },
+    "src": "https://gym-lifetime.com/"
+   }
+  }
+ }
+}

@@ -12,6 +12,7 @@ docs/verify-2026/official3/<brand>.json に保存。このスクリプトはそ�
 import sys, os, re, csv, json, unicodedata
 sys.path.insert(0, os.path.dirname(__file__))
 from common import *
+from shortval import short_pay, short_text, short_where
 D = "2026-12-25"; OUT = os.path.join(ROOT, "docs/verify-2026/redo/g3"); OFF = os.path.join(ROOT, "docs/verify-2026/official3")
 S = stores()
 PM = {}
@@ -118,6 +119,8 @@ def run(brand):
         assert judge in ("一致", "不一致", "公式に記載なし", "当サイト未掲載", "照合できない", "修正案"), judge
         if item.split("（")[0] in ("支払い方法", "体験", "入会金", "キャンペーン", "レンタル", "受付状況"): fix = concise(fix)
         elif item.startswith("料金"): fix = promo_strip(fix)
+        elif item in ("営業時間", "アクセス"):
+            fix = re.sub(r"「(.+)」", lambda m: "「" + short_where(m.group(1)) + "」", fix, count=1, flags=re.S)
         rows.append([p, S[p]["name"], item, ours, off, judge, fix, src, D if judge != "照合できない" else "", memo, until])
     for p in sorted(O["stores"]):
         o = O["stores"][p]; v = S[p]; src = o.get("src", "")
@@ -209,7 +212,7 @@ def run(brand):
                 add(p, "キャンペーン（条件つき料金）", "", q["label"], "当サイト未掲載", "料金表には入れない。載せるならキャンペーン欄に条件と一緒に書く", q.get("src", psrc), "モニター・学生限定・初回限定・期間限定などの条件つき価格", q.get("until", ""))
         # 受付状況など、公開時に載せる公式のお知らせ
         if o.get("notice"):
-            add(p, "受付状況（公開時に載せる）", "", o["notice"]["text"], "当サイト未掲載", "載せる：" + o["notice"]["text"] + f"（{D}確認）", o["notice"].get("src", src), "利用者に大事な情報")
+            add(p, "受付状況（公開時に載せる）", "", o["notice"]["text"], "当サイト未掲載", "載せる：" + short_text(o["notice"]["text"]) + f"（{D}確認）", o["notice"].get("src", src), "利用者に大事な情報")
         if plans is None: add(p, "料金プラン", "", "", "公式に記載なし", "", psrc, C.get("plans_memo", "")); 
         else:
             used = set()
@@ -243,24 +246,24 @@ def run(brand):
         if fee is None: add(p, "入会金", "・".join(f"{x:,}円" for x in uf) or "（記載なし）", "", "公式に記載なし", "", psrc)
         else:
             fp = set(fee.get("prices", []))
-            if not uf: add(p, "入会金", "（記載なし）", fee["text"], "当サイト未掲載", f"足す：{fee['text']}", psrc, fee.get("memo", ""))
+            if not uf: add(p, "入会金", "（記載なし）", fee["text"], "当サイト未掲載", f"足す：{short_text(fee['text'])}", psrc, fee.get("memo", ""))
             else:
                 ok = set(uf) <= fp
                 f0 = (fee.get("prices") or [None])[0]
                 if ok and f0 is not None and f0 not in uf:
                     add(p, "入会金", "・".join(f"{x:,}円" for x in uf), fee["text"], "不一致", fee.get("fix") or f"通常の{f0:,}円を主にし、条件付きの金額は添え書きにする", psrc, ("当サイトの値は条件付きの金額（通常は" + f"{f0:,}円）　" + fee.get("memo", "")).strip())
-                else: add(p, "入会金", "・".join(f"{x:,}円" for x in uf), fee["text"], "一致" if ok else "不一致", fee.get("fix", "") if ok else f"入会金を公式どおり（{fee['text']}）に直す", psrc, fee.get("memo", ""))
+                else: add(p, "入会金", "・".join(f"{x:,}円" for x in uf), fee["text"], "一致" if ok else "不一致", fee.get("fix", "") if ok else f"入会金を「{short_text(fee['text'])}」に直す", psrc, fee.get("memo", ""))
         # 体験
         tr = o.get("trial", C.get("trial"))
         ut = v.get("trialPlan1Price"); ut = int(ut) if ut is not None and str(ut).isdigit() else None
         if tr is None: add(p, "体験", f"{ut:,}円" if ut is not None else "（記載なし）", "", "公式に記載なし", "", C.get("trial_src", psrc))
-        elif ut is None: add(p, "体験", "（記載なし）", tr["text"], "当サイト未掲載", f"足す：{tr['text']}", tr.get("src", psrc))
+        elif ut is None: add(p, "体験", "（記載なし）", tr["text"], "当サイト未掲載", f"足す：{short_text(tr['text'])}", tr.get("src", psrc))
         else:
             tp = tr.get("prices", [tr.get("price")]); ok = ut in tp
             if ok and ut != tp[0]:
                 add(p, "体験", f"{ut:,}円", tr["text"], "不一致", (tr.get("fix") or f"通常の{tp[0]:,}円を主にし、条件付きの{ut:,}円は添え書きにする"), tr.get("src", psrc), ("当サイトの値は条件付きの金額（通常は" + f"{tp[0]:,}円）　" + tr.get("memo", "")).strip())
             else:
-                add(p, "体験", f"{ut:,}円", tr["text"], "一致" if ok else "不一致", tr.get("fix", "") if ok else f"体験料金を公式どおり（{tr['text']}）に直す", tr.get("src", psrc), tr.get("memo", ""))
+                add(p, "体験", f"{ut:,}円", tr["text"], "一致" if ok else "不一致", tr.get("fix", "") if ok else f"体験料金を「{short_text(tr['text'])}」に直す", tr.get("src", psrc), tr.get("memo", ""))
         # 支払い方法
         pay = o.get("payment", C.get("payment")); un = pay_names(v)
         if pay is None:
@@ -268,7 +271,7 @@ def run(brand):
             else: add(p, "支払い方法", "（記載なし）", "", "公式に記載なし", "", C.get("payment_src", psrc))
         else:
             po_, pu_ = set(pay["kinds"]), pay_norm(un)
-            if not un: add(p, "支払い方法", "（記載なし）", pay["text"], "当サイト未掲載", f"足す：{pay['text']}", pay.get("src", psrc))
+            if not un: add(p, "支払い方法", "（記載なし）", pay["text"], "当サイト未掲載", f"足す：{short_pay(pay['text'], pay.get('kinds'))}", pay.get("src", psrc))
             else:
                 extra = pu_ - po_
                 _bn = [n for n in un if nf(n) in CARDS or nf(n).lower() in ("visa", "mastercard", "jcb", "amex", "diners")]
@@ -276,8 +279,8 @@ def run(brand):
                 _pt = nf(pay["text"]).lower().replace(" ", "")
                 _bx = [n for n in _bn if not any(a in _pt for a in _al.get(nf(n).lower().replace(" ", "")[:4], [nf(n).lower()]))]
                 if _bx and not extra:
-                    add(p, "支払い方法", "・".join(un), pay["text"], "不一致", f"カード名（{'・'.join(_bx)}）を外し「クレジットカード」とする（公式どおり：{pay['text']}）", pay.get("src", psrc), "公式にカード名の記載なし"); _bx = "done"
-                if _bx != "done": add(p, "支払い方法", "・".join(un), pay["text"], "一致" if not extra else "不一致", "" if not extra else f"支払い方法を公式どおり（{pay['text']}）に直す", pay.get("src", psrc), ("公式に無い：" + "・".join(sorted(extra))) if extra else ("公式にはほかに " + "・".join(sorted(po_ - pu_)) if po_ - pu_ else "") )
+                    add(p, "支払い方法", "・".join(un), pay["text"], "不一致", f"支払い方法を「{short_pay(pay['text'], pay.get('kinds'))}」に直す（カード名 {'・'.join(_bx)} は公式に無い）", pay.get("src", psrc), "公式にカード名の記載なし"); _bx = "done"
+                if _bx != "done": add(p, "支払い方法", "・".join(un), pay["text"], "一致" if not extra else "不一致", "" if not extra else f"支払い方法を「{short_pay(pay['text'], pay.get('kinds'))}」に直す", pay.get("src", psrc), ("公式に無い：" + "・".join(sorted(extra))) if extra else ("公式にはほかに " + "・".join(sorted(po_ - pu_)) if po_ - pu_ else "") )
         # レンタル
         rn = o.get("rental", C.get("rental"))
         ur = {RENTAL.get(x["itemId"], x["itemId"]): RTYPE.get(x["type"], x["type"]) for x in v.get("rentalItems") or []}
@@ -289,7 +292,7 @@ def run(brand):
             else: add(p, "レンタル", us, rn["text"], "一致" if not bad else "不一致", "" if not bad else "レンタルを公式どおり（" + "・".join(f"{k}:{rn['items'][k]}" for k in bad) + "）に直す", rn.get("src", psrc))
         # キャンペーン
         cp = o.get("campaign", C.get("campaign"))
-        if cp: add(p, "キャンペーン", "", cp["text"], "当サイト未掲載", "通常価格を主にし、「" + cp["text"] + f"（{D}確認・" + (cp.get("until") or "期限の記載なし") + "）」を添える。期限を過ぎていたら載せない", cp.get("src", psrc), "", cp.get("until") or "期限の記載なし")
+        if cp: add(p, "キャンペーン", "", cp["text"], "当サイト未掲載", "通常価格を主にし、「" + short_text(cp["text"]) + f"（{D}確認・" + (cp.get("until") or "期限の記載なし") + "）」を添える。期限を過ぎていたら載せない", cp.get("src", psrc), "", cp.get("until") or "期限の記載なし")
         mine = [r for r in rows if r[0] == p]
         nm = sum(r[5] == "不一致" for r in mine)
         if o.get("hold"): hold.append(o["hold"])

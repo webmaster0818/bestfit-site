@@ -1,0 +1,145 @@
+{
+ "brand": "revon24",
+ "list_url": "https://beast-m.com/access/",
+ "common": {
+  "price_src": "https://beast-m.com/course/bodymake01/",
+  "plans": [
+   {
+    "label": "ボディメイク＆ダイエット 8回コース ショート 198,000円（税込）",
+    "count": 8,
+    "minutes": null,
+    "price": 198000
+   },
+   {
+    "label": "ボディメイク＆ダイエット 8回コース レギュラー 357,500円（税込）（レギュラーはペアで利用可能）",
+    "count": 8,
+    "minutes": null,
+    "price": 357500
+   },
+   {
+    "label": "ボディメイク＆ダイエット 12回コース ショート 275,000円（税込）",
+    "count": 12,
+    "minutes": null,
+    "price": 275000
+   },
+   {
+    "label": "ボディメイク＆ダイエット 12回コース レギュラー 511,500円（税込）（レギュラーはペアで利用可能）",
+    "count": 12,
+    "minutes": null,
+    "price": 511500
+   },
+   {
+    "label": "ボディメイク＆ダイエット 16回コース ショート 346,500円（税込）",
+    "count": 16,
+    "minutes": null,
+    "price": 346500
+   },
+   {
+    "label": "ボディメイク＆ダイエット 16回コース レギュラー 660,000円（税込）（レギュラーはペアで利用可能）",
+    "count": 16,
+    "minutes": null,
+    "price": 660000
+   },
+   {
+    "label": "ボディメイク＆ダイエット 24回コース ショート 495,000円（税込）",
+    "count": 24,
+    "minutes": null,
+    "price": 495000
+   },
+   {
+    "label": "ボディメイク＆ダイエット 24回コース レギュラー 965,600円（税込）（レギュラーはペアで利用可能）",
+    "count": 24,
+    "minutes": null,
+    "price": 965600
+   },
+   {
+    "label": "ビースト村山スペシャルサポートコース ショート 1,892,000円（税込）（1年間週1回）",
+    "count": null,
+    "minutes": null,
+    "price": 1892000
+   },
+   {
+    "label": "ビースト村山スペシャルサポートコース レギュラー 3,715,200（円の表記なし・税込）（1年間週1回）",
+    "count": null,
+    "minutes": null,
+    "price": 3715200
+   },
+   {
+    "label": "ビースト村山アルティメットサポートコース 7,138,000円（税込）（1年間週4枠）",
+    "count": null,
+    "minutes": null,
+    "price": 7138000
+   },
+   {
+    "label": "ボディメイク&ダイエットキッズ 16回コース 396,000円（税込）（中学生まで）",
+    "count": 16,
+    "minutes": null,
+    "price": 396000
+   },
+   {
+    "label": "ブライダル 24回コース 917,000円（税込）",
+    "count": 24,
+    "minutes": null,
+    "price": 917000
+   },
+   {
+    "label": "モニターコース 328,000円（税込）（毎月限定1～3名）",
+    "count": null,
+    "minutes": null,
+    "price": 328000
+   },
+   {
+    "label": "加圧ボディメイク 月会費28,600円（税込）（月4回・1回40分）",
+    "count": 4,
+    "minutes": 40,
+    "price": 28600
+   },
+   {
+    "label": "加圧ボディメイク60 月会費57,200円（税込）（月4回・1回80分）",
+    "count": 4,
+    "minutes": 80,
+    "price": 57200
+   }
+  ],
+  "plans_memo": "ボディメイク＆ダイエットのショート／レギュラーの違いと1回の時間は公式に記載なし。リンパマッサージ8回・加圧ボディメイク エグゼクティブ（加圧＆エステ）・VIP枠は除いた",
+  "fee": {
+   "text": "入会金は一人の登録毎に30,000円（初回のみ）",
+   "prices": [
+    30000
+   ]
+  },
+  "trial": {
+   "text": "ボディメイク＆ダイエット体験80分 11,000円（税込）。お一人様1回限り、当日のご入会は体験料をキャッシュバック。加圧体験45分 6,980円",
+   "prices": [
+    11000,
+    0
+   ],
+   "src": "https://beast-m.com/course/bodymake01/"
+  },
+  "trial_src": "https://beast-m.com/course/bodymake01/",
+  "payment": {
+   "text": "利用可能クレジットカード：各種クレジットカード",
+   "kinds": [
+    "クレジットカード"
+   ]
+  },
+  "payment_src": "https://beast-m.com/access/",
+  "rental": {
+   "text": "タオル貸し出し（料金の記載なし）・レンタルロッカー",
+   "items": {
+    "タオル": "あり"
+   }
+  },
+  "rental_src": "https://beast-m.com/access/"
+ },
+ "stores": {
+  "/gyms/revon24/gaienmae": {
+   "src": "https://beast-m.com/access/",
+   "name": "Revon 24",
+   "address": "東京都渋谷区神宮前２丁目５－４ SEIZAN外苑２０２",
+   "access": "東京メトロ銀座線、千代田線、半蔵門線：表参道 徒歩10分／東京メトロ銀座線：外苑前駅 徒歩4分",
+   "hours": "平日10：00～22：00／土日祝日11：30～20：30",
+   "closed": "火曜日、年末年始、その他"
+  }
+ }
+}

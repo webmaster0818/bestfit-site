@@ -5,8 +5,8 @@
   "/gyms/highness/nanba": "https://hqf.osaka/access/"
  },
  "extra": [
-  "https://hqf.osaka/course",
-  "https://hqf.osaka/course/"
+  "https://hqf.osaka/course/",
+  "https://hqf.osaka/"
  ],
  "list_url": "https://hqf.osaka/",
  "skip_unmatched": true,

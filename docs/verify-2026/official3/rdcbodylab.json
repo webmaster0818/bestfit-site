@@ -1,0 +1,94 @@
+{
+ "brand": "rdcbodylab",
+ "list_url": "https://bodylab.rdc-run.com/",
+ "common": {
+  "price_src": "https://bodylab.rdc-run.com/pages/feestructure",
+  "plans": [
+   {
+    "label": "スーパークイックコース 総額88,000円（税込）（8回/1ヶ月・有効期限50日）",
+    "count": 8,
+    "minutes": null,
+    "price": 88000
+   },
+   {
+    "label": "クイックコース 総額171,600円（税込）（16回/2ヶ月・有効期限90日）",
+    "count": 16,
+    "minutes": null,
+    "price": 171600
+   },
+   {
+    "label": "スタンダードコース 総額250,800円（税込）（24回/3ヶ月・有効期限120日）",
+    "count": 24,
+    "minutes": null,
+    "price": 250800
+   },
+   {
+    "label": "スペシャルボディメイクコース 総額325,600円（税込）（32回/4ヶ月・有効期限150日）",
+    "count": 32,
+    "minutes": null,
+    "price": 325600
+   },
+   {
+    "label": "月会員プラン トライ 19,800円（税込）（2回/月）",
+    "count": 2,
+    "minutes": null,
+    "price": 19800
+   },
+   {
+    "label": "月会員プラン ベーシック 37,400円（税込）（4回/月）",
+    "count": 4,
+    "minutes": null,
+    "price": 37400
+   },
+   {
+    "label": "月会員プラン レギュラー 月額70,400円（税込）（8回/月）",
+    "count": 8,
+    "minutes": null,
+    "price": 70400
+   }
+  ],
+  "plans_memo": "料金表にセッション時間の記載なし（サイトの標語「未来を変える60分」「CHANGE YOUR LIFE in 60min」のみ）。ボディケアの都度・月会員プランは除いた。スタンダード・スペシャル・ベーシック・レギュラーには[キャンペーン特典]トレーニング回数1〜2回追加付与",
+  "fee": {
+   "text": "入会金 20,000円（税込22,000円）。スタートキャンペーンで今なら入会金無料",
+   "prices": [
+    22000,
+    0
+   ]
+  },
+  "trial": null,
+  "trial_src": "https://bodylab.rdc-run.com/pages/counseling",
+  "trial_memo": "体験トレーニングの記載なし（トレーニングは60分の無料カウンセリングのみ）",
+  "payment": {
+   "text": "コースプラン：一括と分割。月会員プラン：クレジットカードのみ（毎月1日決済）。カード名の記載なし",
+   "kinds": [
+    "クレジットカード",
+    "分割・ローン"
+   ]
+  },
+  "payment_src": "https://bodylab.rdc-run.com/pages/feestructure",
+  "rental": {
+   "text": "ウェア・シューズの無料貸出（レンタルウェア・シューズ・ミネラルウォーター無料）",
+   "items": {
+    "ウェア": "無料",
+    "シューズ": "無料"
+   }
+  },
+  "rental_src": "https://bodylab.rdc-run.com/",
+  "campaign": {
+   "text": "スタートキャンペーン：今なら入会金無料（通常22,000円）。コースプラン・月会員プランはトレーニング回数追加付与",
+   "src": "https://bodylab.rdc-run.com/",
+   "until": null
+  }
+ },
+ "stores": {
+  "/gyms/rdcbodylab/meguro": {
+   "src": "https://bodylab.rdc-run.com/",
+   "name": "RDC BODY LAB 目黒店",
+   "address": "東京都目黒区目黒1-6-17 Daiwa目黒スクエア B1",
+   "access": null,
+   "hours": "平日：6時40分〜22時00分／休日：8時40分〜19時00分",
+   "closed": "火曜日",
+   "access_memo": "公式に最寄駅・徒歩分数の記載なし"
+  }
+ }
+}

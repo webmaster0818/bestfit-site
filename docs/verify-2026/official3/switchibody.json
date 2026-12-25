@@ -1,0 +1,96 @@
+{
+ "brand": "switchibody",
+ "list_url": "https://switchbody-dietgym.com/facility",
+ "common": {
+  "price_src": "https://switchbody-dietgym.com/price",
+  "plans": [
+   {
+    "label": "2週間トライアルコース 4回・2週間 29,800円（税込）",
+    "count": 4,
+    "minutes": null,
+    "price": 29800
+   },
+   {
+    "label": "シェイプアップコース 16回・2ヶ月間 158,400円（税込174,240円）",
+    "count": 16,
+    "minutes": null,
+    "price": 174240
+   },
+   {
+    "label": "シェイプアップコース 24回・3ヶ月間 232,320円（税込255,552円）",
+    "count": 24,
+    "minutes": null,
+    "price": 255552
+   },
+   {
+    "label": "シェイプアップコース 32回・4ヶ月間 302,720円（税込332,992円）",
+    "count": 32,
+    "minutes": null,
+    "price": 332992
+   },
+   {
+    "label": "ペアシェイプアップコース 16回・2ヶ月間 237,600円（税込261,360円）",
+    "count": 16,
+    "minutes": null,
+    "price": 261360
+   },
+   {
+    "label": "ペアシェイプアップコース 24回・3ヶ月間 348,480円（税込383,328円）",
+    "count": 24,
+    "minutes": null,
+    "price": 383328
+   },
+   {
+    "label": "ペアシェイプアップコース 32回・4ヶ月間 454,080円（税込499,488円）",
+    "count": 32,
+    "minutes": null,
+    "price": 499488
+   }
+  ],
+  "plans_memo": "1回の時間は画面の文字に無い（店舗ページの画像の説明文に「パーソナルトレーニング55分」）。サブスクコース（/womens-subsc-training）の金額は画面の文字に無い",
+  "fee": {
+   "text": "入会金・年会費なし",
+   "prices": [
+    0
+   ]
+  },
+  "trial": {
+   "text": "無料体験トレーニング（カウンセリング付き・ご新規様限定）",
+   "prices": [
+    0
+   ],
+   "src": "https://switchbody-dietgym.com/gymdetail02/"
+  },
+  "trial_src": "https://switchbody-dietgym.com/gymdetail02/",
+  "payment": {
+   "text": "分割払い（2分割〜最大36分割・毎月5日の引き落とし）。クレジットカード・お振込みは画像のみの表示",
+   "kinds": [
+    "分割・ローン"
+   ],
+   "src": "https://switchbody-dietgym.com/price",
+   "memo": "クレジットカード・お振込みは画像（alt）でのみ表示"
+  },
+  "payment_src": "https://switchbody-dietgym.com/price",
+  "rental": {
+   "text": "ウエア・タオルあり（ウェアは無料）。シューズはお預かり",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "あり"
+   },
+   "src": "https://switchbody-dietgym.com/gymdetail02/"
+  },
+  "rental_src": "https://switchbody-dietgym.com/gymdetail02/"
+ },
+ "stores": {
+  "/gyms/switchibody/okayama": {
+   "src": "https://switchbody-dietgym.com/gymdetail02/",
+   "name": "SWITCH BODY 岡山駅前店",
+   "hours": "10：00 ～ 22：00",
+   "address": "岡山県岡山市北区駅前町1-8-18 地下1階",
+   "closed": null,
+   "access": null,
+   "access_memo": "公式に最寄駅・徒歩分の記載なし",
+   "plans_memo": "2週間トライアルコースの金額が公式の中で食い違う：料金ページ（/price）は29,800円（税込）、岡山駅前店の店舗ページのQ&Aは「19,800円(税込)の費用以外は一切かかりません」（画像の説明文も19,800円）。料金ページの値を入れ、どちらを採るかは決めない"
+  }
+ }
+}

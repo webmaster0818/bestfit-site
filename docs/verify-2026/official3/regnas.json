@@ -1,0 +1,93 @@
+{
+ "brand": "regnas",
+ "list_url": "https://www.regnas-kusatsu.com/",
+ "common": {
+  "price_src": "https://www.regnas-kusatsu.com/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%96%99%E9%87%91/",
+  "plans": [
+   {
+    "label": "通常回数券 月４回 38,720円（税込）（有効期限2ヶ月）",
+    "count": 4,
+    "minutes": null,
+    "price": 38720
+   },
+   {
+    "label": "通常回数券 月８回 72,600円（税込）（有効期限2ヶ月）",
+    "count": 8,
+    "minutes": null,
+    "price": 72600
+   },
+   {
+    "label": "通常回数券 月12回 101,640円（税込）（有効期限2ヶ月）",
+    "count": 12,
+    "minutes": null,
+    "price": 101640
+   },
+   {
+    "label": "ダイエットコース 2ヶ月コース 186,340円（税込）",
+    "count": null,
+    "minutes": null,
+    "price": 186340
+   },
+   {
+    "label": "ダイエットコース 3ヶ月コース 264,000円（税込）",
+    "count": null,
+    "minutes": null,
+    "price": 264000
+   },
+   {
+    "label": "ダイエットコース 6ヶ月コース 501,600円（税込）",
+    "count": null,
+    "minutes": null,
+    "price": 501600
+   }
+  ],
+  "plans_memo": "セッション時間・ダイエットコースの回数の記載なし。セミパーソナル（2〜4名・都度60分）・トレーニングレンタル・整体・ハイパーナイフ・ストレッチは除いた",
+  "fee": {
+   "text": "入会金 初回のみ30,000円（税込33,000円）。別途、初回のみ事務手数料2,000円（税込2,200円）",
+   "prices": [
+    33000
+   ]
+  },
+  "trial": {
+   "text": "体験トレーニング 60分3,000円（税込3,300円）～（カウンセリング付随）",
+   "prices": [
+    3300
+   ],
+   "src": "https://www.regnas-kusatsu.com/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%96%99%E9%87%91/"
+  },
+  "trial_src": "https://www.regnas-kusatsu.com/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%96%99%E9%87%91/",
+  "payment": {
+   "text": "PayPayとクレジットカード決済（カードの種類はお問い合わせ）",
+   "kinds": [
+    "PayPay",
+    "クレジットカード"
+   ]
+  },
+  "payment_src": "https://www.regnas-kusatsu.com/%E5%BA%97%E8%88%97%E6%A1%88%E5%86%85/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F/",
+  "rental": {
+   "text": "レンタルウェア・タオル・シューズ 各100円（P会員は無料）",
+   "items": {
+    "ウェア": "有料",
+    "タオル": "有料",
+    "シューズ": "有料"
+   }
+  },
+  "rental_src": "https://www.regnas-kusatsu.com/%E5%BA%97%E8%88%97%E6%A1%88%E5%86%85/",
+  "campaign": {
+   "text": "REGNAS×Luu Stella コラボキャンペーン：パーソナルトレーニング4回＋カット＋ヘッドスパ or トリートメントで29,800円（税込）・先着10名",
+   "src": "https://www.regnas-kusatsu.com/%E3%82%B3%E3%83%A9%E3%83%9C%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3/",
+   "until": null,
+   "memo": "トップの新着情報に「2026.12.2 12月キャンペーン！今年最後の単発レッスン」もあるが内容（金額）の記載なし"
+  }
+ },
+ "stores": {
+  "/gyms/regnas/kusatsu": {
+   "src": "https://www.regnas-kusatsu.com/%E5%BA%97%E8%88%97%E6%A1%88%E5%86%85/",
+   "name": "REGNAS（レグナス）",
+   "address": "滋賀県草津市大路1-16-8 ラポート大路3F",
+   "access": "草津駅東口から徒歩5分",
+   "hours": "8:00 ～ 22:00（完全予約制）",
+   "closed": "不定休"
+  }
+ }
+}

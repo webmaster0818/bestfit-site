@@ -1,0 +1,113 @@
+{
+ "brand": "rise",
+ "list_url": "https://www.rise-personalgym.com/",
+ "common": {
+  "price_src": "https://www.rise-personalgym.com/course/",
+  "plans": [
+   {
+    "label": "短期集中2ヵ月コース ￥214,600-（1回 約￥13,400）",
+    "count": null,
+    "minutes": 60,
+    "price": 214600
+   },
+   {
+    "label": "短期集中3ヵ月コース ￥298,600-（1回 約￥12,400）",
+    "count": null,
+    "minutes": 60,
+    "price": 298600
+   },
+   {
+    "label": "短期集中4ヵ月コース ￥366,800-（1回 約￥11,500）",
+    "count": null,
+    "minutes": 60,
+    "price": 366800
+   },
+   {
+    "label": "4回サブスク ¥38,412-（1回 ￥9,602）",
+    "count": 4,
+    "minutes": 60,
+    "price": 38412
+   },
+   {
+    "label": "8回サブスク ¥72,556-（1回 ￥9,069）",
+    "count": 8,
+    "minutes": 60,
+    "price": 72556
+   },
+   {
+    "label": "利用無制限サブスク ¥127,500-",
+    "count": null,
+    "minutes": 60,
+    "price": 127500
+   },
+   {
+    "label": "回数券 Simple 4 ￥39,600-（1回 ￥9,800）",
+    "count": 4,
+    "minutes": 60,
+    "price": 39600
+   },
+   {
+    "label": "回数券 Active 8 ￥74,800-（1回 ￥9,350）",
+    "count": 8,
+    "minutes": 60,
+    "price": 74800
+   },
+   {
+    "label": "回数券 RISE 12 ￥105,600-（1回 ￥8,800）",
+    "count": 12,
+    "minutes": 60,
+    "price": 105600
+   },
+   {
+    "label": "ペアトレーニング ￥65,600",
+    "count": null,
+    "minutes": null,
+    "price": 65600
+   },
+   {
+    "label": "キッズ/学生/アスリートサポート ￥35,200",
+    "count": null,
+    "minutes": null,
+    "price": 35200
+   }
+  ],
+  "plans_memo": "税込/税別の表記なし。短期集中コースの回数は記載なし（1回あたりの目安のみ）。時間は「トレーニング時間は基本的に60分」の注記による",
+  "fee": {
+   "text": "入会金なし",
+   "prices": [
+    0
+   ]
+  },
+  "fee_src": "https://www.rise-personalgym.com/",
+  "trial": {
+   "text": "初回体験コース ￥5,500-",
+   "prices": [
+    5500
+   ],
+   "src": "https://www.rise-personalgym.com/course/"
+  },
+  "trial_src": "https://www.rise-personalgym.com/course/",
+  "payment": null,
+  "payment_src": "https://www.rise-personalgym.com/course/",
+  "rental": {
+   "text": "ウェア、シューズ、タオルなどのレンタル（各￥300）",
+   "items": {
+    "ウェア": "有料",
+    "シューズ": "有料",
+    "タオル": "有料"
+   }
+  },
+  "rental_src": "https://www.rise-personalgym.com/course/"
+ },
+ "stores": {
+  "/gyms/rise/nakameguro": {
+   "src": "https://www.rise-personalgym.com/shop/nakameguro/",
+   "name": "RISE personal training gym 中目黒店",
+   "address": "東京都目黒区東山1-4-13 ASA東山ビル6階",
+   "access": "中目黒駅 正面改札口より徒歩6分／池尻大橋駅 徒歩13分",
+   "hours": "7:00～23:00",
+   "closed": null,
+   "hours_memo": "公式に定休日の記載なし"
+  }
+ }
+}

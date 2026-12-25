@@ -1,0 +1,75 @@
+{
+ "brand": "lamuda",
+ "list_url": "https://lamuda.co/",
+ "common": {},
+ "stores": {
+  "/gyms/lamuda/utsunomiya": {
+   "src": "https://lamuda.co/access",
+   "price_src": "https://lamuda.co/course",
+   "trial_src": "https://lamuda.co/faq",
+   "name_memo": "公式は「LAMUDA Body Make Club」の1店のみで、店名（宇都宮店）の表記なし",
+   "address": "栃木県宇都宮市駅前通り3-4-5 U-SQUARE 8F",
+   "access": "",
+   "access_memo": "公式に最寄駅・徒歩分数の記載なし（「お客様専用駐車場をご用意」のみ）",
+   "hours": "月曜〜土曜 10:00〜23:00",
+   "closed": "日曜",
+   "plans": [
+    {
+     "label": "パーソナルトレーニング料金 1回（50分）6,600円（税込・税抜6,000円）※別途 年会費297,000円（税込）",
+     "count": 1,
+     "minutes": 50,
+     "price": 6600
+    },
+    {
+     "label": "女性限定 お弁当付きプラン（年会費・トレーニング15回分・お弁当MEALLAB 20食分）人数限定 399,800円（税込）※画像の表記",
+     "count": 15,
+     "minutes": null,
+     "price": 399800,
+     "memo": "価格は ladies-plan ページの画像（ladies-price_pc.png）のみ。16回目以降は1回6,000円(税抜)（本文）"
+    }
+   ],
+   "fee": {
+    "text": "年会費270,000円（税込297,000円）。全コース年会費制で、トレーニング初日に年会費と初回トレーニング料金を支払う。入会金の記載なし",
+    "prices": [
+     297000
+    ],
+    "memo": "公式は「入会金」ではなく「年会費」（1年間の食事管理・定期カウンセリング・測定を含む）"
+   },
+   "trial": {
+    "text": "無料体験トレーニング（1人あたり15～20分程度）・無料カウンセリング",
+    "prices": [
+     0
+    ],
+    "src": "https://lamuda.co/faq"
+   },
+   "payment": {
+    "text": "現金・銀行振込・クレジットカード・電子マネー・QRコード。分割はお客様のクレジットカードの分割払い（/course）",
+    "kinds": [
+     "現金",
+     "銀行振込",
+     "クレジットカード",
+     "電子マネー",
+     "QRコード"
+    ],
+    "src": "https://lamuda.co/course"
+   },
+   "rental": {
+    "text": "レンタルウェア+タオル（無料）・キープシューズ（無料・シューズの預かり）",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://lamuda.co/course"
+   },
+   "campaign": {
+    "text": "女性限定お弁当付きプラン：今ならオーガニックマルチミネラルビタミン2ヶ月分プレゼント（画像の表記）",
+    "src": "https://lamuda.co/ladies-plan",
+    "until": null
+   },
+   "notice": {
+    "text": "新規入会は概ね3カ月～1年待ち（2026年1月現在、全営業日が満員。無料カウンセリング・無料体験はweb予約の受付可能枠で受付）",
+    "src": "https://lamuda.co/info/20210828"
+   }
+  }
+ }
+}

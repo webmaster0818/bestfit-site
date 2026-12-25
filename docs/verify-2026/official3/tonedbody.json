@@ -1,0 +1,49 @@
+{
+ "brand": "tonedbody",
+ "list_url": "https://tonedbody-mie.crayonsite.net/",
+ "common": {
+  "price_src": "https://tonedbody-mie.crayonsite.net/p/2/",
+  "plans": [
+   {
+    "label": "Aプラン 月４回・1セッション60分 22,000円（税込）",
+    "count": 4,
+    "minutes": 60,
+    "price": 22000
+   },
+   {
+    "label": "Bプラン 月6回・1セッション60分 31,500円（税込）",
+    "count": 6,
+    "minutes": 60,
+    "price": 31500
+   },
+   {
+    "label": "Cプラン 月8回・1セッション60分 40,000円（税込）",
+    "count": 8,
+    "minutes": 60,
+    "price": 40000
+   }
+  ],
+  "plans_memo": "食事指導は全コース＋10,000円（オプション）",
+  "fee": null,
+  "trial": null,
+  "trial_src": "https://tonedbody-mie.crayonsite.net/p/2/",
+  "trial_memo": "「無料カウンセリング、体験トレーニング」の見出しのみで体験の料金の記載なし",
+  "payment": null,
+  "payment_src": "https://tonedbody-mie.crayonsite.net/",
+  "rental": null,
+  "rental_src": "https://tonedbody-mie.crayonsite.net/"
+ },
+ "stores": {
+  "/gyms/tonedbody/mie": {
+   "src": "https://tonedbody-mie.crayonsite.net/",
+   "name": "Toned body 三重",
+   "address": "三重県桑名郡木曽岬町田代201",
+   "address_memo": "公式の住所は木曽岬町田代201の1か所のみ。当サイトの西対海地270-2 は公式に無い（移転の告知は見当たらない）",
+   "hours": "8:00〜22:00",
+   "closed": null,
+   "hours_memo": "営業日：月，火，水、木，金，土（お客様のご希望に合わせて臨機応変に対応します）。定休日としての記載なし",
+   "access": null,
+   "access_memo": "公式に最寄駅の記載なし（/p/3/「駅など近くにはありません」「車社会の立地」）。無料駐車場あり"
+  }
+ }
+}

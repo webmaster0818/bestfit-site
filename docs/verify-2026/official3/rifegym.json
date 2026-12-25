@@ -1,0 +1,123 @@
+{
+ "brand": "rifegym",
+ "list_url": "https://ryoreha12.com/access/",
+ "common": {
+  "price_src": "https://ryoreha12.com/price/",
+  "plans": [
+   {
+    "label": "週1コース 48,000円/月（プロテイン付・1回60分・月4回）",
+    "count": 4,
+    "minutes": 60,
+    "price": 48000
+   },
+   {
+    "label": "週2コース 88,000円/月（プロテイン付・1回60分・月8回）",
+    "count": 8,
+    "minutes": 60,
+    "price": 88000
+   },
+   {
+    "label": "プレミアム月2コース（筋トレ+整体）38,000円/月（1回75分・月2回）",
+    "count": 2,
+    "minutes": 75,
+    "price": 38000
+   },
+   {
+    "label": "都度利用（筋トレ）16,500円（60分）",
+    "count": 1,
+    "minutes": 60,
+    "price": 16500
+   },
+   {
+    "label": "都度利用（筋トレ＋整体）22,000円（75分）",
+    "count": 1,
+    "minutes": 75,
+    "price": 22000
+   },
+   {
+    "label": "5枚チケット 70,000円（1回60分・有効期限5ヶ月）",
+    "count": 5,
+    "minutes": 60,
+    "price": 70000
+   },
+   {
+    "label": "10枚チケット 130,000円（1回60分・有効期限5ヶ月）",
+    "count": 10,
+    "minutes": 60,
+    "price": 130000
+   },
+   {
+    "label": "モニタープラン 週1コース 43,000円/月",
+    "count": 4,
+    "minutes": 60,
+    "price": 43000
+   },
+   {
+    "label": "モニタープラン 週2コース 79,000円/月",
+    "count": 8,
+    "minutes": 60,
+    "price": 79000
+   },
+   {
+    "label": "モニタープラン 5枚チケット 63,000円",
+    "count": 5,
+    "minutes": 60,
+    "price": 63000
+   },
+   {
+    "label": "モニタープラン 10枚チケット 117,000円",
+    "count": 10,
+    "minutes": 60,
+    "price": 117000
+   },
+   {
+    "label": "出張パーソナルトレーニング 月会員 44,000円/月（4回分・1回45分、初回60分）",
+    "count": 4,
+    "minutes": 45,
+    "price": 44000
+   }
+  ],
+  "plans_memo": "価格は税込み（公式の注記）。食事管理・パーソナルストレッチ・法人は除いた",
+  "fee": {
+   "text": "入会金33,000円→当日ご入会で無料（月額プラン）",
+   "prices": [
+    33000,
+    0
+   ]
+  },
+  "trial": {
+   "text": "初回体験トレーニング（カウンセリング込み60分）5,500円（税込）",
+   "prices": [
+    5500
+   ],
+   "src": "https://ryoreha12.com/faq/"
+  },
+  "trial_src": "https://ryoreha12.com/faq/",
+  "payment": {
+   "text": "クレジットカード、PayPay（その他はご相談）。月額は毎月定期のクレジットカード決済、都度・チケットはクレジットカード・その他電子決済",
+   "kinds": [
+    "クレジットカード",
+    "PayPay"
+   ]
+  },
+  "payment_src": "https://ryoreha12.com/faq/",
+  "rental": {
+   "text": "ウェアのレンタルあり（料金の記載なし）",
+   "items": {
+    "ウェア": "あり"
+   }
+  },
+  "rental_src": "https://ryoreha12.com/faq/"
+ },
+ "stores": {
+  "/gyms/rifegym/yoyogi": {
+   "src": "https://ryoreha12.com/access/",
+   "name": "Rife gym渋谷店",
+   "address": "東京都渋谷区渋谷1-22-1 グラフィオ渋谷102",
+   "access": "JR「渋谷駅」より徒歩5分／東京メトロ「渋谷駅」より徒歩3分",
+   "hours": null,
+   "closed": null,
+   "hours_memo": "公式に営業時間・定休日の記載なし"
+  }
+ }
+}

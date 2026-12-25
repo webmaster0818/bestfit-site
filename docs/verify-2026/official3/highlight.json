@@ -1,0 +1,97 @@
+{
+ "brand": "highlight",
+ "list_url": "https://highlight-sendai.com/access/",
+ "common": {},
+ "stores": {
+  "/gyms/highlight/sendai": {
+   "src": "https://highlight-sendai.com/access/odawara/",
+   "name": "ハイライト仙台 小田原本店",
+   "name_memo": "公式は3店舗（小田原本店・仙台駅東口店・中野栄店）。当サイトの「仙台店」は小田原（宮城野区小田原）の店として小田原本店に当てた",
+   "address": "宮城県仙台市宮城野区小田原1-7-23 ラフィーネ小田原101",
+   "address_memo": "公式の小田原本店は「〒983-0803 仙台市宮城野区小田原1-7-23 ラフィーネ小田原101」（店舗ページ・全ページ下部の店舗一覧）。当サイトの「小田原1-7-25 フェリシア小田原608」は保存した公式ページ（トップ・店舗一覧・小田原本店・メニュー・特商法）のどこにも無い",
+   "access": "JR仙台駅 徒歩13分（車で約4分）",
+   "hours": "平日 8:00–22:00／土日祝 7:00–21:00",
+   "closed": null,
+   "hours_memo": "公式に定休日の記載なし",
+   "price_src": "https://highlight-sendai.com/access/odawara/",
+   "plans": [
+    {
+     "label": "月額 月2回プラン（1回60分）17,600円/月（税込）",
+     "count": 2,
+     "minutes": 60,
+     "price": 17600
+    },
+    {
+     "label": "月額 週1回プラン（1回60分）30,800円/月（税込）",
+     "count": null,
+     "minutes": 60,
+     "price": 30800
+    },
+    {
+     "label": "月額 週2回プラン（1回60分）59,200円/月（税込）",
+     "count": null,
+     "minutes": 60,
+     "price": 59200
+    },
+    {
+     "label": "短期集中 2ヶ月コース 週1回 99,000円（税込）",
+     "count": null,
+     "minutes": null,
+     "price": 99000
+    },
+    {
+     "label": "短期集中 2ヶ月コース 週2回 180,000円（税込）",
+     "count": null,
+     "minutes": null,
+     "price": 180000
+    },
+    {
+     "label": "短期集中 3ヶ月コース 週1回 130,000円（税込）",
+     "count": null,
+     "minutes": null,
+     "price": 130000
+    },
+    {
+     "label": "短期集中 3ヶ月コース 週2回 239,200円（税込）",
+     "count": null,
+     "minutes": null,
+     "price": 239200
+    }
+   ],
+   "plans_memo": "月額は小田原本店ページ、短期集中は /menu/。/menu/ のストレッチタブ・月額タブは画面に出ていない",
+   "fee": {
+    "text": "入会金 33,000円（体験当日のご入会で16,500円）",
+    "prices": [
+     33000,
+     16500
+    ],
+    "src": "https://highlight-sendai.com/access/odawara/"
+   },
+   "trial": {
+    "text": "初回体験トレーニング 3,300円（税込・60〜90分・カウンセリング付き）。12月限定で1,650円、体験当日のご入会で体験料金は全額キャッシュバック",
+    "prices": [
+     3300,
+     1650,
+     0
+    ],
+    "src": "https://highlight-sendai.com/menu/"
+   },
+   "trial_src": "https://highlight-sendai.com/menu/",
+   "payment": {
+    "text": "クレジットカード決済、銀行振込（特定商取引法に基づく表記）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込"
+    ],
+    "src": "https://highlight-sendai.com/"
+   },
+   "rental": null,
+   "rental_memo": "レンタルの記載なし（持ち物は「動きやすい運動着と室内シューズをご用意ください」）",
+   "campaign": {
+    "text": "12月限定キャンペーン：体験料金が半額 3,300円→1,650円（税込）。さらに体験当日のご入会で体験料金は全額キャッシュバック、入会金も半額（33,000円→16,500円）",
+    "src": "https://highlight-sendai.com/menu/",
+    "until": "2026年12月31日(木)まで"
+   }
+  }
+ }
+}

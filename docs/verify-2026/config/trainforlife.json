@@ -1,0 +1,15 @@
+{
+ "brand": "trainforlife",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/trainforlife/nagoya": ""
+ },
+ "extra": [],
+ "list_url": "",
+ "skip_unmatched": false,
+ "note": "2026-12-25作成。公式サイトを特定できない：「Train For Life 名古屋」「千代田3-18-6 鶴舞」の検索とドメイン推測（trainforlife.jp 等）で、店名「Train For Life」と当サイトの住所が一致する公式ページが見つからない",
+ "memo": {
+  "nostore": "公式サイトを特定できない（2026-12-25）"
+ },
+ "require_addr": true
+}

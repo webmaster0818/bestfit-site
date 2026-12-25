@@ -1,0 +1,74 @@
+{
+ "brand": "luana",
+ "list_url": "https://luana-fitness.com/studio",
+ "common": {},
+ "stores": {
+  "/gyms/luana/kawagoe": {
+   "src": "https://luana-fitness.com/studio",
+   "price_src": "https://luana-fitness.com/price",
+   "trial_src": "https://luana-fitness.com/",
+   "name_memo": "公式は「luana fitness」の1店のみで、店名（川越店）の表記なし",
+   "address": "埼玉県川越市新富町1-9-3 リジエールエフビル3F2号室",
+   "address_memo": "公式の中で食い違う：スタジオページ・トップは「川越市新富町1-9-3 リジエールエフビル3F2号室（川越駅から徒歩15分）」、2023.03.03「店舗移転のお知らせ」は「3月より店舗の場所が変わりました・川越駅東口から徒歩4分」（移転先の住所の記載なし）。どちらが現住所か公式で決められない",
+   "hold": "公式の中で所在地が食い違う（スタジオページ＝新富町1-9-3・川越駅徒歩15分／2023.03.03 店舗移転のお知らせ＝川越駅東口徒歩4分）",
+   "access": "本川越駅から徒歩5分／川越市駅から徒歩10分／川越駅から徒歩15分",
+   "hours": "9:00~23:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "2ヶ月コース 16回 191,400円（税込・1回50分）",
+     "count": 16,
+     "minutes": 50,
+     "price": 191400
+    },
+    {
+     "label": "3ヶ月コース 24回 251,900円（税込・1回50分）",
+     "count": 24,
+     "minutes": 50,
+     "price": 251900
+    },
+    {
+     "label": "4ヶ月コース 32回 313,500円（税込・1回50分）",
+     "count": 32,
+     "minutes": 50,
+     "price": 313500
+    },
+    {
+     "label": "6ヶ月コース 48回 431,200円（税込・1回50分）",
+     "count": 48,
+     "minutes": 50,
+     "price": 431200
+    }
+   ],
+   "fee": {
+    "text": "入会金33,000円（新規のお客様限定 無料体験トレーニングの当日入会で無料）",
+    "prices": [
+     33000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "無料体験トレーニング（新規のお客様限定・ヒアリング／姿勢分析・体組織測定／トレーニング体験）",
+    "prices": [
+     0
+    ],
+    "src": "https://luana-fitness.com/"
+   },
+   "payment": {
+    "text": "銀行振込・クレジット決済。分割は2回〜12回まで手数料無料（トップ）※料金ページは「分割回数に応じて別途利息が発生」",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://luana-fitness.com/"
+   },
+   "rental": {
+    "text": "タオル無料貸出し（各コースのservice欄）。ウェア・シューズの記載なし",
+    "items": {
+     "タオル": "無料"
+    },
+    "src": "https://luana-fitness.com/price"
+   }
+  }
+ }
+}

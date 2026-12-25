@@ -1,0 +1,93 @@
+{
+ "brand": "lotusmoon",
+ "list_url": "https://lotusmoonstudio.stripper.jp/shimokitazawa/",
+ "common": {},
+ "stores": {
+  "/gyms/lotusmoon/shimokita": {
+   "src": "https://lotusmoonstudio.stripper.jp/shimokitazawa/contact/",
+   "price_src": "https://lotusmoonstudio.stripper.jp/shimokitazawa/menu/",
+   "name": "lotus moon studio 下北沢",
+   "address": "東京都世田谷区代田6-4-19レーヴ下北沢101",
+   "access": "京王井の頭線→下北沢駅西口より徒歩3分／小田急線→下北沢駅東口より徒歩4分",
+   "hours": "平日 11:00 ～ 22:00／土日祝日 9:00〜17:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "美ボディダイエット加圧コース（食事指導付き） 通常 16回 144,000円",
+     "count": 16,
+     "minutes": null,
+     "price": 144000,
+     "memo": "メニュー表に1回の時間・税込税別の表記なし"
+    },
+    {
+     "label": "美ボディダイエット加圧コース（食事指導付き） 通常 24回 204,000円",
+     "count": 24,
+     "minutes": null,
+     "price": 204000,
+     "memo": "メニュー表に1回の時間・税込税別の表記なし"
+    },
+    {
+     "label": "美ボディダイエット加圧コース（食事指導付き） 初回（女性専用）16回 136,000円 ※初回限定価格（通常16回144,000円）",
+     "count": 16,
+     "minutes": null,
+     "price": 136000,
+     "memo": "メニュー表に1回の時間・税込税別の表記なし"
+    },
+    {
+     "label": "美ボディダイエット加圧コース（食事指導付き） 初回（女性専用）24回 192,000円 ※初回限定価格（通常24回204,000円）",
+     "count": 24,
+     "minutes": null,
+     "price": 192000,
+     "memo": "メニュー表に1回の時間・税込税別の表記なし"
+    },
+    {
+     "label": "ゆるりと加圧コース 通常 10回 75,000円",
+     "count": 10,
+     "minutes": null,
+     "price": 75000,
+     "memo": "メニュー表に1回の時間・税込税別の表記なし"
+    },
+    {
+     "label": "ゆるりと加圧コース 通常 15回 108,000円",
+     "count": 15,
+     "minutes": null,
+     "price": 108000,
+     "memo": "メニュー表に1回の時間・税込税別の表記なし"
+    },
+    {
+     "label": "ゆるりと加圧コース 通常 20回 140,000円",
+     "count": 20,
+     "minutes": null,
+     "price": 140000,
+     "memo": "メニュー表に1回の時間・税込税別の表記なし"
+    },
+    {
+     "label": "ゆるりと加圧コース 初回（女性専用）10回 65,000円 ※初回限定価格（通常10回75,000円）",
+     "count": 10,
+     "minutes": null,
+     "price": 65000,
+     "memo": "メニュー表に1回の時間・税込税別の表記なし"
+    }
+   ],
+   "fee": {
+    "text": "入会金11,000円（体験当日入会で無料）",
+    "prices": [
+     11000,
+     0
+    ],
+    "memo": "トップのお知らせ「お得なキャンペーンのご案内」の記載"
+   },
+   "trial": null,
+   "trial_src": "https://lotusmoonstudio.stripper.jp/shimokitazawa/menu/",
+   "payment": null,
+   "payment_src": "https://lotusmoonstudio.stripper.jp/shimokitazawa/menu/",
+   "rental": null,
+   "rental_src": "https://lotusmoonstudio.stripper.jp/shimokitazawa/menu/",
+   "campaign": {
+    "text": "体験当日入会で入会金11,000円が無料",
+    "src": "https://lotusmoonstudio.stripper.jp/shimokitazawa/",
+    "until": null
+   }
+  }
+ }
+}

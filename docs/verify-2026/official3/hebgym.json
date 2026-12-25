@@ -1,0 +1,67 @@
+{
+ "brand": "hebgym",
+ "list_url": "https://heb-gym.com/",
+ "common": {},
+ "stores": {
+  "/gyms/hebgym/nishinomiya": {
+   "src": "https://heb-gym.com/",
+   "name": "パーソナルジム HEB GYM 園田店",
+   "name_mismatch": true,
+   "name_memo": "当サイトの店名「西宮店」は公式の店舗一覧（塚口店・沖縄那覇店・垂水店・園田店）に無い。当サイトの住所（尼崎市東園田町5丁目33-2）は公式の「園田店」",
+   "address": "兵庫県尼崎市東園田町5-33-2",
+   "address_memo": "公式は「兵庫県尼崎市東園田町5-33-2」（建物名・部屋番号なし）。当サイトは「ペンタゴラ106」付き",
+   "access": "",
+   "access_memo": "公式に最寄駅の記載なし",
+   "hours": "10:00~22:00(平日）／10:00~20:00(土日祝)",
+   "closed": "木曜日",
+   "price_src": "https://heb-gym.com/",
+   "plans": [
+    {
+     "label": "パーソナルトレーニング 月4回 33,000円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 33000
+    },
+    {
+     "label": "パーソナルトレーニング 月6回 46,800円（税込）",
+     "count": 6,
+     "minutes": null,
+     "price": 46800
+    },
+    {
+     "label": "パーソナルトレーニング 月8回 60,000円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 60000
+    },
+    {
+     "label": "単発利用 パーソナルトレーニング 10,000円（税込）",
+     "count": 1,
+     "minutes": null,
+     "price": 10000
+    }
+   ],
+   "plans_memo": "パーソナルストレッチ（那覇・塚口・垂水店のみ）は除いた",
+   "fee": {
+    "text": "入会金 ¥33,000（税込）。園田店・沖縄那覇店のみ0円",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://heb-gym.com/"
+   },
+   "trial": {
+    "text": "無料体験 ¥0（カウンセリング・姿勢チェック・ストレッチ体験・トレーニング体験／約60分）",
+    "prices": [
+     0
+    ],
+    "src": "https://heb-gym.com/"
+   },
+   "trial_src": "https://heb-gym.com/",
+   "payment": null,
+   "payment_memo": "公式に支払い方法の記載なし",
+   "rental": null,
+   "rental_memo": "レンタルの記載なし（持ち物は「動きやすい服装のみで大丈夫」「シューズは保管可能」）"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,店舗名,東山公園駅店,wivo conditioning,不一致,店名を「wivo conditioning」に直す,https://wivo-c.com/company/,2026-12-25,店名が公式と違う,
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,住所,愛知県名古屋市千種区東山通５丁目１１３番地 オークラビル2F,愛知県名古屋市千種区東山通５丁目113番地オークラビル2階,一致,,https://wivo-c.com/company/,2026-12-25,番地まで一致,
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,アクセス,東山公園駅（地下鉄東山線）から徒歩1分,地下鉄東山線「東山公園駅」4番出口徒歩30秒,一致,,https://wivo-c.com/company/,2026-12-25,,
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,営業時間,9:30~21:00 不定休,7:00～22:00,不一致,営業時間を「7:00~22:00」に直す,https://wivo-c.com/company/,2026-12-25,違い：時刻,
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,定休日,不定休,不定休,一致,,https://wivo-c.com/company/,2026-12-25,,
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,料金プラン,"ダイエット３ヶ月コース：204,000円・24回・60分",,公式に記載なし,,https://wivo-c.com/price/,2026-12-25,公式の料金ページ（/price/）にコース名・時間・回数はあるが金額の表示が無い（2026-12-25）,
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,料金プラン,"ダイエット６ヶ月コース：387,600円・48回・60分",,公式に記載なし,,https://wivo-c.com/price/,2026-12-25,公式の料金ページ（/price/）にコース名・時間・回数はあるが金額の表示が無い（2026-12-25）,
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,入会金,0円,パーソナルトレーニングは入会金不要（年会員コースは入会費あり・金額の表示なし）,一致,,https://wivo-c.com/price/,2026-12-25,,
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,体験,"5,000円","60分体験レッスン5,000円（ダイエットコースのプランを選ぶと体験レッスン料をキャッシュバック）",一致,,https://wivo-c.com/trial/,2026-12-25,,
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,支払い方法,銀行振込,現金・カード・PAYPAY。月額制はカード引き落とし。姿勢改善コース・ダイエットコースは銀行振込,一致,,https://wivo-c.com/company/,2026-12-25,公式にはほかに PayPay・クレジットカード・現金,
+/gyms/wivo/higashiyamakoeneki,東山公園駅店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://wivo-c.com/company/,2026-12-25,,
