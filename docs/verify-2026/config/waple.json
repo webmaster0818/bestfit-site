@@ -1,0 +1,17 @@
+{
+ "brand": "waple",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/waple/totsuka": "https://waple.jp/",
+  "/gyms/waple/nakano": "https://waple.jp/"
+ },
+ "extra": [],
+ "list_url": "https://waple.jp/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/waple/nakano": "。公式サイトの調査メモ：top lists 中野店/戸塚店",
+  "/gyms/waple/totsuka": "。公式サイトの調査メモ：top lists 中野店/戸塚店"
+ },
+ "require_addr": true
+}

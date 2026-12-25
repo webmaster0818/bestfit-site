@@ -1,0 +1,15 @@
+{
+ "brand": "miostile",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/miostile/ginza": "https://mio-stile.jp/"
+ },
+ "extra": [],
+ "list_url": "https://mio-stile.jp/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/miostile/ginza": "。公式サイトの調査メモ：official 銀座 (address undisclosed, matches '詳細非公開' in our data)"
+ },
+ "require_addr": true
+}

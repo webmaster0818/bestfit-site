@@ -1,0 +1,17 @@
+{
+ "brand": "functionjunction",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/functionjunction/yoto": "https://functionjunction.info/",
+  "/gyms/functionjunction/tomaturi": "https://functionjunction.info/"
+ },
+ "extra": [],
+ "list_url": "https://functionjunction.info/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/functionjunction/tomaturi": "。公式サイトの調査メモ：title 宇都宮のパーソナルジムFunctionJunction (studio addresses undisclosed, matches input)",
+  "/gyms/functionjunction/yoto": "。公式サイトの調査メモ：title 宇都宮のパーソナルジムFunctionJunction (studio addresses undisclosed, matches input)"
+ },
+ "require_addr": true
+}

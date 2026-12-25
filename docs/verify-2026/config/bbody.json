@@ -1,0 +1,17 @@
+{
+ "brand": "bbody",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/bbody/shinjuku": "https://bbodygym.com/",
+  "/gyms/bbody/tamachisibaura": "https://bbodygym.com/"
+ },
+ "extra": [],
+ "list_url": "https://bbodygym.com/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/bbody/shinjuku": "。公式サイトの調査メモ：title B-BODY (田町芝浦・新宿・麹町・六本木)",
+  "/gyms/bbody/tamachisibaura": "。公式サイトの調査メモ：title B-BODY (田町芝浦・新宿・麹町・六本木)"
+ },
+ "require_addr": true
+}

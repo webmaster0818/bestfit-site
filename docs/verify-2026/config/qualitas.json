@@ -1,0 +1,21 @@
+{
+ "brand": "qualitas",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/qualitas/kagurazaka": "https://qualitas-kagurazaka.com/",
+  "/gyms/qualitas/minamiaoyama": "https://qualitas-kagurazaka.com/",
+  "/gyms/qualitas/waseda": "https://qualitas-kagurazaka.com/"
+ },
+ "extra": [
+  "https://qualitas-kagurazaka.com/price/"
+ ],
+ "list_url": "https://qualitas-kagurazaka.com/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/qualitas/kagurazaka": "。公式サイトの調査メモ：神楽坂店 site; history lists 青山外苑前店/早稲田店 (神楽坂店 address now 神楽坂3-6, moved from 矢来町?)",
+  "/gyms/qualitas/minamiaoyama": "。公式サイトの調査メモ：神楽坂店 site; history lists 青山外苑前店/早稲田店 (神楽坂店 address now 神楽坂3-6, moved from 矢来町?)",
+  "/gyms/qualitas/waseda": "。公式サイトの調査メモ：神楽坂店 site; history lists 青山外苑前店/早稲田店 (神楽坂店 address now 神楽坂3-6, moved from 矢来町?)"
+ },
+ "require_addr": true
+}

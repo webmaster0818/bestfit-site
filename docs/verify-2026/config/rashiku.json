@@ -1,0 +1,15 @@
+{
+ "brand": "rashiku",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/rashiku/musashikosugi": "https://rashikukosugi.com/"
+ },
+ "extra": [],
+ "list_url": "https://rashikukosugi.com/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/rashiku/musashikosugi": "。公式サイトの調査メモ：official 小杉町3-260-9-101"
+ },
+ "require_addr": true
+}

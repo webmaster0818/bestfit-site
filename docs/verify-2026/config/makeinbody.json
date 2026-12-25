@@ -1,0 +1,16 @@
+{
+ "brand": "makeinbody",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/makeinbody/fukuoka": ""
+ },
+ "extra": [],
+ "list_url": "https://www.make-inbody.com/",
+ "skip_unmatched": false,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {},
+ "memo": {
+  "nostore": "公式サイト（https://www.make-inbody.com/）が自動取得を拒否するため本文を確認できない（2026-12-25）"
+ },
+ "require_addr": true
+}

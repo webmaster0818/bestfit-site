@@ -1,0 +1,15 @@
+{
+ "brand": "allstargym",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/allstargym/tenjin": "https://nexus-gym.com/"
+ },
+ "extra": [],
+ "list_url": "NEXUS chain site; lists 天神南店 (trainer section); exact address not confirmed on top page",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/allstargym/tenjin": "。公式サイトの調査メモ：NEXUS chain site; lists 天神南店 (trainer section); exact address not confirmed on top page"
+ },
+ "require_addr": true
+}

@@ -1,0 +1,15 @@
+{
+ "brand": "playgrand",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/playgrand/motosumiyoshi": "https://playgrand.jp/"
+ },
+ "extra": [],
+ "list_url": "https://playgrand.jp/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/playgrand/motosumiyoshi": "。公式サイトの調査メモ：official 武蔵小杉・元住吉 女性専用 PLAYGRAND (木月1-30-31 清田ビル per listings)"
+ },
+ "require_addr": true
+}

@@ -6,12 +6,16 @@
   "/gyms/beu/ginza": "https://beu.co.jp/ginzatsukiji/",
   "/gyms/beu/uehara": "https://beu.co.jp/yoyogi-uehara/",
   "/gyms/beu/kannai": "https://beu.co.jp/kannai/",
-  "/gyms/beu/mita": ""
+  "/gyms/beu/mita": "https://beu.co.jp/"
  },
  "extra": [
   "https://beu.co.jp/plan-fee/"
  ],
  "list_url": "https://beu.co.jp/",
  "skip_unmatched": true,
- "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/beu/mita": "。公式サイトの調査メモ：top lists 三田店, 関内店(女性専用), 築地"
+ },
+ "require_addr": true
 }

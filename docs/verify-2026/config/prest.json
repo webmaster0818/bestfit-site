@@ -1,0 +1,15 @@
+{
+ "brand": "prest",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/prest/misotenjin": "https://prest-fit.com/"
+ },
+ "extra": [],
+ "list_url": "domain now LAMUA水前寺・大江店(大江3-2-40), links PREST hotpepper; 味噌天神(大江5-3-33) not shown - rebranded/relocated?",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/prest/misotenjin": "。公式サイトの調査メモ：domain now LAMUA水前寺・大江店(大江3-2-40), links PREST hotpepper; 味噌天神(大江5-3-33) not shown - rebranded/relocated?"
+ },
+ "require_addr": true
+}

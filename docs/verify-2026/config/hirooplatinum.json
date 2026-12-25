@@ -1,0 +1,17 @@
+{
+ "brand": "hirooplatinum",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/hirooplatinum/hiroo": "https://kingplatinum-gym.jp/"
+ },
+ "extra": [
+  "https://kingplatinum-gym.jp/plan/"
+ ],
+ "list_url": "https://kingplatinum-gym.jp/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/hirooplatinum/hiroo": "。公式サイトの調査メモ：self-titled 'HIROO PLATINUM GYM Official Site'; top now shows 'platina-GYM' 港区麻布十番 - relocated?"
+ },
+ "require_addr": true
+}

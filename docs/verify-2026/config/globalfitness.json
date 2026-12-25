@@ -2,11 +2,15 @@
  "brand": "globalfitness",
  "kubun": "③その他",
  "stores": {
-  "/gyms/globalfitness/shibuya": "",
+  "/gyms/globalfitness/shibuya": "https://globalfitness.co.jp/",
   "/gyms/globalfitness/ginza": "https://globalfitness.co.jp/tokyo/ginza/"
  },
  "extra": [],
  "list_url": "ekitan official link; title 銀座・渋谷松濤のプライベートジム",
  "skip_unmatched": true,
- "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/globalfitness/shibuya": "。公式サイトの調査メモ：ekitan official link; title 銀座・渋谷松濤のプライベートジム"
+ },
+ "require_addr": true
 }

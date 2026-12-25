@@ -1,0 +1,15 @@
+{
+ "brand": "m16tokyo",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/m16tokyo/ouji": "https://m16muaythaistyle.com/lp/"
+ },
+ "extra": [],
+ "list_url": "https://m16muaythaistyle.com/lp/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/m16tokyo/ouji": "。公式サイトの調査メモ：official LP 岸町1-2-10 confirmed"
+ },
+ "require_addr": true
+}

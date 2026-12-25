@@ -8,3 +8,14 @@
 /gyms/luxgym/akasaka,赤坂店,③その他,料金プラン,"ライトプラン：32,000円",,公式に記載なし,https://luxgym-tokyo.com/commerce/ ／ https://luxgym-tokyo.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
 /gyms/luxgym/akasaka,赤坂店,③その他,料金プラン,"エグゼクティブプラン：99,000円","99,000円",一致,https://luxgym-tokyo.com/commerce/ ／ https://luxgym-tokyo.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
 /gyms/luxgym/akasaka,赤坂店,③その他,体験,0円,0円,一致,https://luxgym-tokyo.com/commerce/ ／ https://luxgym-tokyo.com/course/,2026-12-25,0円は「無料」の記載で確認
+/gyms/luxgym/mita,三田・田町店,③その他,店舗名,三田・田町店,三田・田町店,一致,https://luxgym-tokyo.com/,2026-12-25,
+/gyms/luxgym/mita,三田・田町店,③その他,住所,東京都港区三田4丁目13-18 三田ヒルズ102号室,,公式に記載なし,https://luxgym-tokyo.com/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）。公式サイトの調査メモ：title LUX GYM 赤坂店; address 港区赤坂6-6-19 メゾンドヴィレ赤坂; 三田店 open notice
+/gyms/luxgym/mita,三田・田町店,③その他,アクセス,"三田駅（都営浅草線、都営三田線）から徒歩10分
+田町駅（JR山手線）から徒歩8分
+白金高輪駅（南北線）から徒歩10分
+泉岳寺駅（都営三田線、京浜急行）から徒歩10分",,公式に記載なし,https://luxgym-tokyo.com/,2026-12-25,本文に同じ駅・分数が見つからない：三田駅10分・田町駅8分・白金高輪駅10分・泉岳寺駅10分
+/gyms/luxgym/mita,三田・田町店,③その他,営業時間,8:00〜22:00 定休日なし,,公式に記載なし,https://luxgym-tokyo.com/,2026-12-25,本文に見つからない時刻：22:00・8:00
+/gyms/luxgym/mita,三田・田町店,③その他,料金プラン,"スタンダードプラン：59,000円",,公式に記載なし,https://luxgym-tokyo.com/ ／ https://luxgym-tokyo.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/luxgym/mita,三田・田町店,③その他,料金プラン,"ライトプラン：32,000円",,公式に記載なし,https://luxgym-tokyo.com/ ／ https://luxgym-tokyo.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/luxgym/mita,三田・田町店,③その他,料金プラン,"エグゼクティブプラン：99,000円","99,000円",一致,https://luxgym-tokyo.com/ ／ https://luxgym-tokyo.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/luxgym/mita,三田・田町店,③その他,体験,0円,0円,一致,https://luxgym-tokyo.com/ ／ https://luxgym-tokyo.com/course/,2026-12-25,0円は「無料」の記載で確認

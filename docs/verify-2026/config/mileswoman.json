@@ -1,0 +1,15 @@
+{
+ "brand": "mileswoman",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/mileswoman/aoyama": "https://www.miles-life.jp/"
+ },
+ "extra": [],
+ "list_url": "MILES WOMANS is women-only line inside MILES (same facility 南青山7-10-9) - shares miles-life.jp",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/mileswoman/aoyama": "。公式サイトの調査メモ：MILES WOMANS is women-only line inside MILES (same facility 南青山7-10-9) - shares miles-life.jp"
+ },
+ "require_addr": true
+}

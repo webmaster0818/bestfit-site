@@ -35,7 +35,7 @@ for path in sorted(cfg["stores"]):
         hit = bool(cut) and norm(cut) in page
         if not hit:  # 都道府県・市区町村を除いた町名＋番地でも探す
             c2 = re.sub(r"^.*?[市区町村郡]", "", cut); hit = len(c2) >= 4 and norm(c2) in page
-        W.add(path, nm, K, "住所", a, cut if hit else "", "一致" if hit else "公式に記載なし", url, "番地まで一致（建物名は未照合）" if hit else "公式ページ本文に同じ番地が見つからない（要目視）")
+        W.add(path, nm, K, "住所", a, cut if hit else "", "一致" if hit else "公式に記載なし", url, ("番地まで一致（建物名は未照合）" if hit else "公式ページ本文に同じ番地が見つからない（要目視）") + cfg.get("store_memo", {}).get(path, ""))
     acc = access_parts(v.get("access", ""))
     if not acc: W.add(path, nm, K, "アクセス", v.get("access", ""), "", "照合できない", url, "当サイトの表記から駅と徒歩分数を読み取れない" if v.get("access") else "当サイトにアクセスの記載なし")
     else:
@@ -57,6 +57,8 @@ for path in sorted(cfg["stores"]):
     if tp not in (None, ""):
         tp = int(tp); hit = (tp == 0 and ("無料" in allraw or "0円" in allraw)) or (tp > 0 and any(y in allraw for y in yen(tp)))
         W.add(path, nm, K, "体験", f"{tp:,}円", f"{tp:,}円" if hit else "", "一致" if hit else "公式に記載なし", srcs, "0円は「無料」の記載で確認" if hit and tp == 0 else "")
+    if cfg.get("require_addr") and not any(r[0] == path and r[3] == "住所" and r[6] == "一致" for r in W.rows):
+        continue  # 住所が公式本文で確認できない店は店舗の同定が弱いので「残り」（手作業で確認）
     summary[path] = "照合済み"
 p = W.save(); json.dump(summary, open(os.path.join(ROOT, f"docs/verify-2026/results/{BR}.status.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 os.makedirs(os.path.join(ROOT, "docs/verify-2026/config"), exist_ok=True)

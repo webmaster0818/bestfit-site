@@ -1,0 +1,10 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/oz/omiya,大宮店,③その他,店舗名,大宮店,大宮店,一致,https://oz-kaatsu.com/,2026-12-25,
+/gyms/oz/omiya,大宮店,③その他,住所,埼玉県さいたま市大宮区仲町1丁目7-2 HOKUSHINビル 2F,,公式に記載なし,https://oz-kaatsu.com/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）。公式サイトの調査メモ：加圧&パーソナルジムOz official (oz-kaatsu.com); 大宮店 仲町1-7-2 HOKUSHINビル2F; NOT chocozap
+/gyms/oz/omiya,大宮店,③その他,アクセス,大宮から徒歩1分,,照合できない,https://oz-kaatsu.com/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/oz/omiya,大宮店,③その他,営業時間,"平日:11:00~21:00（最終受付20:00）
+土日祝:10:00~20:00（最終受付19:00）
+ ※年中無休（年末年始除く）",,公式に記載なし,https://oz-kaatsu.com/,2026-12-25,本文に見つからない時刻：10:00・11:00・19:00・20:00・21:00
+/gyms/oz/omiya,大宮店,③その他,料金プラン,"プレミアムコース：16,500円","16,500円",一致,https://oz-kaatsu.com/ ／ https://oz-kaatsu.com/plancorp ／ https://oz-kaatsu.com/studiomenu,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/oz/omiya,大宮店,③その他,料金プラン,"ロイヤリティコース：78,790円","78,790円",一致,https://oz-kaatsu.com/ ／ https://oz-kaatsu.com/plancorp ／ https://oz-kaatsu.com/studiomenu,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/oz/omiya,大宮店,③その他,体験,"7,875円","7,875円",一致,https://oz-kaatsu.com/ ／ https://oz-kaatsu.com/plancorp ／ https://oz-kaatsu.com/studiomenu,2026-12-25,

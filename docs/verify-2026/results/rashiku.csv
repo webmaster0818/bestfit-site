@@ -1,0 +1,14 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,店舗名,武蔵小杉店,武蔵小杉店,一致,https://rashikukosugi.com/,2026-12-25,
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,住所,神奈川県川崎市中原区小杉町3-260-9 101,,公式に記載なし,https://rashikukosugi.com/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）。公式サイトの調査メモ：official 小杉町3-260-9-101
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,アクセス,武蔵小杉（東急東横線）から徒歩３分,,照合できない,https://rashikukosugi.com/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,営業時間,"年中無休:11:00－24:00 定休日なし
+各お客様の希望日程をご提出していただき日程を決定しているので安心してご予約が可能です。",,公式に記載なし,https://rashikukosugi.com/,2026-12-25,本文に見つからない時刻：11:00
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,料金プラン,"月2回：22,000円","22,000円",一致,https://rashikukosugi.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,料金プラン,"月4回：39,600円","39,600円",一致,https://rashikukosugi.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,料金プラン,"月5回：45,000円","45,000円",一致,https://rashikukosugi.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,料金プラン,"月6回：51,000円","51,000円",一致,https://rashikukosugi.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,料金プラン,"継続16：176,000円",,公式に記載なし,https://rashikukosugi.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,料金プラン,"継続32：281,600円",,公式に記載なし,https://rashikukosugi.com/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,入会金,"11,000円","11,000円",一致,https://rashikukosugi.com/,2026-12-25,
+/gyms/rashiku/musashikosugi,武蔵小杉店,③その他,体験,"5,500円","5,500円",一致,https://rashikukosugi.com/,2026-12-25,

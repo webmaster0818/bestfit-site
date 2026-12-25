@@ -2,7 +2,7 @@
  "brand": "brillio",
  "kubun": "③その他",
  "stores": {
-  "/gyms/brillio/urawa": "",
+  "/gyms/brillio/urawa": "https://brillio-gym.com/",
   "/gyms/brillio/omiya": "https://brillio-gym.com/oomiya/gym",
   "/gyms/brillio/tokorozawa": "https://brillio-gym.com/tokorozawa",
   "/gyms/brillio/kawaguchi": "https://brillio-gym.com/kawaguchi"
@@ -12,5 +12,9 @@
  ],
  "list_url": "https://brillio-gym.com/",
  "skip_unmatched": true,
- "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/brillio/urawa": "。公式サイトの調査メモ：title【公式】埼玉の女性専用パーソナルジム; page has 西川口/高鼻/元町"
+ },
+ "require_addr": true
 }

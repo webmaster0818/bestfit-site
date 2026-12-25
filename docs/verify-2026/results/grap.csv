@@ -1,0 +1,12 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/grap/sakae,名古屋店,③その他,店舗名,名古屋店,名古屋店,一致,https://grap-gym.com/,2026-12-25,
+/gyms/grap/sakae,名古屋店,③その他,住所,愛知県名古屋市中区大須 3-5-13 ハセビル3F,,公式に記載なし,https://grap-gym.com/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）。公式サイトの調査メモ：official; relocated to 大須3-5-49 第二ハセビル (old 3-5-13)
+/gyms/grap/sakae,名古屋店,③その他,アクセス,矢場町駅（地下鉄名城線）から徒歩10分,,公式に記載なし,https://grap-gym.com/,2026-12-25,本文に同じ駅・分数が見つからない：矢場町駅10分
+/gyms/grap/sakae,名古屋店,③その他,営業時間,"月~土:9:00~23:00
+日:9:00~18:00",,公式に記載なし,https://grap-gym.com/,2026-12-25,本文に見つからない時刻：18:00
+/gyms/grap/sakae,名古屋店,③その他,料金プラン,"スタンダードコース16回：158,400円",,公式に記載なし,https://grap-gym.com/ ／ https://grap-gym.com/planprice-light/ ／ https://grap-gym.com/planprice-pair/ ／ https://grap-gym.com/planprice-vip/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/grap/sakae,名古屋店,③その他,料金プラン,"スタンダードコース24回：211,200円",,公式に記載なし,https://grap-gym.com/ ／ https://grap-gym.com/planprice-light/ ／ https://grap-gym.com/planprice-pair/ ／ https://grap-gym.com/planprice-vip/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/grap/sakae,名古屋店,③その他,料金プラン,"プレミアムコース16回：281,600円",,公式に記載なし,https://grap-gym.com/ ／ https://grap-gym.com/planprice-light/ ／ https://grap-gym.com/planprice-pair/ ／ https://grap-gym.com/planprice-vip/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/grap/sakae,名古屋店,③その他,料金プラン,"プレミアムコース24回：330,000円",,公式に記載なし,https://grap-gym.com/ ／ https://grap-gym.com/planprice-light/ ／ https://grap-gym.com/planprice-pair/ ／ https://grap-gym.com/planprice-vip/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/grap/sakae,名古屋店,③その他,入会金,"29,800円","29,800円",一致,https://grap-gym.com/ ／ https://grap-gym.com/planprice-light/ ／ https://grap-gym.com/planprice-pair/ ／ https://grap-gym.com/planprice-vip/,2026-12-25,
+/gyms/grap/sakae,名古屋店,③その他,体験,0円,0円,一致,https://grap-gym.com/ ／ https://grap-gym.com/planprice-light/ ／ https://grap-gym.com/planprice-pair/ ／ https://grap-gym.com/planprice-vip/,2026-12-25,0円は「無料」の記載で確認

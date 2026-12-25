@@ -1,0 +1,18 @@
+{
+ "brand": "oz",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/oz/omiya": "https://oz-kaatsu.com/"
+ },
+ "extra": [
+  "https://oz-kaatsu.com/plancorp",
+  "https://oz-kaatsu.com/studiomenu"
+ ],
+ "list_url": "https://oz-kaatsu.com/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/oz/omiya": "。公式サイトの調査メモ：加圧&パーソナルジムOz official (oz-kaatsu.com); 大宮店 仲町1-7-2 HOKUSHINビル2F; NOT chocozap"
+ },
+ "require_addr": true
+}

@@ -1,0 +1,17 @@
+{
+ "brand": "studiojplus",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/studiojplus/sangenchaya": "https://studio-jplus.com/"
+ },
+ "extra": [
+  "https://studio-jplus.com/price"
+ ],
+ "list_url": "https://studio-jplus.com/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/studiojplus/sangenchaya": "。公式サイトの調査メモ：official スタジオJ+; now lists 代沢5-30-2 AG下北沢6F (太子堂2-8-17 per older listings) - relocated?"
+ },
+ "require_addr": true
+}

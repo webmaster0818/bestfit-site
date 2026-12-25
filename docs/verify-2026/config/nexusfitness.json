@@ -1,0 +1,15 @@
+{
+ "brand": "nexusfitness",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/nexusfitness/urawa": "https://www.nexusurawa.com/"
+ },
+ "extra": [],
+ "list_url": "https://www.nexusurawa.com/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/nexusfitness/urawa": "。公式サイトの調査メモ：株式会社NEX-US official; 浦和西口店 仲町2-6-1 202 per listings"
+ },
+ "require_addr": true
+}

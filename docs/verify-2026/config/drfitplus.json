@@ -1,0 +1,17 @@
+{
+ "brand": "drfitplus",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/drfitplus/kakogawa": "https://drfit-plus.com/"
+ },
+ "extra": [
+  "https://drfit-plus.com/price/"
+ ],
+ "list_url": "https://drfit-plus.com/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/drfitplus/kakogawa": "。公式サイトの調査メモ：title 加古川市 Dr.Fit Plus; page has 粟津"
+ },
+ "require_addr": true
+}

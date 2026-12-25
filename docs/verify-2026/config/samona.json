@@ -1,0 +1,18 @@
+{
+ "brand": "samona",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/samona/ojima": "",
+  "/gyms/samona/ojima2": "",
+  "/gyms/samona/sumiyoshi": "",
+  "/gyms/samona/sumiyoshi2": ""
+ },
+ "extra": [],
+ "skip_unmatched": false,
+ "store_memo": {},
+ "memo": {
+  "nostore": "公式として見つかったのは運営会社の整骨院サイトのみで、ジム店舗の情報が無い（2026-12-25）"
+ },
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "require_addr": true
+}

@@ -1,0 +1,17 @@
+{
+ "brand": "studiobalance",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/studiobalance/tenma": "https://sss-balance.com/"
+ },
+ "extra": [
+  "https://sss-balance.com/menu/"
+ ],
+ "list_url": "https://sss-balance.com/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/studiobalance/tenma": "。公式サイトの調査メモ：official studio balance.; now titled 本町・谷町四丁目 (天満 池田町9-7 per older listings) - relocated?"
+ },
+ "require_addr": true
+}

@@ -1,0 +1,17 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,店舗名,三軒茶屋店,,公式に記載なし,https://studio-jplus.com/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,住所,東京都世田谷区太子堂2丁目8-17 88.SANGENJAYA 101,,公式に記載なし,https://studio-jplus.com/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）。公式サイトの調査メモ：official スタジオJ+; now lists 代沢5-30-2 AG下北沢6F (太子堂2-8-17 per older listings) - relocated?
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,アクセス,"三軒茶屋駅（東急田園都市線）から徒歩6分
+三軒茶屋駅（東急世田谷線）から徒歩6分
+池尻大橋駅（東急田園都市線）から徒歩16分
+下北沢駅（京王井の頭線）から徒歩25分
+下北沢駅（小田急小田原線）から徒歩25分",,公式に記載なし,https://studio-jplus.com/,2026-12-25,本文に同じ駅・分数が見つからない：三軒茶屋駅6分・三軒茶屋駅6分・池尻大橋駅16分・下北沢駅25分・下北沢駅25分
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,営業時間,"平日10:00~22:00
+土日・祝10:00~22:00
+定休日:木曜・不定","平日10:00~22:00
+土日・祝10:00~22:00
+定休日:木曜・不定",一致,https://studio-jplus.com/,2026-12-25,
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,料金プラン,"ベーシックセッション（8回券）：83,600円",,公式に記載なし,https://studio-jplus.com/ ／ https://studio-jplus.com/price,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,料金プラン,"ベーシックセッション（12回券）：118,800円",,公式に記載なし,https://studio-jplus.com/ ／ https://studio-jplus.com/price,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,料金プラン,"ベーシックセッション（4回券）：44,000円",,公式に記載なし,https://studio-jplus.com/ ／ https://studio-jplus.com/price,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/studiojplus/sangenchaya,三軒茶屋店,③その他,体験,0円,0円,一致,https://studio-jplus.com/ ／ https://studio-jplus.com/price,2026-12-25,0円は「無料」の記載で確認

@@ -5,12 +5,16 @@
   "/gyms/oxwm/nihonbashi": "https://oxwm.net/course/personal/",
   "/gyms/oxwm/ueno": "https://oxwm.net/course/personal/",
   "/gyms/oxwm/sendagaya": "https://oxwm.net/course/personal/",
-  "/gyms/oxwm/setagaya": ""
+  "/gyms/oxwm/setagaya": "https://oxwm.net/"
  },
  "extra": [
   "https://oxwm.net/course/personal/"
  ],
  "list_url": "https://oxwm.net/",
  "skip_unmatched": true,
- "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/oxwm/setagaya": "。公式サイトの調査メモ：【公式】OXWM store list: 東日本橋店 東日本橋3-3-17 RE KNOW, 千駄ヶ谷店 千駄ヶ谷2-10-5 IBビル, 上目黒5丁目店"
+ },
+ "require_addr": true
 }

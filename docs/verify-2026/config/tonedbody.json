@@ -1,0 +1,15 @@
+{
+ "brand": "tonedbody",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/tonedbody/mie": "https://tonedbody-mie.crayonsite.net/"
+ },
+ "extra": [],
+ "list_url": "https://tonedbody-mie.crayonsite.net/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "store_memo": {
+  "/gyms/tonedbody/mie": "。公式サイトの調査メモ：own site Toned body三重; now lists 木曽岬町田代201 (西対海地270-2 older) - relocated?"
+ },
+ "require_addr": true
+}

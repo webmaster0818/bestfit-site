@@ -1,0 +1,7 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/palms/kyoto,京都店,③その他,店舗の特定,京都府京都市下京区四条通麩屋町西入立売東町28 サキゾウプラザビル地下1階,,照合できない,ekitan brand page official link -> palms-gym.com (site blocks curl); ekitan lists 六本木/渋谷店,,公式サイト（https://www.palms-gym.com/）が自動取得を拒否するため本文を確認できない（2026-12-25）
+/gyms/palms/roppongi,六本木店,③その他,店舗の特定,東京都港区六本木3丁目18-12 ゲッツビル603号室,,照合できない,ekitan brand page official link -> palms-gym.com (site blocks curl); ekitan lists 六本木/渋谷店,,公式サイト（https://www.palms-gym.com/）が自動取得を拒否するため本文を確認できない（2026-12-25）
+/gyms/palms/shibuya,渋谷店,③その他,店舗の特定,東京都渋谷区渋谷3丁目18-7 ナルセビルディング3階,,照合できない,ekitan brand page official link -> palms-gym.com (site blocks curl); ekitan lists 六本木/渋谷店,,公式サイト（https://www.palms-gym.com/）が自動取得を拒否するため本文を確認できない（2026-12-25）
+/gyms/palms/shinjuku,新宿三丁目店,③その他,店舗の特定,東京都新宿区新宿3丁目3-3 恩田セントラルビル4階,,照合できない,ekitan brand page official link -> palms-gym.com (site blocks curl); ekitan lists 六本木/渋谷店,,公式サイト（https://www.palms-gym.com/）が自動取得を拒否するため本文を確認できない（2026-12-25）
+/gyms/palms/shonan,湘南平塚店,③その他,店舗の特定,神奈川県平塚市宝町2-9 ダイヤビル2階,,照合できない,ekitan brand page official link -> palms-gym.com (site blocks curl); ekitan lists 六本木/渋谷店,,公式サイト（https://www.palms-gym.com/）が自動取得を拒否するため本文を確認できない（2026-12-25）
+/gyms/palms/takatsuki,高槻店,③その他,店舗の特定,大阪府高槻市高槻町14-3 マツモト高槻ビル2階,,照合できない,ekitan brand page official link -> palms-gym.com (site blocks curl); ekitan lists 六本木/渋谷店,,公式サイト（https://www.palms-gym.com/）が自動取得を拒否するため本文を確認できない（2026-12-25）

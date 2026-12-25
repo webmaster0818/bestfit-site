@@ -1,0 +1,13 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/highlight/sendai,仙台店,③その他,店舗名,仙台店,仙台店,一致,https://highlight-sendai.com/access/odawara/,2026-12-25,
+/gyms/highlight/sendai,仙台店,③その他,住所,宮城県仙台市宮城野区小田原1-7-25 フェリシア小田原608,,公式に記載なし,https://highlight-sendai.com/access/odawara/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）。公式サイトの調査メモ：ハイライト仙台 宮城野区小田原 (official lists 1-7-23; 1-7-25 フェリシア likely other branch)
+/gyms/highlight/sendai,仙台店,③その他,アクセス,"仙台駅（仙山線）から徒歩13分
+榴ヶ岡駅（仙石線）から徒歩13分",,公式に記載なし,https://highlight-sendai.com/access/odawara/,2026-12-25,本文に同じ駅・分数が見つからない：榴ヶ岡駅13分
+/gyms/highlight/sendai,仙台店,③その他,営業時間,"火水木金土日祝:9:00〜22:00
+定休日あり",,公式に記載なし,https://highlight-sendai.com/access/odawara/,2026-12-25,本文に見つからない時刻：9:00
+/gyms/highlight/sendai,仙台店,③その他,料金プラン,"3ヶ月集中コース：237,600円",,公式に記載なし,https://highlight-sendai.com/access/odawara/ ／ https://highlight-sendai.com/menu/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/highlight/sendai,仙台店,③その他,料金プラン,"2ヶ月集中コース：180,000円","180,000円",一致,https://highlight-sendai.com/access/odawara/ ／ https://highlight-sendai.com/menu/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/highlight/sendai,仙台店,③その他,料金プラン,"継続限定コース：30,800円","30,800円",一致,https://highlight-sendai.com/access/odawara/ ／ https://highlight-sendai.com/menu/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/highlight/sendai,仙台店,③その他,料金プラン,"継続限定コース：184,800円",,公式に記載なし,https://highlight-sendai.com/access/odawara/ ／ https://highlight-sendai.com/menu/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/highlight/sendai,仙台店,③その他,入会金,"33,000円","33,000円",一致,https://highlight-sendai.com/access/odawara/ ／ https://highlight-sendai.com/menu/,2026-12-25,
+/gyms/highlight/sendai,仙台店,③その他,体験,"3,300円","3,300円",一致,https://highlight-sendai.com/access/odawara/ ／ https://highlight-sendai.com/menu/,2026-12-25,
