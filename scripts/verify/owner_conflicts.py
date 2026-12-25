@@ -21,6 +21,20 @@ for s in BHL.split(): OWNER[f"/gyms/bodyhl/{s}"] = ("Body Hackers Lab スマイ�
 ITEM = {"店舗名": "name", "住所": "address", "アクセス": "access", "営業時間": "openingHours", "定休日": "openingHours", "営業時間・定休日": "openingHours",
         "料金プラン": "pricePlans", "料金表（載せ直し案）": "pricePlans", "入会金": "pricePlans", "体験": "trialPlan1Price trialPlanSupplement trialDiscountInfo",
         "特徴タグ": "features tags", "支払い方法": "paymentMethods", "レンタル": "rentalItems"}
+# tomomi-2 の決定（1585956782688178218）：当時のメールと今の公式を読んだうえでの扱い
+DECIDE = {
+ "bodyhl": ("公式どおりに直す（中込様 11/30 のご依頼「現行の公式案内に合わせてほしい」に沿う）",
+            "料金は月2回コース3種類（最低7か月／最低3か月／継続条件なし）を「2026年12月時点」と書き、公開の直前に公式をもう一度確認する。「回数券、返金保証ありの6か月コースもあり（料金は公式で確認）」と添える。女性専用は赤坂・大濠公園、大橋、高宮の3店だけという前回の訂正は変えない"),
+ "/gyms/lifemake/hashima|料金プラン": ("公式どおりに直す（小林様のご依頼は60分・月4回39,600円と見出しの2点で、16・24・32回の金額はご依頼の内容ではない）",
+            "必ず残す：39,600円、見出し「60分・月4回の料金例」、公式店舗ページへのリンク、体験の説明"),
+ "/gyms/lifemake/hashima|入会金": ("公式どおりに直す", "必ず残す：39,600円、見出し「60分・月4回の料金例」、公式店舗ページへのリンク、体験の説明"),
+ "/gyms/lifemake/hashima|体験": ("直さない（ご依頼どおり残す）",
+            "「体験は初回限定で無料（先着10名・2026年12月末まで、通常6,600円・合計90分）」を残す。公開日が1月以降なら公式を見直し、特典が終わっていれば通常6,600円だけにする"),
+}
+def decide(p, item):
+    for k in (f"{p}|{item}", p, p.split("/")[2]):
+        if k in DECIDE: return DECIDE[k]
+    return ("", "")
 rows = []
 def scan(f, src):
     for r in csv.DictReader(open(f, encoding="utf-8-sig")):
@@ -29,7 +43,7 @@ def scan(f, src):
         req, cm, keys = OWNER[p]; k = ITEM.get(r["項目"].split("（")[0], ITEM.get(r["項目"], ""))
         hit = any(x in keys.split() for x in k.split())
         rows.append([p, r.get("店舗名", ""), r["項目"], r.get("当サイトの値", "")[:200], r.get("公式の値", "")[:200], r.get("修正案", "")[:200],
-                     "ぶつかる（直さない）" if hit else "ぶつからない", req, cm, src])
+                     "ぶつかる" if hit else "ぶつからない", req, cm, src, *(decide(p, r["項目"]) if hit else ("修正案どおり", ""))])
 for f in sorted(glob.glob(os.path.join(V, "redo/g3/*.csv"))):
     if "batch" in f or "addr" in f: continue
     scan(f, "③照合し直し " + os.path.basename(f))
@@ -37,8 +51,8 @@ for f in sorted(glob.glob(os.path.join(V, "results/*.csv"))): scan(f, "一巡目
 scan(os.path.join(V, "redo/rule45-g12.csv"), "①②追加判定 rule45-g12.csv")
 with open(os.path.join(V, "redo/owner-conflicts.csv"), "w", newline="", encoding="utf-8-sig") as fo:
     w = csv.writer(fo, lineterminator="\n")
-    w.writerow(["店舗URL", "店舗名", "項目", "当サイトの値", "公式の値", "修正案", "依頼との関係", "依頼", "依頼で直したcommit", "照合結果"]); w.writerows(rows)
+    w.writerow(["店舗URL", "店舗名", "項目", "当サイトの値", "公式の値", "修正案", "依頼との関係", "依頼", "依頼で直したcommit", "照合結果", "扱い（tomomi-2 決定）", "注意"]); w.writerows(rows)
 from collections import Counter
 print(len(rows), Counter(r[6] for r in rows))
 for r in rows:
-    if r[6].startswith("ぶつかる"): print(r[0], r[2], "|", r[3][:40], "|", r[4][:50], "|", r[9])
+    if r[6] == "ぶつかる" and not r[10]: print(r[0], r[2], "|", r[3][:40], "|", r[4][:50], "|", r[9])
