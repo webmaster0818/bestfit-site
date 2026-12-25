@@ -2,8 +2,8 @@
 """①・②の照合結果に tomomi-2 の決まり4・5（1585949039445155912）をさかのぼって当てる追加判定。
 4. 営業時間と定休日を分けて判定する。公式に定休日の記載が無いのに当サイトに「年中無休」「不定休」「定休日○曜」などがあれば
    「不一致：定休日の記載を外す（公式に記載なし）」。両方にあれば曜日（不定休は別扱い）で比べる。
-5. 公式が「クレジットカード」とだけ書いている（カード名の記載が無い）のに、当サイトに VISA などのカード名があれば
-   「不一致：カード名を外し「クレジットカード」とする」。
+5. 支払い方法は欄を丸ごと公式の内容に差し替える案（tomomi-2 1585950166869868609）。使える範囲の条件（RIZAP のカードは物販・オプションのみ等）も公式どおり書き、
+   公式にカード名がある店は公式のカード名だけを載せる。対象：公式にないカード名・公式にない手段（銀行振込など）がある行と、元の判定が不一致の行。
 元の results/*.csv・redo/group2.csv は書き換えず、追加判定だけを docs/verify-2026/redo/rule45-g12.csv に出す。
 公式の値が取れていない行（照合できない・掲載なし等）は対象外。
 """
@@ -59,8 +59,18 @@ for f, g in srcs:
         elif it == "支払い方法" and off:
             bn = brand_names(ours); pt = nf(off).lower().replace(" ", "")
             bx = [n for n in bn if not any(a in pt for a in BRANDS[n.strip().lower().replace(" ", "")[:4]])]
-            if bx:
-                out.append(base + ["支払い方法", ours.replace("\n", " "), off, j, "不一致", f"カード名（{'・'.join(x.strip() for x in bx)}）を外し「クレジットカード」とする", r.get("出典URL", ""), r.get("確認日", ""), "公式にカード名の記載なし"])
+            ex = []  # 当サイトにあって公式に無い手段
+            on = nf(off)
+            for w_, keys in (("銀行振込", ["振込"]), ("現金", ["現金"]), ("PayPay", ["paypay", "ペイペイ"]), ("口座振替", ["振替", "引落", "引き落"]), ("分割・ローン", ["分割", "ローン"]), ("電子マネー", ["電子マネー"])):
+                if any(k in nf(ours).lower() for k in keys) and not any(k in on.lower() for k in keys): ex.append(w_)
+            cond = re.search(r"クレジットカードは[^。]*?(物販|オプション|のみ|だけ)", on)
+            if bx or ex or j == "不一致":
+                why = []
+                if bx: why.append("公式にカード名の記載なし（" + "・".join(x.strip() for x in bx) + "）")
+                if ex: why.append("公式に記載が無い手段：" + "・".join(ex))
+                if cond: why.append("公式はクレジットカードの使える範囲に条件あり")
+                if not why: why.append("元の判定が不一致")
+                out.append(base + ["支払い方法", ours.replace("\n", " "), off, j, "不一致", f"支払い方法の欄を公式の内容に丸ごと差し替える：{off}", r.get("出典URL", ""), r.get("確認日", ""), "／".join(why) + "（条件・カード名は公式の記載どおり。公式に無いカード名は載せない）"])
 os.makedirs(os.path.join(V, "redo"), exist_ok=True)
 with open(os.path.join(V, "redo/rule45-g12.csv"), "w", newline="", encoding="utf-8-sig") as fo:
     w = csv.writer(fo, lineterminator="\n"); w.writerow(H); w.writerows(out)
