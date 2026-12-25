@@ -40,7 +40,7 @@
   "/gyms/oxwm/setagaya": "https://oxwm.net/",
   "/gyms/oz/omiya": "https://www.oz-kaatsu.com/store/omiyaten",
   "/gyms/playgrand/motosumiyoshi": "https://playgrand.jp/",
-  "/gyms/prest/misotenjin": "https://lamua-fit.com/kumamoto/",
+  "/gyms/prest/misotenjin": "",
   "/gyms/pulse/yokohama": "https://www.fit-studio-pulse.com/",
   "/gyms/qualitas/kagurazaka": "https://qualitas-kagurazaka.com/access/",
   "/gyms/qualitas/minamiaoyama": "",
@@ -85,7 +85,6 @@
   "/gyms/nexusfitness/urawa": "埼玉県さいたま市浦和区東仲町8-22 LEON URAWA 1st 4F",
   "/gyms/oz/omiya": "埼玉県さいたま市大宮区桜木町１丁目１７５ KGビル ３F",
   "/gyms/playgrand/motosumiyoshi": "木月1-30-31 清田ビル2F",
-  "/gyms/prest/misotenjin": "熊本県熊本市中央区大江3丁目2-40",
   "/gyms/pulse/yokohama": "〒222-0011 神奈川県横浜市港北区菊名4-2-8 菊名ビル２階",
   "/gyms/qualitas/kagurazaka": "東京都新宿区神楽坂3-6 丸岡ビル 3",
   "/gyms/rashiku/musashikosugi": "〒211-0063 神奈川県川崎市中原区小杉町3-260-9-101",
@@ -141,7 +140,7 @@
   "/gyms/oxwm/setagaya": "。上目黒5丁目店 address not published; news: 世田谷公園店は上目黒５丁目店へ移転",
   "/gyms/oz/omiya": "。ours 仲町1-7-2",
   "/gyms/playgrand/motosumiyoshi": "。JSON-LD (川崎市中原区)",
-  "/gyms/prest/misotenjin": "。prest-fit.com redirects to LAMUA水前寺・大江店 (rebrand?); ours 大江5-3-33",
+  "/gyms/prest/misotenjin": "公式ドメイン prest-fit.com が別ブランド LAMUA 水前寺・大江店（熊本市中央区大江3丁目2-40）の案内に変わっており、PREST 味噌天神店の掲載が無い（2026-12-25確認）",
   "/gyms/pulse/yokohama": "",
   "/gyms/qualitas/kagurazaka": "。ours 矢来町80-14",
   "/gyms/qualitas/minamiaoyama": "公式サイトまたは公式の店舗情報を特定できない（2026-12-25 検索・確認）。qualitas-kagurazaka.com covers 神楽坂 only; no official page for 青山外苑前 found",
@@ -172,6 +171,7 @@
   "/gyms/kbt/yurakucho": "https://beauty-terrace.jp/shop/",
   "/gyms/lim/ebisu": "https://lim-gym.jp/",
   "/gyms/lim/umeda": "https://lim-gym.jp/",
-  "/gyms/limit/shirokane": "https://limit-fitness.com/"
+  "/gyms/limit/shirokane": "https://limit-fitness.com/",
+  "/gyms/prest/misotenjin": "https://prest-fit.com/"
  }
 }

@@ -296,19 +296,7 @@
 /gyms/playgrand/motosumiyoshi,元住吉店,③その他,料金プラン,"BASIC PLAN：217,800円",,公式に記載なし,https://playgrand.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
 /gyms/playgrand/motosumiyoshi,元住吉店,③その他,料金プラン,"PAIR PLAN：327,800円",,公式に記載なし,https://playgrand.jp/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
 /gyms/playgrand/motosumiyoshi,元住吉店,③その他,体験,"6,600円",,公式に記載なし,https://playgrand.jp/,2026-12-25,
-/gyms/prest/misotenjin,味噌天神店,③その他,店舗名,味噌天神店,,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
-/gyms/prest/misotenjin,味噌天神店,③その他,住所,熊本県熊本市中央区大江5丁目3-33 シティネットビル 2F A号室,熊本県熊本市中央区大江3丁目2-40,不一致,https://lamua-fit.com/kumamoto/,2026-12-25,公式の所在地と番地が違う（移転の可能性）。prest-fit.com redirects to LAMUA水前寺・大江店 (rebrand?); ours 大江5-3-33
-/gyms/prest/misotenjin,味噌天神店,③その他,アクセス,"味噌天神駅（熊本市電）から徒歩3分
-交通局前駅（熊本市電）から徒歩3分",,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,本文に同じ駅・分数が見つからない：味噌天神駅3分・交通局前駅3分
-/gyms/prest/misotenjin,味噌天神店,③その他,営業時間,年中無休:9:00〜22:30定休日あり,,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,本文に見つからない時刻：22:30
-/gyms/prest/misotenjin,味噌天神店,③その他,料金プラン,"チケット2：7,480円",,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/prest/misotenjin,味噌天神店,③その他,料金プラン,"チケット4：14,520円",,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/prest/misotenjin,味噌天神店,③その他,料金プラン,"チケット6：21,780円",,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/prest/misotenjin,味噌天神店,③その他,料金プラン,"チケット8：28,160円",,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/prest/misotenjin,味噌天神店,③その他,料金プラン,"チケット12：42,240円",,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/prest/misotenjin,味噌天神店,③その他,料金プラン,"チケット16：56,320円",,公式に記載なし,https://lamua-fit.com/kumamoto/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/prest/misotenjin,味噌天神店,③その他,入会金,"11,000円","11,000円",一致,https://lamua-fit.com/kumamoto/,2026-12-25,
-/gyms/prest/misotenjin,味噌天神店,③その他,体験,0円,0円,一致,https://lamua-fit.com/kumamoto/,2026-12-25,0円は「無料」の記載で確認
+/gyms/prest/misotenjin,味噌天神店,③その他,店舗の特定,熊本県熊本市中央区大江5丁目3-33 シティネットビル 2F A号室,,照合できない,https://prest-fit.com/,,公式ドメイン prest-fit.com が別ブランド LAMUA 水前寺・大江店（熊本市中央区大江3丁目2-40）の案内に変わっており、PREST 味噌天神店の掲載が無い（2026-12-25確認）
 /gyms/pulse/yokohama,横浜店,③その他,店舗名,横浜店,,公式に記載なし,https://www.fit-studio-pulse.com/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
 /gyms/pulse/yokohama,横浜店,③その他,住所,神奈川県横浜市港北区菊名4-2-8　菊名ビル2階,〒222-0011 神奈川県横浜市港北区菊名4-2-8 菊名ビル２階,一致,https://www.fit-studio-pulse.com/,2026-12-25,番地まで一致（公式ページの表記揺れで機械照合は未確認・目視で転記）
 /gyms/pulse/yokohama,横浜店,③その他,アクセス,菊名駅(JR横浜線/東急東横線)東口から徒歩2分,,公式に記載なし,https://www.fit-studio-pulse.com/,2026-12-25,本文に同じ駅・分数が見つからない：菊名駅2分

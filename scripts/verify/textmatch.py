@@ -15,7 +15,9 @@ def fn(u): return re.sub(r"[^A-Za-z0-9_-]", "_", re.sub(r"^https?://", "", u))
 def R(u):
     p = os.path.join(SRC, "pages", fn(u) + ".html")
     if not u or not os.path.exists(p) or os.path.getsize(p) < 500: return ""
-    return re.sub(r"\s+", "", unicodedata.normalize("NFKC", text(open(p, encoding="utf-8", errors="ignore").read())))
+    t = text(open(p, encoding="utf-8", errors="ignore").read())
+    if re.search(r"404|ページが見つかりません|Not Found|NOT_FOUND|お探しのページ", t[:200]): return ""  # 公式側で削除されたページ
+    return re.sub(r"\s+", "", unicodedata.normalize("NFKC", t))
 EX = "".join(R(u) for u in cfg.get("extra", []))
 S = stores(); summary = {}
 def yen(x): return {f"{x:,}", str(x)}

@@ -133,16 +133,16 @@
 /gyms/drtraining/jiyugaoka,自由が丘店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/jiyugaoka/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
 /gyms/drtraining/jiyugaoka,自由が丘店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/jiyugaoka/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
 /gyms/drtraining/jiyugaoka,自由が丘店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/jiyugaoka/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
-/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,店舗名,吉祥寺店ANNEX店,,公式に記載なし,https://drtraining.jp/location/kichijoji/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
-/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,住所,東京都武蔵野市御殿山1-3-9御殿山フラット2F,,公式に記載なし,https://drtraining.jp/location/kichijoji/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
-/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,アクセス,吉祥寺駅徒歩5分,吉祥寺駅徒歩5分,一致,https://drtraining.jp/location/kichijoji/,2026-12-25,
-/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/kichijoji/,2026-12-25,
-/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/kichijoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/kichijoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/kichijoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/kichijoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/kichijoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/kichijoji/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,店舗名,吉祥寺店ANNEX店,,公式に記載なし,https://drtraining.jp/location/kichijoji-annex/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,住所,東京都武蔵野市御殿山1-3-9御殿山フラット2F,武蔵野市御殿山1-3-9,一致,https://drtraining.jp/location/kichijoji-annex/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,アクセス,吉祥寺駅徒歩5分,吉祥寺駅徒歩5分,一致,https://drtraining.jp/location/kichijoji-annex/,2026-12-25,
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/kichijoji-annex/,2026-12-25,
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/kichijoji-annex/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/kichijoji-annex/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/kichijoji-annex/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/kichijoji-annex/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/kichijoji-annex/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/kichijoji-annex/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
 /gyms/drtraining/meguro,目黒店,③その他,店舗名,目黒店,目黒店,一致,https://drtraining.jp/location/meguro/,2026-12-25,
 /gyms/drtraining/meguro,目黒店,③その他,住所,東京都品川区上大崎2丁目10-32 フラワープラザビル 2F,品川区上大崎2-10-32,一致,https://drtraining.jp/location/meguro/,2026-12-25,番地まで一致（建物名は未照合）
 /gyms/drtraining/meguro,目黒店,③その他,アクセス,目黒駅徒歩2分,目黒駅徒歩2分,一致,https://drtraining.jp/location/meguro/,2026-12-25,
@@ -153,17 +153,7 @@
 /gyms/drtraining/meguro,目黒店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/meguro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
 /gyms/drtraining/meguro,目黒店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/meguro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
 /gyms/drtraining/meguro,目黒店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/meguro/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
-/gyms/drtraining/mejiro,目白店,③その他,店舗名,目白店,目白店,一致,https://drtraining.jp/location/mejiro/,2026-12-25,
-/gyms/drtraining/mejiro,目白店,③その他,住所,東京都豊島区目白3-17-23AVIWSビル4F,,公式に記載なし,https://drtraining.jp/location/mejiro/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
-/gyms/drtraining/mejiro,目白店,③その他,アクセス,目白駅　徒歩5分,,公式に記載なし,https://drtraining.jp/location/mejiro/,2026-12-25,本文に同じ駅・分数が見つからない：目白駅5分
-/gyms/drtraining/mejiro,目白店,③その他,営業時間,不定休:9:00~21:00,,公式に記載なし,https://drtraining.jp/location/mejiro/,2026-12-25,本文に見つからない時刻：21:00・9:00
-/gyms/drtraining/mejiro,目白店,③その他,料金プラン,"ライフメイクプラン：21,980円","21,980円",一致,https://drtraining.jp/location/mejiro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/drtraining/mejiro,目白店,③その他,料金プラン,"ワークアウトプラン(チケット購入制)：148,800円","148,800円",一致,https://drtraining.jp/location/mejiro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/drtraining/mejiro,目白店,③その他,料金プラン,"ワークアウトプラン(チケット購入制)：213,600円","213,600円",一致,https://drtraining.jp/location/mejiro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/drtraining/mejiro,目白店,③その他,料金プラン,"ワークアウトプラン(チケット購入制)：275,200円","275,200円",一致,https://drtraining.jp/location/mejiro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/drtraining/mejiro,目白店,③その他,料金プラン,"スポットプラン（都度払い制）：7,700円","7,700円",一致,https://drtraining.jp/location/mejiro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/drtraining/mejiro,目白店,③その他,入会金,"35,600円","35,600円",一致,https://drtraining.jp/location/mejiro/ ／ https://drtraining.jp/price/,2026-12-25,
-/gyms/drtraining/mejiro,目白店,③その他,体験,"7,100円","7,100円",一致,https://drtraining.jp/location/mejiro/ ／ https://drtraining.jp/price/,2026-12-25,
+/gyms/drtraining/mejiro,目白店,③その他,店舗の特定,東京都豊島区目白3-17-23AVIWSビル4F,,照合できない,https://drtraining.jp/location/mejiro/,,公式の目白店ページ（/location/mejiro/）が404（2026-12-25確認）。トップの店舗リンクは残っている
 /gyms/drtraining/musashikosugi,武蔵小杉店,③その他,店舗名,武蔵小杉店,武蔵小杉店,一致,https://drtraining.jp/location/musashikosugi/,2026-12-25,
 /gyms/drtraining/musashikosugi,武蔵小杉店,③その他,住所,神奈川県川崎市中原区小杉町3丁目432-4リブ小杉ビル1階B号室,川崎市中原区小杉町3-432-4,一致,https://drtraining.jp/location/musashikosugi/,2026-12-25,番地まで一致（建物名は未照合）
 /gyms/drtraining/musashikosugi,武蔵小杉店,③その他,アクセス,"東急東横線 武蔵小杉駅 南口3出口 徒歩1分

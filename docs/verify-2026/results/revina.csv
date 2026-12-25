@@ -367,15 +367,7 @@
 /gyms/revina/tsujido,辻堂店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/tsujido/ ／ https://revina-personalgym.com/price/,2026-12-25,
 /gyms/revina/tsujido,辻堂店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/tsujido/ ／ https://revina-personalgym.com/price/,2026-12-25,
 /gyms/revina/tsujido,辻堂店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/tsujido/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
-/gyms/revina/yao,八尾店,③その他,店舗名,八尾店,,公式に記載なし,https://revina-personalgym.com/yao/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
-/gyms/revina/yao,八尾店,③その他,住所,大阪府八尾市東本町5丁目10番1号　片山ビル2F,,公式に記載なし,https://revina-personalgym.com/yao/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
-/gyms/revina/yao,八尾店,③その他,アクセス,近鉄八尾駅から徒歩2分,,公式に記載なし,https://revina-personalgym.com/yao/,2026-12-25,本文に同じ駅・分数が見つからない：八尾駅2分
-/gyms/revina/yao,八尾店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,,公式に記載なし,https://revina-personalgym.com/yao/,2026-12-25,本文に見つからない時刻：23:00・9:00
-/gyms/revina/yao,八尾店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/yao/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/revina/yao,八尾店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/yao/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
-/gyms/revina/yao,八尾店,③その他,料金プラン,"フルチェンジコース：88,000円",,公式に記載なし,https://revina-personalgym.com/yao/ ／ https://revina-personalgym.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
-/gyms/revina/yao,八尾店,③その他,入会金,"33,000円",,公式に記載なし,https://revina-personalgym.com/yao/ ／ https://revina-personalgym.com/price/,2026-12-25,
-/gyms/revina/yao,八尾店,③その他,体験,"5,500円","5,500円",一致,https://revina-personalgym.com/yao/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/yao,八尾店,③その他,店舗の特定,大阪府八尾市東本町5丁目10番1号　片山ビル2F,,照合できない,https://revina-personalgym.com/yao/,,公式の八尾店ページ（/yao/）が404（2026-12-25確認）
 /gyms/revina/yotsukaido,四街道店,③その他,店舗名,四街道店,四街道店,一致,https://revina-personalgym.com/yotsukaido/,2026-12-25,
 /gyms/revina/yotsukaido,四街道店,③その他,住所,千葉県四街道市四街道1-4-8  Aビル201号室,四街道市四街道1-4-8,一致,https://revina-personalgym.com/yotsukaido/,2026-12-25,番地まで一致（建物名は未照合）
 /gyms/revina/yotsukaido,四街道店,③その他,アクセス,四街道駅（JR総武本線）から徒歩2分,四街道駅（JR総武本線）から徒歩2分,一致,https://revina-personalgym.com/yotsukaido/,2026-12-25,

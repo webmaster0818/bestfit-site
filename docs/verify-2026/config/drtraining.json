@@ -5,7 +5,7 @@
   "/gyms/drtraining/nanba": "https://drtraining.jp/location/namba/",
   "/gyms/drtraining/ikebukuro": "https://drtraining.jp/location/ikebukuro/",
   "/gyms/drtraining/azabujyuban": "https://drtraining.jp/location/azabu/",
-  "/gyms/drtraining/kichijoji": "https://drtraining.jp/location/kichijoji/",
+  "/gyms/drtraining/kichijoji": "https://drtraining.jp/location/kichijoji-annex/",
   "/gyms/drtraining/fukuokatenjin": "https://drtraining.jp/location/tenjin/",
   "/gyms/drtraining/aoyama": "https://drtraining.jp/location/aoyama/",
   "/gyms/drtraining/tamaplaza": "https://drtraining.jp/location/tamaplaza/",
@@ -37,5 +37,8 @@
   "https://drtraining.jp/price/"
  ],
  "list_url": "https://drtraining.jp/location/aoyama/",
- "note": "robots.txt に不許可なし"
+ "note": "robots.txt に不許可なし",
+ "store_memo": {
+  "/gyms/drtraining/mejiro": "公式の目白店ページ（/location/mejiro/）が404（2026-12-25確認）。トップの店舗リンクは残っている"
+ }
 }
