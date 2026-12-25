@@ -45,6 +45,11 @@ def pay_conditions(text):
         c = f"{m.group(1)}は{m.group(5)}{'のみ' if m.group(6) == 'のみ' else '不可' if m.group(6) else ''}"
         c = re.sub(r"(払い|でのお支払い|の引き落とし|での決済|となります|承っております)", "", c).replace("のみのみ", "のみ")
         if len(c) <= 26 and c not in cond: cond.append(c)
+    m = re.search(r"クレジットカード(?:払い|決済)?は[、,]?\s*([^。]{1,40}?)(?:の(?:お)?支払い)?のみ", t)
+    if m:
+        what = re.sub(r"[（(][^）)]*[）)]", "", m.group(1)).strip()
+        c = f"クレジットカードは{what}のみ"
+        if len(c) <= 30 and c not in cond: cond.append(c)
     for m in re.finditer(r"※?([^。、・／/（）()\s]{1,10})のみ(現金|クレジットカード|カード|振込)[^。]{0,4}(可能|可|対応)", t):
         c = f"現金は{m.group(1)}のみ" if m.group(2) == "現金" else f"{m.group(2)}は{m.group(1)}のみ"
         if c not in cond: cond.append(c)

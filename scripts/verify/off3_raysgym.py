@@ -35,5 +35,7 @@ out = {"brand": "raysgym", "list_url": B + "raysgymaccess", "common": {"price_sr
         "access_memo": "店舗ごとの最寄駅の記載なし（サイト見出しに「川越駅徒歩3分のパーソナルジム」とあるのみ。姉妹店 川越アカシア通り店〔脇田町33−2 高橋ビル2F〕もあり、どちらにかかるか不明）"}}}
 for _o in out["stores"].values():
     _o["hold"] = "公式が簡易なUAに403（Cloudflare）を返し、ブラウザ相当のUAで読んだ。403の店は開かない扱いのため、書き写した値を使うかは tomomi-2 の判断待ち（robots.txt は Allow: /・ai-input=yes）"
+# tomomi-2 1585966832647413781：tomomi-2 の環境では普通の読み込みで開け、robots.txt も許可 → 使ってよい
+for _o in out["stores"].values(): _o.pop("hold", None)
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/raysgym.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(json.dumps(out["stores"], ensure_ascii=False))

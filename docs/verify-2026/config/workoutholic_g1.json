@@ -1,0 +1,12 @@
+{
+ "brand": "workoutholic",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/workoutholic/tamachi": "https://workoutholic.tokyo/locations/mita/",
+  "/gyms/workoutholic/shimokitazawa": "https://workoutholic.tokyo/locations/shimokitazawa/",
+  "/gyms/workoutholic/yokohama": "https://workoutholic.tokyo/locations/yokohama/"
+ },
+ "extra": ["https://workoutholic.tokyo/", "https://workoutholic.tokyo/locations/", "https://workoutholic.tokyo/price/", "https://workoutholic.tokyo/faq/"],
+ "list_url": "https://workoutholic.tokyo/locations/",
+ "note": "robots.txt は User-agent: * Allow: /、ClaudeBot 等も明示的に Allow（2026-12-25確認）"
+}

@@ -1,5 +1,5 @@
 ﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
-/gyms/studiojplus/sangenchaya,三軒茶屋店,店舗名,三軒茶屋店,スタジオ J+,不一致,店名を「スタジオ J+」に直す,https://studio-jplus.com/access,2026-12-25,店名が公式と違う,
+/gyms/studiojplus/sangenchaya,三軒茶屋店,店舗名,三軒茶屋店,スタジオ J+,不一致,店名の欄を空にして、ジム名だけを表示する（公式に店名の記載なし）,https://studio-jplus.com/access,2026-12-25,店名が公式と違う,
 /gyms/studiojplus/sangenchaya,三軒茶屋店,住所,東京都世田谷区太子堂2丁目8-17 88.SANGENJAYA 101,東京都世田谷区代沢5-30-2 AG下北沢6F,不一致,公式の住所に更新：東京都世田谷区代沢5-30-2 AG下北沢6F,https://studio-jplus.com/access,2026-12-25,公式（トップ・/access・/price）の住所は代沢5-30-2 AG下北沢6F の1か所のみ。当サイトの太子堂2-8-17 88.SANGENJAYA 101 は公式に無い。移転の告知は公式のニュース一覧に見当たらない（過去のニュースに「世田谷・三軒茶屋のおすすめパーソナルジム」掲載の記事あり）　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか,
 /gyms/studiojplus/sangenchaya,三軒茶屋店,アクセス,"三軒茶屋駅（東急田園都市線）から徒歩6分
 三軒茶屋駅（東急世田谷線）から徒歩6分

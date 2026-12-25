@@ -27,5 +27,7 @@ out = {"brand": "shials", "list_url": T, "common": {"price_src": T,
     "stores": {"/gyms/shials/shinsaibashi": {"src": T, "name": "シアルズ／パーソナルジム", "address": "大阪府大阪市中央区東心斎橋1-9-6 藤和シティコープ105",
         "access": "大阪メトロ心斎橋駅から徒歩5分／長堀橋駅から徒歩3分", "hours": "7:00〜23:00", "closed": None, "hours_memo": "公式に定休日の記載なし",
         "name_memo": "公式のページタイトルは「シアルズ｜パーソナルジム LP プレビュー」（プレビュー版の可能性）"}}}
+# tomomi-2 1585966832647413781：公式ページの題名が「LP プレビュー」で仮のページの可能性
+for _o in out["stores"].values(): _o["hold"] = "公式ページの題名が「LP プレビュー」で、仮のページかもしれない"
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/shials.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(json.dumps(out["stores"], ensure_ascii=False))

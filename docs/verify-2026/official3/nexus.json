@@ -1,0 +1,120 @@
+{
+ "brand": "nexus",
+ "list_url": "https://functional-trainig-nexus.com/",
+ "common": {
+  "src": "https://functional-trainig-nexus.com/access/",
+  "price_src": "https://functional-trainig-nexus.com/menu/",
+  "trial_src": "https://functional-trainig-nexus.com/menu/",
+  "hours": "7：00～23：00",
+  "closed": "不定休",
+  "plans": [
+   {
+    "label": "マンツーマン指導コース【ライトプラン】30分 月4回 合計16,000円/月（税込）",
+    "count": 4,
+    "minutes": 30,
+    "price": 16000
+   },
+   {
+    "label": "マンツーマン指導コース【ライトプラン】30分 月6回 合計22,200円/月（税込）",
+    "count": 6,
+    "minutes": 30,
+    "price": 22200
+   },
+   {
+    "label": "マンツーマン指導コース【ライトプラン】30分 月8回 合計28,000円/月（税込）",
+    "count": 8,
+    "minutes": 30,
+    "price": 28000
+   },
+   {
+    "label": "マンツーマン指導コース【ベーシックプラン】60分 月4回 合計29,600円/月（税込）",
+    "count": 4,
+    "minutes": 60,
+    "price": 29600
+   },
+   {
+    "label": "マンツーマン指導コース【ベーシックプラン】60分 月6回 合計43,200円/月（税込）",
+    "count": 6,
+    "minutes": 60,
+    "price": 43200
+   },
+   {
+    "label": "マンツーマン指導コース【ベーシックプラン】60分 月8回 合計56,000円/月（税込）",
+    "count": 8,
+    "minutes": 60,
+    "price": 56000
+   },
+   {
+    "label": "マンツーマン指導コース【ベーシックプラン】60分 月12回 合計81,600円/月（税込）",
+    "count": 12,
+    "minutes": 60,
+    "price": 81600
+   },
+   {
+    "label": "マンツーマン指導コース【プレミアムプラン】90分 月4回 合計43,200円/月（税込）",
+    "count": 4,
+    "minutes": 90,
+    "price": 43200
+   },
+   {
+    "label": "マンツーマン指導コース【プレミアムプラン】90分 月6回 合計63,600円/月（税込）",
+    "count": 6,
+    "minutes": 90,
+    "price": 63600
+   },
+   {
+    "label": "マンツーマン指導コース【プレミアムプラン】90分 月8回 合計83,200円/月（税込）",
+    "count": 8,
+    "minutes": 90,
+    "price": 83200
+   }
+  ],
+  "fee": {
+   "text": "入会金 55,000円（体験レッスン当日入会で40,000円OFF＝15,000円）。事務手数料1,000円（現在キャンペーンにつき無料）",
+   "prices": [
+    55000,
+    15000
+   ]
+  },
+  "trial": {
+   "text": "カウンセリング+トライアルレッスン(60分) 5,500円。カウンセリングのみ(60分)は無料",
+   "prices": [
+    5500,
+    0
+   ],
+   "src": "https://functional-trainig-nexus.com/menu/"
+  },
+  "payment": null,
+  "rental": {
+   "text": "ウェア・タオル・飲料水・シャワーなど 無料",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "無料"
+   },
+   "src": "https://functional-trainig-nexus.com/menu/"
+  },
+  "campaign": {
+   "text": "事務手数料 1,000円→0円（現在キャンペーン中につき無料）",
+   "src": "https://functional-trainig-nexus.com/menu/",
+   "until": null
+  }
+ },
+ "stores": {
+  "/gyms/nexus/yokohama": {
+   "name": "横浜元町店",
+   "name_memo": "公式は「NEXUS（ネクサス）パーソナルジム 横浜元町店」",
+   "address": "〒231‐0862 神奈川県横浜市中区山手町27-5 ベイステージ元町 507",
+   "access": "JR根岸線・JR京浜東北線「石川町駅」南口より徒歩4分／みなとみらい線「元町・中華街駅」5番出口より徒歩10分",
+   "hours": "7：00～23：00",
+   "closed": "不定休"
+  },
+  "/gyms/nexus/akasaka": {
+   "name": "赤坂店",
+   "name_memo": "公式は「NEXUS（ネクサス）パーソナルジム 赤坂店」",
+   "address": "〒107‐0052 東京都港区赤坂8-12-16 NOZY赤坂601",
+   "access": "東京メトロ千代田線「赤坂駅」徒歩5分／「乃木坂駅」徒歩4分",
+   "hours": "7：00～23：00",
+   "closed": "不定休"
+  }
+ }
+}

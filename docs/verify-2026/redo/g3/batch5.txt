@@ -1,7 +1,7 @@
-バッチ5：92店（exercisecoarch・felicitas・forh・forme・fukury・future・gasy・gis・gofit・grance・grap・gs・gym・hangout・hebgym・highlight・highness・hirooplatinum・improvement・infinitystyle・inrc・into9・ivy・kayg・kenz・kogym・kokyu・lamuda・lifetime・lore・lotusmoon・luana・luxxs・m16tokyo・makeinbody・marbellgym・memott・miles・mileswoman・miostile・miurajuku・mizukamigym・myno・nexfit・nexusfitness・oz・pearlfitness・personalland・playgrand・prest・privatefit・privegym・pulse・rashiku・raysgym・rdcbodylab・rebogym・regnas・reraise・revon24・rifegym・rinorise・rise・rivill・rizapwoman・rpresious・sakuragym・sante・seazons・shials・sinyou・skillupgym・steelo・stepupstyle・studioaunn・studiobalance・studiojplus・styleshown・switchbody・switchibody・tommy・tonedbody・trainforlife・trigger・unkibakuage・upb・veatm・ver・vibrun・w・will・wivo）
-分類：公開候補 69／確認できない 20／要確認（公開しない） 2／閉店（公式で確認） 1
-項目の判定：不一致 467／一致 369／当サイト未掲載 124／公式に記載なし 84／修正案 66／照合できない 20
-不一致の項目（行数）：料金プラン 190／支払い方法 56／定休日 47／営業時間 34／店舗名 31／入会金 31／体験 30／アクセス 27／レンタル 13／住所 7／店舗の状態 1
+バッチ5：94店（exercisecoarch・felicitas・forh・forme・fukury・future・gasy・gis・gofit・grance・grap・gs・gym・hangout・hebgym・highlight・highness・hirooplatinum・improvement・infinitystyle・inrc・into9・ivy・kayg・kenz・kogym・kokyu・lamuda・lifetime・lore・lotusmoon・luana・luxxs・m16tokyo・makeinbody・marbellgym・memott・miles・mileswoman・miostile・miurajuku・mizukamigym・myno・nexfit・nexusfitness・oz・pearlfitness・personalland・playgrand・prest・privatefit・privegym・pulse・rashiku・raysgym・rdcbodylab・rebogym・regnas・reraise・revon24・rifegym・rinorise・rise・rivill・rizapwoman・rpresious・sakuragym・sante・seazons・shials・sinyou・skillupgym・steelo・stepupstyle・studioaunn・studiobalance・studiojplus・styleshown・switchbody・switchibody・tommy・tonedbody・trainforlife・trigger・unkibakuage・upb・veatm・ver・vibrun・w・will・wivo・nexus）
+分類：公開候補 71／確認できない 20／要確認（公開しない） 2／閉店（公式で確認） 1
+項目の判定：不一致 481／一致 380／当サイト未掲載 131／公式に記載なし 90／修正案 69／照合できない 20
+不一致の項目（行数）：料金プラン 202／支払い方法 58／定休日 49／営業時間 34／入会金 33／店舗名 31／体験 30／アクセス 23／レンタル 13／住所 7／店舗の状態 1
   exercisecoarch: 1店 公開候補1
   felicitas: 1店 確認できない1
   forh: 1店 公開候補1
@@ -56,7 +56,7 @@
   privegym: 1店 公開候補1
   pulse: 1店 公開候補1
   rashiku: 1店 公開候補1
-  raysgym: 1店 要確認（公開しない）1
+  raysgym: 1店 公開候補1
   rdcbodylab: 1店 公開候補1
   rebogym: 1店 確認できない1
   regnas: 1店 公開候補1
@@ -71,7 +71,7 @@
   sakuragym: 1店 公開候補1
   sante: 1店 公開候補1
   seazons: 1店 確認できない1
-  shials: 1店 公開候補1
+  shials: 1店 要確認（公開しない）1
   sinyou: 1店 公開候補1
   skillupgym: 1店 公開候補1
   steelo: 1店 公開候補1
@@ -94,3 +94,4 @@
   w: 1店 確認できない1
   will: 1店 公開候補1
   wivo: 1店 公開候補1
+  nexus: 2店 公開候補2

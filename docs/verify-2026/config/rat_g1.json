@@ -1,0 +1,12 @@
+{
+ "brand": "rat",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/rat/shinjuku": "https://ratgym.jp/shop/tokyo/shinjukuminami/",
+  "/gyms/rat/nakano": "https://ratgym.jp/shop/tokyo/nakano/",
+  "/gyms/rat/kasukabe": "https://ratgym.jp/shop/saitama/kasukabe/"
+ },
+ "extra": ["https://ratgym.jp/", "https://ratgym.jp/shop/", "https://ratgym.jp/service/", "https://ratgym.jp/legal/", "https://ratgym.jp/faq/"],
+ "list_url": "https://ratgym.jp/shop/",
+ "note": "robots.txt は User-agent: * Disallow:（空・全許可）（2026-12-25確認）"
+}

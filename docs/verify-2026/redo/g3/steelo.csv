@@ -1,5 +1,5 @@
 ﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
-/gyms/steelo/sakai,堺店,店舗名,堺店,STEELO GYM（スティーロ ジム）,不一致,店名を「STEELO GYM（スティーロ ジム）」に直す,https://www.steelogym.jp/gym,2026-12-25,店名が公式と違う,
+/gyms/steelo/sakai,堺店,店舗名,堺店,STEELO GYM（スティーロ ジム）,不一致,店名の欄を空にして、ジム名だけを表示する（公式に店名の記載なし）,https://www.steelogym.jp/gym,2026-12-25,店名が公式と違う,
 /gyms/steelo/sakai,堺店,住所,大阪府堺市東区草尾768-3 オニシビル3F,大阪府堺市東区草尾768-3 オニシビル3F,一致,,https://www.steelogym.jp/gym,2026-12-25,番地まで一致,
 /gyms/steelo/sakai,堺店,アクセス,北野田駅（南海高野線）から徒歩13分,南海高野線 北野田駅西出口から徒歩13分／（南海バス） 北野田線32系統『伊勢道』バス停下車 3分,一致,,https://www.steelogym.jp/gym,2026-12-25,,
 /gyms/steelo/sakai,堺店,営業時間,平日:10:00~22:00 / 土祝:10:00~22:00 / 定休日:日曜日,10:00〜22:00（最終受付21:00）,一致,,https://www.steelogym.jp/gym,2026-12-25,,

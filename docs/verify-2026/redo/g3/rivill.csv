@@ -1,5 +1,5 @@
 ﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
-/gyms/rivill/toyohashi,豊橋店,店舗名,豊橋店,RIVILL,不一致,店名を「RIVILL」に直す,https://rivill.jp/access.html,2026-12-25,店名が公式と違う,
+/gyms/rivill/toyohashi,豊橋店,店舗名,豊橋店,RIVILL,不一致,店名の欄を空にして、ジム名だけを表示する（公式に店名の記載なし）,https://rivill.jp/access.html,2026-12-25,店名が公式と違う,
 /gyms/rivill/toyohashi,豊橋店,住所,愛知県豊橋市小向町西小向45 スターガーデン新栄2号室,愛知県豊橋市小向町西小向45 スターガーデン新栄,一致,,https://rivill.jp/access.html,2026-12-25,番地まで一致,
 /gyms/rivill/toyohashi,豊橋店,アクセス,豊橋駅から徒歩31分,,公式に記載なし,,https://rivill.jp/access.html,2026-12-25,,
 /gyms/rivill/toyohashi,豊橋店,営業時間,月火水木金土祝:10:00〜22:00 / 定休日あり / 営業時間外要相談,10:00〜22:00,一致,,https://rivill.jp/access.html,2026-12-25,,

@@ -35,9 +35,9 @@ exeed,/gyms/exeed/hibarigaoka,ひばりヶ丘店,公開候補,4,9,0,1,アクセ�
 exeed,/gyms/exeed/kasukabe,春日部店,公開候補,8,5,0,1,営業時間・定休日・支払い方法・料金プラン,不一致5件の修正案あり
 exeed,/gyms/exeed/nishiarai,西新井店,公開候補,7,6,0,1,アクセス・営業時間・定休日・支払い方法・料金プラン,不一致6件の修正案あり
 exeed,/gyms/exeed/oizumigakuen,大泉学園店,公開候補,4,9,0,1,アクセス・レンタル・営業時間・定休日・支払い方法・料金プラン,不一致9件の修正案あり
-exeed,/gyms/exeed/shinkoshigaya,南越谷店,公開候補,8,5,0,1,営業時間・定休日・支払い方法・料金プラン,不一致5件の修正案あり
+exeed,/gyms/exeed/shinkoshigaya,南越谷店,公開候補,7,6,0,1,アクセス・営業時間・定休日・支払い方法・料金プラン,不一致6件の修正案あり
 exeed,/gyms/exeed/soka,草加店,公開候補,7,6,0,1,住所・営業時間・定休日・支払い方法・料金プラン,不一致6件の修正案あり
-exeed,/gyms/exeed/yoyogi,代々木店,公開候補,4,9,0,1,レンタル・住所・営業時間・定休日・支払い方法・料金プラン,不一致9件の修正案あり
+exeed,/gyms/exeed/yoyogi,代々木店,公開候補,3,10,0,1,レンタル・住所・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致10件の修正案あり
 bodydesigngym,/gyms/bodydesigngym/chigasaki,茅ヶ崎店,公開候補,9,1,1,5,支払い方法,不一致1件の修正案あり
 bodydesigngym,/gyms/bodydesigngym/chuorinkan,中央林間店,公開候補,9,1,1,5,支払い方法,不一致1件の修正案あり
 bodydesigngym,/gyms/bodydesigngym/ebina,海老名店,公開候補,9,1,1,5,支払い方法,不一致1件の修正案あり
@@ -48,7 +48,7 @@ bodydesigngym,/gyms/bodydesigngym/yamato,大和店,公開候補,9,1,1,5,支払�
 chart,/gyms/chart/higashinagasaki,東長崎店,公開候補,4,6,1,1,アクセス・入会金・営業時間・支払い方法・料金プラン,不一致6件の修正案あり
 chart,/gyms/chart/mejiro,目白店,公開候補,4,6,1,1,レンタル・入会金・営業時間・支払い方法・料金プラン,不一致6件の修正案あり
 chart,/gyms/chart/nakaitabashi,中板橋店,公開候補,4,6,1,1,レンタル・入会金・定休日・支払い方法・料金プラン,不一致6件の修正案あり
-chart,/gyms/chart/nishiochiai,西落合店,公開候補,3,7,1,1,レンタル・入会金・営業時間・定休日・支払い方法・料金プラン,不一致7件の修正案あり
+chart,/gyms/chart/nishiochiai,西落合店,公開候補,2,8,1,1,レンタル・入会金・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致8件の修正案あり
 chart,/gyms/chart/omotesamdo,表参道・外苑前店,公開候補,6,4,1,0,アクセス・入会金・営業時間・支払い方法,不一致4件の修正案あり
 chart,/gyms/chart/ooyama,大山店,公開候補,3,7,1,1,レンタル・入会金・営業時間・定休日・支払い方法・料金プラン,不一致7件の修正案あり
 chart,/gyms/chart/senkawa,千川店,公開候補,4,6,1,1,レンタル・入会金・営業時間・支払い方法・料金プラン,不一致6件の修正案あり

@@ -45,5 +45,8 @@ for _o in [out.get("common", {})] + list(out["stores"].values()):
         for _k, _u in _IMGS:
             if _k in _q["label"] and "画像から書き写し" not in (_q.get("memo") or ""):
                 _q["memo"] = ("画像から書き写し：" + _u + "　" + (_q.get("memo") or "")).strip(); break
+for _o in [out.get("common", {})] + list(out["stores"].values()):
+    for _q in _o.get("plans") or []:
+        if "399,800" in _q["label"]: _q["src"] = "https://lamuda.co/ladies-plan"  # 人数限定の条件つき料金（画像は ladies-plan ページ）
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/lamuda.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("lamuda ok", [(q["label"][:20], q["price"]) for q in o["plans"]])

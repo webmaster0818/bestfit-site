@@ -30,5 +30,9 @@ out = {"brand": "hebgym", "list_url": B, "common": {}, "stores": {"/gyms/hebgym/
     "trial": {"text": "無料体験 ¥0（カウンセリング・姿勢チェック・ストレッチ体験・トレーニング体験／約60分）", "prices": [0], "src": B}, "trial_src": B,
     "payment": None, "payment_memo": "公式に支払い方法の記載なし",
     "rental": None, "rental_memo": "レンタルの記載なし（持ち物は「動きやすい服装のみで大丈夫」「シューズは保管可能」）"}}}
+# tomomi-2 1585966832647413781：店名は「園田店」。所在地は尼崎市（西宮市ではない）
+_o = out["stores"]["/gyms/hebgym/nishinomiya"]
+_o["name"] = "園田店"; _o["name_memo"] = "公式は「パーソナルジム HEB GYM 園田店」。店名の欄は「園田店」だけにする（ジム名と重ねない）。URL（/nishinomiya）は今のまま"
+_o["city"] = "尼崎市"
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/hebgym.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 o = out["stores"]["/gyms/hebgym/nishinomiya"]; print(o["name"], o["address"], "|", o["hours"], o["closed"], [(q["count"], q["price"]) for q in PL], lst)

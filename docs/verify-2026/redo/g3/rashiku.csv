@@ -1,5 +1,5 @@
 ﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
-/gyms/rashiku/musashikosugi,武蔵小杉店,店舗名,武蔵小杉店,Rashiku,不一致,店名を「Rashiku」に直す,https://rashikukosugi.com/,2026-12-25,店名が公式と違う,
+/gyms/rashiku/musashikosugi,武蔵小杉店,店舗名,武蔵小杉店,Rashiku,不一致,店名の欄を空にして、ジム名だけを表示する（公式に店名の記載なし）,https://rashikukosugi.com/,2026-12-25,店名が公式と違う,
 /gyms/rashiku/musashikosugi,武蔵小杉店,住所,神奈川県川崎市中原区小杉町3-260-9 101,神奈川県川崎市中原区小杉町3-260-9-101,一致,,https://rashikukosugi.com/,2026-12-25,番地まで一致,
 /gyms/rashiku/musashikosugi,武蔵小杉店,アクセス,武蔵小杉（東急東横線）から徒歩３分,武蔵小杉駅 徒歩3分,一致,,https://rashikukosugi.com/,2026-12-25,,
 /gyms/rashiku/musashikosugi,武蔵小杉店,営業時間,年中無休:11:00－24:00 定休日なし / 各お客様の希望日程をご提出していただき日程を決定しているので安心してご予約が可能です。,8:00〜24:00,不一致,営業時間を「8:00〜24:00」に直す,https://rashikukosugi.com/,2026-12-25,違い：時刻,

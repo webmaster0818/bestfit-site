@@ -37,25 +37,29 @@
      "label": "短期集中 2ヶ月コース 週1回 99,000円（税込）",
      "count": null,
      "minutes": null,
-     "price": 99000
+     "price": 99000,
+     "src": "https://highlight-sendai.com/menu/"
     },
     {
      "label": "短期集中 2ヶ月コース 週2回 180,000円（税込）",
      "count": null,
      "minutes": null,
-     "price": 180000
+     "price": 180000,
+     "src": "https://highlight-sendai.com/menu/"
     },
     {
      "label": "短期集中 3ヶ月コース 週1回 130,000円（税込）",
      "count": null,
      "minutes": null,
-     "price": 130000
+     "price": 130000,
+     "src": "https://highlight-sendai.com/menu/"
     },
     {
      "label": "短期集中 3ヶ月コース 週2回 239,200円（税込）",
      "count": null,
      "minutes": null,
-     "price": 239200
+     "price": 239200,
+     "src": "https://highlight-sendai.com/menu/"
     }
    ],
    "plans_memo": "月額は小田原本店ページ、短期集中は /menu/。/menu/ のストレッチタブ・月額タブは画面に出ていない",

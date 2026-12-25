@@ -46,7 +46,7 @@ gos,/gyms/gos/yokohamahonkan,横浜元町店,公開候補,5,10,0,21,入会金・
 lamua,/gyms/lamua/hikarinomori,光の森店,公開候補,9,5,1,1,入会金・営業時間・定休日・支払い方法・料金プラン,不一致5件の修正案あり
 lamua,/gyms/lamua/kamitori,上通り店,公開候補,9,6,0,1,レンタル・入会金・営業時間・定休日・支払い方法・料金プラン,不一致6件の修正案あり
 lamua,/gyms/lamua/kasugahara,春日原・大野城店,公開候補,9,5,1,1,入会金・営業時間・定休日・支払い方法・料金プラン,不一致5件の修正案あり
-lamua,/gyms/lamua/takamiya,高宮店,公開候補,8,6,1,1,アクセス・入会金・営業時間・定休日・支払い方法・料金プラン,不一致6件の修正案あり
+lamua,/gyms/lamua/takamiya,高宮店,公開候補,7,7,1,1,アクセス・入会金・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致7件の修正案あり
 limit,/gyms/limit/fuchu,府中店,公開候補,6,3,2,1,支払い方法・料金プラン,不一致3件の修正案あり
 limit,/gyms/limit/meguro,目黒店,公開候補,6,3,2,1,支払い方法・料金プラン,不一致3件の修正案あり
 limit,/gyms/limit/musako,武蔵小山店,公開候補,5,4,2,1,アクセス・支払い方法・料金プラン,不一致4件の修正案あり
@@ -57,9 +57,9 @@ samona,/gyms/samona/sumiyoshi,住吉本店,公開候補,9,4,1,2,レンタル・�
 samona,/gyms/samona/sumiyoshi2,住吉2号店,公開候補,9,4,1,2,レンタル・体験・営業時間・支払い方法,不一致4件の修正案あり
 arcs,/gyms/arcs/miraidaira,みらい平店,公開候補,3,9,2,2,アクセス・営業時間・支払い方法・料金プラン,不一致9件の修正案あり
 arcs,/gyms/arcs/tsukuba,つくば店,公開候補,2,10,2,2,アクセス・営業時間・店舗名・支払い方法・料金プラン,不一致10件の修正案あり
-arcs,/gyms/arcs/ushiku,牛久店,公開候補,3,9,2,2,アクセス・営業時間・支払い方法・料金プラン,不一致9件の修正案あり
+arcs,/gyms/arcs/ushiku,牛久店,公開候補,3,8,3,2,営業時間・支払い方法・料金プラン,不一致8件の修正案あり
 chancegym,/gyms/chancegym/gotanda,五反田店,閉店・移転の疑い,0,1,0,0,店舗の状態,公式の各店舗ページのメニュー「店舗一覧」（中目黒店・新宿店・心斎橋店）に五反田店が無い。保存したページに五反田の記載なし。閉店の告知は未確認（2026-12-25確認）
-chancegym,/gyms/chancegym/nakameguro,中目黒店,公開候補,4,10,0,3,アクセス・レンタル・体験・定休日・料金プラン,不一致10件の修正案あり
+chancegym,/gyms/chancegym/nakameguro,中目黒店,公開候補,4,9,1,3,レンタル・体験・定休日・料金プラン,不一致9件の修正案あり
 chancegym,/gyms/chancegym/shinjuku,新宿店,公開候補,11,3,0,3,アクセス・体験・定休日,不一致3件の修正案あり
 lifemake,/gyms/lifemake/hashima,岐阜羽島店,公開候補,7,8,0,2,レンタル・体験・入会金・支払い方法・料金プラン,不一致8件の修正案あり
 lifemake,/gyms/lifemake/motosu,岐阜本巣店,公開候補,7,8,0,2,レンタル・体験・入会金・支払い方法・料金プラン,不一致8件の修正案あり
@@ -78,7 +78,7 @@ qualitas,/gyms/qualitas/minamiaoyama,青山外苑前店,公開候補,3,10,0,2,�
 qualitas,/gyms/qualitas/waseda,早稲田店,公開候補,3,7,0,2,レンタル・入会金・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致7件の修正案あり
 rebornmyself,/gyms/rebornmyself/kyoto,京都駅店,公開候補,8,2,0,2,アクセス・レンタル,不一致2件の修正案あり
 rebornmyself,/gyms/rebornmyself/ohorikouen,大濠公園店,公開候補,8,1,1,3,レンタル,不一致1件の修正案あり
-rebornmyself,/gyms/rebornmyself/umeda,梅田店,公開候補,6,3,1,3,アクセス・レンタル・営業時間,不一致3件の修正案あり
+rebornmyself,/gyms/rebornmyself/umeda,梅田店,公開候補,6,2,2,3,レンタル・営業時間,不一致2件の修正案あり
 sense,/gyms/sense/ekimaeten,川崎駅前店,公開候補,9,3,1,3,レンタル・営業時間・支払い方法,不一致3件の修正案あり
 sense,/gyms/sense/honten,川崎本店,公開候補,7,4,2,3,支払い方法・料金プラン,不一致4件の修正案あり
 sense,/gyms/sense/musashikosugi,武蔵小杉店,公開候補,9,3,1,3,レンタル・営業時間・支払い方法,不一致3件の修正案あり

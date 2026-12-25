@@ -1,0 +1,136 @@
+{
+ "brand": "workoutholic",
+ "checked": "2026-12-25",
+ "list_url": "https://workoutholic.tokyo/locations/",
+ "common": {
+  "price_src": "https://workoutholic.tokyo/price/",
+  "plans": [
+   {
+    "label": "30分パーソナル 月額定額制 月4回 13,200円（税込/月）",
+    "count": 4,
+    "minutes": 30,
+    "price": 13200
+   },
+   {
+    "label": "30分パーソナル 月額定額制 月8回 26,400円（税込/月）",
+    "count": 8,
+    "minutes": 30,
+    "price": 26400
+   },
+   {
+    "label": "60分パーソナル 月額定額制 月4回 30,000円（税込/月）",
+    "count": 4,
+    "minutes": 60,
+    "price": 30000
+   },
+   {
+    "label": "60分パーソナル 月額定額制 月8回 52,000円（税込/月）",
+    "count": 8,
+    "minutes": 60,
+    "price": 52000
+   },
+   {
+    "label": "60分パーソナル 回数券 8回 72,000円（税込）",
+    "count": 8,
+    "minutes": 60,
+    "price": 72000
+   },
+   {
+    "label": "60分パーソナル 回数券 16回 136,000円（税込）",
+    "count": 16,
+    "minutes": 60,
+    "price": 136000
+   },
+   {
+    "label": "30分パーソナル 通い放題 1〜2ヶ月目 33,000円/月（3ヶ月目から29,700円/月・税込・条件付き・1日1回まで・各店舗25名限定）",
+    "count": null,
+    "minutes": 30,
+    "price": 33000
+   },
+   {
+    "label": "ペアパーソナル 60分 月額定額制 月4回 1人あたり15,000円（2人合計30,000円・税込）",
+    "count": 4,
+    "minutes": 60,
+    "price": 15000
+   },
+   {
+    "label": "ペアパーソナル 60分 月額定額制 月8回 1人あたり26,000円（2人合計52,000円・税込）",
+    "count": 8,
+    "minutes": 60,
+    "price": 26000
+   },
+   {
+    "label": "ペアパーソナル 60分 回数券 8回 1人あたり36,000円（2人合計72,000円・税込）",
+    "count": 8,
+    "minutes": 60,
+    "price": 36000
+   },
+   {
+    "label": "ペアパーソナル 60分 回数券 16回 1人あたり68,000円（2人合計136,000円・税込）",
+    "count": 16,
+    "minutes": 60,
+    "price": 68000
+   }
+  ],
+  "fee": {
+   "text": "入会金 22,000円（税込）。当日入会の場合0円",
+   "prices": [
+    22000,
+    0
+   ],
+   "src": "https://workoutholic.tokyo/price/"
+  },
+  "trial": {
+   "text": "体験料金【30分／60分】2,200円／5,500円（税込）。当日入会の場合0円。60分の体験は30分のカウンセリングと30分のトレーニング",
+   "prices": [
+    5500,
+    2200,
+    0
+   ],
+   "src": "https://workoutholic.tokyo/price/",
+   "memo": "よくある質問にはストレッチ初回体験4,400円もある（ストレッチは対象外）"
+  },
+  "payment": {
+   "text": "お支払いはクレジットカードのみ（その他要相談）。よくある質問：クレジットカード（VISA・Mastercard・AMEX・JCB）でのお支払いを承っております。その他のお支払い方法につきましてはご相談ください。お支払いのタイミングや方法については、無料カウンセリング時に詳しくご説明いたします。",
+   "kinds": [
+    "クレジットカード"
+   ],
+   "src": "https://workoutholic.tokyo/price/"
+  },
+  "rental": {
+   "text": "トレーニングウェア・靴下・シューズ・ミネラルウォーター・タオル・プロテインは無料（30分パーソナルの通い放題のみ、ウェア・タオルは1回300円（セット）、持参なら0円）",
+   "items": {
+    "ウェア": "無料",
+    "シューズ": "無料",
+    "タオル": "無料"
+   },
+   "src": "https://workoutholic.tokyo/faq/"
+  }
+ },
+ "stores": {
+  "/gyms/workoutholic/tamachi": {
+   "src": "https://workoutholic.tokyo/locations/mita/",
+   "name": "田町・三田店",
+   "address": "東京都港区芝5丁目20-7 グランドメゾン三田603号室",
+   "access": "田町駅 西口 徒歩3分（山手線・京浜東北線）／三田駅 A7出口 徒歩1分（都営浅草線・都営三田線）",
+   "hours": "8:00–22:00",
+   "closed": "年中無休"
+  },
+  "/gyms/workoutholic/shimokitazawa": {
+   "src": "https://workoutholic.tokyo/locations/shimokitazawa/",
+   "name": "下北沢店",
+   "address": "東京都世田谷区北沢2丁目23-12 アドレス下北沢101号室",
+   "access": "下北沢駅 西口（南側） 徒歩1分（京王井の頭線）／下北沢駅 京王中央口 徒歩1分（京王井の頭線）／下北沢駅 南西口 徒歩1分（小田急小田原線）／下北沢駅 小田急中央口 徒歩1分（小田急小田原線）",
+   "hours": "8:00–22:00",
+   "closed": "年中無休"
+  },
+  "/gyms/workoutholic/yokohama": {
+   "src": "https://workoutholic.tokyo/locations/yokohama/",
+   "name": "横浜店",
+   "address": "神奈川県横浜市西区南幸2丁目10-17 ブリラール横浜801号室",
+   "access": "横浜駅 西口 徒歩5分（JR東海道本線・JR京浜東北線・根岸線・JR横須賀線・JR湘南新宿ライン）／横浜駅 みなみ西口 徒歩5分（相鉄本線・東急東横線・みなとみらい線・京急本線・横浜市営地下鉄ブルーライン）",
+   "hours": "8:00–22:00",
+   "closed": "年中無休"
+  }
+ }
+}

@@ -1,0 +1,924 @@
+{
+ "checked": "2026-12-25",
+ "brand": "rizap",
+ "list_url": "https://www.rizap.jp/studios/search/area",
+ "common": {
+  "price_src": "https://www.rizap.jp/plan",
+  "plans": [
+   {
+    "label": "BASICプラン 2ヶ月・16回 327,800円（税込）",
+    "count": 16,
+    "minutes": 50,
+    "price": 327800,
+    "memo": "1回50分は /guide/payment の例「シェイプアッププログラム (1回50分×16回／2ヶ月) コース料金：327,800円 (税込)」。/plan に時間の記載なし"
+   },
+   {
+    "label": "BASICプラン 3ヶ月・24回 491,700円（税込）",
+    "count": 24,
+    "minutes": null,
+    "price": 491700
+   },
+   {
+    "label": "BASICプラン 4ヶ月・32回 655,600円（税込）",
+    "count": 32,
+    "minutes": null,
+    "price": 655600
+   },
+   {
+    "label": "BASICプラン 5ヶ月・40回 819,500円（税込）",
+    "count": 40,
+    "minutes": null,
+    "price": 819500
+   },
+   {
+    "label": "BASICプラン 6ヶ月・48回 983,400円（税込）",
+    "count": 48,
+    "minutes": null,
+    "price": 983400
+   },
+   {
+    "label": "BASICプラン 7ヶ月・56回 1,147,300円（税込）",
+    "count": 56,
+    "minutes": null,
+    "price": 1147300
+   },
+   {
+    "label": "BASICプラン 8ヶ月・64回 1,311,200円（税込）",
+    "count": 64,
+    "minutes": null,
+    "price": 1311200
+   },
+   {
+    "label": "BASICプラン 9ヶ月・72回 1,475,100円（税込）",
+    "count": 72,
+    "minutes": null,
+    "price": 1475100
+   },
+   {
+    "label": "BASICプラン 10ヶ月・80回 1,639,000円（税込）",
+    "count": 80,
+    "minutes": null,
+    "price": 1639000
+   },
+   {
+    "label": "BASICプラン 11ヶ月・88回 1,802,900円（税込）",
+    "count": 88,
+    "minutes": null,
+    "price": 1802900
+   },
+   {
+    "label": "BASICプラン 12ヶ月・96回 1,966,800円（税込）",
+    "count": 96,
+    "minutes": null,
+    "price": 1966800
+   },
+   {
+    "label": "PRIMEプラン 月8回 77,000円（税込）（PRIMEプラン初期費用：登録料440,000円（税込）＋入会金55,000円（税込））",
+    "count": 8,
+    "minutes": null,
+    "price": 77000,
+    "memo": "/plan の PRIMEプラン料金表は2ヶ月16回154,000円〜30ヶ月240回2,310,000円（月8回77,000円の積み上げ）"
+   }
+  ],
+  "fee": {
+   "text": "RIZAP入会金 55,000円（税込）（入会金 50,000円（税込55,000円））",
+   "prices": [
+    55000
+   ]
+  },
+  "trial": {
+   "text": "無料カウンセリング（約60分〜90分）",
+   "prices": [
+    0
+   ],
+   "src": "https://www.rizap.jp/guide/flow"
+  },
+  "trial_src": "https://www.rizap.jp/guide/flow",
+  "payment": {
+   "text": "一括お支払い：銀行お振込み (前払い)・デビットカード支払い（Jデビットカードをご使用いただくことが可能です。※クレジットデビットカードはご使用いただけません。）※クレジットカード払いは、物販・トレーニングオプション（1回）のお支払いのみご利用いただけます。／分割お支払い：最大60回払い。銀行引落とし／口座引落とし (月ごと)・デビットカード支払い（Jデビットカード。※クレジットデビットカードはご使用いただけません。）",
+   "kinds": [
+    "銀行振込",
+    "デビットカード",
+    "口座振替",
+    "分割・ローン"
+   ],
+   "src": "https://www.rizap.jp/guide/payment"
+  },
+  "payment_src": "https://www.rizap.jp/guide/payment",
+  "rental": {
+   "text": "料金に含まれるもの：トレーニングウェア・タオル貸出（/guide/payment）",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "無料"
+   },
+   "src": "https://www.rizap.jp/guide/payment"
+  },
+  "rental_src": "https://www.rizap.jp/guide/payment"
+ },
+ "stores": {
+  "/gyms/rizap/akaishi": {
+   "src": "https://www.rizap.jp/studios/studio096",
+   "name": "ライザップ明石店",
+   "address": "兵庫県明石市本町1-2-29 明石追手ビル2F",
+   "access": "JR山陽本線 明石駅 徒歩5分／JR神戸線 明石駅 徒歩5分／山陽電車 山陽明石駅 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/akita": {
+   "src": "https://www.rizap.jp/studios/studio086",
+   "name": "ライザップ秋田店",
+   "address": "秋田県秋田市中通2-4-15 秋田朝日生命丸島ビル 3F",
+   "access": "JR羽越本線 秋田駅 西口 徒歩5分／JR奥羽本線 秋田駅 西口 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/amagasaki": {
+   "src": "https://www.rizap.jp/studios/studio124",
+   "name": "ライザップ尼崎店",
+   "address": "兵庫県尼崎市潮江1-16-1 アミング潮江ウエスト二番館3F",
+   "access": "JR神戸線 尼崎駅 北口 徒歩5分／JR福知山線 尼崎駅 北口 徒歩5分／JR東西線 尼崎駅 北口 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/aomori": {
+   "src": "https://www.rizap.jp/studios/studio076",
+   "name": "ライザップ青森店",
+   "address": "青森県青森市新町2-1-11 ESTビル 3F/4F 受付階3F",
+   "access": "JR奥羽本線 青森駅 東口 徒歩5分／JR津軽線 青森駅 東口 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/aroundmeieki": {
+   "src": "https://www.rizap.jp/studios/studio018",
+   "name": "ライザップ名駅南店",
+   "address": "愛知県名古屋市中村区名駅南1-12-9 グランスクエア名駅南1F",
+   "access": "JR東海道本線 名古屋駅 桜通口 徒歩8分／JR中央本線 名古屋駅 桜通口 徒歩8分／JR関西本線 名古屋駅 桜通口 徒歩8分／名古屋市営地下鉄東山線・桜通線 名古屋駅 徒歩8分／名古屋鉄道 名古屋駅 徒歩8分／近鉄名古屋線 名古屋駅 徒歩8分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/ashiya": {
+   "src": "https://www.rizap.jp/studios/studio095",
+   "name": "ライザップ西宮北口店",
+   "address": "兵庫県西宮市芦原町9-33 西宮北口プライマリーワン ガーデンテラス1F",
+   "access": "阪急神戸線 西宮北口駅 南西口 徒歩8分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/azabujyuban": {
+   "src": "https://www.rizap.jp/studios/studio008",
+   "name": "ライザップ品川店",
+   "address": "東京都港区高輪3-25-22  高輪カネオビル 8階",
+   "access": "JR山手線 品川駅 高輪口(西口) 徒歩約3分／JR京浜東北線 品川駅 高輪口(西口) 徒歩約3分／JR東海道線 品川駅 高輪口(西口) 徒歩約3分／JR横須賀線 品川駅 高輪口(西口) 徒歩約3分／京浜急行本線 品川駅 高輪口(西口) 徒歩約3分",
+   "hours": "7:00～23:00",
+   "closed": null,
+   "address_memo": "当サイトの住所（東京都港区高輪3-25-33長田ビル5F）の番地「高輪3-25-33」は公式の全店舗ページ97件に無い"
+  },
+  "/gyms/rizap/chibashi": {
+   "src": "https://www.rizap.jp/studios/studio016",
+   "name": "ライザップ千葉店",
+   "address": "千葉県千葉市中央区中央3-5-1 千葉中央トーセイビル 3F・4F",
+   "access": "京成（押上・金町）線 京成千葉中央駅 東口 徒歩5分／JR総武線 千葉駅 東口 徒歩10分／千葉都市モノレール 葭川公園駅 出入口2 徒歩2分／JR（総武）成田線 千葉駅 東口 徒歩10分／JR内房線 千葉駅 東口 徒歩10分／JR外房線 千葉駅 東口 徒歩10分／千葉都市モノレール 千葉駅 東口 徒歩10分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/ebisu": {
+   "src": "https://www.rizap.jp/studios/studio048",
+   "name": "ライザップ恵比寿店",
+   "address": "東京都渋谷区恵比寿南2-3-14 キュープラザ恵比寿南4F",
+   "access": "JR山手線 恵比寿駅 西口 徒歩3分／東京メトロ日比谷線 恵比寿駅 5番出口 徒歩1分／JR埼京線 恵比寿駅 西口 徒歩3分／JR湘南新宿ライン 恵比寿駅 西口 徒歩3分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/ehime": {
+   "src": "https://www.rizap.jp/studios/studio059",
+   "name": "ライザップ松山店",
+   "address": "愛媛県松山市千舟町4-5-4 松山千舟454ビル 1F",
+   "access": "伊予鉄道 松山市駅 北口 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/esaka": {
+   "src": "https://www.rizap.jp/studios/studio068",
+   "name": "ライザップ江坂店",
+   "address": "大阪府吹田市広芝町11-41-1 パーカ江坂ビル2F",
+   "access": "大阪市高速電気軌道　御堂筋線 江坂駅 7番出口 徒歩3分／北大阪急行電鉄　北大阪急行南北線 江坂駅 7番出口 徒歩3分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/exosaka": {
+   "src": "https://www.rizap.jp/studios/studio136",
+   "name": "ライザップ岸和田店",
+   "address": "大阪府岸和田市港緑町3-1 岸和田カンカンベイサイドモール WEST1F",
+   "access": "南海本線 岸和田駅",
+   "hours": "7:00～23:00",
+   "closed": null,
+   "access_memo": "公式の最寄駅欄は駅名のみ。道順の案内：岸和田駅西出口を出て、目の前の「岸和田駅前通商店街」を北西に直進。 徒歩10分で「岸和田カンカンベイサイドモール」に着きます。「WEST」ブロックの1FがRIZAP岸和田店です。"
+  },
+  "/gyms/rizap/fujisawa": {
+   "src": "https://www.rizap.jp/studios/studio065",
+   "name": "ライザップ藤沢店",
+   "address": "神奈川県藤沢市鵠沼石上2-6-6 プロシード藤沢鵠沼2F",
+   "access": "JR東海道線 藤沢駅 南口 徒歩8分／小田急江ノ島線 藤沢駅 南口 徒歩8分／江ノ島電鉄 藤沢駅 徒歩8分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/fukui": {
+   "src": "https://www.rizap.jp/studios/studio120",
+   "name": "ライザップ福井店",
+   "address": "福井県福井市中央1-3-1 1F",
+   "access": "JR北陸本線 福井駅 西口 徒歩1分／えちぜん鉄道 勝山永平寺線 福井駅 徒歩2分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/fukushima": {
+   "src": "https://www.rizap.jp/studios/studio009",
+   "name": "ライザップ郡山店",
+   "address": "福島県郡山市中町5-19 ロカビル2F",
+   "access": "JR水郡線 郡山駅 西口 徒歩9分／JR東北本線 郡山駅 西口 徒歩9分／JR磐越西線 郡山駅 西口 徒歩9分／JR磐越東線 郡山駅 西口 徒歩9分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/funabashi": {
+   "src": "https://www.rizap.jp/studios/studio107",
+   "name": "ライザップ船橋店",
+   "address": "千葉県船橋市本町2-1-30 船橋104ビル 3F",
+   "access": "JR内房線 船橋駅 南口 徒歩7分／JR総武線 船橋駅 南口 徒歩7分／JR外房線 船橋駅 南口 徒歩7分／JR（総武）成田線 船橋駅 南口 徒歩7分／東武アーバンパークライン 船橋駅 南口 徒歩7分／京成本線 京成船橋駅 東口 徒歩4分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/gifu": {
+   "src": "https://www.rizap.jp/studios/studio047",
+   "name": "ライザップ岐阜店",
+   "address": "岐阜県岐阜市神田町6-12 SIXA神田4F",
+   "access": "名古屋鉄道 岐阜駅 徒歩7分／JR東海道本線 岐阜駅 徒歩13分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/ginza": {
+   "src": "https://www.rizap.jp/studios/studio006",
+   "name": "ライザップ銀座店",
+   "address": "東京都中央区銀座2-11-8 ラウンドクロス銀座2丁目 5F",
+   "access": "東京メトロ日比谷線 東銀座駅 A2出口 徒歩7分／東京メトロ有楽町線 銀座一丁目駅 11番出口 徒歩10分／都営浅草線 東銀座駅 A2出口 徒歩7分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/gunma": {
+   "src": "https://www.rizap.jp/studios/studio041",
+   "name": "ライザップ高崎店",
+   "address": "群馬県高崎市八島町58-1 ウエスト・ワンビルB1F",
+   "access": "JR高崎線 高崎駅 西口 徒歩1分／JR上越線 高崎駅 西口 徒歩1分／JR両毛線 高崎駅 西口 徒歩1分／JR信越本線 高崎駅 西口 徒歩1分／JR八高線 高崎駅 西口 徒歩1分／上信鉄道 高崎駅 西口 徒歩1分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/hakata": {
+   "src": "https://www.rizap.jp/studios/studio037",
+   "name": "ライザップ博多店",
+   "address": "福岡県福岡市博多区博多駅南1-8-34 FRビル(受付4F)",
+   "access": "JR鹿児島本線 博多駅 筑紫口 徒歩6分／福岡市地下鉄空港線 博多駅 筑紫口 徒歩6分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/hamamatsu": {
+   "src": "https://www.rizap.jp/studios/studio020",
+   "name": "ライザップ浜松店",
+   "address": "静岡県浜松市中区鍛冶町140-2 出雲殿互助会駅前ビル 4/5F(受付4F)",
+   "access": "JR東海道本線 浜松駅 北口 徒歩3分／遠州鉄道鉄道線 新浜松駅 徒歩2分／JR浜松駅からお越しになる場合",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/himeji": {
+   "src": "https://www.rizap.jp/studios/studio056",
+   "name": "ライザップ姫路店",
+   "address": "兵庫県姫路市駅前町338番地WATビル4F",
+   "access": "JR山陽本線 姫路駅 中央口 徒歩5分／JR播但線 姫路駅 中央口 徒歩5分／JR姫新線 姫路駅 中央口 徒歩5分／JR神戸線 姫路駅 中央口 徒歩5分／山陽電車 山陽姫路駅 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/hirakata": {
+   "src": "https://www.rizap.jp/studios/studio057",
+   "name": "ライザップ枚方店",
+   "address": "大阪府枚方市新町1-9-6 松浦枚方ビル4F/5F",
+   "access": "京阪本線 枚方市駅 北口 徒歩4分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/hiroshima": {
+   "src": "https://www.rizap.jp/studios/studio023",
+   "name": "ライザップ広島店",
+   "address": "広島県広島市中区上八丁堀4-1 アーバンビューグランドタワー1F",
+   "access": "広島電鉄　縮景園前駅　徒歩1分／JR西日本山陽本線　広島駅　徒歩15分",
+   "hours": "7:00～23:00",
+   "closed": null,
+   "address_memo": "店舗ページ備考：8/15よりリニューアルOPEN！　当サイトの住所（広島県広島市中区袋町6-42 深井ビル2F・3F）の番地「袋町6-42」は公式の全店舗ページ97件に無い"
+  },
+  "/gyms/rizap/honatsugi": {
+   "src": "https://www.rizap.jp/studios/studio042",
+   "name": "ライザップ本厚木店",
+   "address": "神奈川県厚木市中町2-1-6 レンブラントスタイル本厚木2F",
+   "access": "小田急小田原線 本厚木駅 北口 徒歩2分",
+   "hours": "7:00～23:00",
+   "closed": null,
+   "address_memo": "店舗ページ備考：＼ 2026年11月15日（日） ／ ★ RIZAP本厚木店 リニューアルOPEN！ ★　当サイトの住所（神奈川県厚木市中町3-12-1 厚木国際ビル2F）の番地「中町3-12-1」は公式の全店舗ページ97件に無い"
+  },
+  "/gyms/rizap/honkawagoe": {
+   "src": "https://www.rizap.jp/studios/studio093",
+   "name": "ライザップ本川越店",
+   "address": "埼玉県川越市新富町1-3-5 Actree KAWAGOE 5/6階",
+   "access": "西武新宿線 本川越駅 東口 徒歩2分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/ikebukurowest": {
+   "src": "https://www.rizap.jp/studios/studio005",
+   "name": "ライザップ池袋西口店",
+   "address": "東京都豊島区池袋2-40-13 デュープレックスビズ 3F",
+   "access": "JR山手線 池袋駅 西口 C6出口 徒歩5分／東武東上線 池袋駅 西口 C6出口 徒歩5分／西武池袋線 池袋駅 西口 C6出口 徒歩5分／東京メトロ丸の内線 池袋駅 西口 C6出口 徒歩5分／JR埼京線 池袋駅 西口 C6出口 徒歩5分／JR湘南新宿ライン 池袋駅 西口 C6出口 徒歩5分／東京メトロ有楽町線 池袋駅 西口 C6出口 徒歩5分／東京メトロ副都心線 池袋駅 西口 C6出口 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/ishikawa": {
+   "src": "https://www.rizap.jp/studios/studio049",
+   "name": "ライザップ金沢店",
+   "address": "石川県金沢市竪町45-2 CoCoTTo KANAZAWA 2階",
+   "access": "JR北陸本線 金沢駅 下車後バス　香林坊　下車　徒歩7分／JR北陸本線 金沢駅 東口 徒歩33分",
+   "hours": "7:00～23:00",
+   "closed": null,
+   "address_memo": "店舗ページ備考：＼ 2026年11月4日（水） ／ ★ RIZAP金沢店 リニューアルOPEN！ ★"
+  },
+  "/gyms/rizap/iwate": {
+   "src": "https://www.rizap.jp/studios/studio073",
+   "name": "ライザップ盛岡店",
+   "address": "岩手県盛岡市中央通2-10-25 デュオヒルズ盛岡中央通　1F",
+   "access": "JR東北本線 盛岡駅 北口 徒歩11分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kagawa": {
+   "src": "https://www.rizap.jp/studios/studio060",
+   "name": "ライザップ高松店",
+   "address": "香川県高松市丸亀町3-13 高松丸亀町参番街 西館3F",
+   "access": "JR予讃線 高松駅 丸亀町商店街参番街方面 徒歩12分／JR高徳線 高松駅 丸亀町商店街参番街方面 徒歩12分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kagoshima": {
+   "src": "https://www.rizap.jp/studios/studio031",
+   "name": "ライザップ鹿児島店",
+   "address": "鹿児島県鹿児島市中町1-5 MARUZENⅡ ビル4F",
+   "access": "鹿児島市電 天文館通駅 徒歩1分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kanayama": {
+   "src": "https://www.rizap.jp/studios/studio067",
+   "name": "ライザップ金山店",
+   "address": "愛知県名古屋市中区正木4-6-6 第13フクマルビル 905",
+   "access": "名鉄名古屋本線 金山駅 南口 徒歩8分／JR東海道本線 金山駅 南口 徒歩8分／JR中央本線 金山駅 南口 徒歩8分／名古屋市営地下鉄 金山駅 徒歩8分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kannai": {
+   "src": "https://www.rizap.jp/studios/studio054",
+   "name": "ライザップ関内店",
+   "address": "神奈川県横浜市中区住吉町1-12-1 belle横浜9F",
+   "access": "JR横浜線 関内駅 南口 徒歩4分／JR京浜東北（根岸）線 関内駅 南口 徒歩4分／横浜市営地下鉄 関内駅 出入口1 徒歩4分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kariya": {
+   "src": "https://www.rizap.jp/studios/studio125",
+   "name": "ライザップ刈谷店",
+   "address": "愛知県刈谷市相生町1-28 THE TERRACE 2F",
+   "access": "JR東海道本線 刈谷駅 北口 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kashiwa": {
+   "src": "https://www.rizap.jp/studios/studio038",
+   "name": "ライザップ柏店",
+   "address": "千葉県柏市柏4-8-1 柏東口金子ビル4F",
+   "access": "JR常磐線 柏駅 東口 徒歩3分／東武野田線 柏駅 東口 徒歩3分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kawaguchi": {
+   "src": "https://www.rizap.jp/studios/studio123",
+   "name": "ライザップ川口店",
+   "address": "埼玉県川口市栄町3-1-11 プライムアーバン川口2F",
+   "access": "JR東北本線 川口駅 東口 徒歩2分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kawasaki": {
+   "src": "https://www.rizap.jp/studios/studio015",
+   "name": "ライザップ川崎店",
+   "address": "神奈川県川崎市川崎区砂子2-6-2 川崎三恵ビル2F",
+   "access": "JR京浜東北（根岸）線 川崎駅 東口 徒歩6分／京浜急行本線 京急川崎駅 中央口 徒歩7分／JR南武線 川崎駅 東口 徒歩6分／JR東海道線 川崎駅 東口 徒歩6分／JR南武線 川崎駅 東口 徒歩6分",
+   "hours": "7:00～23:00",
+   "closed": null,
+   "address_memo": "公式の店舗ページの中で食い違う：住所欄は「神奈川県川崎市川崎区砂子2-6-2 川崎三恵ビル2F」、備考は「ライザップ川崎店は、2026年9月24日（木）より下記へ移転いたします。〒221-0056 神奈川県横浜市神奈川区金港町７－１５ TKビル 4F・5F 現店舗は9月23日（水）をもって営業終了いたします。」　移転先の金港町7-15 TKビル4F・5F は公式のライザップ横浜東口店（https://www.rizap.jp/studios/studio013）の住所",
+   "hold": "公式の中で住所が食い違う（住所欄は川崎区砂子2-6-2、備考は2026/9/24から横浜市神奈川区金港町7-15へ移転・現店舗は9/23営業終了）"
+  },
+  "/gyms/rizap/kitasenjyu": {
+   "src": "https://www.rizap.jp/studios/studio103",
+   "name": "ライザップ北千住店",
+   "address": "東京都足立区千住仲町19-6 和光ビル 2F",
+   "access": "東京メトロ千代田線 北千住駅 1番出口 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kitashinchi": {
+   "src": "https://www.rizap.jp/studios/studio021",
+   "name": "ライザップ梅田店",
+   "address": "大阪府大阪市北区曾根崎1-2-9 梅新ファーストビル2F",
+   "access": "JR東西線 北新地駅 F-85出口 徒歩5分／大阪市高速電気軌道 谷町線 東梅田駅 7番出口 徒歩10分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kochi": {
+   "src": "https://www.rizap.jp/studios/studio069",
+   "name": "ライザップ高知店",
+   "address": "高知県高知市堺町3-13 SUEHIRO-BLD 2F/3F",
+   "access": "とさでん交通 はりまや橋停留所駅 徒歩3分(路面電車)／JR土讃線 高知駅 南口 徒歩15分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kokubunji": {
+   "src": "https://www.rizap.jp/studios/studio133",
+   "name": "ライザップ吉祥寺店",
+   "address": "東京都武蔵野市吉祥寺本町2-15-4 ミュプレ吉祥寺2F",
+   "access": "JR中央本線 吉祥寺駅 北口 徒歩6分／JR総武線 吉祥寺駅 北口 徒歩6分／京王線 吉祥寺駅 北口 徒歩6分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kokura": {
+   "src": "https://www.rizap.jp/studios/studio030",
+   "name": "ライザップ小倉店",
+   "address": "福岡県北九州市小倉北区紺屋町5-5 小倉パークビル6F",
+   "access": "JR鹿児島本線 小倉駅 南口 徒歩8分／JR日豊本線 小倉駅 南口 徒歩8分／北九州高速鉄道小倉線 平和通駅 出入口9 徒歩3分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/koyama": {
+   "src": "https://www.rizap.jp/studios/studio109",
+   "name": "ライザップ小山店",
+   "address": "栃木県小山市中央町3-3-10 ロブレ632 1F",
+   "access": "JR東北本線 小山駅 西口 徒歩1分／JR水戸線 小山駅 西口 徒歩1分／JR両毛線 小山駅 西口 徒歩1分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kumamoto": {
+   "src": "https://www.rizap.jp/studios/studio029",
+   "name": "ライザップ熊本店",
+   "address": "熊本県熊本市中央区手取本町 4-7 マルタ號 ２F",
+   "access": "熊本市電 通町筋駅 徒歩1分",
+   "hours": "7:00～23:00",
+   "closed": null,
+   "address_memo": "当サイトの住所（熊本県熊本市中央区城東町2-18 求人案内通町ビル5F）の番地「東町2-18」は公式の全店舗ページ97件に無い"
+  },
+  "/gyms/rizap/kurume": {
+   "src": "https://www.rizap.jp/studios/studio080",
+   "name": "ライザップ久留米店",
+   "address": "福岡県久留米市六ツ門町10-16 トリアンビル1F/2F",
+   "access": "西鉄天神大牟田線 西鉄久留米駅 西口 徒歩9分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kyobashi": {
+   "src": "https://www.rizap.jp/studios/studio087",
+   "name": "ライザップ京橋店",
+   "address": "大阪府大阪市都島区東野田町2-9-7 K2ビル 7F",
+   "access": "JR大阪環状線 京橋駅 北口 徒歩5分／JR東西・学研都市線 京橋駅 北口 徒歩5分／京阪本線 京橋駅 中央改札口 徒歩2分／大阪長堀鶴見緑地線 京橋駅 出入口1 徒歩2分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kyoto": {
+   "src": "https://www.rizap.jp/studios/studio130",
+   "name": "ライザップ京都河原町店",
+   "address": "京都府京都市中京区河原町通三条下る二丁目山崎町235 FORECAST京都河原町 3F",
+   "access": "京阪本線 鴨東線 三条駅 6番出口 徒歩5分／京都東西線 京都市役所前駅 河原町南もしくは2番出口　徒歩5分／阪急京都本線 河原町駅 4番出口　徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/machida": {
+   "src": "https://www.rizap.jp/studios/studio064",
+   "name": "ライザップ町田店",
+   "address": "東京都町田市原町田4-5-8 MIキューブ町田イースト 3F",
+   "access": "小田急線 町田駅 東口 徒歩5分／JR横浜線 町田駅 北口 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/matsudo": {
+   "src": "https://www.rizap.jp/studios/studio091",
+   "name": "ライザップ松戸店",
+   "address": "千葉県松戸市本町23-5 土屋ビル 4階",
+   "access": "JR常磐線 松戸駅 西口 徒歩3分／新京成電鉄 松戸駅 西口 徒歩3分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/matsumoto": {
+   "src": "https://www.rizap.jp/studios/studio138",
+   "name": "ライザップ松本店",
+   "address": "長野県松本市中央2-3-17 知新堂ビル2F",
+   "access": "JR大糸線 松本駅 東口 徒歩9分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/mie": {
+   "src": "https://www.rizap.jp/studios/studio078",
+   "name": "ライザップ四日市店",
+   "address": "三重県四日市市鵜の森1-3-20 萩ビル 9F",
+   "access": "近鉄名古屋線 近鉄四日市駅 西出口 徒歩2分／近鉄湯の山線 近鉄四日市駅 西出口 徒歩2分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/minamikoshigaya": {
+   "src": "https://www.rizap.jp/studios/studio108",
+   "name": "ライザップ南越谷店",
+   "address": "埼玉県越谷市南越谷1-17-7 アクロスキューブ南越谷 4/5F",
+   "access": "JR武蔵野線 南越谷駅 南口徒歩1分／東武スカイツリーライン 新越谷駅 東口徒歩1分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/mito": {
+   "src": "https://www.rizap.jp/studios/studio055",
+   "name": "ライザップ水戸店",
+   "address": "茨城県水戸市泉町1-2-1 アーバンスクエア水戸ビル7F",
+   "access": "JR常磐線 水戸駅 北口 徒歩20分／JR水郡線 水戸駅 北口 徒歩20分／鹿島臨海鉄道 水戸駅 北口 徒歩20分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/miyagi": {
+   "src": "https://www.rizap.jp/studios/studio010",
+   "name": "ライザップ仙台店",
+   "address": "宮城県仙台市青葉区中央3-6-8 JTB仙台ビル4F・5F",
+   "access": "JR常磐線 仙台駅 西口 徒歩2分／JR仙山線 仙台駅 西口 徒歩2分／JR仙石線 仙台駅 西口 徒歩2分／JR東北本線 仙台駅 西口 徒歩2分／仙台市交通局 南北線 仙台駅 西口 徒歩2分／仙台市交通局 東西線 仙台駅 西口 徒歩2分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/miyazaki": {
+   "src": "https://www.rizap.jp/studios/studio050",
+   "name": "ライザップ宮崎店",
+   "address": "宮崎県宮崎市広島1-4-12 日興ビル1F/2F",
+   "access": "JR日豊本線 宮崎駅 西口 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/nagano": {
+   "src": "https://www.rizap.jp/studios/studio072",
+   "name": "ライザップ長野店",
+   "address": "長野県長野市上千歳町1120-1 アレグリアビル3F",
+   "access": "長電長野線 市役所前駅 出入り口2 徒歩1分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/nagasaki": {
+   "src": "https://www.rizap.jp/studios/studio071",
+   "name": "ライザップ長崎店",
+   "address": "長崎県長崎市銅座町14-9 ICNビル 4F/5F",
+   "access": "長崎電鉄 観光通電停駅 徒歩3分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/naha": {
+   "src": "https://www.rizap.jp/studios/studio045",
+   "name": "ライザップ那覇店",
+   "address": "沖縄県那覇市おもろまち4-9-13 京阪那覇新都心ビル2F",
+   "access": "沖縄都市モノレール おもろまち駅 出入口2 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/nanba": {
+   "src": "https://www.rizap.jp/studios/studio035",
+   "name": "ライザップなんば店",
+   "address": "大阪府大阪市中央区難波4-4-4 難波御堂筋センタービル5F",
+   "access": "大阪市高速電気軌道　御堂筋線 なんば駅 10番出口 徒歩1分(駅 直結)／JR関西本線 難波駅 南出口 徒歩12分／大阪市高速電気軌道 四ツ橋線 なんば駅 32番出口 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/nara": {
+   "src": "https://www.rizap.jp/studios/studio082",
+   "name": "ライザップ奈良店",
+   "address": "奈良県奈良市高天町48-5 ALPHA SQUARE B1F",
+   "access": "近鉄奈良線 近鉄奈良駅 出入口6 徒歩2分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/niigata": {
+   "src": "https://www.rizap.jp/studios/studio053",
+   "name": "ライザップ新潟店",
+   "address": "新潟県新潟市中央区万代1-3-7 NDK万代ビル6F",
+   "access": "JR越後線 新潟駅 万代口 徒歩15分／JR信越本線 新潟駅 万代口 徒歩15分／JR白新線 新潟駅 万代口 徒歩15分／JR磐越西線 新潟駅 万代口 徒歩15分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/nikotama": {
+   "src": "https://www.rizap.jp/studios/studio139",
+   "name": "ライザップ二子玉川店",
+   "address": "東京都世田谷区玉川2-24-1 キュープラザ二子玉川B1F",
+   "access": "東急田園都市（世田谷）線 二子玉川駅 徒歩1分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/numazu": {
+   "src": "https://www.rizap.jp/studios/studio084",
+   "name": "ライザップ沼津店",
+   "address": "静岡県沼津市添地町183 フロンティア沼津ビル 6F",
+   "access": "JR東海道線 沼津駅 南口 徒歩7分／JR御殿場線 沼津駅 南口 徒歩7分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/odawara": {
+   "src": "https://www.rizap.jp/studios/studio105",
+   "name": "ライザップ小田原店",
+   "address": "神奈川県小田原市栄町3-10-36 アルフレスコ401",
+   "access": "JR東海道本線 小田原駅 東口 徒歩7分／小田急電鉄小田原線 小田原駅 東口 徒歩7分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/oita": {
+   "src": "https://www.rizap.jp/studios/studio052",
+   "name": "ライザップ大分店",
+   "address": "大分県大分市中央町1-4-2 オフィスニューガイアTIC大分2F(旧ティ・アイ・シー大分ビル)",
+   "access": "JR日豊本線 大分駅 府内中央口(北口) 徒歩10分／JR久大本線 大分駅 府内中央口(北口) 徒歩10分／JR豊肥本線 大分駅 府内中央口(北口) 徒歩10分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/okayama": {
+   "src": "https://www.rizap.jp/studios/studio027",
+   "name": "ライザップ岡山店",
+   "address": "岡山県岡山市北区表町1-3-50 岡山県薬業会館ビル1F",
+   "access": "JR山陽本線 岡山駅 東口 徒歩15分／JR宇野線 岡山駅 東口 徒歩15分／JR津山線 岡山駅 東口 徒歩15分／JR吉備線 岡山駅 東口 徒歩15分／岡山電気軌道 城下駅 徒歩2分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/omiyanishi": {
+   "src": "https://www.rizap.jp/studios/studio033",
+   "name": "ライザップ大宮西口店",
+   "address": "埼玉県さいたま市大宮区桜木町4-248 ミヤサカビル 2F",
+   "access": "JR京浜東北（根岸）線 大宮駅 西口 徒歩8分／JR高崎線 大宮駅 西口 徒歩8分／JR東北本線 大宮駅 西口 徒歩8分／JR湘南新宿ライン 大宮駅 西口 徒歩8分／JR武蔵野線 大宮駅 西口 徒歩8分／JR川越線 大宮駅 西口 徒歩8分／東武野田線 大宮駅 西口 徒歩8分／埼玉新都市交通 大宮駅 西口 徒歩8分",
+   "hours": "7:00～23:00",
+   "closed": null,
+   "address_memo": "店舗ページ備考：＼ 2026年11月4日（水） ／ ★ RIZAP大宮西口店 リニューアルOPEN！ ★"
+  },
+  "/gyms/rizap/ryogoku": {
+   "src": "https://www.rizap.jp/studios/studio062",
+   "name": "ライザップ錦糸町店",
+   "address": "東京都墨田区江東橋3-9-10 丸井錦糸町店 6F",
+   "access": "JR中央線 錦糸町駅 南口 徒歩2分／JR総武線 錦糸町駅 南口 徒歩2分／東京メトロ半蔵門線 錦糸町駅 出入口1 徒歩2分",
+   "hours": "10:00～22:00",
+   "closed": null
+  },
+  "/gyms/rizap/saga": {
+   "src": "https://www.rizap.jp/studios/studio046",
+   "name": "ライザップ佐賀店",
+   "address": "佐賀県佐賀市駅前中央1-1-4 THE RESIDENCE PARK 佐賀駅南Ⅱ 504/502",
+   "access": "JR長崎本線 佐賀駅 南口 徒歩5分／JR唐津線 佐賀駅 南口 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/sakae": {
+   "src": "https://www.rizap.jp/studios/studio017",
+   "name": "ライザップ名古屋栄店",
+   "address": "愛知県名古屋市東区東桜1-9-19 成田栄ビル6F",
+   "access": "名古屋市営地下鉄 栄駅 7A番出口 徒歩6分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/sakaishi": {
+   "src": "https://www.rizap.jp/studios/studio058",
+   "name": "ライザップ堺東店",
+   "address": "大阪府堺市堺区北瓦町2-4-13 堺東EHビル6F/7F",
+   "access": "高野線 堺東駅 北西口正面 徒歩1分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/sakuragaoka": {
+   "src": "https://www.rizap.jp/studios/studio115",
+   "name": "ライザップ聖蹟桜ヶ丘店",
+   "address": "東京都多摩市関戸2-39-12 桜ヶ丘NKビル 2F",
+   "access": "京王線 聖蹟桜ヶ丘駅 東口 徒歩3分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/sannomiya": {
+   "src": "https://www.rizap.jp/studios/studio025",
+   "name": "ライザップ神戸店",
+   "address": "兵庫県神戸市中央区江戸町104 江戸町104ビル1F",
+   "access": "JR東海道本線 三ノ宮駅 西口 徒歩10分／阪神電気鉄道 本線 神戸三宮駅 東口 徒歩10分／阪急神戸線 神戸三宮駅 東口 徒歩10分／神戸新交通 ポートアイランド線 三宮駅 徒歩15分／神戸市交通局 神戸市営地下鉄西神・山手線 三宮駅 徒歩15分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/sapporo": {
+   "src": "https://www.rizap.jp/studios/studio011",
+   "name": "ライザップ札幌店",
+   "address": "北海道札幌市中央区南一条西6-1-4 第27桂和ビル5F",
+   "access": "札幌市営地下鉄 大通駅 徒歩8分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/shiga": {
+   "src": "https://www.rizap.jp/studios/studio051",
+   "name": "ライザップ滋賀店",
+   "address": "滋賀県草津市野村6-11-4 コンフォーレT-3　205",
+   "access": "JR東海道線 草津駅 西口 徒歩10分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/shimokitazawa": {
+   "src": "https://www.rizap.jp/studios/studio137",
+   "name": "ライザップ下北沢店",
+   "address": "東京都世田谷区北沢2-6-10 仙田ビル 1/2F",
+   "access": "京王井の頭線 下北沢駅 徒歩2分／小田急線 下北沢駅 徒歩2分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/shinjyuku": {
+   "src": "https://www.rizap.jp/studios/studio003",
+   "name": "ライザップ新宿店",
+   "address": "東京都新宿区西新宿7-16-11 FORECAST西新宿3F・4F",
+   "access": "都営大江戸線 新宿西口駅 D5出口 徒歩4分／JR山手線 新宿駅 B16出口 徒歩6分／JR中央線 新宿駅 B16出口 徒歩6分／JR埼京線 新宿駅 B16出口 徒歩6分／JR湘南新宿ライン 新宿駅 B16出口 徒歩6分／小田急線 新宿駅 B16出口 徒歩6分／東京メトロ丸の内線 新宿駅 B16出口 徒歩6分／京王線 新宿駅 B16出口 徒歩6分／都営新宿線 新宿駅 B16出口 徒歩6分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/shizuoka": {
+   "src": "https://www.rizap.jp/studios/studio019",
+   "name": "ライザップ静岡店",
+   "address": "静岡県静岡市葵区追手町7-1 COMOTEビル2F",
+   "access": "JR東海道本線 静岡駅 北口 徒歩約12分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/tachikawa": {
+   "src": "https://www.rizap.jp/studios/studio007",
+   "name": "ライザップ立川店",
+   "address": "東京都立川市曙町1-13-11 立川クレストビル7F",
+   "access": "JR中央線 立川駅 北口 徒歩6分／JR南武線 立川駅 北口 徒歩6分／JR青梅線 立川駅 北口 徒歩6分／多摩都市モノレール 立川北駅 南口 徒歩6分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/tamapura": {
+   "src": "https://www.rizap.jp/studios/studio134",
+   "name": "ライザップたまプラーザ店",
+   "address": "神奈川県横浜市青葉区美しが丘2-14-9 MMPたまプラーザ 2F",
+   "access": "東京急行電鉄田園都市線 たまプラーザ駅 徒歩3分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/tennouzi": {
+   "src": "https://www.rizap.jp/studios/studio039",
+   "name": "ライザップ天王寺店",
+   "address": "大阪府大阪市阿倍野区阿倍野筋1-3-21 岸本ビル9F",
+   "access": "JR関西本線 天王寺駅 中央口改札 徒歩5分／JR大阪環状線 天王寺駅 中央口改札 徒歩5分／JR阪和線 天王寺駅 徒歩5分／大阪市高速電気軌道　御堂筋線 天王寺駅 徒歩5分／大阪市高速電気軌道 谷町線 天王寺駅 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/tokorozawa": {
+   "src": "https://www.rizap.jp/studios/studio044",
+   "name": "ライザップ所沢店",
+   "address": "埼玉県所沢市日吉町4-2 所沢サンプラザ 2F",
+   "access": "西武新宿線 所沢駅 西口 徒歩5分／西武池袋線 所沢駅 西口 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/tokushima": {
+   "src": "https://www.rizap.jp/studios/studio083",
+   "name": "ライザップ徳島店",
+   "address": "徳島県徳島市東大工町1-9-1 徳島ファーストビル　4F",
+   "access": "JR高徳線 徳島駅 徒歩10分／JR徳島線(よしの川ブルーライン) 徳島駅 徒歩10分／JR牟岐線(阿波室戸シーサイドライン) 徳島駅 徒歩10分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/toyama": {
+   "src": "https://www.rizap.jp/studios/studio114",
+   "name": "ライザップ富山店",
+   "address": "富山県富山市丸の内1-8-17 新丸の内ビル 6F",
+   "access": "富山地方鉄道 丸の内駅 徒歩1分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/toyobashi": {
+   "src": "https://www.rizap.jp/studios/studio110",
+   "name": "ライザップ豊橋店",
+   "address": "愛知県豊橋市広小路2-9-1 コンチェルトタワー豊橋 2F",
+   "access": "JR東海道本線 豊橋駅 東口 徒歩6分／JR飯田線 豊橋駅 東口 徒歩6分／名鉄名古屋本線 豊橋駅 東口 徒歩6分／豊橋鉄道 渥美線 新豊橋駅 徒歩6分／豊橋鉄道東田本線 駅前駅 徒歩6分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/tsuchiura": {
+   "src": "https://www.rizap.jp/studios/studio121",
+   "name": "ライザップ土浦店",
+   "address": "茨城県土浦市大和町9-3 ウララ3 2F",
+   "access": "JR常磐線 土浦駅 西口 徒歩1分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/tsukuba": {
+   "src": "https://www.rizap.jp/studios/studio079",
+   "name": "ライザップつくば店",
+   "address": "茨城県つくば市吾妻1-5-3 tonarie MOG (トナリエ モグ) 4F",
+   "access": "つくばエクスプレス つくば駅 A5出口 徒歩3分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/ueno": {
+   "src": "https://www.rizap.jp/studios/studio104",
+   "name": "ライザップ上野店",
+   "address": "東京都台東区上野2-12-20 NDKロータスビル B1F",
+   "access": "JR京浜東北線 上野駅 不忍口 徒歩5分／JR常磐・成田線 上野駅 不忍口 徒歩5分／JR常磐線 上野駅 不忍口 徒歩5分／JR高崎線 上野駅 不忍口 徒歩5分／JR東北本線 上野駅 不忍口 徒歩5分／JR山手線 上野駅 不忍口 徒歩5分／東京メトロ銀座線 上野駅 7出入口 徒歩5分／東京メトロ日比谷線 上野駅 7出入口 徒歩5分／京成本線 京成上野駅 京成上野駅 正面口 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/urawa": {
+   "src": "https://www.rizap.jp/studios/studio102",
+   "name": "ライザップ浦和店",
+   "address": "埼玉県さいたま市浦和区高砂2-5-1 KOMON2F",
+   "access": "JR京浜東北（根岸）線 浦和駅 徒歩4分／JR高崎線 浦和駅 徒歩4分／JR東北本線 浦和駅 徒歩4分／JR湘南新宿ライン 浦和駅 徒歩4分",
+   "hours": "7:00～23:00",
+   "closed": null,
+   "address_memo": "当サイトの住所（埼玉県さいたま市浦和区東仲町8-21 ソレイユ浦和203/303号室）の番地「仲町8-21」は公式の全店舗ページ97件に無い"
+  },
+  "/gyms/rizap/utsunomiya": {
+   "src": "https://www.rizap.jp/studios/studio034",
+   "name": "ライザップ宇都宮店",
+   "address": "栃木県宇都宮市池上町4-2 アソルティ宇都宮4F",
+   "access": "東武宇都宮線 東武宇都宮駅 東口 徒歩4分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/wakayama": {
+   "src": "https://www.rizap.jp/studios/studio094",
+   "name": "ライザップ和歌山店",
+   "address": "和歌山県和歌山市吉田386 和歌山プラザビル 1階",
+   "access": "JR紀勢本線 和歌山駅 徒歩9分／JR阪和線 和歌山駅 徒歩9分／JR和歌山線 和歌山駅 徒歩9分／わかやま電鉄 貴志川線 和歌山駅 徒歩10分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/wginza": {
+   "src": "https://www.rizap.jp/studios/studio143",
+   "name": "ライザップ銀座(女性専用)店",
+   "address": "東京都中央区銀座6-13-6 ヒューリック銀座ウォールビル2階",
+   "access": "銀座駅 徒歩5分／東京メトロ日比谷線 東銀座駅 徒歩4分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/yamagata": {
+   "src": "https://www.rizap.jp/studios/studio085",
+   "name": "ライザップ山形店",
+   "address": "山形県山形市本町1-4-27 セントラル山形ビル 1F",
+   "access": "JR左沢線 山形駅 東口 徒歩10分／JR奥羽本線 山形駅 東口 徒歩10分／JR仙山線 山形駅 東口 徒歩10分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/yamaguchi": {
+   "src": "https://www.rizap.jp/studios/studio140",
+   "name": "ライザップ下関店",
+   "address": "山口県下関市山の田東町7-2 アウラビル1F",
+   "access": "JR山陽本線 幡生駅 徒歩13分／JR山陽本線 新下関駅 車で12分／JR山陽本線 下関駅 車で11分／(下関駅方面からお越しの場合)",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/yamanashi": {
+   "src": "https://www.rizap.jp/studios/studio077",
+   "name": "ライザップ甲府店",
+   "address": "山梨県甲府市丸の内1-1-8 山梨交通ビル 6F",
+   "access": "JR中央本線 甲府駅 南口 徒歩1分／JR身延線 甲府駅 南口 徒歩1分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/yokohamaeast": {
+   "src": "https://www.rizap.jp/studios/studio013",
+   "name": "ライザップ横浜東口店",
+   "address": "神奈川県横浜市神奈川区金港町7-15 TKビル4F・5F",
+   "access": "JR京浜東北（根岸）線 横浜駅 きた東口A 徒歩約5分／JR湘南新宿ライン 横浜駅 きた東口A 徒歩約5分／JR東海道線 横浜駅 きた東口A 徒歩約5分／相模鉄道 横浜駅 きた東口A 徒歩約5分／横浜市営地下鉄 横浜駅 きた東口A 徒歩約5分／JR横須賀線 横浜駅 きた東口A 徒歩約5分／京浜急行本線 横浜駅 きた東口A 徒歩約5分／東急東横線 横浜駅 きた東口A 徒歩約5分／みなとみらい線 横浜駅 きた東口A 徒歩約5分／JR横浜線 横浜駅 きた東口A 徒歩約5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/ziyugaoka": {
+   "src": "https://www.rizap.jp/studios/studio032",
+   "name": "ライザップ自由が丘店",
+   "address": "東京都目黒区自由が丘1-14-14 自由ヶ丘アルネックビル3/4F",
+   "access": "東急東横線 自由が丘駅 北口 徒歩5分／東急大井町（目黒・多摩川）線 自由が丘駅 北口 徒歩5分",
+   "hours": "7:00～23:00",
+   "closed": null
+  },
+  "/gyms/rizap/kyotoshijo": {
+   "status": "closed",
+   "src": "https://www.rizap.jp/studios/prefectures/26",
+   "evidence": "公式の都道府県別店舗一覧の掲載店：ライザップ京都河原町店（京都府京都市中京区河原町通三条下る二丁目山崎町235 FORECAST京都河原町 3F）",
+   "memo": "公式の店舗一覧（都道府県ページ）とサイトマップの店舗ページ97件に「京都四条店」も当サイトの住所（京都府京都市下京区四条通富小路西入立売東町14 イシズミビル 7F・8F）も無い"
+  },
+  "/gyms/rizap/sasebo": {
+   "status": "closed",
+   "src": "https://www.rizap.jp/studios/prefectures/42",
+   "evidence": "公式の都道府県別店舗一覧の掲載店：ライザップ長崎店（長崎県長崎市銅座町14-9 ICNビル 4F/5F）",
+   "memo": "公式の店舗一覧（都道府県ページ）とサイトマップの店舗ページ97件に「佐世保店」も当サイトの住所（長崎県佐世保市島瀬町3-11 森塚第15マンション1F）も無い"
+  },
+  "/gyms/rizap/tenjin": {
+   "status": "closed",
+   "src": "https://www.rizap.jp/studios/prefectures/40",
+   "evidence": "公式の都道府県別店舗一覧の掲載店：ライザップ博多店（福岡県福岡市博多区博多駅南1-8-34 FRビル(受付4F)）／ライザップ小倉店（福岡県北九州市小倉北区紺屋町5-5 小倉パークビル6F）／ライザップ久留米店（福岡県久留米市六ツ門町10-16 トリアンビル1F/2F）",
+   "memo": "公式の店舗一覧（都道府県ページ）とサイトマップの店舗ページ97件に「天神店」も当サイトの住所（福岡県福岡市中央区大名2-6-28 九勧大名ビル6F）も無い"
+  }
+ }
+}

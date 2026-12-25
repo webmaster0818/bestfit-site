@@ -34,5 +34,7 @@ out = {"brand": "gs", "list_url": B, "common": {}, "stores": {"/gyms/gs/nishishi
     "payment": None, "payment_memo": "公式に支払い方法の記載なし",
     "rental": {"text": "レンタル料無料で、ウェア、シューズ、タオルを貸出", "items": {"ウェア": "無料", "シューズ": "無料", "タオル": "無料"}, "src": B},
     "name_memo": "公式サイトは https 証明書が期限切れ・著作権表記 ©2018-2020（更新が止まっている可能性）"}}}
+# tomomi-2 1585966832647413781：証明書の期限が切れたサイト
+for _o in out["stores"].values(): _o["publish_note"] = "公式サイトへのリンクは付けない（証明書の期限切れ）。公開の直前にもう一度公式を確認する"
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/gs.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 o = out["stores"]["/gyms/gs/nishishinjuku"]; print(o["name"], o["address"], "|", o["access"], "|", [q["label"] for q in PL][:3])

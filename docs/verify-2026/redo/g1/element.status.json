@@ -1,0 +1,190 @@
+{
+ "/gyms/element/akabane": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/akashi": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/asagaya": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/asakusa": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/ashiya": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/chikusa": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/futakotamagawa": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/hongo": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/ikejiriohashi": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/itabashi": {
+  "分類": "要確認（公開しない）",
+  "要点": "公式の中で住所が食い違う（店舗ページと一覧）"
+ },
+ "/gyms/element/jiyugaoka": {
+  "分類": "要確認（公開しない）",
+  "要点": "公式の中で住所が食い違う（当サイトの住所（経堂1-21-22）が公式の別ページ（top.html・element-gym_com_.html・el）"
+ },
+ "/gyms/element/kagurazaka": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/kamata": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/kashiwa": {
+  "分類": "公開候補",
+  "要点": "不一致8件の修正案あり"
+ },
+ "/gyms/element/kinshicho": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/komagome": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/komazawadaigaku": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/kyodo": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/mishuku": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/mizonokuchi": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/musashikosugi": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/musashikoyama": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/musashisakai": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/nakano": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/nerima": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/ningyocho": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/okurayama": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/otsuka": {
+  "分類": "要確認（公開しない）",
+  "要点": "公式の中で住所が食い違う（当サイトの住所（大塚3-45-7）が公式の別ページ（element-gym_com_element-top_all_to）／公式の中で住所が食い違う（店舗ページと一覧）"
+ },
+ "/gyms/element/ryogoku": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/sangenjaya": {
+  "分類": "公開候補",
+  "要点": "不一致8件の修正案あり"
+ },
+ "/gyms/element/sasazuka": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/sengoku": {
+  "分類": "要確認（公開しない）",
+  "要点": "公式の中で住所が食い違う（当サイトの住所（駒込6-3-3）が公式の別ページ（element-gym_com_element-top_all_tok）／公式の中で住所が食い違う（店舗ページと一覧）"
+ },
+ "/gyms/element/setagaya": {
+  "分類": "公開候補",
+  "要点": "不一致8件の修正案あり"
+ },
+ "/gyms/element/shibuya": {
+  "分類": "公開候補",
+  "要点": "不一致10件の修正案あり"
+ },
+ "/gyms/element/suitengumae": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/takadanobaba": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/tamachi": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/todoroki": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/togoshiginza": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/toyosu": {
+  "分類": "要確認（公開しない）",
+  "要点": "公式の中で住所が食い違う（当サイトの住所（豊洲2-1-14）が公式の別ページ（element-gym_com_element-top_all_to）／公式の中で住所が食い違う（店舗ページと一覧）"
+ },
+ "/gyms/element/tsukishima": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/tsurumi": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/tsurumichuo": {
+  "分類": "要確認（公開しない）",
+  "要点": "鶴見中央店は店舗ページが無い（一覧のリンク先は鶴見店）。開業前か閉店か公式で判断できない"
+ },
+ "/gyms/element/urawa": {
+  "分類": "公開候補",
+  "要点": "不一致7件の修正案あり"
+ },
+ "/gyms/element/verus": {
+  "分類": "公開候補",
+  "要点": "不一致8件の修正案あり"
+ },
+ "/gyms/element/yokohama": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ },
+ "/gyms/element/yoyogi": {
+  "分類": "公開候補",
+  "要点": "不一致6件の修正案あり"
+ }
+}

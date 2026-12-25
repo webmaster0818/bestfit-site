@@ -19,7 +19,7 @@ REQ = [
  ("（記事の掲載欄・店舗22件）Apple GYM", "Apple GYM", "felmat 4532（12/25 0時 提携終了）", "計測リンクを公式サイト（applegym.jp）へ戻す。文言の変更なし", "fb9f810", ""),
 ]
 props = {}
-for f in sorted(glob.glob(os.path.join(V, "redo/g3/*.csv"))) + sorted(glob.glob(os.path.join(V, "results/*.csv"))) + [os.path.join(V, "redo/rule45-g12.csv")]:
+for f in sorted(glob.glob(os.path.join(V, "redo/g3/*.csv"))) + sorted(glob.glob(os.path.join(V, "redo/g1/*.csv"))) + sorted(glob.glob(os.path.join(V, "results/*.csv"))) + [os.path.join(V, "redo/rule45-g12.csv")]:
     if "batch" in os.path.basename(f) or "addr" in os.path.basename(f): continue
     for r in csv.DictReader(open(f, encoding="utf-8-sig")):
         if r.get("判定") == "不一致": props.setdefault(r["店舗URL"], []).append((r["項目"], r.get("当サイトの値", ""), r.get("公式の値", ""), r.get("修正案", ""), os.path.basename(f)))

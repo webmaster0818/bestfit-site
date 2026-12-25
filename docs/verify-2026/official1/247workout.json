@@ -1,0 +1,953 @@
+{
+ "brand": "247workout",
+ "checked": "2026-12-25",
+ "list_url": "https://247-sports.jp/workout/gym/",
+ "common": {
+  "price_src": "https://247-sports.jp/workout/course/",
+  "plans": [
+   {
+    "label": "固定プラン 月4回 33,440円（税込・税抜30,400円・1回50分）",
+    "count": 4,
+    "minutes": 50,
+    "price": 33440
+   },
+   {
+    "label": "固定プラン 月8回 65,120円（税込・税抜59,200円・1回50分）",
+    "count": 8,
+    "minutes": 50,
+    "price": 65120
+   },
+   {
+    "label": "固定プラン 月12回 95,040円（税込・税抜86,400円・1回50分）",
+    "count": 12,
+    "minutes": 50,
+    "price": 95040
+   },
+   {
+    "label": "固定プラン 月16回 123,200円（税込・税抜112,000円・1回50分）",
+    "count": 16,
+    "minutes": 50,
+    "price": 123200
+   },
+   {
+    "label": "フリープラン 月4回 36,784円（税込・税抜33,440円・1回50分）",
+    "count": 4,
+    "minutes": 50,
+    "price": 36784
+   },
+   {
+    "label": "フリープラン 月8回 71,632円（税込・税抜65,120円・1回50分）",
+    "count": 8,
+    "minutes": 50,
+    "price": 71632
+   },
+   {
+    "label": "フリープラン 月12回 104,544円（税込・税抜95,040円・1回50分）",
+    "count": 12,
+    "minutes": 50,
+    "price": 104544
+   },
+   {
+    "label": "フリープラン 月16回 135,520円（税込・税抜123,200円・1回50分）",
+    "count": 16,
+    "minutes": 50,
+    "price": 135520
+   },
+   {
+    "label": "一括プラン 1回10,450円～（税込・税抜9,500円～・1回50分。枚数は1～100枚／月から選べる）",
+    "count": null,
+    "minutes": 50,
+    "price": 10450,
+    "memo": "1回あたりの最低額のみ記載。回数ごとの総額は公式に記載なし"
+   }
+  ],
+  "fee": {
+   "text": "入会金　不要（新規ご入会で豪華3大入会特典付き！ ※一部店舗で異なる）",
+   "prices": [
+    0
+   ],
+   "src": "https://247-sports.jp/workout/course/",
+   "memo": "「※一部店舗で異なる」が入会金と入会特典のどちらに掛かるかは書かれていない。店舗ページの比較表も入会金「不要」"
+  },
+  "trial": {
+   "text": "無料カウンセリング（体験トレーニングの記載なし）",
+   "prices": [
+    0
+   ],
+   "src": "https://247-sports.jp/workout/course/",
+   "memo": "公式は「無料カウンセリング」のみ。所要時間・体験トレーニングの有無は記載なし"
+  },
+  "payment": {
+   "text": "月払い・一括払い。クレジットカード払い・口座振替・銀行振込（料金のよくある質問：月払いでのお支払いになるため、分割払いはございません）",
+   "kinds": [
+    "クレジットカード",
+    "口座振替",
+    "銀行振込"
+   ],
+   "src": "https://247-sports.jp/workout/course/payment/",
+   "memo": "カード名は画面に無い（HTMLコメント内の古い表にだけ VISA 等の記載）"
+  },
+  "rental": {
+   "text": "ウェア/タオル/靴下/シューズは有料（月8回以上のコースで無料）。個室シャワー・水素水は無料提供",
+   "items": {
+    "ウェア": "有料",
+    "シューズ": "有料",
+    "タオル": "有料"
+   },
+   "src": "https://247-sports.jp/workout/course/",
+   "memo": "公式の中で表記が違う：よくある質問は「有料（一部コースで無料）」、支払いページのよくある質問は「ウェアレンタル…の無料提供」、店舗ページのよくある質問は「全てレンタルしております」（料金の記載なし）"
+  }
+ },
+ "stores": {
+  "/gyms/247workout/akabane": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/akabane.html",
+   "name": "赤羽店",
+   "address": "東京都北区赤羽西1丁目4-15 グランデージ赤羽6F",
+   "access": "JR赤羽駅 徒歩1分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）",
+   "address_memo": "当サイトの住所（東京都北区赤羽1-30-12赤羽SKビル2F）は公式の全店舗ページ（97件）のどれとも番地が合わない。公式の店舗ページに移転の記載なし"
+  },
+  "/gyms/247workout/akihabara": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/akihabarakanda.html",
+   "name": "秋葉原・神田店",
+   "address": "東京都千代田区神田東紺屋町30 サンハイツ神田・北村ビル3F",
+   "access": "岩本町駅 徒歩3分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/aroundsakae": {
+   "src": "https://247-sports.jp/workout/gym/toukai/aichi/nagoyasakae.html",
+   "name": "名古屋栄店",
+   "address": "愛知県名古屋市中区錦2丁目13-31VIVACE2階 A2号室",
+   "access": "伏見駅 徒歩2分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）",
+   "address_memo": "当サイトの住所（愛知県名古屋市中区栄2-2-1 広小路伏見中駒ビル7階）は公式の全店舗ページ（97件）のどれとも番地が合わない。公式の店舗ページに移転の記載なし"
+  },
+  "/gyms/247workout/ashiya": {
+   "src": "https://247-sports.jp/workout/gym/kinki/hyogo/nishinomiya.html",
+   "name": "西宮店",
+   "address": "兵庫県西宮市津門大塚町１-３１ ベル・アーバニティ西宮２F",
+   "access": "JR西宮駅 徒歩3分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/chibashi": {
+   "src": "https://247-sports.jp/workout/gym/kantou/chiba/chiba.html",
+   "name": "千葉店",
+   "address": "千葉県千葉市中央区富士見２丁目９-１３ WTC千葉富士見ビル９F",
+   "access": "千葉駅 東口から7分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/chikusa": {
+   "src": "https://247-sports.jp/workout/gym/toukai/aichi/chikusa.html",
+   "name": "千種店",
+   "address": "愛知県名古屋市中区新栄3丁目17-12 MiCLA MAKANA 603号室/902号室",
+   "access": "千種駅 徒歩7分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/ebisu": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/ebisumeguro.html",
+   "name": "恵比寿・目黒店",
+   "address": "東京都渋谷区恵比寿南2丁目19-7 VORT恵比寿dual's 301（受付）、501",
+   "access": "恵比寿駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/fujisawa": {
+   "src": "https://247-sports.jp/workout/gym/kantou/kanagawa/fujisawa.html",
+   "name": "藤沢店",
+   "address": "神奈川県藤沢市南藤沢17-14 ユニバーサル南藤沢タワー201（受付）、204",
+   "access": "JR藤沢駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/fukuyama": {
+   "src": "https://247-sports.jp/workout/gym/chugoku/hiroshima/fukuyama.html",
+   "name": "福山店",
+   "address": "広島県福山市神辺町新湯野25-8",
+   "access": "湯野駅 徒歩7分 (無料駐車場)",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）",
+   "access_memo": "店舗情報に「無料駐車場あり」"
+  },
+  "/gyms/247workout/funabashi": {
+   "src": "https://247-sports.jp/workout/gym/kantou/chiba/funabashi.html",
+   "name": "船橋店",
+   "address": "千葉県船橋市本町４丁目４０-２３ SADOYA SOUTHERN TERRACE４０１",
+   "access": "船橋駅 徒歩4分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/gifu": {
+   "src": "https://247-sports.jp/workout/gym/toukai/gifu/gifu.html",
+   "name": "岐阜駅前店",
+   "address": "岐阜県岐阜市神田町9-27 大岐阜ビル２F",
+   "access": "岐阜駅 徒歩2分",
+   "hours": "8:00-23:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/gunma": {
+   "src": "https://247-sports.jp/workout/gym/kantou/gunma/takasaki.html",
+   "name": "高崎店",
+   "address": "群馬県高崎市あら町３-６ ラポールTAKASAKI４F",
+   "access": "JR高崎駅 徒歩4分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/hachioji": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/hachioji.html",
+   "name": "八王子店",
+   "address": "東京都八王子市東町12-8 長澤ビル3F",
+   "access": "八王子駅 徒歩3分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/hakata": {
+   "src": "https://247-sports.jp/workout/gym/kyusyu/fukuoka/hakata.html",
+   "name": "博多店",
+   "address": "福岡県福岡市博多区博多駅南１丁目３-１０ 美咲第2ビル６F",
+   "access": "博多駅 徒歩6分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/hamamatsu": {
+   "src": "https://247-sports.jp/workout/gym/toukai/shizuoka/hamamatsu.html",
+   "name": "浜松店",
+   "address": "静岡県浜松市中区鍛冶町１５ ザザシティ浜松西館３F３０２号",
+   "access": "JR浜松駅 徒歩9分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/hashimoto": {
+   "src": "https://247-sports.jp/workout/gym/kantou/kanagawa/hashimoto.html",
+   "name": "橋本店",
+   "address": "神奈川県相模原市緑区橋本１丁目17-20 塚田クリニックハウス 4F",
+   "access": "橋本駅 徒歩9分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/higashikawaguchi": {
+   "src": "https://247-sports.jp/workout/gym/kantou/saitama/higashikawaguchi.html",
+   "name": "東川口店",
+   "address": "埼玉県川口市戸塚1丁目 4-7 バイオレットヒルズ 105号室",
+   "access": "東川口駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）",
+   "address_memo": "当サイトの住所は「戸塚」の「戸」が文字化け（?塚）。番地・建物名は公式と同じ"
+  },
+  "/gyms/247workout/hiroshima": {
+   "src": "https://247-sports.jp/workout/gym/chugoku/hiroshima/hiroshima.html",
+   "name": "広島店",
+   "address": "広島県広島市中区本通1-5 3階",
+   "access": "八丁堀駅 徒歩2分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/ibarakishi": {
+   "src": "https://247-sports.jp/workout/gym/kinki/osaka/ibaraki.html",
+   "name": "茨木店",
+   "address": "大阪府茨木市双葉町9-14 三島コーポレーション双葉町BLD 2F",
+   "access": "茨木市駅 徒歩2分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/ichinomiya247": {
+   "src": "https://247-sports.jp/workout/gym/toukai/aichi/ichinomiya.html",
+   "name": "一宮店",
+   "address": "愛知県一宮市新生1-1-1 イチ＊ビル本館7F",
+   "access": "尾張一宮駅 直結",
+   "hours": "10:00-23:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/ikebukuro": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/ikebukuro.html",
+   "name": "池袋店",
+   "address": "東京都豊島区池袋2丁目10-7 ビルディングK3F",
+   "access": "池袋駅 徒歩1分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/ikebukurohigashi": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/ikebukurohigashiguchi.html",
+   "name": "池袋東口店",
+   "address": "東京都豊島区東池袋4丁目29-12 サンフラット佐藤2F",
+   "access": "東池袋駅 徒歩3分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/inage": {
+   "src": "https://247-sports.jp/workout/gym/kantou/chiba/inage.html",
+   "name": "稲毛店",
+   "address": "千葉県千葉市稲毛区稲毛東4-11-3 YKハウス稲毛東 105号室",
+   "access": "JR稲毛駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/ishikawa": {
+   "src": "https://247-sports.jp/workout/gym/hokuetsu/ishikawa/kanazawa.html",
+   "name": "金沢店",
+   "address": "石川県金沢市片町１丁目１-２９ 香林坊ファーストビル７F",
+   "access": "金沢駅→北陸鉄道バス香林坊 徒歩2分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/jiyugaoka": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/jiyugaoka.html",
+   "name": "自由が丘店",
+   "address": "東京都目黒区自由が丘1丁目24-3 ブランキューブ自由が丘2F、3F",
+   "access": "自由が丘駅 徒歩4分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/kagoshima": {
+   "src": "https://247-sports.jp/workout/gym/kyusyu/kagoshima/kagoshima.html",
+   "name": "鹿児島店",
+   "address": "鹿児島県鹿児島市武２丁目２６-６ ３F",
+   "access": "鹿児島中央駅徒歩7分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）",
+   "address_memo": "当サイトの住所（鹿児島県鹿児島市東千石町13-19 天文館第2ビル）は公式の全店舗ページ（97件）のどれとも番地が合わない。公式の店舗ページに移転の記載なし"
+  },
+  "/gyms/247workout/kagurazaka": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/kagurazaka.html",
+   "name": "神楽坂店",
+   "address": "東京都新宿区天神町63 志村第2ビル3F",
+   "access": "神楽坂駅 徒歩6分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/kanayama": {
+   "src": "https://247-sports.jp/workout/gym/toukai/aichi/kanayama.html",
+   "name": "金山店",
+   "address": "愛知県名古屋市熱田区新尾頭1丁目6-10 第15フクマルビル(金山伏見通りビル) 1105号室/1203号室",
+   "access": "金山駅 徒歩2分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/kannai": {
+   "src": "https://247-sports.jp/workout/gym/kantou/kanagawa/kannai.html",
+   "name": "関内店",
+   "address": "神奈川県横浜市中区羽衣町３丁目７６-３ アクセラ21ビル8F",
+   "access": "関内駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）",
+   "address_memo": "当サイトは羽衣町3丁目76-4（建物名なし）、公式は76-3 アクセラ21ビル8F"
+  },
+  "/gyms/247workout/kashiwa": {
+   "src": "https://247-sports.jp/workout/gym/kantou/chiba/kashiwa.html",
+   "name": "柏店",
+   "address": "千葉県柏市柏5-1-18 Room328 203号室",
+   "access": "常磐線柏駅 徒歩6分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/kasukabe": {
+   "src": "https://247-sports.jp/workout/gym/kantou/saitama/kasukabe.html",
+   "name": "春日部店",
+   "address": "埼玉県春日部市中央１丁目４３-１１ 久俊ビル２F",
+   "access": "春日部駅徒歩2分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/kawasaki": {
+   "src": "https://247-sports.jp/workout/gym/kantou/kanagawa/kawasaki.html",
+   "name": "川崎店",
+   "address": "神奈川県川崎市川崎区小川町2-7-8 昼間ビルIVY TOWER9階",
+   "access": "JR川崎駅 徒歩7分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/kazo": {
+   "src": "https://247-sports.jp/workout/gym/kantou/saitama/kazo.html",
+   "name": "加須大利根店",
+   "address": "埼玉県加須市北下新井161-1",
+   "access": "栗橋駅から車で約5分 (無料駐車場)",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）",
+   "access_memo": "店舗情報に「無料駐車場あり」",
+   "name_memo": "店舗ページに「【8/1 オープン】」"
+  },
+  "/gyms/247workout/kichijouji": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/kichijoji.html",
+   "name": "吉祥寺店",
+   "address": "東京都三鷹市井の頭3-12-11 KS-5ビル 202号室",
+   "access": "井の頭公園駅 徒歩1分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/kinshicho": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/kinshichoyotsume.html",
+   "name": "錦糸町四ツ目通店",
+   "address": "東京都墨田区江東橋4丁目15-1 第六小崎ビル1F",
+   "access": "錦糸町駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）",
+   "address_memo": "当サイトの住所（東京都墨田区江東橋四丁目8番4号 南西江東ビル 2・3F）は公式の全店舗ページ（97件）のどれとも番地が合わない。公式の店舗ページに移転の記載なし"
+  },
+  "/gyms/247workout/kitasenjyu": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/kitasenju.html",
+   "name": "北千住店",
+   "address": "東京都足立区千住3-1 ベニヤビル4階",
+   "access": "JR北千住駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）",
+   "address_memo": "当サイトの住所（東京都足立区千住3-5第2小寺ビル4F/5F(受付4F)）は公式の全店舗ページ（97件）のどれとも番地が合わない。公式の店舗ページに移転の記載なし"
+  },
+  "/gyms/247workout/kokura": {
+   "src": "https://247-sports.jp/workout/gym/kyusyu/fukuoka/kokura.html",
+   "name": "小倉店",
+   "address": "福岡県北九州市小倉北区浅野２丁目１２-２１ SSビル４F",
+   "access": "JR小倉駅 徒歩1分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/koriyama": {
+   "src": "https://247-sports.jp/workout/gym/touhoku/fukushima/koriyama.html",
+   "name": "郡山店",
+   "address": "福島県郡山市富久山町久保田字梅田96番地 朝日プラザエザース中央Ⅱ 201号室",
+   "access": "郡山駅西口 徒歩12分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/kumamoto": {
+   "src": "https://247-sports.jp/workout/gym/kyusyu/kumamoto/kumamoto.html",
+   "name": "熊本店",
+   "address": "熊本県熊本市中央区上通町４-１８ 井上NO.1ビルB１F",
+   "access": "通町筋停駅 徒歩3分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/kyoto": {
+   "src": "https://247-sports.jp/workout/gym/kinki/kyoto/kyotokawaramachi.html",
+   "name": "京都河原町店",
+   "address": "京都府京都市中京区河原町通蛸薬師下る塩屋町327 三條サクラヤビル7階",
+   "access": "河原町駅 徒歩3分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）",
+   "address_memo": "当サイトは「塩屋町（河原町通）327-1」、公式は「河原町通蛸薬師下る塩屋町327」。建物名（三條サクラヤビル7階）は同じ"
+  },
+  "/gyms/247workout/machida": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/machida.html",
+   "name": "町田店",
+   "address": "東京都町田市原町田4丁目1-11 大塚プラザビル6F",
+   "access": "町田駅 徒歩3分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/meguro": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/meguro.html",
+   "name": "目黒店",
+   "address": "東京都目黒区下目黒2-5-17　M.Residence 目黒101号室",
+   "access": "JR目黒駅 徒歩6分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/minamikashiwa": {
+   "src": "https://247-sports.jp/workout/gym/kantou/chiba/minamikashiwa.html",
+   "name": "南柏店",
+   "address": "千葉県柏市南柏1丁目6-12 穂高第20ブラザーズビル南柏 2-H",
+   "access": "南柏駅 徒歩2分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/minamikoshigaya": {
+   "src": "https://247-sports.jp/workout/gym/kantou/saitama/minamikoshigaya.html",
+   "name": "南越谷店",
+   "address": "埼玉県越谷市南越谷４丁目１３-２０ JOYSUMU第2ビル１F",
+   "access": "新越谷駅 徒歩1分／南越谷駅 徒歩2分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/minamisenba": {
+   "src": "https://247-sports.jp/workout/gym/kinki/osaka/osakashinsaibashi.html",
+   "name": "大阪心斎橋店",
+   "address": "大阪府大阪市中央区南船場４丁目１４-１ 南船場BRICK ４０４",
+   "access": "心斎橋駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/mito": {
+   "src": "https://247-sports.jp/workout/gym/kantou/ibaraki/mito.html",
+   "name": "水戸店",
+   "address": "茨城県水戸市東桜川7番7",
+   "access": "水戸駅 より車で約8分 (無料駐車場)",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）",
+   "access_memo": "店舗情報に「無料駐車場あり」",
+   "address_memo": "当サイトの住所（茨城県水戸市城南2-5-19 城南ビル1F）は公式の全店舗ページ（97件）のどれとも番地が合わない。公式の店舗ページに移転の記載なし"
+  },
+  "/gyms/247workout/miyagi": {
+   "src": "https://247-sports.jp/workout/gym/touhoku/miyagi/sendai.html",
+   "name": "仙台店",
+   "address": "宮城県仙台市青葉区中央3丁目6-7 SSスチール仙台駅前ビル6F(旧:東日本建物仙台駅前ビル)",
+   "access": "あおば通駅 徒歩3分／JR仙台駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/morioka": {
+   "src": "https://247-sports.jp/workout/gym/touhoku/iwate/morioka.html",
+   "name": "盛岡店",
+   "address": "岩手県盛岡市津志田13地割18-2",
+   "access": "バス停「津志田」　徒歩10分(無料駐車場)",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）",
+   "access_memo": "店舗情報に「無料駐車場あり」"
+  },
+  "/gyms/247workout/motoyahata": {
+   "src": "https://247-sports.jp/workout/gym/kantou/chiba/motoyawata.html",
+   "name": "本八幡店",
+   "address": "千葉県市川市八幡３丁目８-１９ 第9八幡ビル４F",
+   "access": "総武線本八幡駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/nagoya9": {
+   "src": "https://247-sports.jp/workout/gym/toukai/aichi/nagoyahisayaodori.html",
+   "name": "名古屋久屋大通店",
+   "address": "愛知県名古屋市東区泉１丁目１３-３３ ユトリロ栄１-Ｂ",
+   "access": "久屋大通駅 徒歩3分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/nanba": {
+   "src": "https://247-sports.jp/workout/gym/kinki/osaka/namba.html",
+   "name": "難波店",
+   "address": "大阪府大阪市浪速区幸町１丁目３-３４ SKパレス道頓１F",
+   "access": "なんば駅 徒歩　6分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/niigata": {
+   "src": "https://247-sports.jp/workout/gym/hokuetsu/niigata/niigata.html",
+   "name": "新潟店",
+   "address": "新潟県新潟市中央区月町１９８８ フレンディビル３０２",
+   "access": "礎町バス徒歩3分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）",
+   "address_memo": "当サイトの住所（新潟県新潟市中央区東大通2丁目5-1 カープ新潟ビル1F）は公式の全店舗ページ（97件）のどれとも番地が合わない。公式の店舗ページに移転の記載なし"
+  },
+  "/gyms/247workout/nikotama": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/futakotamagawa.html",
+   "name": "二子玉川店",
+   "address": "東京都世田谷区玉川3-20-2 佐野ビル 301号室",
+   "access": "二子玉川駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/nippori": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/nippori.html",
+   "name": "日暮里店",
+   "address": "東京都荒川区西日暮里2丁目7-18　セントラルマンション 105号室",
+   "access": "日暮里駅 徒歩7分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/ogikubo": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/ogikubo.html",
+   "name": "荻窪店",
+   "address": "東京都杉並区上荻１丁目１５-４ オギタビル３F",
+   "access": "荻窪駅 徒歩1分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/oita": {
+   "src": "https://247-sports.jp/workout/gym/kyusyu/oita/oita.html",
+   "name": "大分店",
+   "address": "大分県大分市高砂町１-３０ S-Fort高砂町２０１",
+   "access": "大分駅 徒歩11分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/okayama": {
+   "src": "https://247-sports.jp/workout/gym/chugoku/okayama/okayama.html",
+   "name": "岡山店",
+   "address": "岡山県岡山市北区表町１丁目８-６１ ABCビルディング２F",
+   "access": "県庁通り駅 徒歩2分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/omiya": {
+   "src": "https://247-sports.jp/workout/gym/kantou/saitama/omiya.html",
+   "name": "大宮店",
+   "address": "埼玉県さいたま市大宮区仲町１丁目３５ 大塚ビル４F",
+   "access": "JR大宮駅 徒歩2分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/oshiage": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/oshiage.html",
+   "name": "押上店",
+   "address": "東京都墨田区業平2-15-2 スカイビュー業平 101号室",
+   "access": "押上駅 徒歩3分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/rokuchou": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/rokucyo.html",
+   "name": "六町店",
+   "address": "東京都足立区六町2-3-33",
+   "access": "六町駅 徒歩8分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/ryogoku": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/kinshicho.html",
+   "name": "錦糸町店",
+   "address": "東京都墨田区江東橋4丁目25-7 VORT錦糸町駅前Ⅱ5F",
+   "access": "JR錦糸町駅 徒歩3分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/saginuma": {
+   "src": "https://247-sports.jp/workout/gym/kantou/kanagawa/tama-plaza_saginuma.html",
+   "name": "たまプラーザ・鷺沼店",
+   "address": "神奈川県川崎市宮前区鷺沼2-19-4　サギヌマヒルズ203号室",
+   "access": "たまプラーザ駅 徒歩14分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/sakaishi": {
+   "src": "https://247-sports.jp/workout/gym/kinki/osaka/sakaihigashi.html",
+   "name": "堺東店",
+   "address": "大阪府堺市堺区中瓦町２丁目３-２９ Kウエノビル３F",
+   "access": "堺東駅から徒歩2分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/sancha": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/sangenchaya.html",
+   "name": "三軒茶屋店",
+   "address": "東京都世田谷区太子堂1丁目12-39 三軒茶屋ビル5F",
+   "access": "三軒茶屋駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/sannomiya": {
+   "src": "https://247-sports.jp/workout/gym/kinki/hyogo/sannomiya.html",
+   "name": "三宮店",
+   "address": "兵庫県神戸市中央区八幡通４丁目２-１４ トロア神戸ビル６F",
+   "access": "三ノ宮駅 徒歩6分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/sanshine": {
+   "src": "https://247-sports.jp/workout/gym/hokkaido/sapporo.html",
+   "name": "札幌店",
+   "address": "北海道札幌市中央区南三条東二丁目1番地サンシャインビル1階",
+   "access": "すすきの駅 徒歩5分(有料駐車場)",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）",
+   "access_memo": "店舗情報に「有料駐車場あり (8:00～22:00/20分 200円 22:00～8:00/60分200円) ※パーソナルジム・ピラティスの会員様は1時間無料」"
+  },
+  "/gyms/247workout/sasazuka": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/sasazuka.html",
+   "name": "笹塚店",
+   "address": "東京都渋谷区笹塚2丁目43番7号 都築ビル301号室",
+   "access": "笹塚駅 徒歩6分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/shibuya": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/shibuya.html",
+   "name": "渋谷・南青山店",
+   "address": "東京都渋谷区渋谷2丁目6-12 ベルデ青山1F",
+   "access": "渋谷駅 徒歩7分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/shiki": {
+   "src": "https://247-sports.jp/workout/gym/kantou/saitama/shiki.html",
+   "name": "志木店",
+   "address": "埼玉県新座市東北2丁目31-13 ミュージション志木 1003",
+   "access": "志木駅 徒歩1分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/shimokita": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/shimokitazawa.html",
+   "name": "下北沢店",
+   "address": "東京都世田谷区北沢2丁目34-5 プリマヴェール下北沢B1F",
+   "access": "下北沢駅 徒歩3分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/shinbashi": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/shinbashiginza.html",
+   "name": "新橋・銀座店",
+   "address": "東京都港区新橋1丁目5-6 銀座第3誠和ビル 7F（受付）、8F",
+   "access": "新橋駅 徒歩1分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/shinjyukuhigashi": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/shinjukuhigashiguchi.html",
+   "name": "新宿東口店",
+   "address": "東京都新宿区新宿5丁目15-7 東晃ビル6F",
+   "access": "新宿三丁目駅 徒歩4分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/shinjyukunishi": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/shinzyukunishiguchi.html",
+   "name": "新宿西口店",
+   "address": "東京都新宿区北新宿1丁目1-10 岩田ビル2F",
+   "access": "JR大久保駅 徒歩4分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/shinkoiwa": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/nishikasai.html",
+   "name": "西葛西店",
+   "address": "東京都江戸川区西葛西6丁目24-7 第6三和ビル5F(葛西メディカルプラザ)",
+   "access": "西葛西駅 徒歩4分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/shinmaruko": {
+   "status": "closed",
+   "src": "https://247-sports.jp/workout/gym/kantou/kanagawa/",
+   "evidence": "公式の神奈川県の店舗一覧：藤沢店・橋本店・関内店・川崎店・武蔵中原店・たまプラーザ・鷺沼店・横浜店",
+   "memo": "新丸子店（神奈川県川崎市中原区小杉御殿町2丁目173 TMAコスギ 301号室）は公式の店舗一覧・全店舗ページ（97件）に無い。料金ページ下の店舗一覧にも無い（2026-12-25確認）"
+  },
+  "/gyms/247workout/shizuoka": {
+   "src": "https://247-sports.jp/workout/gym/toukai/shizuoka/shizuoka.html",
+   "name": "静岡店",
+   "address": "静岡県静岡市葵区駒形通1丁目1-33-2 セントマルタ七間町 202号室・301号室",
+   "access": "静岡駅 徒歩16分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/tachikawa": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/tachikawa.html",
+   "name": "立川店",
+   "address": "東京都立川市曙町2丁目18-17 町田ビルB1F",
+   "access": "立川駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/takaki": {
+   "src": "https://247-sports.jp/workout/gym/kinki/osaka/takatsuki.html",
+   "name": "高槻店",
+   "address": "大阪府高槻市芥川町２丁目１４-１ ロハス・ケアーズビル３F",
+   "access": "高槻駅 徒歩3分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/tenjin": {
+   "src": "https://247-sports.jp/workout/gym/kyusyu/fukuoka/fukuokayakuintenjin.html",
+   "name": "福岡薬院・天神店",
+   "address": "福岡県福岡市中央区今泉2-3-16 紙久ビル201号室",
+   "access": "薬院大通駅 徒歩4分／薬院駅 徒歩7分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/tennouji": {
+   "src": "https://247-sports.jp/workout/gym/kinki/osaka/tennouji.html",
+   "name": "天王寺店",
+   "address": "大阪府大阪市阿倍野区旭町１丁目１-９ ヨドノビル１F",
+   "access": "天王寺駅 徒歩4分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/tennozu": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/tennozisle.html",
+   "name": "天王洲アイル店",
+   "address": "東京都品川区東品川2-3-12シーフォートスクエア1F",
+   "access": "東京モノレール「天王洲アイル駅」徒歩2分",
+   "hours": "7:00-23:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/tochigi": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tochigi/utsunomiya.html",
+   "name": "宇都宮店",
+   "address": "栃木県宇都宮市駅前通り２丁目３-５ ユニマット宇都宮ビル１F、２F（受付）",
+   "access": "宇都宮駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/toda": {
+   "src": "https://247-sports.jp/workout/gym/kantou/saitama/toda.html",
+   "name": "戸田店",
+   "address": "埼玉県戸田市下前２丁目7-13 ブラン・セラヴィ 203",
+   "access": "戸田公園駅 徒歩8分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/tokorozawa": {
+   "src": "https://247-sports.jp/workout/gym/kantou/saitama/tokorozawa.html",
+   "name": "所沢店",
+   "address": "埼玉県所沢市くすのき台３丁目15-3　コレクトT　4F",
+   "access": "所沢駅 徒歩4分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/tsudanuma": {
+   "src": "https://247-sports.jp/workout/gym/kantou/chiba/tsudanuma.html",
+   "name": "津田沼店",
+   "address": "千葉県船橋市前原東1-7-17 フェアリス津田沼202号室",
+   "access": "津田沼駅 徒歩5分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/ueno": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/ueno.html",
+   "name": "上野店",
+   "address": "東京都文京区湯島3丁目39-3 上野不二ビル4、5F",
+   "access": "上野広小路駅徒歩2分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/umeda": {
+   "src": "https://247-sports.jp/workout/gym/kinki/osaka/umeda.html",
+   "name": "梅田店",
+   "address": "大阪府大阪市福島区福島6-24-6 リノ新梅田1～5F",
+   "access": "JR大阪駅 徒歩10分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/urata": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/kamata.html",
+   "name": "蒲田店",
+   "address": "東京都大田区西蒲田5丁目27-13 KSビル1F（受付）、3F",
+   "access": "蒲田駅 徒歩3分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/urawa": {
+   "src": "https://247-sports.jp/workout/gym/kantou/saitama/urawa.html",
+   "name": "浦和店",
+   "address": "埼玉県さいたま市浦和区高砂３丁目８-１５ 高砂SSビル４F",
+   "access": "JR浦和駅 徒歩9分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/ushigomek": {
+   "src": "https://247-sports.jp/workout/gym/kantou/tokyo/ushigomekagurazaka.html",
+   "name": "牛込神楽坂店",
+   "address": "東京都新宿区矢来町38　BELLA VOCE 206、305号室",
+   "access": "神楽坂駅 徒歩4分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/wakayama": {
+   "src": "https://247-sports.jp/workout/gym/kinki/wakayama/wakayama.html",
+   "name": "和歌山店",
+   "address": "和歌山県和歌山市美園町５丁目７-４ テンビル６F",
+   "access": "JR和歌山駅 徒歩2分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/yamanashi": {
+   "src": "https://247-sports.jp/workout/gym/koushin/yamanashi/kouhu.html",
+   "name": "甲府店",
+   "address": "山梨県甲府市丸の内1-16-10　トラストワンビル19 408号室",
+   "access": "甲府駅 徒歩7分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  },
+  "/gyms/247workout/yokohama": {
+   "src": "https://247-sports.jp/workout/gym/kantou/kanagawa/yokohama.html",
+   "name": "横浜店",
+   "address": "神奈川県横浜市神奈川区鶴屋町２丁目２４-１ 谷川ビルディング６F",
+   "access": "JR横浜駅 徒歩7分",
+   "hours": "7:00-24:00",
+   "closed": null,
+   "hours_memo": "公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）"
+  }
+ }
+}

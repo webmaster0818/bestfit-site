@@ -1,5 +1,5 @@
 ﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
-/gyms/inrc/oji,王子店,店舗名,王子店,INRC,不一致,店名を「INRC」に直す,https://intlnrc.com/facility-information-and-access/,2026-12-25,店名が公式と違う　公式は1店舗のみ（王子のパーソナルトレーニングジム INRC）で「王子店」の表記なし,
+/gyms/inrc/oji,王子店,店舗名,王子店,INRC,不一致,店名の欄を空にして、ジム名だけを表示する（公式に店名の記載なし）,https://intlnrc.com/facility-information-and-access/,2026-12-25,店名が公式と違う　公式は1店舗のみ（王子のパーソナルトレーニングジム INRC）で「王子店」の表記なし,
 /gyms/inrc/oji,王子店,住所,東京都北区王子1-6-11 春日ビル302,,公式に記載なし,,https://intlnrc.com/facility-information-and-access/,2026-12-25,,
 /gyms/inrc/oji,王子店,アクセス,王子駅から徒歩3分,王子駅から徒歩３分,一致,,https://intlnrc.com/facility-information-and-access/,2026-12-25,,
 /gyms/inrc/oji,王子店,営業時間,月・水・木・金:12:00~21:00 / 土:9:00~18:00 / 日・祝:10:00~19:00 / 定休日:火・年末年始 / ※平日20:00、土日・祝日17:00まで当日予約可能です。,,公式に記載なし,,https://intlnrc.com/facility-information-and-access/,2026-12-25,,

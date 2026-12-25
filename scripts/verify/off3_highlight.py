@@ -42,5 +42,9 @@ out = {"brand": "highlight", "list_url": B + "access/", "common": {}, "stores": 
     "payment": {"text": "クレジットカード決済、銀行振込（特定商取引法に基づく表記）", "kinds": ["クレジットカード", "銀行振込"], "src": B},
     "rental": None, "rental_memo": "レンタルの記載なし（持ち物は「動きやすい運動着と室内シューズをご用意ください」）",
     "campaign": {"text": "12月限定キャンペーン：体験料金が半額 3,300円→1,650円（税込）。さらに体験当日のご入会で体験料金は全額キャッシュバック、入会金も半額（33,000円→16,500円）", "src": B + "menu/", "until": "2026年12月31日(木)まで"}}}}
+# 短期集中コースの出典は /menu/（tomomi-2 1585966832647413781）
+for _o in out["stores"].values():
+    for _q in _o.get("plans") or []:
+        if "短期集中" in _q["label"]: _q["src"] = B + "menu/"
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/highlight.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 o = out["stores"]["/gyms/highlight/sendai"]; print(o["address"], "|", o["hours"], "|", [(q["count"], q["price"]) for q in PL], lst)

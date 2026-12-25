@@ -1,5 +1,5 @@
 ﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
-/gyms/skillupgym/kawasaki,川崎店,店舗名,川崎店,Skill UP GYM,不一致,店名を「Skill UP GYM」に直す,https://skillup-gym.com/,2026-12-25,店名が公式と違う,
+/gyms/skillupgym/kawasaki,川崎店,店舗名,川崎店,Skill UP GYM,不一致,店名の欄を空にして、ジム名だけを表示する（公式に店名の記載なし）,https://skillup-gym.com/,2026-12-25,店名が公式と違う,
 /gyms/skillupgym/kawasaki,川崎店,住所,神奈川県川崎市川崎区中島2-1-6 キヨマルビル101,神奈川県川崎市川崎区中島2丁目1-6 プレシエKAWASAKI101,一致,建物名・部屋番号を公式の表記「神奈川県川崎市川崎区中島2丁目1-6 プレシエKAWASAKI101」に合わせる,https://skillup-gym.com/,2026-12-25,番地まで一致・建物名等の表記が異なる,
 /gyms/skillupgym/kawasaki,川崎店,アクセス,"川崎駅（JR線）から徒歩20分
 （送迎あり）京急川崎駅（京急線）から徒歩15分

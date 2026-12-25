@@ -11,16 +11,16 @@ gofit,/gyms/gofit/shinagawa,品川店,確認できない,0,0,0,0,,公式サイ�
 grance,/gyms/grance/okayama,岡山店,公開候補,2,8,1,2,レンタル・体験・入会金・営業時間・定休日・店舗名・料金プラン,不一致8件の修正案あり
 grap,/gyms/grap/sakae,名古屋店,公開候補,4,8,1,1,アクセス・レンタル・住所・営業時間・店舗名・支払い方法・料金プラン,不一致8件の修正案あり
 gs,/gyms/gs/nishishinjuku,西新宿店,公開候補,4,7,2,1,アクセス・定休日・支払い方法・料金プラン,不一致7件の修正案あり
-gym,/gyms/gym/jiyugaoka,自由が丘店,公開候補,8,2,1,1,アクセス・支払い方法,不一致2件の修正案あり
+gym,/gyms/gym/jiyugaoka,自由が丘店,公開候補,8,1,2,1,支払い方法,不一致1件の修正案あり
 hangout,/gyms/hangout/yokohama,横浜店,公開候補,5,5,2,1,定休日・店舗名・支払い方法・料金プラン,不一致5件の修正案あり
-hebgym,/gyms/hebgym/nishinomiya,西宮店,公開候補,3,6,3,1,営業時間・定休日・店舗名・料金プラン,不一致6件の修正案あり
-highlight,/gyms/highlight/sendai,仙台店,公開候補,4,8,1,2,アクセス・住所・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致8件の修正案あり
+hebgym,/gyms/hebgym/nishinomiya,西宮店,公開候補,4,6,3,1,営業時間・定休日・店舗名・料金プラン,不一致6件の修正案あり
+highlight,/gyms/highlight/sendai,仙台店,公開候補,4,7,2,2,住所・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致7件の修正案あり
 highness,/gyms/highness/nanba,難波店,公開候補,5,8,0,6,アクセス・レンタル・入会金・定休日・店舗名・支払い方法・料金プラン,不一致8件の修正案あり
 hirooplatinum,/gyms/hirooplatinum/hiroo,広尾店,確認できない,0,0,0,0,,公式サイトを特定できない（2026-12-25）。config の候補 kingplatinum-gym.jp は「platina-GYM」（2018年から麻布十番のフィットネスジム）で、HIROO PLATINUM GYM・広尾店・住所「南麻布4-12-26 草間ビルB1F」の掲載なし。検索で見つかるのはホットペッパービューティー・fitmap 等の掲載のみ。ドメイン推測（hiroo-platinum.com 等）も応答なし
 improvement,/gyms/improvement/nakano,中野店,確認できない,0,0,0,0,,公式サイト improvementstudio.jp（ポータル fitmap の掲載で公式とされるURL）が読めない（2026-12-25：ドメインはムームードメインのネームサーバーに登録されているがアドレス（Aレコード）が無く、https/http/www いずれも接続不可）。robots.txt も取得不可。閉店の可能性はあるが公式の告知を確認できないため closed にはしない
 infinitystyle,/gyms/infinitystyle/kokura,小倉店,公開候補,4,7,2,1,営業時間・定休日・店舗名・料金プラン,不一致7件の修正案あり
 inrc,/gyms/inrc/oji,王子店,公開候補,4,6,3,1,体験・定休日・店舗名・支払い方法・料金プラン,不一致6件の修正案あり
-into9,/gyms/into9/omotesando,表参道店,公開候補,4,6,1,2,アクセス・体験・営業時間・定休日・料金プラン,不一致6件の修正案あり
+into9,/gyms/into9/omotesando,表参道店,公開候補,4,5,2,2,体験・営業時間・定休日・料金プラン,不一致5件の修正案あり
 ivy,/gyms/ivy/sannnomiya,三ノ宮本店,確認できない,0,0,0,0,,公式サイトを特定できない（2026-12-25）。以前の公式 ivy-u.com/honten/（三ノ宮本店・八幡通4-2-9）は404、ivy-u.com のトップは「ピラティス開業セミナー」で女性専門プライベートジム IVY・三ノ宮本店の掲載なし。diet-ivy.jp は応答なし。検索でも求人（株式会社IVY U・八幡通4-2-9）とランキング記事のみ。店名と住所の一致を公式で確認できないため照合しない（閉店の告知も確認できないため closed にはしない）
 kayg,/gyms/kayg/higashishinjuku,新宿御苑前店,公開候補,6,8,1,1,入会金・定休日・支払い方法・料金プラン,不一致8件の修正案あり
 kenz,/gyms/kenz/shinjyuku,新宿店,確認できない,0,0,0,0,,公式サイトを特定できない（2026-12-25）。kenz-gym.com は名前解決できない（NXDOMAIN）、kenz.tokyo は江戸川区の別会社、www.kenz-gym.jp は Xserver の初期ページ（中身なし）。検索（「KENZ 新宿」「新宿2-5-11 千寿新宿ビル」）で見つかるのはポータル（fitmap）掲載のみで、店名と住所が一致する公式ページなし
@@ -46,21 +46,21 @@ nexfit,/gyms/nexfit/centers,センター南店,公開候補,3,11,0,5,体験・�
 nexusfitness,/gyms/nexusfitness/urawa,ネクサスフィットネス,公開候補,3,9,0,11,アクセス・住所・体験・入会金・店舗名・料金プラン,不一致9件の修正案あり
 oz,/gyms/oz/omiya,大宮店,公開候補,5,6,0,2,アクセス・住所・体験・入会金・定休日・支払い方法,不一致6件の修正案あり
 pearlfitness,/gyms/pearlfitness/oomiya,大宮店,公開候補,10,2,0,1,アクセス・体験,不一致2件の修正案あり
-personalland,/gyms/personalland/takadanobaba,高田馬場本店,公開候補,4,11,0,2,アクセス・体験・入会金・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致11件の修正案あり
+personalland,/gyms/personalland/takadanobaba,高田馬場本店,公開候補,4,10,1,2,体験・入会金・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致10件の修正案あり
 playgrand,/gyms/playgrand/motosumiyoshi,元住吉店,公開候補,4,3,3,0,営業時間・定休日・支払い方法,不一致3件の修正案あり
 prest,/gyms/prest/misotenjin,味噌天神店,確認できない,0,0,0,0,,公式候補 prest-fit.com は https://lamua-fit.com/kumamoto へ転送され、表示は「LAMUA水前寺・大江店」（熊本市中央区大江3丁目2-40 ゆめマート大江1階）。PREST・味噌天神店・当サイトの住所（大江5丁目3-33 シティネットビル2F A号室）の記載が無く、店名・住所の一致する公式ページを特定できない。移転・ブランド変更の告知も画面の文字には無い（2026-12-25）。値は転記していない
 privatefit,/gyms/privatefit/takamatsu,高松店,公開候補,4,9,2,1,入会金・定休日・店舗名・支払い方法・料金プラン,不一致9件の修正案あり
 privegym,/gyms/privegym/tachikawa,立川店,公開候補,6,8,1,2,アクセス・入会金・店舗名・支払い方法・料金プラン,不一致8件の修正案あり
 pulse,/gyms/pulse/yokohama,横浜店,公開候補,1,8,3,1,体験・入会金・定休日・店舗名・支払い方法・料金プラン,不一致8件の修正案あり
 rashiku,/gyms/rashiku/musashikosugi,武蔵小杉店,公開候補,9,5,1,1,営業時間・店舗名・支払い方法・料金プラン,不一致5件の修正案あり
-raysgym,/gyms/raysgym/kawagoe,川越店,要確認（公開しない）,9,4,1,3,レンタル・体験・支払い方法・料金プラン,公式が簡易なUAに403（Cloudflare）を返し、ブラウザ相当のUAで読んだ。403の店は開かない扱いのため、書き写した値を使うかは tomomi-2 の判断待ち（robots.txt は Allow: /・ai-input=yes）
+raysgym,/gyms/raysgym/kawagoe,川越店,公開候補,9,4,1,3,レンタル・体験・支払い方法・料金プラン,不一致4件の修正案あり
 rdcbodylab,/gyms/rdcbodylab/meguro,目黒店,公開候補,7,6,2,2,レンタル・入会金・営業時間・支払い方法・料金プラン,不一致6件の修正案あり
 rebogym,/gyms/rebogym/chiba,千葉店,確認できない,0,0,0,0,,公式サイト（第三者サイトが公式として掲載する https://rebogym.com/）は DNS で NXDOMAIN（ドメインが存在しない）・2026-12-25 確認。当サイトの住所（千葉市中央区登戸1-1-1 登戸K1ビル4階）と照合できる公式ページが無い。Instagram（@rebo_personalgym）は存在するが公式サイトではないため照合に使っていない。値は転記していない
 regnas,/gyms/regnas/kusatsu,草津店,公開候補,2,10,0,2,レンタル・体験・入会金・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致10件の修正案あり
 reraise,/gyms/reraise/sapporo,札幌店,公開候補,7,6,2,1,アクセス・体験・入会金・定休日・支払い方法・料金プラン,不一致6件の修正案あり
 revon24,/gyms/revon24/gaienmae,外苑前店,公開候補,12,3,0,3,体験・店舗名・支払い方法,不一致3件の修正案あり
 rifegym,/gyms/rifegym/yoyogi,渋谷店,公開候補,5,9,1,5,入会金・定休日・支払い方法・料金プラン,不一致9件の修正案あり
-rinorise,/gyms/rinorise/yokohama,横浜店,公開候補,7,6,1,1,体験・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致6件の修正案あり
+rinorise,/gyms/rinorise/yokohama,横浜店,公開候補,6,6,2,1,体験・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致6件の修正案あり
 rise,/gyms/rise/nakameguro,中目黒店,公開候補,11,2,1,2,定休日・料金プラン,不一致2件の修正案あり
 rivill,/gyms/rivill/toyohashi,豊橋店,公開候補,10,3,2,2,定休日・店舗名・支払い方法,不一致3件の修正案あり
 rizapwoman,/gyms/rizapwoman/ginza,銀座(女性専用)店,公開候補,7,1,2,1,支払い方法,不一致1件の修正案あり
@@ -68,7 +68,7 @@ rpresious,/gyms/rpresious/kasukabe,春日部店,公開候補,4,7,0,1,レンタ�
 sakuragym,/gyms/sakuragym/jiyugaoka,自由が丘店,公開候補,5,8,1,1,入会金・定休日・支払い方法・料金プラン,不一致8件の修正案あり
 sante,/gyms/sante/numazu,沼津店,公開候補,4,11,0,2,レンタル・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致11件の修正案あり
 seazons,/gyms/seazons/omiya,大宮店,確認できない,0,0,0,0,,公式サイト（第三者サイトが公式として掲載する https://seazons.jp/）は DNS で NXDOMAIN（ドメインが存在しない）・2026-12-25 確認。当サイトの住所（さいたま市大宮区宮町4丁目116-1 第16ナミキビル2F）と照合できる公式ページが無い。同じ住所は現在 BumpUp 大宮本店（bumpup-japan.com/omiya/）の公式住所として検索に出る（閉店・入替の可能性。公式の告知は確認できない）。値は転記していない
-shials,/gyms/shials/shinsaibashi,心斎橋店,公開候補,3,9,1,1,アクセス・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致9件の修正案あり
+shials,/gyms/shials/shinsaibashi,心斎橋店,要確認（公開しない）,3,9,1,1,アクセス・営業時間・定休日・店舗名・支払い方法・料金プラン,公式ページの題名が「LP プレビュー」で、仮のページかもしれない
 sinyou,/gyms/sinyou/gotanda,シンユー,公開候補,3,11,0,3,レンタル・体験・入会金・定休日・店舗名・支払い方法・料金プラン,不一致11件の修正案あり
 skillupgym,/gyms/skillupgym/kawasaki,川崎店,公開候補,3,10,0,2,アクセス・体験・入会金・定休日・店舗名・支払い方法・料金プラン,不一致10件の修正案あり
 steelo,/gyms/steelo/sakai,堺店,公開候補,11,2,0,2,店舗名・支払い方法,不一致2件の修正案あり
@@ -76,7 +76,7 @@ stepupstyle,/gyms/stepupstyle/umeda,梅田店,公開候補,3,8,1,1,アクセス�
 studioaunn,/gyms/studioaunn/odawara,小田原店,公開候補,5,6,1,1,アクセス・営業時間・店舗名・支払い方法・料金プラン,不一致6件の修正案あり
 studiobalance,/gyms/studiobalance/tenma,天満店,閉店（公式で確認）,0,1,0,0,店舗の状態,公式のお知らせ「谷町四丁目・寺田町にスタジオを移転しました！」（2025.11.14、https://sss-balance.com/relocation/）に「2025年5月末までは天満エリアで営業しておりましたが、8月以降は２ヶ所のエリアで営業再開」とあり、当サイトの天満店（北区池田町9-7 3階）は営業終了。公式のアクセスには別住所の「天満店（準備中）大阪市北区天神橋4-7-11 KAISEI HIGASHI UMEDA（6F）」があるが準備中（2026-12-25確認）。新しい天満店の開業後に別店舗として載せ直すかは判断待ち
 studiojplus,/gyms/studiojplus/sangenchaya,三軒茶屋店,公開候補,2,9,1,1,住所・体験・入会金・定休日・店舗名・支払い方法・料金プラン,不一致9件の修正案あり
-styleshown,/gyms/styleshown/akasaka,赤坂店,公開候補,9,5,0,2,アクセス・レンタル・定休日・料金プラン,不一致5件の修正案あり
+styleshown,/gyms/styleshown/akasaka,赤坂店,公開候補,9,4,1,2,レンタル・定休日・料金プラン,不一致4件の修正案あり
 switchbody,/gyms/switchbody/fukuyama,福山駅前店,公開候補,9,5,1,1,営業時間・定休日・支払い方法・料金プラン,不一致5件の修正案あり
 switchibody,/gyms/switchibody/okayama,岡山駅前店,公開候補,9,5,1,1,営業時間・定休日・支払い方法・料金プラン,不一致5件の修正案あり
 tommy,/gyms/tommy/meguro,目黒店,確認できない,0,0,0,0,,公式サイト（https://tommyworkout.jp/）が curl にトップ・robots.txt とも HTTP 403 を返し本文を読めない（2026-12-25）。検索ではランキング記事に「TOMMY WORKOUT GYM 目黒店」の掲載はあるが住所の記載がなく、当サイトの「下目黒3-4-2 タムラビル1F」との一致を公式で確認できない
@@ -84,10 +84,12 @@ tonedbody,/gyms/tonedbody/mie,三重店,公開候補,5,3,4,0,住所・定休日�
 trainforlife,/gyms/trainforlife/nagoya,名古屋店,確認できない,0,0,0,0,,公式サイトを特定できない（2026-12-25）。検索（「Train For Life 名古屋 鶴舞」「千代田3-18-6」）とドメイン推測（trainforlife.jp・trainforlife-nagoya.com 等は応答なし）で、店名と住所が一致する公式ページが見つからない
 trigger,/gyms/trigger/sapporo,札幌本店,公開候補,3,11,1,1,アクセス・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致11件の修正案あり
 unkibakuage,/gyms/unkibakuage/yokohama,横浜店,確認できない,0,0,0,0,,公式サイトを特定できない（2026-12-25）。検索（「運気爆上げジム 横浜」「台町13-20 カーサブランカ601」）とドメイン推測（unkibakuage.com 等は応答なし）で、店名と住所が一致する公式ページが見つからない。なお当サイトの閉店確認用データ（Google）ではこの店の照合先が別店（MIYAZAKI GYM横浜店・鶴屋町2-9-7）になっている
-upb,/gyms/upb/kuki,久喜店,公開候補,4,7,2,1,アクセス・体験・支払い方法・料金プラン,不一致7件の修正案あり
+upb,/gyms/upb/kuki,久喜店,公開候補,4,7,2,4,アクセス・体験・支払い方法・料金プラン,不一致7件の修正案あり
 veatm,/gyms/veatm/azabujuban,麻布十番店,公開候補,6,4,1,1,営業時間・定休日・店舗名・支払い方法,不一致4件の修正案あり
 ver,/gyms/ver/umesima,西新井店,確認できない,0,0,0,0,,公式サイトを特定できない（2026-12-25）。Google の店舗情報には「身体新変論VER【ヴェル】足立区栗原3-10-14 上村・山崎共同ビル1階」があるが、検索（「身体新変論 VER 西新井」「栗原3-10-14」）とドメイン推測で公式サイトが見つからない（ポータルのみ）
 vibrun,/gyms/vibrun/kinsichou,錦糸町・住吉店,公開候補,7,8,0,2,アクセス・体験・営業時間・定休日・支払い方法・料金プラン,不一致8件の修正案あり
 w,/gyms/w/roppongi,六本木店,確認できない,0,0,0,0,,公式サイトを特定できない（2026-12-25）。検索（「パーソナルトレーニング W 六本木」「六本木3-17-12 朝日サテライト六本木302」）とドメイン推測（personal-w.com 等は該当なし）で、店名と住所が一致する公式ページが見つからない。当サイトの閉店確認用データ（Google）の照合先は別店（Woot! 六本木・六本木4-12-12）で、Google の口コミは1件（5年前）のみ
 will,/gyms/will/befu,別府店,公開候補,3,9,1,1,体験・入会金・定休日・店舗名・支払い方法・料金プラン,不一致9件の修正案あり
 wivo,/gyms/wivo/higashiyamakoeneki,東山公園駅店,公開候補,6,2,3,0,営業時間・店舗名,不一致2件の修正案あり
+nexus,/gyms/nexus/akasaka,赤坂店,公開候補,5,10,0,2,アクセス・入会金・定休日・支払い方法・料金プラン,不一致10件の修正案あり
+nexus,/gyms/nexus/yokohama,横浜店,公開候補,6,9,0,2,入会金・定休日・支払い方法・料金プラン,不一致9件の修正案あり

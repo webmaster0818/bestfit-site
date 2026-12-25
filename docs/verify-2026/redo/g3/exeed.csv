@@ -28,7 +28,7 @@
 /gyms/exeed/hibarigaoka,ひばりヶ丘店,入会金,0円,入会金 0円,一致,,https://exeed-yoyogi.jp/studiopage/hibarigaoka/,2026-12-25,,
 /gyms/exeed/hibarigaoka,ひばりヶ丘店,体験,"5,500円","体験トレーニング 5,500円（税込）※当日入会により0円",一致,"通常5,500円を主にし、「当日入会で0円」を添える",https://exeed-yoyogi.jp/studiopage/hibarigaoka/,2026-12-25,,
 /gyms/exeed/hibarigaoka,ひばりヶ丘店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,原則クレジットカード（お持ちでない場合は現金）,不一致,支払い方法を「クレジットカード・現金・分割払い」に直す,https://exeed-yoyogi.jp/studiopage/hibarigaoka/,2026-12-25,公式に無い：PayPay,
-/gyms/exeed/hibarigaoka,ひばりヶ丘店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,レンタルウェアあり（金額の記載なし）,不一致,レンタルを公式どおり（ウェア:あり）に直す,https://exeed-yoyogi.jp/studiopage/hibarigaoka/,2026-12-25,,
+/gyms/exeed/hibarigaoka,ひばりヶ丘店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,レンタルウェアあり（金額の記載なし）,不一致,レンタルを公式どおり（ウェア:あり）に直す。条件：レンタルウェアあり,https://exeed-yoyogi.jp/studiopage/hibarigaoka/,2026-12-25,,
 /gyms/exeed/kasukabe,春日部店,店舗名,春日部店,春日部店,一致,,https://exeed-yoyogi.jp/studiopage/kasukabe/,2026-12-25,,
 /gyms/exeed/kasukabe,春日部店,住所,埼玉県春日部市中央1-2-6 春日部M6ビル 505号室,埼玉県春日部市中央1-2-6 春日部M6ビル 505号室,一致,,https://exeed-yoyogi.jp/studiopage/kasukabe/,2026-12-25,番地まで一致,
 /gyms/exeed/kasukabe,春日部店,アクセス,各線「春日部駅」西口より徒歩2分,東武スカイツリーライン 春日部駅 徒歩2分／アーバンパークライン春日部駅 徒歩2分,一致,,https://exeed-yoyogi.jp/studiopage/kasukabe/,2026-12-25,,
@@ -74,11 +74,11 @@
 /gyms/exeed/oizumigakuen,大泉学園店,入会金,0円,入会金 0円,一致,,https://exeed-yoyogi.jp/studiopage/ooizumigakuen/,2026-12-25,,
 /gyms/exeed/oizumigakuen,大泉学園店,体験,"5,500円","体験トレーニング 5,500円（税込）※当日入会により0円",一致,"通常5,500円を主にし、「当日入会で0円」を添える",https://exeed-yoyogi.jp/studiopage/ooizumigakuen/,2026-12-25,,
 /gyms/exeed/oizumigakuen,大泉学園店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,原則クレジットカード（お持ちでない場合は現金）,不一致,支払い方法を「クレジットカード・現金・分割払い」に直す,https://exeed-yoyogi.jp/studiopage/ooizumigakuen/,2026-12-25,公式に無い：PayPay,
-/gyms/exeed/oizumigakuen,大泉学園店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,レンタルウェアあり（金額の記載なし）,不一致,レンタルを公式どおり（ウェア:あり）に直す,https://exeed-yoyogi.jp/studiopage/ooizumigakuen/,2026-12-25,,
+/gyms/exeed/oizumigakuen,大泉学園店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,レンタルウェアあり（金額の記載なし）,不一致,レンタルを公式どおり（ウェア:あり）に直す。条件：レンタルウェアあり,https://exeed-yoyogi.jp/studiopage/ooizumigakuen/,2026-12-25,,
 /gyms/exeed/shinkoshigaya,南越谷店,店舗名,南越谷店,南越谷店,一致,,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/,2026-12-25,,
 /gyms/exeed/shinkoshigaya,南越谷店,住所,埼玉県越谷市南越谷4-11-4 セントエルモ401,埼玉県越谷市南越谷4-11-4 セントエルモ新越谷401号室,一致,建物名・部屋番号を公式の表記「埼玉県越谷市南越谷4-11-4 セントエルモ新越谷401号室」に合わせる,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/,2026-12-25,番地まで一致・建物名等の表記が異なる,
 /gyms/exeed/shinkoshigaya,南越谷店,アクセス,"新越谷駅（東武スカイツリーライン）から徒歩1分
-南越谷（武蔵野線）から徒歩3分",東武スカイツリーライン新越谷駅 徒歩1分／JR武蔵野線南越谷駅 徒歩1分,一致,,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/,2026-12-25,,
+南越谷（武蔵野線）から徒歩3分",東武スカイツリーライン新越谷駅 徒歩1分／JR武蔵野線南越谷駅 徒歩1分,不一致,アクセスを「東武スカイツリーライン新越谷駅 徒歩1分／JR武蔵野線南越谷駅 徒歩1分」に直す,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/,2026-12-25,公式と違う：南越谷駅3分,
 /gyms/exeed/shinkoshigaya,南越谷店,営業時間,年中無休:8:00~23:00 定休日なし,平日8:00〜23:00／土・日8:00〜20:00,不一致,営業時間を「平日8:00〜23:00／土・日8:00〜20:00」に直す,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/,2026-12-25,違い：時刻,
 /gyms/exeed/shinkoshigaya,南越谷店,定休日,年中無休,,不一致,定休日の記載を外す（公式に記載なし）,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/,2026-12-25,公式に定休日の記載が無いため載せない,
 /gyms/exeed/shinkoshigaya,南越谷店,料金プラン,"BODY MAKING PLAN【2ヵ月コース】：165,000円・16回・50分","ダイエットプラン 16回（食事サポート2ヶ月間）165,000円",一致,,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/,2026-12-25,,
@@ -106,7 +106,7 @@
 /gyms/exeed/soka,草加店,体験,0円,初回体験トレーニング 無料,一致,,https://exeed-yoyogi.jp/studiopage/souka/,2026-12-25,,
 /gyms/exeed/soka,草加店,支払い方法,VISA・JCB・American Express・Diners Club,現金・クレジットカード・PayPay・銀行口座振替。最大24回の分割払い可,不一致,支払い方法を「クレジットカード・現金・口座振替・PayPay・分割払い（分割は最大24回）」に直す（カード名 VISA・JCB・American Express・Diners Club は公式に無い）,https://exeed-yoyogi.jp/studiopage/souka/,2026-12-25,公式にカード名の記載なし,
 /gyms/exeed/soka,草加店,レンタル,ウェア:無料・シューズ:レンタル不可・タオル:有料,ウェア無料レンタル（タオルは設備情報に記載・料金の記載なし）,一致,,https://exeed-yoyogi.jp/studiopage/souka/,2026-12-25,,
-/gyms/exeed/yoyogi,代々木店,店舗名,代々木店,新宿・代々木店,一致,,https://exeed-yoyogi.jp/studiopage/yoyogi/,2026-12-25,,
+/gyms/exeed/yoyogi,代々木店,店舗名,代々木店,新宿・代々木店,不一致,店名を「新宿・代々木店」に直す,https://exeed-yoyogi.jp/studiopage/yoyogi/,2026-12-25,店名が公式と違う,
 /gyms/exeed/yoyogi,代々木店,住所,東京都渋谷区代々木2丁目26-1 第2桑野ビル3-A,東京都渋谷区代々木2-26-2 第2桑野ビル3-C,不一致,公式の住所に更新：東京都渋谷区代々木2-26-2 第2桑野ビル3-C,https://exeed-yoyogi.jp/studiopage/yoyogi/,2026-12-25,番地が違う。公式の保存ページ13件に当サイトと同じ番地の店は無く、公式の店舗ページの住所は1つ → 公式の住所に更新する案　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか,
 /gyms/exeed/yoyogi,代々木店,アクセス,"南新宿駅（小田急電鉄小田原線）から徒歩2分
 新宿駅（都営新宿線）から徒歩2分
@@ -122,4 +122,4 @@
 /gyms/exeed/yoyogi,代々木店,入会金,0円,入会金 0円,一致,,https://exeed-yoyogi.jp/studiopage/yoyogi/,2026-12-25,,
 /gyms/exeed/yoyogi,代々木店,体験,"5,500円","体験トレーニング 5,500円（税込）※当日入会により0円",一致,"通常5,500円を主にし、「当日入会で0円」を添える",https://exeed-yoyogi.jp/studiopage/yoyogi/,2026-12-25,,
 /gyms/exeed/yoyogi,代々木店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,原則クレジットカード（お持ちでない場合は現金）,不一致,支払い方法を「クレジットカード・現金・分割払い」に直す,https://exeed-yoyogi.jp/studiopage/yoyogi/,2026-12-25,公式に無い：PayPay,
-/gyms/exeed/yoyogi,代々木店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,レンタルウェアあり（金額の記載なし）,不一致,レンタルを公式どおり（ウェア:あり）に直す,https://exeed-yoyogi.jp/studiopage/yoyogi/,2026-12-25,,
+/gyms/exeed/yoyogi,代々木店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,レンタルウェアあり（金額の記載なし）,不一致,レンタルを公式どおり（ウェア:あり）に直す。条件：レンタルウェアあり,https://exeed-yoyogi.jp/studiopage/yoyogi/,2026-12-25,,

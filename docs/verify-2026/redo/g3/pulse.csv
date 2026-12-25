@@ -1,5 +1,5 @@
 ﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
-/gyms/pulse/yokohama,横浜店,店舗名,横浜店,FIT STUDIO PULSE,不一致,店名を「FIT STUDIO PULSE」に直す,https://www.fit-studio-pulse.com/,2026-12-25,店名が公式と違う,
+/gyms/pulse/yokohama,横浜店,店舗名,横浜店,FIT STUDIO PULSE,不一致,店名の欄を空にして、ジム名だけを表示する（公式に店名の記載なし）,https://www.fit-studio-pulse.com/,2026-12-25,店名が公式と違う,
 /gyms/pulse/yokohama,横浜店,住所,神奈川県横浜市港北区菊名4-2-8　菊名ビル2階,神奈川県横浜市港北区菊名4-2-8 菊名ビル２階,一致,,https://www.fit-studio-pulse.com/,2026-12-25,番地まで一致,
 /gyms/pulse/yokohama,横浜店,アクセス,菊名駅(JR横浜線/東急東横線)東口から徒歩2分,,公式に記載なし,,https://www.fit-studio-pulse.com/,2026-12-25,,
 /gyms/pulse/yokohama,横浜店,営業時間,年中無休:9:00〜23:00  お客様のご都合に合わせて調整あり,,公式に記載なし,,https://www.fit-studio-pulse.com/,2026-12-25,,

@@ -1,0 +1,3557 @@
+{
+ "brand": "undeux",
+ "checked": "2026-12-25",
+ "list_url": "https://www.diet-undeux.jp/studio/",
+ "common": {},
+ "stores": {
+  "/gyms/undeux/akasaka": {
+   "src": "https://www.diet-undeux.jp/studio/akasaka/",
+   "price_src": "https://www.diet-undeux.jp/studio/akasaka/",
+   "name": "赤坂スタジオ",
+   "address": "東京都港区赤坂4-4-8 VORT赤坂Ⅱ 地下1階B",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「赤坂駅」徒歩4分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「「赤坂駅」徒歩4分」、店舗情報の下の特徴タグは「駅徒歩1分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/akasaka/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/akasaka/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/akasaka/"
+   }
+  },
+  "/gyms/undeux/ashiya": {
+   "src": "https://www.diet-undeux.jp/studio/ashiya/",
+   "price_src": "https://www.diet-undeux.jp/studio/ashiya/",
+   "name": "芦屋スタジオ",
+   "address": "兵庫県芦屋市大原町2-5 ヴィザヴィ芦屋４階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "JR神戸線「芦屋駅」徒歩3分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/ashiya/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/ashiya/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/ashiya/"
+   }
+  },
+  "/gyms/undeux/azabujuban": {
+   "src": "https://www.diet-undeux.jp/studio/azabujuban/",
+   "price_src": "https://www.diet-undeux.jp/studio/azabujuban/",
+   "name": "麻布十番スタジオ",
+   "address": "東京都港区麻布十番3丁目10-2 THE CITY 麻布十番 LIBERTA 4階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「麻布十番駅」徒歩4分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「「麻布十番駅」徒歩4分」、店舗情報の下の特徴タグは「駅徒歩1分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/azabujuban/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/azabujuban/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/azabujuban/"
+   }
+  },
+  "/gyms/undeux/chiba": {
+   "src": "https://www.diet-undeux.jp/studio/chiba/",
+   "price_src": "https://www.diet-undeux.jp/studio/chiba/",
+   "name": "千葉スタジオ",
+   "address": "千葉県千葉市中央区新町1-18 上野ビル6F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "各線「千葉駅」より徒歩4分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 18,900円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 18900
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 27,500円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 27500
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 32,000円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 32000
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 55,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 55000
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 64,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 64000
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/chiba/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/chiba/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/chiba/"
+   }
+  },
+  "/gyms/undeux/chigasaki": {
+   "src": "https://www.diet-undeux.jp/studio/chigasaki/",
+   "price_src": "https://www.diet-undeux.jp/studio/chigasaki/",
+   "name": "茅ヶ崎スタジオ",
+   "address": "神奈川県茅ケ崎市新栄町11-8 BLIX茅ヶ崎 4階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「茅ヶ崎駅」徒歩2分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 18,900円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 18900
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 27,500円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 27500
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 32,000円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 32000
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 55,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 55000
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 64,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 64000
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/chigasaki/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/chigasaki/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/chigasaki/"
+   }
+  },
+  "/gyms/undeux/ebisu": {
+   "src": "https://www.diet-undeux.jp/studio/ebisu/",
+   "price_src": "https://www.diet-undeux.jp/studio/ebisu/",
+   "name": "恵比寿スタジオ",
+   "address": "東京都渋谷区恵比寿南1-11-2 ダイニングイノベーションビルB1",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「JR山手線恵比寿駅」「地下鉄メトロ日比谷線 恵比寿駅」西口より徒歩2分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「「JR山手線恵比寿駅」「地下鉄メトロ日比谷線 恵比寿駅」西口より徒歩2分」、店舗情報の下の特徴タグは「駅徒歩1分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/ebisu/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/ebisu/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/ebisu/"
+   }
+  },
+  "/gyms/undeux/esaka": {
+   "src": "https://www.diet-undeux.jp/studio/esaka/",
+   "price_src": "https://www.diet-undeux.jp/studio/esaka/",
+   "name": "江坂スタジオ",
+   "address": "大阪府吹田市江坂町1丁目23-34 第二梓ビル9階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「江坂駅」徒歩1分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/esaka/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/esaka/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/esaka/"
+   }
+  },
+  "/gyms/undeux/fujisawa": {
+   "src": "https://www.diet-undeux.jp/studio/fujisawa/",
+   "price_src": "https://www.diet-undeux.jp/studio/fujisawa/",
+   "name": "藤沢スタジオ",
+   "address": "神奈川県藤沢市鵠沼石上1丁目8-1 Tsビル2F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "各線「藤沢駅」より徒歩4分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 18,900円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 18900
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 27,500円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 27500
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 32,000円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 32000
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 55,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 55000
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 64,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 64000
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/fujisawa/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/fujisawa/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/fujisawa/"
+   }
+  },
+  "/gyms/undeux/funabashi": {
+   "src": "https://www.diet-undeux.jp/studio/funabashi/",
+   "price_src": "https://www.diet-undeux.jp/studio/funabashi/",
+   "name": "船橋スタジオ",
+   "address": "千葉県船橋市本町5-1-1 船橋AUビル2F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "各線「船橋駅」より徒歩2分、京成本線「京成船橋駅」より3分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/funabashi/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/funabashi/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/funabashi/"
+   }
+  },
+  "/gyms/undeux/ginza": {
+   "src": "https://www.diet-undeux.jp/studio/ginza/",
+   "price_src": "https://www.diet-undeux.jp/studio/ginza/",
+   "name": "銀座スタジオ",
+   "address": "東京都中央区銀座2丁目8-19 FPG links 3F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "地下鉄有楽町線「銀座1丁目」徒歩1分・地下鉄各線「銀座駅」徒歩3分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/ginza/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/ginza/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/ginza/"
+   }
+  },
+  "/gyms/undeux/ginzaseven": {
+   "src": "https://www.diet-undeux.jp/studio/ginza-seven/",
+   "price_src": "https://www.diet-undeux.jp/studio/ginza-seven/",
+   "name": "銀座Sevenスタジオ",
+   "address": "東京都中央区銀座7丁目10-5 ランディック第3銀座ビル4階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「銀座駅」より徒歩5分、「東銀座駅」徒歩5分",
+   "name_memo": "公式の中で店名の表記が2通り：スタジオ一覧・トップは「銀座Sevenスタジオ」、店舗ページの店舗情報は「銀座sevenスタジオ」。name には一覧の表記を入れた（どちらが正式かは決めていない）",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「「銀座駅」より徒歩5分、「東銀座駅」徒歩5分」、店舗情報の下の特徴タグは「駅徒歩1分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/ginza-seven/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/ginza-seven/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/ginza-seven/"
+   }
+  },
+  "/gyms/undeux/hakata": {
+   "src": "https://www.diet-undeux.jp/studio/hakata/",
+   "price_src": "https://www.diet-undeux.jp/studio/hakata/",
+   "name": "博多スタジオ",
+   "address": "福岡県福岡市博多区博多駅前３丁目３０−１ タイセイ第１ビル B1",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「博多駅」徒歩6分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「「博多駅」徒歩6分」、スタジオ一覧のアクセスは「博多駅前通り、キャナルシティ手前のビックエコーが入っているビルの地下1階（エレベータではなく階段になります）」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 18,900円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 18900
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 27,500円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 27500
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 32,000円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 32000
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 55,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 55000
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 64,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 64000
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/hakata/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/hakata/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/hakata/"
+   }
+  },
+  "/gyms/undeux/hiroshima": {
+   "src": "https://www.diet-undeux.jp/studio/hiroshima/",
+   "price_src": "https://www.diet-undeux.jp/studio/hiroshima/",
+   "name": "広島スタジオ",
+   "address": "広島県広島市中区紙屋町2丁目3-4 広中ビル6階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「本通駅」より徒歩1分、「紙屋町東駅」より徒歩5分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 18,200円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 18200
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 25,900円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 25900
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 29,700円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29700
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 51,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 51800
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 59,400円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 59400
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/hiroshima/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/hiroshima/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/hiroshima/"
+   }
+  },
+  "/gyms/undeux/honatsugi": {
+   "src": "https://www.diet-undeux.jp/studio/honatsugi/",
+   "price_src": "https://www.diet-undeux.jp/studio/honatsugi/",
+   "name": "本厚木スタジオ",
+   "address": "神奈川県厚木市旭町1丁目27-5　MSビル3階B",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「本厚木駅」より徒歩2分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 18,200円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 18200
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 25,900円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 25900
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 29,700円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29700
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 51,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 51800
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 59,400円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 59400
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/honatsugi/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/honatsugi/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/honatsugi/"
+   }
+  },
+  "/gyms/undeux/ikebukuro": {
+   "src": "https://www.diet-undeux.jp/studio/ikebukuro/",
+   "price_src": "https://www.diet-undeux.jp/studio/ikebukuro/",
+   "name": "池袋スタジオ",
+   "address": "東京都豊島区東池袋1-21-1 ラグーン池袋ビル4階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「池袋駅」徒歩3分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「「池袋駅」徒歩3分」、店舗情報の下の特徴タグは「駅徒歩1分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/ikebukuro/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/ikebukuro/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/ikebukuro/"
+   }
+  },
+  "/gyms/undeux/jiyugaoka": {
+   "src": "https://www.diet-undeux.jp/studio/jiyugaoka/",
+   "price_src": "https://www.diet-undeux.jp/studio/jiyugaoka/",
+   "name": "自由が丘スタジオ",
+   "address": "東京都目黒区自由が丘1-8-20 自由が丘第一ビル4F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "各線「自由が丘駅」徒歩1分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/jiyugaoka/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/jiyugaoka/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/jiyugaoka/"
+   }
+  },
+  "/gyms/undeux/kashiwa": {
+   "src": "https://www.diet-undeux.jp/studio/kashiwa/",
+   "price_src": "https://www.diet-undeux.jp/studio/kashiwa/",
+   "name": "柏スタジオ",
+   "address": "千葉県柏市末広町7-2 柏プラザビル5F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "各線「柏駅」より徒歩2分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 18,900円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 18900
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 27,500円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 27500
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 32,000円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 32000
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 55,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 55000
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 64,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 64000
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/kashiwa/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/kashiwa/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/kashiwa/"
+   }
+  },
+  "/gyms/undeux/kawaguchi": {
+   "src": "https://www.diet-undeux.jp/studio/kawaguchi/",
+   "price_src": "https://www.diet-undeux.jp/studio/kawaguchi/",
+   "name": "川口スタジオ",
+   "address": "埼玉県川口市栄町3-9-12 リベルテビル 2階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「川口駅」より徒歩5分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 18,900円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 18900
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 27,500円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 27500
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 32,000円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 32000
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 55,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 55000
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 64,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 64000
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/kawaguchi/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/kawaguchi/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/kawaguchi/"
+   }
+  },
+  "/gyms/undeux/kawasaki": {
+   "src": "https://www.diet-undeux.jp/studio/kawasaki/",
+   "price_src": "https://www.diet-undeux.jp/studio/kawasaki/",
+   "name": "川崎スタジオ",
+   "address": "神奈川県川崎市川崎区駅前本町10-1 MEFULL川崎10F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "JR線「川崎駅」徒歩2分・「京急川崎駅」徒歩1分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/kawasaki/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/kawasaki/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/kawasaki/"
+   }
+  },
+  "/gyms/undeux/kichijyoji": {
+   "src": "https://www.diet-undeux.jp/studio/kichijoji/",
+   "price_src": "https://www.diet-undeux.jp/studio/kichijoji/",
+   "name": "吉祥寺スタジオ",
+   "address": "東京都武蔵野市吉祥寺本町1-13-9 小谷ビルB1F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「吉祥寺駅」徒歩3分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「「吉祥寺駅」徒歩3分」、店舗情報の下の特徴タグは「駅徒歩1分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/kichijoji/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/kichijoji/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/kichijoji/"
+   }
+  },
+  "/gyms/undeux/kin4cho": {
+   "src": "https://www.diet-undeux.jp/studio/kinshicho/",
+   "price_src": "https://www.diet-undeux.jp/studio/kinshicho/",
+   "name": "錦糸町スタジオ",
+   "address": "東京都墨田区江東橋3-8-11 おいてけ堀MSMビル8F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「錦糸町駅」徒歩3分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「「錦糸町駅」徒歩3分」、店舗情報の下の特徴タグは「駅徒歩1分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/kinshicho/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/kinshicho/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/kinshicho/"
+   }
+  },
+  "/gyms/undeux/kyoto": {
+   "src": "https://www.diet-undeux.jp/studio/kyoto/",
+   "price_src": "https://www.diet-undeux.jp/studio/kyoto/",
+   "name": "京都スタジオ",
+   "address": "京都府京都市中京区烏丸通四条上ル笋町682 梅軒ビルB1F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "地下鉄烏丸線「四条駅」徒歩2分・阪急京都線「烏丸駅」徒歩1分",
+   "name_memo": "公式の中で店名の表記が2通り：スタジオ一覧・トップは「京都スタジオ」、店舗ページの店舗情報は「京都・四条・烏丸スタジオ」。name には一覧の表記を入れた（どちらが正式かは決めていない）",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/kyoto/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/kyoto/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/kyoto/"
+   }
+  },
+  "/gyms/undeux/machida": {
+   "src": "https://www.diet-undeux.jp/studio/machida/",
+   "price_src": "https://www.diet-undeux.jp/studio/machida/",
+   "name": "町田スタジオ",
+   "address": "東京都町田市原町田6丁目13番21号 町田アミックスビル4階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「町田駅」より徒歩2分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/machida/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/machida/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/machida/"
+   }
+  },
+  "/gyms/undeux/meguro": {
+   "src": "https://www.diet-undeux.jp/studio/meguro/",
+   "price_src": "https://www.diet-undeux.jp/studio/meguro/",
+   "name": "目黒スタジオ",
+   "address": "東京都品川区上大崎2丁目12-1 野田ビル 3階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「目黒駅」徒歩1分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/meguro/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/meguro/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/meguro/"
+   }
+  },
+  "/gyms/undeux/musako": {
+   "src": "https://www.diet-undeux.jp/studio/musashikosugi/",
+   "price_src": "https://www.diet-undeux.jp/studio/musashikosugi/",
+   "name": "武蔵小杉スタジオ",
+   "address": "神奈川県川崎市中原区小杉町１丁目403-60 小杉ビルディング7階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "各線「武蔵小杉駅」より徒歩1分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/musashikosugi/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/musashikosugi/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。店舗情報：口座振替／クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/studio/musashikosugi/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/musashikosugi/"
+   }
+  },
+  "/gyms/undeux/nagoya": {
+   "src": "https://www.diet-undeux.jp/studio/nagoya/",
+   "price_src": "https://www.diet-undeux.jp/studio/nagoya/",
+   "name": "名古屋スタジオ",
+   "address": "愛知県名古屋市中村区名駅3丁目23-6 第二千福ビル8階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「名古屋駅」徒歩5分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/nagoya/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/nagoya/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/nagoya/"
+   }
+  },
+  "/gyms/undeux/nikotama": {
+   "src": "https://www.diet-undeux.jp/studio/futakotamagawa/",
+   "price_src": "https://www.diet-undeux.jp/studio/futakotamagawa/",
+   "name": "二子玉川スタジオ",
+   "address": "東京都世田谷区玉川三丁目8番2号 タイガービル2階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "東急電鉄 「二子玉川駅」徒歩3分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「東急電鉄 「二子玉川駅」徒歩3分」、店舗情報の下の特徴タグは「駅徒歩1分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/futakotamagawa/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/futakotamagawa/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/futakotamagawa/"
+   }
+  },
+  "/gyms/undeux/nishinomiya": {
+   "src": "https://www.diet-undeux.jp/studio/nishinomiya/",
+   "price_src": "https://www.diet-undeux.jp/studio/nishinomiya/",
+   "name": "西宮スタジオ",
+   "address": "兵庫県西宮市池田町9-7 フレンテ西宮 西館2F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「西宮駅」より徒歩1分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/nishinomiya/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/nishinomiya/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/nishinomiya/"
+   }
+  },
+  "/gyms/undeux/omiya": {
+   "src": "https://www.diet-undeux.jp/studio/omiya/",
+   "price_src": "https://www.diet-undeux.jp/studio/omiya/",
+   "name": "大宮スタジオ",
+   "address": "埼玉県さいたま市大宮区大門町3-61 第二GSビル2F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "各線「大宮駅」より徒歩7分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/omiya/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/omiya/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/omiya/"
+   }
+  },
+  "/gyms/undeux/omotesando": {
+   "src": "https://www.diet-undeux.jp/studio/aoyama/",
+   "price_src": "https://www.diet-undeux.jp/studio/aoyama/",
+   "name": "青山スタジオ",
+   "address": "東京都港区南青山3丁目18-17 青山十八番館6F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「東京メトロ表参道駅」徒歩１分",
+   "name_memo": "公式の中で店名の表記が2通り：スタジオ一覧・トップは「青山スタジオ」、店舗ページの店舗情報は「青山・表参道スタジオ」。name には一覧の表記を入れた（どちらが正式かは決めていない）",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/aoyama/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/aoyama/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/aoyama/"
+   }
+  },
+  "/gyms/undeux/sakae": {
+   "src": "https://www.diet-undeux.jp/studio/sakae/",
+   "price_src": "https://www.diet-undeux.jp/studio/sakae/",
+   "name": "栄スタジオ",
+   "address": "愛知県名古屋市中区栄4丁目16-27 富士サカエビル3階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「矢場町駅」徒歩3分・「栄駅」徒歩5分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/sakae/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/sakae/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/sakae/"
+   }
+  },
+  "/gyms/undeux/sakai": {
+   "src": "https://www.diet-undeux.jp/studio/sakai/",
+   "price_src": "https://www.diet-undeux.jp/studio/sakai/",
+   "name": "堺スタジオ",
+   "address": "大阪府堺市堺区北瓦町2-2-11 オズ堺東BLD 地下1階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "南海高野線「堺東駅」徒歩2分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「南海高野線「堺東駅」徒歩2分」、店舗情報の下の特徴タグは「駅徒歩3分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 18,900円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 18900
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 27,500円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 27500
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 32,000円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 32000
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 55,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 55000
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 64,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 64000
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/sakai/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/sakai/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/sakai/"
+   }
+  },
+  "/gyms/undeux/sangenchaya": {
+   "src": "https://www.diet-undeux.jp/studio/sangenjaya/",
+   "price_src": "https://www.diet-undeux.jp/studio/sangenjaya/",
+   "name": "三軒茶屋スタジオ",
+   "address": "東京都世田谷区太子堂2-12-2 T-one世田谷ビル8F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "各線「三軒茶屋駅」北口Bより徒歩3分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「各線「三軒茶屋駅」北口Bより徒歩3分」、店舗情報の下の特徴タグは「駅徒歩1分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/sangenjaya/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/sangenjaya/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/sangenjaya/"
+   }
+  },
+  "/gyms/undeux/sannomiya": {
+   "src": "https://www.diet-undeux.jp/studio/kobe/",
+   "price_src": "https://www.diet-undeux.jp/studio/kobe/",
+   "name": "神戸スタジオ",
+   "address": "兵庫県神戸市中央区八幡通4-2-9フラワーロードビルB1",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "阪急神戸線「神戸三宮駅」徒歩5分",
+   "name_memo": "公式の中で店名の表記が2通り：スタジオ一覧・トップは「神戸スタジオ」、店舗ページの店舗情報は「神戸・三宮スタジオ」。name には一覧の表記を入れた（どちらが正式かは決めていない）",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「阪急神戸線「神戸三宮駅」徒歩5分」、店舗情報の下の特徴タグは「駅徒歩3分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/kobe/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/kobe/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/kobe/"
+   }
+  },
+  "/gyms/undeux/sendai": {
+   "src": "https://www.diet-undeux.jp/studio/sendai/",
+   "price_src": "https://www.diet-undeux.jp/studio/sendai/",
+   "name": "仙台スタジオ",
+   "address": "宮城県仙台市青葉区中央1-7-2  アールアイ名掛丁2号館 3F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「仙台駅」より徒歩3分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 18,200円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 18200
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 25,900円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 25900
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 29,700円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29700
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 51,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 51800
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 59,400円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 59400
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/sendai/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/sendai/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/sendai/"
+   }
+  },
+  "/gyms/undeux/shibuya": {
+   "src": "https://www.diet-undeux.jp/studio/shibuya/",
+   "price_src": "https://www.diet-undeux.jp/studio/shibuya/",
+   "name": "渋谷スタジオ",
+   "address": "東京都渋谷区渋谷1-8-7 第27SYビル４F A室",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "各線「渋谷駅」徒歩4分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「各線「渋谷駅」徒歩4分」、店舗情報の下の特徴タグは「駅徒歩1分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/shibuya/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/shibuya/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/shibuya/"
+   }
+  },
+  "/gyms/undeux/shinbashi": {
+   "src": "https://www.diet-undeux.jp/studio/shimbashi/",
+   "price_src": "https://www.diet-undeux.jp/studio/shimbashi/",
+   "name": "銀座Annexスタジオ",
+   "name_memo": "公式の店舗情報の店舗名は「UNDEUX SUPERBODY 銀座Annex（新橋駅徒歩1分）スタジオ」（括弧内は最寄駅の案内）",
+   "address": "東京都港区新橋2-19-2 リプロ新橋B1F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「新橋駅」徒歩１分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/shimbashi/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/shimbashi/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/shimbashi/"
+   }
+  },
+  "/gyms/undeux/shinjuku": {
+   "src": "https://www.diet-undeux.jp/studio/shinjuku/",
+   "price_src": "https://www.diet-undeux.jp/studio/shinjuku/",
+   "name": "新宿スタジオ",
+   "address": "東京都新宿区西新宿7-10-18 小滝橋パシフィカビル7F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「新宿駅」徒歩4分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「「新宿駅」徒歩4分」、店舗情報の下の特徴タグは「駅徒歩1分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/shinjuku/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/shinjuku/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/shinjuku/"
+   }
+  },
+  "/gyms/undeux/shinsaibashi": {
+   "src": "https://www.diet-undeux.jp/studio/shinsaibashi/",
+   "price_src": "https://www.diet-undeux.jp/studio/shinsaibashi/",
+   "name": "心斎橋スタジオ",
+   "address": "大阪府大阪市西区北堀江1丁目5-8 4F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "地下鉄四つ橋線「四ツ橋駅」徒歩1分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/shinsaibashi/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/shinsaibashi/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/shinsaibashi/"
+   }
+  },
+  "/gyms/undeux/tachikawa": {
+   "src": "https://www.diet-undeux.jp/studio/tachikawa/",
+   "price_src": "https://www.diet-undeux.jp/studio/tachikawa/",
+   "name": "立川スタジオ",
+   "address": "東京都立川市柴崎町3丁目10-6 市川ビル4F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "各線「立川駅」より徒歩5分・多摩モノレール「立川南駅」徒歩3分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/tachikawa/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/tachikawa/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/tachikawa/"
+   }
+  },
+  "/gyms/undeux/tamaplaza": {
+   "src": "https://www.diet-undeux.jp/studio/tamaplaza/",
+   "price_src": "https://www.diet-undeux.jp/studio/tamaplaza/",
+   "name": "たまプラーザスタジオ",
+   "address": "神奈川県横浜市青葉区美しが丘2丁目17-12　吉武ビル1階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「たまプラーザ駅」より徒歩5分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/tamaplaza/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/tamaplaza/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/tamaplaza/"
+   }
+  },
+  "/gyms/undeux/tenjin": {
+   "src": "https://www.diet-undeux.jp/studio/tenjin/",
+   "price_src": "https://www.diet-undeux.jp/studio/tenjin/",
+   "name": "天神スタジオ",
+   "address": "福岡県福岡市中央区天神3丁目4-2 シエルブルー天神7F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「天神駅」徒歩5分",
+   "name_memo": "公式の中で店名の表記が2通り：スタジオ一覧・トップは「天神スタジオ」、店舗ページの店舗情報は「福岡・天神スタジオ」。name には一覧の表記を入れた（どちらが正式かは決めていない）",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 18,900円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 18900
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 27,500円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 27500
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 32,000円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 32000
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 55,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 55000
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 64,000円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 64000
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/tenjin/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/tenjin/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/tenjin/"
+   }
+  },
+  "/gyms/undeux/tennoji": {
+   "src": "https://www.diet-undeux.jp/studio/tennoji/",
+   "price_src": "https://www.diet-undeux.jp/studio/tennoji/",
+   "name": "天王寺スタジオ",
+   "address": "大阪府大阪市阿倍野区松崎町2丁目2番28号アーバンシュールビル4階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「地下鉄御堂筋線天王寺駅」「JR天王寺駅」(松崎口・5出口)より徒歩1分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/tennoji/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/tennoji/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/tennoji/"
+   }
+  },
+  "/gyms/undeux/umeda": {
+   "src": "https://www.diet-undeux.jp/studio/umeda/",
+   "price_src": "https://www.diet-undeux.jp/studio/umeda/",
+   "name": "梅田スタジオ",
+   "address": "大阪府大阪市北区茶屋町4-4 茶屋町ガーデンビル2階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "阪急電車「大阪梅田駅」徒歩2分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「阪急電車「大阪梅田駅」徒歩2分」、店舗情報の下の特徴タグは「駅徒歩1分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/umeda/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/umeda/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/umeda/"
+   }
+  },
+  "/gyms/undeux/urawa": {
+   "src": "https://www.diet-undeux.jp/studio/urawa/",
+   "price_src": "https://www.diet-undeux.jp/studio/urawa/",
+   "name": "浦和スタジオ",
+   "address": "埼玉県さいたま市浦和区高砂2-8-16 浦和ガーデンビル3階",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "「浦和駅」より徒歩4分",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 20,500円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 20500
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 29,100円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 29100
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 33,400円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 33400
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 58,200円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 58200
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 66,800円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 66800
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/urawa/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/urawa/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/urawa/"
+   }
+  },
+  "/gyms/undeux/yokohama": {
+   "src": "https://www.diet-undeux.jp/studio/yokohama/",
+   "price_src": "https://www.diet-undeux.jp/studio/yokohama/",
+   "name": "横浜スタジオ",
+   "address": "神奈川県横浜市西区北幸1-5-4 四谷学院第2ビル 2F",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "各線「横浜駅」より徒歩2分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「各線「横浜駅」より徒歩2分」、店舗情報の下の特徴タグは「駅徒歩1分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/yokohama/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/yokohama/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/yokohama/"
+   }
+  },
+  "/gyms/undeux/yokohamaanex": {
+   "src": "https://www.diet-undeux.jp/studio/yokohama-annex/",
+   "price_src": "https://www.diet-undeux.jp/studio/yokohama-annex/",
+   "name": "横浜Annexスタジオ",
+   "name_memo": "公式の店舗情報の店舗名は「UNDEUX SUPERBODY 横浜Annex（横浜駅徒歩3分）スタジオ」（括弧内は最寄駅の案内）",
+   "address": "神奈川県横浜市神奈川区鶴屋町1丁目7-10 ハウスプラン第二ビル4階A",
+   "hours": "8:00〜22:00",
+   "hours_memo": "店舗ページに「※平日を中心に9:00開店となる場合がございます。」",
+   "closed": "不定休",
+   "access": "各線「横浜駅」きた西口より徒歩3分",
+   "access_memo": "公式の中で徒歩分数等が食い違う：店舗情報のアクセスは「各線「横浜駅」きた西口より徒歩3分」、店舗情報の下の特徴タグは「駅徒歩1分」",
+   "plans": [
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月2回 21,300円（税込）",
+     "count": 2,
+     "minutes": 50,
+     "price": 21300
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月4回 30,300円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 30300
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月4回 34,800円（税込）",
+     "count": 4,
+     "minutes": 50,
+     "price": 34800
+    },
+    {
+     "label": "スタンダードプラン DAY会員（平日9時~18時） 月8回 60,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 60600
+    },
+    {
+     "label": "スタンダードプラン ALL会員（8時~22時） 月8回 69,600円（税込）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69600
+    },
+    {
+     "label": "コミットプラン 月6回 79,200円（税込・8時~22時・1回50分・栄養士サポート・宅配食30食つき）",
+     "count": 6,
+     "minutes": 50,
+     "price": 79200
+    }
+   ],
+   "plans_memo": "1回50分はよくある質問「1回50分間のマンツーマントレーニングです。（お着替え、有酸素運動などの時間は含みません）」",
+   "fee": null,
+   "trial": {
+    "text": "体験トレーニング（約60分）0円（初めての方に限ります）。カウンセリング（約30分）は無料",
+    "prices": [
+     0
+    ],
+    "src": "https://www.diet-undeux.jp/studio/yokohama-annex/"
+   },
+   "trial_src": "https://www.diet-undeux.jp/studio/yokohama-annex/",
+   "payment": {
+    "text": "「クレジットカード」または「口座振替」（よくある質問）。料金ページ：口座振替、クレジットカード（VISA、MasterCard、JCB、American Express、ダイナースクラブ、ディスカバー）",
+    "kinds": [
+     "クレジットカード",
+     "口座振替"
+    ],
+    "src": "https://www.diet-undeux.jp/price/"
+   },
+   "rental": {
+    "text": "レンタルシューズ・ウェア・タオル（店舗ページのサービス内容。レンタル0円）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.diet-undeux.jp/studio/yokohama-annex/"
+   }
+  }
+ }
+}

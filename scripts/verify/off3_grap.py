@@ -39,5 +39,9 @@ out = {"brand": "grap", "list_url": B + "access/", "common": {}, "stores": {"/gy
     "trial": {"text": "体験は無料（体験から3日以内のご入会でトレーニング1回分を追加）", "prices": [0], "src": B + "q-and-a/"}, "trial_src": B + "q-and-a/",
     "payment": {"text": "主要なクレジットカードに対応。カードの分割払いでご契約いただけます（分割の回数と手数料はカード会社の規定による）", "kinds": ["クレジットカード", "分割・ローン"], "src": B + "q-and-a/"},
     "rental": {"text": "ウェア・シューズ・タオルは無料でお貸しします", "items": {"ウェア": "無料", "シューズ": "無料", "タオル": "無料"}, "src": B + "planprice_standard/"}}}}
+# プランごとの出典ページ（tomomi-2 1585966832647413781：ペアは /planprice-pair/、VIP は /planprice-vip/）
+for _o in out["stores"].values():
+    for _q in _o.get("plans") or []:
+        _q["src"] = B + ("planprice-pair/" if "ペア" in _q["label"] else "planprice-vip/" if "VIP" in _q["label"] else "planprice-light/" if "ライト" in _q["label"] else "planprice_standard/")
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/grap.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 o = out["stores"]["/gyms/grap/sakae"]; print(o["address"], "|", o["access"], "|", o["hours"], "|", [(q["count"], q["price"]) for q in PL])

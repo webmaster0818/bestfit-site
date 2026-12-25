@@ -1,5 +1,5 @@
 ﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
-/gyms/will/befu,別府店,店舗名,別府店,Privategym WiLL,不一致,店名を「Privategym WiLL」に直す,https://will-pg.com/company/,2026-12-25,店名の PRIVATE の有無が公式と違う,
+/gyms/will/befu,別府店,店舗名,別府店,Privategym WiLL,不一致,店名の欄を空にして、ジム名だけを表示する（公式に店名の記載なし）,https://will-pg.com/company/,2026-12-25,店名の PRIVATE の有無が公式と違う,
 /gyms/will/befu,別府店,住所,福岡県福岡市城南区別府3-3-14 第2三勇ビル2F,福岡市城南区別府3-3-14 第2三勇ビル201,一致,建物名・部屋番号を公式の表記「福岡市城南区別府3-3-14 第2三勇ビル201」に合わせる,https://will-pg.com/company/,2026-12-25,番地まで一致・建物名等の表記が異なる,
 /gyms/will/befu,別府店,アクセス,別府駅（地下鉄七隈線）から徒歩1分,地下鉄七隈線「別府駅」で、駅から徒歩1分,一致,,https://will-pg.com/company/,2026-12-25,,
 /gyms/will/befu,別府店,営業時間,年中無休:10:00〜22:00 定休日なし,,公式に記載なし,,https://will-pg.com/company/,2026-12-25,,

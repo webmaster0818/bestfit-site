@@ -1,5 +1,5 @@
 ﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
-/gyms/infinitystyle/kokura,小倉店,店舗名,小倉店,aperfect circle beauty,不一致,店名を「aperfect circle beauty」に直す,https://infinitystyle-jack.jimdofree.com/,2026-12-25,店名が公式と違う　公式は1店舗のみで「小倉店」の表記なし（北九州市小倉北区のパーソナルジム）,
+/gyms/infinitystyle/kokura,小倉店,店舗名,小倉店,aperfect circle beauty,不一致,店名の欄を空にして、ジム名だけを表示する（公式に店名の記載なし）,https://infinitystyle-jack.jimdofree.com/,2026-12-25,店名が公式と違う　公式は1店舗のみで「小倉店」の表記なし（北九州市小倉北区のパーソナルジム）,
 /gyms/infinitystyle/kokura,小倉店,住所,福岡県北九州市小倉北区馬借3丁目3-37 Studie Ⅶ 馬借 4階4B,福岡県北九州市小倉北区馬借３-３-３７ StudieⅦ 馬借４階４B,一致,,https://infinitystyle-jack.jimdofree.com/,2026-12-25,番地まで一致,
 /gyms/infinitystyle/kokura,小倉店,アクセス,"旦過駅（モノレール）から徒歩2分
 市立医療センター前（西鉄バス）から徒歩1分

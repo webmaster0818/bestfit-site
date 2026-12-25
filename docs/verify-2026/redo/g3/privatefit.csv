@@ -1,5 +1,5 @@
 ﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
-/gyms/privatefit/takamatsu,高松店,店舗名,高松店,Private Fit（プライベートフィット）,不一致,店名を「Private Fit（プライベートフィット）」に直す,https://raisepg.com/,2026-12-25,店名の PRIVATE・プライベート の有無が公式と違う,
+/gyms/privatefit/takamatsu,高松店,店舗名,高松店,Private Fit（プライベートフィット）,不一致,店名の欄を空にして、ジム名だけを表示する（公式に店名の記載なし）,https://raisepg.com/,2026-12-25,店名の PRIVATE・プライベート の有無が公式と違う,
 /gyms/privatefit/takamatsu,高松店,住所,香川県高松市松縄町1003-7 レインボータウン2F-C,高松市松縄町1003-7 レインボータウン2階,一致,,https://raisepg.com/,2026-12-25,番地まで一致,
 /gyms/privatefit/takamatsu,高松店,アクセス,林駅（琴平電鉄長尾線）から徒歩15分,,公式に記載なし,,https://raisepg.com/,2026-12-25,,
 /gyms/privatefit/takamatsu,高松店,営業時間,平日・土曜祝日 9:00~23:00 / 日曜 9:00~18:00 / 定休日:不定休,月曜日～土曜日・祝日 9：00～23：00／日曜日 9：00～18：00,一致,,https://raisepg.com/,2026-12-25,,

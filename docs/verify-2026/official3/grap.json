@@ -19,57 +19,66 @@
      "label": "スタンダードコース 16回（1回60分・有効期限4ヶ月）158,400円（税込）",
      "count": 16,
      "minutes": 60,
-     "price": 158400
+     "price": 158400,
+     "src": "https://grap-gym.com/planprice_standard/"
     },
     {
      "label": "スタンダードコース 24回（1回60分・有効期限6ヶ月）211,200円（税込）",
      "count": 24,
      "minutes": 60,
-     "price": 211200
+     "price": 211200,
+     "src": "https://grap-gym.com/planprice_standard/"
     },
     {
      "label": "ライトコース 1回（40分）5,000円（税込）",
      "count": 1,
      "minutes": 40,
-     "price": 5000
+     "price": 5000,
+     "src": "https://grap-gym.com/planprice-light/"
     },
     {
      "label": "ライトコース 4回コース（40分・有効期限1ヶ月）20,000円（税込）",
      "count": 4,
      "minutes": 40,
-     "price": 20000
+     "price": 20000,
+     "src": "https://grap-gym.com/planprice-light/"
     },
     {
      "label": "ライトコース 8回コース（40分・有効期限2ヶ月）40,000円（税込）",
      "count": 8,
      "minutes": 40,
-     "price": 40000
+     "price": 40000,
+     "src": "https://grap-gym.com/planprice-light/"
     },
     {
      "label": "ペアコース 16回（お2人合計・1回90分・2名同時）352,000円（税込）",
      "count": 16,
      "minutes": 90,
      "price": 352000,
-     "name_re": "ペア"
+     "name_re": "ペア",
+     "src": "https://grap-gym.com/planprice-pair/"
     },
     {
      "label": "ペアコース 24回（お2人合計・1回90分・2名同時）475,200円（税込）",
      "count": 24,
      "minutes": 90,
      "price": 475200,
-     "name_re": "ペア"
+     "name_re": "ペア",
+     "src": "https://grap-gym.com/planprice-pair/"
     },
     {
      "label": "VIP（パーソナライズプラン）16回コース（1回90分・ストレッチ16回付き）557,800円（税込）",
      "count": 16,
      "minutes": 90,
-     "price": 557800
+     "price": 557800,
+     "src": "https://grap-gym.com/planprice-vip/"
     },
     {
      "label": "VIP（パーソナライズプラン）24回コース（1回90分・ストレッチ24回付き）768,000円（税込）",
      "count": 24,
      "minutes": 90,
-     "price": 768000
+     "price": 768000,
+     "src": "https://grap-gym.com/planprice-vip/"
     }
    ],
    "fee": {
