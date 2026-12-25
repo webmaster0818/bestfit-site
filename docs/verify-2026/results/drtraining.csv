@@ -1,0 +1,357 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/drtraining/aoyama,青山店,③その他,店舗名,青山店,青山店,一致,https://drtraining.jp/location/aoyama/,2026-12-25,
+/gyms/drtraining/aoyama,青山店,③その他,住所,東京都港区南青山1-4-2 南青山渡辺ビル1F,港区南青山1-4-2,一致,https://drtraining.jp/location/aoyama/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/aoyama,青山店,③その他,アクセス,青山一丁目駅（大江戸線半蔵門線）から徒歩1分,青山一丁目駅（大江戸線半蔵門線）から徒歩1分,一致,https://drtraining.jp/location/aoyama/,2026-12-25,
+/gyms/drtraining/aoyama,青山店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/aoyama/,2026-12-25,
+/gyms/drtraining/aoyama,青山店,③その他,料金プラン,"60分トレーニング（都度払い）：15,700円","15,700円",一致,https://drtraining.jp/location/aoyama/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/aoyama,青山店,③その他,料金プラン,"90分トレーニング（都度払い）：23,500円","23,500円",一致,https://drtraining.jp/location/aoyama/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/aoyama,青山店,③その他,料金プラン,"120分トレーニング（都度払い）：31,400円","31,400円",一致,https://drtraining.jp/location/aoyama/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/aoyama,青山店,③その他,入会金,"35,600円","35,600円",一致,https://drtraining.jp/location/aoyama/ ／ https://drtraining.jp/price/,2026-12-25,
+/gyms/drtraining/aoyama,青山店,③その他,体験,"7,100円","7,100円",一致,https://drtraining.jp/location/aoyama/ ／ https://drtraining.jp/price/,2026-12-25,
+/gyms/drtraining/azabujyuban,麻布十番店,③その他,店舗名,麻布十番店,麻布十番店,一致,https://drtraining.jp/location/azabu/,2026-12-25,
+/gyms/drtraining/azabujyuban,麻布十番店,③その他,住所,東京都港区麻布十番3-7-5 decimo AZABU 1F/B1,港区麻布十番3-7-5,一致,https://drtraining.jp/location/azabu/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/azabujyuban,麻布十番店,③その他,アクセス,麻布十番駅（南北線大江戸線）から徒歩3分,麻布十番駅（南北線大江戸線）から徒歩3分,一致,https://drtraining.jp/location/azabu/,2026-12-25,
+/gyms/drtraining/azabujyuban,麻布十番店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/azabu/,2026-12-25,
+/gyms/drtraining/azabujyuban,麻布十番店,③その他,料金プラン,"60分トレーニング（都度払い）：12,800円","12,800円",一致,https://drtraining.jp/location/azabu/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/azabujyuban,麻布十番店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：198,400円","198,400円",一致,https://drtraining.jp/location/azabu/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/azabujyuban,麻布十番店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/azabu/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/azabujyuban,麻布十番店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：371,200円","371,200円",一致,https://drtraining.jp/location/azabu/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/azabujyuban,麻布十番店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/azabu/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/denenchofu,田園調布店,③その他,店舗名,田園調布店,田園調布店,一致,https://drtraining.jp/location/denenchoufu/,2026-12-25,
+/gyms/drtraining/denenchofu,田園調布店,③その他,住所,東京都大田区田園調布2丁目50-11ちきりやビル1F,大田区田園調布2-50-11,一致,https://drtraining.jp/location/denenchoufu/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/denenchofu,田園調布店,③その他,アクセス,田園調布駅徒歩1分,田園調布駅徒歩1分,一致,https://drtraining.jp/location/denenchoufu/,2026-12-25,
+/gyms/drtraining/denenchofu,田園調布店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/denenchoufu/,2026-12-25,
+/gyms/drtraining/denenchofu,田園調布店,③その他,料金プラン,"60分トレーニング（都度払い）：11,000円","11,000円",一致,https://drtraining.jp/location/denenchoufu/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/denenchofu,田園調布店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：172,800円","172,800円",一致,https://drtraining.jp/location/denenchoufu/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/denenchofu,田園調布店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：252,000円","252,000円",一致,https://drtraining.jp/location/denenchoufu/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/denenchofu,田園調布店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：326,400円","326,400円",一致,https://drtraining.jp/location/denenchoufu/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/denenchofu,田園調布店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/denenchoufu/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/ebisu,恵比寿プライベート店,③その他,店舗名,恵比寿プライベート店,恵比寿プライベート店,一致,https://drtraining.jp/location/ebisu/,2026-12-25,
+/gyms/drtraining/ebisu,恵比寿プライベート店,③その他,住所,東京都渋谷区恵比寿西1-30-1 シーズ代官山1F,渋谷区恵比寿西1-30-1,一致,https://drtraining.jp/location/ebisu/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/ebisu,恵比寿プライベート店,③その他,アクセス,恵比寿駅　徒歩3分,,公式に記載なし,https://drtraining.jp/location/ebisu/,2026-12-25,本文に同じ駅・分数が見つからない：恵比寿駅3分
+/gyms/drtraining/ebisu,恵比寿プライベート店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/ebisu/,2026-12-25,
+/gyms/drtraining/ebisu,恵比寿プライベート店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/ebisu/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/ebisu,恵比寿プライベート店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/ebisu/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/ebisu,恵比寿プライベート店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/ebisu/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/ebisu,恵比寿プライベート店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/ebisu/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/ebisu,恵比寿プライベート店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/ebisu/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/ebisu,恵比寿プライベート店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/ebisu/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/fukuokatenjin,福岡天神店,③その他,店舗名,福岡天神店,福岡天神店,一致,https://drtraining.jp/location/tenjin/,2026-12-25,
+/gyms/drtraining/fukuokatenjin,福岡天神店,③その他,住所,福岡県福岡市中央区大名二丁目8番19号 フィル・パーク福岡大名Ⅱ　3階A号室,福岡市中央区大名二丁目8-19,一致,https://drtraining.jp/location/tenjin/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/fukuokatenjin,福岡天神店,③その他,アクセス,"福岡市地下鉄空港線天神駅 西2a出口徒歩5分
+西鉄福岡（天神）駅 北口から徒歩8分
+福岡市地下鉄空港線赤坂駅 5番出口徒歩3分
+※店舗より徒歩3分
+以内にコインパーキング有り(有料) なお、駐車料金は弊社で負担いたします。（月額4000円まで）","福岡市地下鉄空港線天神駅 西2a出口徒歩5分
+西鉄福岡（天神）駅 北口から徒歩8分
+福岡市地下鉄空港線赤坂駅 5番出口徒歩3分
+※店舗より徒歩3分
+以内にコインパーキング有り(有料) なお、駐車料金は弊社で負担いたします。（月額4000円まで）",一致,https://drtraining.jp/location/tenjin/,2026-12-25,
+/gyms/drtraining/fukuokatenjin,福岡天神店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/tenjin/,2026-12-25,
+/gyms/drtraining/fukuokatenjin,福岡天神店,③その他,料金プラン,"ライフメイクプラン 月4回（45分）：29,700円","29,700円",一致,https://drtraining.jp/location/tenjin/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/fukuokatenjin,福岡天神店,③その他,料金プラン,"ライフメイクプラン 月8回（45分）：56,800円","56,800円",一致,https://drtraining.jp/location/tenjin/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/fukuokatenjin,福岡天神店,③その他,料金プラン,"ワークアウトプラン（16回チケット・45分）：113,600円","113,600円",一致,https://drtraining.jp/location/tenjin/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/fukuokatenjin,福岡天神店,③その他,料金プラン,"ワークアウトプラン（24回チケット・45分）：163,200円","163,200円",一致,https://drtraining.jp/location/tenjin/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/fukuokatenjin,福岡天神店,③その他,料金プラン,"ワークアウトプラン（32回チケット・45分）：211,200円","211,200円",一致,https://drtraining.jp/location/tenjin/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/fukuokatenjin,福岡天神店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/tenjin/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/futakotamagawa,二子玉川店,③その他,店舗名,二子玉川店,二子玉川店,一致,https://drtraining.jp/location/futakotamagawa/,2026-12-25,
+/gyms/drtraining/futakotamagawa,二子玉川店,③その他,住所,東京都世田谷区玉川3-19-3玉川HOUEIビル2階,世田谷区玉川3-19-3,一致,https://drtraining.jp/location/futakotamagawa/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/futakotamagawa,二子玉川店,③その他,アクセス,二子玉川駅 徒歩4分,二子玉川駅 徒歩4分,一致,https://drtraining.jp/location/futakotamagawa/,2026-12-25,
+/gyms/drtraining/futakotamagawa,二子玉川店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/futakotamagawa/,2026-12-25,
+/gyms/drtraining/futakotamagawa,二子玉川店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/futakotamagawa/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/futakotamagawa,二子玉川店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/futakotamagawa/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/futakotamagawa,二子玉川店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/futakotamagawa/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/futakotamagawa,二子玉川店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/futakotamagawa/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/futakotamagawa,二子玉川店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/futakotamagawa/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/futakotamagawa,二子玉川店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/futakotamagawa/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/gakugeidaigaku,学芸大学店,③その他,店舗名,学芸大学店,学芸大学店,一致,https://drtraining.jp/location/gakugeidaigaku/,2026-12-25,
+/gyms/drtraining/gakugeidaigaku,学芸大学店,③その他,住所,東京都目黒区鷹番2-8-22プラザ学芸大学EAST,目黒区鷹番2-8-22,一致,https://drtraining.jp/location/gakugeidaigaku/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/gakugeidaigaku,学芸大学店,③その他,アクセス,学芸大学駅　徒歩3分,学芸大学駅　徒歩3分,一致,https://drtraining.jp/location/gakugeidaigaku/,2026-12-25,
+/gyms/drtraining/gakugeidaigaku,学芸大学店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/gakugeidaigaku/,2026-12-25,
+/gyms/drtraining/gakugeidaigaku,学芸大学店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/gakugeidaigaku/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/gakugeidaigaku,学芸大学店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/gakugeidaigaku/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/gakugeidaigaku,学芸大学店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/gakugeidaigaku/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/gakugeidaigaku,学芸大学店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/gakugeidaigaku/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/gakugeidaigaku,学芸大学店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/gakugeidaigaku/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/gakugeidaigaku,学芸大学店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/gakugeidaigaku/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/ginza,銀座店,③その他,店舗名,銀座店,銀座店,一致,https://drtraining.jp/location/ginza/,2026-12-25,
+/gyms/drtraining/ginza,銀座店,③その他,住所,東京都中央区銀座6-9-6 菊水ビル8階A室,中央区銀座6-9-6,一致,https://drtraining.jp/location/ginza/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/ginza,銀座店,③その他,アクセス,"銀座駅（銀座線、他 ）から徒歩2分
+東銀座駅（日比谷線）から徒歩5分","銀座駅（銀座線、他 ）から徒歩2分
+東銀座駅（日比谷線）から徒歩5分",一致,https://drtraining.jp/location/ginza/,2026-12-25,
+/gyms/drtraining/ginza,銀座店,③その他,営業時間,7:00~22:00,7:00~22:00,一致,https://drtraining.jp/location/ginza/,2026-12-25,
+/gyms/drtraining/ginza,銀座店,③その他,料金プラン,"60分トレーニング（都度払い）：12,800円","12,800円",一致,https://drtraining.jp/location/ginza/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/ginza,銀座店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：198,400円","198,400円",一致,https://drtraining.jp/location/ginza/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/ginza,銀座店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/ginza/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/ginza,銀座店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：371,200円","371,200円",一致,https://drtraining.jp/location/ginza/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/ginza,銀座店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/ginza/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/gotanda,五反田店,③その他,店舗名,五反田店,五反田店,一致,https://drtraining.jp/location/gotanda/,2026-12-25,
+/gyms/drtraining/gotanda,五反田店,③その他,住所,東京都品川区東五反田5-27-6 第1五反田ビル,品川区東五反田5-27-6,一致,https://drtraining.jp/location/gotanda/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/gotanda,五反田店,③その他,アクセス,"JR「五反田駅」東口から徒歩1分
+都営浅草線「五反田駅」A3出口から徒歩1分
+東急池上線「五反田駅」から徒歩1分","JR「五反田駅」東口から徒歩1分
+都営浅草線「五反田駅」A3出口から徒歩1分
+東急池上線「五反田駅」から徒歩1分",一致,https://drtraining.jp/location/gotanda/,2026-12-25,
+/gyms/drtraining/gotanda,五反田店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/gotanda/,2026-12-25,
+/gyms/drtraining/gotanda,五反田店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/gotanda/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/gotanda,五反田店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/gotanda/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/gotanda,五反田店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/gotanda/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/gotanda,五反田店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/gotanda/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/gotanda,五反田店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/gotanda/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/gotanda,五反田店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/gotanda/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/ikebukuro,池袋店,③その他,店舗名,池袋店,池袋店,一致,https://drtraining.jp/location/ikebukuro/,2026-12-25,
+/gyms/drtraining/ikebukuro,池袋店,③その他,住所,東京都豊島区東池袋1-40-10東池Kビル2F,豊島区東池袋1-40-10,一致,https://drtraining.jp/location/ikebukuro/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/ikebukuro,池袋店,③その他,アクセス,池袋駅　徒歩3分,池袋駅　徒歩3分,一致,https://drtraining.jp/location/ikebukuro/,2026-12-25,
+/gyms/drtraining/ikebukuro,池袋店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/ikebukuro/,2026-12-25,
+/gyms/drtraining/ikebukuro,池袋店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/ikebukuro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/ikebukuro,池袋店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/ikebukuro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/ikebukuro,池袋店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/ikebukuro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/ikebukuro,池袋店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/ikebukuro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/ikebukuro,池袋店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/ikebukuro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/ikebukuro,池袋店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/ikebukuro/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/jingusannomiya,神戸三宮店,③その他,店舗名,神戸三宮店,神戸三宮店,一致,https://drtraining.jp/location/sannomiya/,2026-12-25,
+/gyms/drtraining/jingusannomiya,神戸三宮店,③その他,住所,兵庫県神戸市中央区琴ノ緒町5-4-21三共三宮ビル201号室,神戸市中央区琴ノ緒町5-4-21,一致,https://drtraining.jp/location/sannomiya/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/jingusannomiya,神戸三宮店,③その他,アクセス,"三ノ宮駅 徒歩2分
+神戸三宮駅 徒歩5分",,公式に記載なし,https://drtraining.jp/location/sannomiya/,2026-12-25,本文に同じ駅・分数が見つからない：三の宮駅2分
+/gyms/drtraining/jingusannomiya,神戸三宮店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/sannomiya/,2026-12-25,
+/gyms/drtraining/jingusannomiya,神戸三宮店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：40,380円","40,380円",一致,https://drtraining.jp/location/sannomiya/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/jingusannomiya,神戸三宮店,③その他,料金プラン,"ライフメイクプラン 月6回（60分）：49,580円","49,580円",一致,https://drtraining.jp/location/sannomiya/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/jingusannomiya,神戸三宮店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：58,780円","58,780円",一致,https://drtraining.jp/location/sannomiya/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/jingusannomiya,神戸三宮店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：148,800円","148,800円",一致,https://drtraining.jp/location/sannomiya/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/jingusannomiya,神戸三宮店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：213,600円","213,600円",一致,https://drtraining.jp/location/sannomiya/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/jingusannomiya,神戸三宮店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：275,200円","275,200円",一致,https://drtraining.jp/location/sannomiya/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/jingusannomiya,神戸三宮店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/sannomiya/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/jiyugaoka,自由が丘店,③その他,店舗名,自由が丘店,自由が丘店,一致,https://drtraining.jp/location/jiyugaoka/,2026-12-25,
+/gyms/drtraining/jiyugaoka,自由が丘店,③その他,住所,東京都世田谷区奥沢5丁目41-15 自由が丘店舗・事務所ビル201号室,世田谷区奥沢5-41-15,一致,https://drtraining.jp/location/jiyugaoka/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/jiyugaoka,自由が丘店,③その他,アクセス,"自由が丘駅徒歩3分
+　奥沢駅徒歩4分
+　九品仏駅徒歩6分",,公式に記載なし,https://drtraining.jp/location/jiyugaoka/,2026-12-25,本文に同じ駅・分数が見つからない：奥沢駅4分・九品仏駅6分
+/gyms/drtraining/jiyugaoka,自由が丘店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/jiyugaoka/,2026-12-25,
+/gyms/drtraining/jiyugaoka,自由が丘店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/jiyugaoka/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/jiyugaoka,自由が丘店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/jiyugaoka/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/jiyugaoka,自由が丘店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/jiyugaoka/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/jiyugaoka,自由が丘店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/jiyugaoka/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/jiyugaoka,自由が丘店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/jiyugaoka/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/jiyugaoka,自由が丘店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/jiyugaoka/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,店舗名,吉祥寺店ANNEX店,,公式に記載なし,https://drtraining.jp/location/kichijoji/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,住所,東京都武蔵野市御殿山1-3-9御殿山フラット2F,,公式に記載なし,https://drtraining.jp/location/kichijoji/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,アクセス,吉祥寺駅徒歩5分,吉祥寺駅徒歩5分,一致,https://drtraining.jp/location/kichijoji/,2026-12-25,
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/kichijoji/,2026-12-25,
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/kichijoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/kichijoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/kichijoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/kichijoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/kichijoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/kichijoji,吉祥寺店ANNEX店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/kichijoji/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/meguro,目黒店,③その他,店舗名,目黒店,目黒店,一致,https://drtraining.jp/location/meguro/,2026-12-25,
+/gyms/drtraining/meguro,目黒店,③その他,住所,東京都品川区上大崎2丁目10-32 フラワープラザビル 2F,品川区上大崎2-10-32,一致,https://drtraining.jp/location/meguro/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/meguro,目黒店,③その他,アクセス,目黒駅徒歩2分,目黒駅徒歩2分,一致,https://drtraining.jp/location/meguro/,2026-12-25,
+/gyms/drtraining/meguro,目黒店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/meguro/,2026-12-25,
+/gyms/drtraining/meguro,目黒店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/meguro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/meguro,目黒店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/meguro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/meguro,目黒店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/meguro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/meguro,目黒店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/meguro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/meguro,目黒店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/meguro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/meguro,目黒店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/meguro/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/mejiro,目白店,③その他,店舗名,目白店,目白店,一致,https://drtraining.jp/location/mejiro/,2026-12-25,
+/gyms/drtraining/mejiro,目白店,③その他,住所,東京都豊島区目白3-17-23AVIWSビル4F,,公式に記載なし,https://drtraining.jp/location/mejiro/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/drtraining/mejiro,目白店,③その他,アクセス,目白駅　徒歩5分,,公式に記載なし,https://drtraining.jp/location/mejiro/,2026-12-25,本文に同じ駅・分数が見つからない：目白駅5分
+/gyms/drtraining/mejiro,目白店,③その他,営業時間,不定休:9:00~21:00,,公式に記載なし,https://drtraining.jp/location/mejiro/,2026-12-25,本文に見つからない時刻：21:00・9:00
+/gyms/drtraining/mejiro,目白店,③その他,料金プラン,"ライフメイクプラン：21,980円","21,980円",一致,https://drtraining.jp/location/mejiro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/mejiro,目白店,③その他,料金プラン,"ワークアウトプラン(チケット購入制)：148,800円","148,800円",一致,https://drtraining.jp/location/mejiro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/mejiro,目白店,③その他,料金プラン,"ワークアウトプラン(チケット購入制)：213,600円","213,600円",一致,https://drtraining.jp/location/mejiro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/mejiro,目白店,③その他,料金プラン,"ワークアウトプラン(チケット購入制)：275,200円","275,200円",一致,https://drtraining.jp/location/mejiro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/mejiro,目白店,③その他,料金プラン,"スポットプラン（都度払い制）：7,700円","7,700円",一致,https://drtraining.jp/location/mejiro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/mejiro,目白店,③その他,入会金,"35,600円","35,600円",一致,https://drtraining.jp/location/mejiro/ ／ https://drtraining.jp/price/,2026-12-25,
+/gyms/drtraining/mejiro,目白店,③その他,体験,"7,100円","7,100円",一致,https://drtraining.jp/location/mejiro/ ／ https://drtraining.jp/price/,2026-12-25,
+/gyms/drtraining/musashikosugi,武蔵小杉店,③その他,店舗名,武蔵小杉店,武蔵小杉店,一致,https://drtraining.jp/location/musashikosugi/,2026-12-25,
+/gyms/drtraining/musashikosugi,武蔵小杉店,③その他,住所,神奈川県川崎市中原区小杉町3丁目432-4リブ小杉ビル1階B号室,川崎市中原区小杉町3-432-4,一致,https://drtraining.jp/location/musashikosugi/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/musashikosugi,武蔵小杉店,③その他,アクセス,"東急東横線 武蔵小杉駅 南口3出口 徒歩1分
+JR湘南新宿ライン 武蔵小杉駅 西口 徒歩5分
+JR横須賀線 武蔵小杉駅 西口 徒歩5分
+東急目黒線 新丸子駅 西口より徒歩10分","東急東横線 武蔵小杉駅 南口3出口 徒歩1分
+JR湘南新宿ライン 武蔵小杉駅 西口 徒歩5分
+JR横須賀線 武蔵小杉駅 西口 徒歩5分
+東急目黒線 新丸子駅 西口より徒歩10分",一致,https://drtraining.jp/location/musashikosugi/,2026-12-25,
+/gyms/drtraining/musashikosugi,武蔵小杉店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/musashikosugi/,2026-12-25,
+/gyms/drtraining/musashikosugi,武蔵小杉店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/musashikosugi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/musashikosugi,武蔵小杉店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/musashikosugi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/musashikosugi,武蔵小杉店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/musashikosugi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/musashikosugi,武蔵小杉店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/musashikosugi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/musashikosugi,武蔵小杉店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/musashikosugi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/musashikosugi,武蔵小杉店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/musashikosugi/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/nakameguro,中目黒ANNEX店,③その他,店舗名,中目黒ANNEX店,,公式に記載なし,https://drtraining.jp/location/nakameguro/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/drtraining/nakameguro,中目黒ANNEX店,③その他,住所,東京都目黒区上目黒3-2-2羊屋ビル3F,目黒区上目黒3-2-2,一致,https://drtraining.jp/location/nakameguro/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/nakameguro,中目黒ANNEX店,③その他,アクセス,中目黒駅　徒歩1分,中目黒駅　徒歩1分,一致,https://drtraining.jp/location/nakameguro/,2026-12-25,
+/gyms/drtraining/nakameguro,中目黒ANNEX店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/nakameguro/,2026-12-25,
+/gyms/drtraining/nakameguro,中目黒ANNEX店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/nakameguro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/nakameguro,中目黒ANNEX店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/nakameguro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/nakameguro,中目黒ANNEX店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/nakameguro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/nakameguro,中目黒ANNEX店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/nakameguro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/nakameguro,中目黒ANNEX店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/nakameguro/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/nakameguro,中目黒ANNEX店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/nakameguro/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/nanba,なんば店,③その他,店舗名,なんば店,なんば店,一致,https://drtraining.jp/location/namba/,2026-12-25,
+/gyms/drtraining/nanba,なんば店,③その他,住所,大阪府大阪市浪速区難波中1-14-8 RIPPLU monami１階,大阪市浪速区難波中1-14-8,一致,https://drtraining.jp/location/namba/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/nanba,なんば店,③その他,アクセス,"難波駅徒歩3分
+※店舗より徒歩3分
+以内にコインパーキング有り(有料)なお、駐車料金は弊社で負担いたします。（月額4000円まで）",,公式に記載なし,https://drtraining.jp/location/namba/,2026-12-25,本文に同じ駅・分数が見つからない：難波駅3分
+/gyms/drtraining/nanba,なんば店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/namba/,2026-12-25,
+/gyms/drtraining/nanba,なんば店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：40,380円","40,380円",一致,https://drtraining.jp/location/namba/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/nanba,なんば店,③その他,料金プラン,"ライフメイクプラン 月6回（60分）：49,580円","49,580円",一致,https://drtraining.jp/location/namba/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/nanba,なんば店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：58,780円","58,780円",一致,https://drtraining.jp/location/namba/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/nanba,なんば店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：148,800円","148,800円",一致,https://drtraining.jp/location/namba/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/nanba,なんば店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：213,600円","213,600円",一致,https://drtraining.jp/location/namba/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/nanba,なんば店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：275,200円","275,200円",一致,https://drtraining.jp/location/namba/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/nanba,なんば店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/namba/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/okusawa,奥沢店,③その他,店舗名,奥沢店,奥沢店,一致,https://drtraining.jp/location/okusawa/,2026-12-25,
+/gyms/drtraining/okusawa,奥沢店,③その他,住所,東京都世田谷区奥沢3-35-9 エスペランサ奥沢 1階,世田谷区奥沢3-35-9,一致,https://drtraining.jp/location/okusawa/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/okusawa,奥沢店,③その他,アクセス,奥沢駅　徒歩1分,奥沢駅　徒歩1分,一致,https://drtraining.jp/location/okusawa/,2026-12-25,
+/gyms/drtraining/okusawa,奥沢店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/okusawa/,2026-12-25,
+/gyms/drtraining/okusawa,奥沢店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/okusawa/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/okusawa,奥沢店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/okusawa/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/okusawa,奥沢店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/okusawa/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/okusawa,奥沢店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/okusawa/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/okusawa,奥沢店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/okusawa/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/okusawa,奥沢店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/okusawa/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/roppongi,六本木店,③その他,店舗名,六本木店,六本木店,一致,https://drtraining.jp/location/roppongi/,2026-12-25,
+/gyms/drtraining/roppongi,六本木店,③その他,住所,東京都港区六本木6-1-2 富士プラザビル3F,港区六本木6-1-2,一致,https://drtraining.jp/location/roppongi/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/roppongi,六本木店,③その他,アクセス,六本木駅（大江戸線）から徒歩1分,六本木駅（大江戸線）から徒歩1分,一致,https://drtraining.jp/location/roppongi/,2026-12-25,
+/gyms/drtraining/roppongi,六本木店,③その他,営業時間,7:00~22:00,7:00~22:00,一致,https://drtraining.jp/location/roppongi/,2026-12-25,
+/gyms/drtraining/roppongi,六本木店,③その他,料金プラン,"60分トレーニング（都度払い）：12,800円","12,800円",一致,https://drtraining.jp/location/roppongi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/roppongi,六本木店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：198,400円","198,400円",一致,https://drtraining.jp/location/roppongi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/roppongi,六本木店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/roppongi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/roppongi,六本木店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：371,200円","371,200円",一致,https://drtraining.jp/location/roppongi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/roppongi,六本木店,③その他,入会金,"35,600円","35,600円",一致,https://drtraining.jp/location/roppongi/ ／ https://drtraining.jp/price/,2026-12-25,
+/gyms/drtraining/roppongi,六本木店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/roppongi/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/sangenchaya,三軒茶屋店,③その他,店舗名,三軒茶屋店,三軒茶屋店,一致,https://drtraining.jp/location/sancha/,2026-12-25,
+/gyms/drtraining/sangenchaya,三軒茶屋店,③その他,住所,東京都世田谷区三軒茶屋1-36-2SANJA108ビルB1,世田谷区三軒茶屋1-36-2,一致,https://drtraining.jp/location/sancha/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/sangenchaya,三軒茶屋店,③その他,アクセス,三軒茶屋駅（田園都市線、世田谷線）から徒歩3分,三軒茶屋駅（田園都市線、世田谷線）から徒歩3分,一致,https://drtraining.jp/location/sancha/,2026-12-25,
+/gyms/drtraining/sangenchaya,三軒茶屋店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/sancha/,2026-12-25,
+/gyms/drtraining/sangenchaya,三軒茶屋店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/sancha/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/sangenchaya,三軒茶屋店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/sancha/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/sangenchaya,三軒茶屋店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/sancha/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/sangenchaya,三軒茶屋店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/sancha/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/sangenchaya,三軒茶屋店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/sancha/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/sangenchaya,三軒茶屋店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/sancha/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/shibuya,渋谷店,③その他,店舗名,渋谷店,渋谷店,一致,https://drtraining.jp/location/shibuya/,2026-12-25,
+/gyms/drtraining/shibuya,渋谷店,③その他,住所,東京都渋谷区渋谷3丁目26-17 VORT渋谷 1F,渋谷区渋谷3-26-17,一致,https://drtraining.jp/location/shibuya/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/shibuya,渋谷店,③その他,アクセス,渋谷駅　徒歩3分,渋谷駅　徒歩3分,一致,https://drtraining.jp/location/shibuya/,2026-12-25,
+/gyms/drtraining/shibuya,渋谷店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/shibuya/,2026-12-25,
+/gyms/drtraining/shibuya,渋谷店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/shibuya/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shibuya,渋谷店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/shibuya/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shibuya,渋谷店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/shibuya/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shibuya,渋谷店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/shibuya/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shibuya,渋谷店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/shibuya/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shibuya,渋谷店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/shibuya/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/shimokitazawa,下北沢店,③その他,店舗名,下北沢店,下北沢店,一致,https://drtraining.jp/location/shimokita/,2026-12-25,
+/gyms/drtraining/shimokitazawa,下北沢店,③その他,住所,東京都世田谷区北沢2-35-2 第3シンヤシキビル203,世田谷区北沢2-35-2,一致,https://drtraining.jp/location/shimokita/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/shimokitazawa,下北沢店,③その他,アクセス,下北沢駅（小田急線、井の頭線）から徒歩3分,下北沢駅（小田急線、井の頭線）から徒歩3分,一致,https://drtraining.jp/location/shimokita/,2026-12-25,
+/gyms/drtraining/shimokitazawa,下北沢店,③その他,営業時間,9:00~21:00,9:00~21:00,一致,https://drtraining.jp/location/shimokita/,2026-12-25,
+/gyms/drtraining/shimokitazawa,下北沢店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/shimokita/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shimokitazawa,下北沢店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/shimokita/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shimokitazawa,下北沢店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/shimokita/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shimokitazawa,下北沢店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/shimokita/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shimokitazawa,下北沢店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/shimokita/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shimokitazawa,下北沢店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/shimokita/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/shinsaibashi,心斎橋店,③その他,店舗名,心斎橋店,心斎橋店,一致,https://drtraining.jp/location/shinsaibashi/,2026-12-25,
+/gyms/drtraining/shinsaibashi,心斎橋店,③その他,住所,大阪府大阪市西区新町1-25-3 8R BLD.5 2階,大阪市西区新町1-25-38,一致,https://drtraining.jp/location/shinsaibashi/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/shinsaibashi,心斎橋店,③その他,アクセス,"大阪メトロ長堀鶴見緑地線 心斎橋駅 2番出口 徒歩3分
+大阪メトロ御堂筋線 心斎橋駅 8番出口 徒歩8分
+大阪メトロ四つ橋線 四ツ橋駅 2番出口 徒歩1分
+大阪メトロ長堀鶴見緑地線 西大橋駅 2番出口より徒歩1分
+※店舗より徒歩3分
+以内にコインパーキング有り(有料)","大阪メトロ長堀鶴見緑地線 心斎橋駅 2番出口 徒歩3分
+大阪メトロ御堂筋線 心斎橋駅 8番出口 徒歩8分
+大阪メトロ四つ橋線 四ツ橋駅 2番出口 徒歩1分
+大阪メトロ長堀鶴見緑地線 西大橋駅 2番出口より徒歩1分
+※店舗より徒歩3分
+以内にコインパーキング有り(有料)",一致,https://drtraining.jp/location/shinsaibashi/,2026-12-25,
+/gyms/drtraining/shinsaibashi,心斎橋店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/shinsaibashi/,2026-12-25,
+/gyms/drtraining/shinsaibashi,心斎橋店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：40,380円","40,380円",一致,https://drtraining.jp/location/shinsaibashi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shinsaibashi,心斎橋店,③その他,料金プラン,"ライフメイクプラン 月6回（60分）：49,580円","49,580円",一致,https://drtraining.jp/location/shinsaibashi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shinsaibashi,心斎橋店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：58,780円","58,780円",一致,https://drtraining.jp/location/shinsaibashi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shinsaibashi,心斎橋店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：148,800円","148,800円",一致,https://drtraining.jp/location/shinsaibashi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shinsaibashi,心斎橋店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：213,600円","213,600円",一致,https://drtraining.jp/location/shinsaibashi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shinsaibashi,心斎橋店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：275,200円","275,200円",一致,https://drtraining.jp/location/shinsaibashi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/shinsaibashi,心斎橋店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/shinsaibashi/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/takatsuki,高槻店,③その他,店舗名,高槻店,高槻店,一致,https://drtraining.jp/location/takatsuki/,2026-12-25,
+/gyms/drtraining/takatsuki,高槻店,③その他,住所,大阪府高槻市紺屋町7-12 寺本ビル 3F,高槻市紺屋町7-12,一致,https://drtraining.jp/location/takatsuki/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/takatsuki,高槻店,③その他,アクセス,"JR高槻駅南口 徒歩4分
+阪急高槻市駅 徒歩5分","JR高槻駅南口 徒歩4分
+阪急高槻市駅 徒歩5分",一致,https://drtraining.jp/location/takatsuki/,2026-12-25,
+/gyms/drtraining/takatsuki,高槻店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/takatsuki/,2026-12-25,
+/gyms/drtraining/takatsuki,高槻店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：40,380円","40,380円",一致,https://drtraining.jp/location/takatsuki/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/takatsuki,高槻店,③その他,料金プラン,"ライフメイクプラン 月6回（60分）：49,580円","49,580円",一致,https://drtraining.jp/location/takatsuki/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/takatsuki,高槻店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：58,780円","58,780円",一致,https://drtraining.jp/location/takatsuki/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/takatsuki,高槻店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/takatsuki/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/takatsuki,高槻店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/takatsuki/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/takatsuki,高槻店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/takatsuki/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/takatsuki,高槻店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/takatsuki/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/tamaplaza,たまプラーザ店,③その他,店舗名,たまプラーザ店,たまプラーザ店,一致,https://drtraining.jp/location/tamaplaza/,2026-12-25,
+/gyms/drtraining/tamaplaza,たまプラーザ店,③その他,住所,神奈川県横浜市青葉区美しが丘2-20-14プリメールたまプラーザ103号,横浜市青葉区美しが丘2-20-14,一致,https://drtraining.jp/location/tamaplaza/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/tamaplaza,たまプラーザ店,③その他,アクセス,東急田園都市線たまプラーザ駅北口 徒歩3分,東急田園都市線たまプラーザ駅北口 徒歩3分,一致,https://drtraining.jp/location/tamaplaza/,2026-12-25,
+/gyms/drtraining/tamaplaza,たまプラーザ店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/tamaplaza/,2026-12-25,
+/gyms/drtraining/tamaplaza,たまプラーザ店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/tamaplaza/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/tamaplaza,たまプラーザ店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/tamaplaza/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/tamaplaza,たまプラーザ店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/tamaplaza/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/tamaplaza,たまプラーザ店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/tamaplaza/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/tamaplaza,たまプラーザ店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/tamaplaza/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/tamaplaza,たまプラーザ店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/tamaplaza/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/tennoji,天王寺店,③その他,店舗名,天王寺店,天王寺店,一致,https://drtraining.jp/location/tennoji/,2026-12-25,
+/gyms/drtraining/tennoji,天王寺店,③その他,住所,大阪府大阪市阿倍野区阿倍野筋1丁目3-15阿倍野共同ビル3F,大阪市阿倍野区阿倍野筋1-3-15,一致,https://drtraining.jp/location/tennoji/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/tennoji,天王寺店,③その他,アクセス,"・大阪メトロ谷町線・阪堺電気軌道上町線「阿倍野」駅 徒歩1分
+　近鉄南大阪線「大阪阿倍野橋」徒歩1分
+　阪堺電気軌道上町線「天王寺駅前」駅 徒歩1分
+　JR線・大阪メトロ御堂筋線・谷町線「天王寺」駅 徒歩2分","・大阪メトロ谷町線・阪堺電気軌道上町線「阿倍野」駅 徒歩1分
+　近鉄南大阪線「大阪阿倍野橋」徒歩1分
+　阪堺電気軌道上町線「天王寺駅前」駅 徒歩1分
+　JR線・大阪メトロ御堂筋線・谷町線「天王寺」駅 徒歩2分",一致,https://drtraining.jp/location/tennoji/,2026-12-25,
+/gyms/drtraining/tennoji,天王寺店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/tennoji/,2026-12-25,
+/gyms/drtraining/tennoji,天王寺店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：40,380円","40,380円",一致,https://drtraining.jp/location/tennoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/tennoji,天王寺店,③その他,料金プラン,"ライフメイクプラン 月6回（60分）：49,580円","49,580円",一致,https://drtraining.jp/location/tennoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/tennoji,天王寺店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：58,780円","58,780円",一致,https://drtraining.jp/location/tennoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/tennoji,天王寺店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：148,800円","148,800円",一致,https://drtraining.jp/location/tennoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/tennoji,天王寺店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：213,600円","213,600円",一致,https://drtraining.jp/location/tennoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/tennoji,天王寺店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：275,200円","275,200円",一致,https://drtraining.jp/location/tennoji/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/tennoji,天王寺店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/tennoji/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/umeda,梅田ANNEX,③その他,店舗名,梅田ANNEX,梅田ANNEX,一致,https://drtraining.jp/location/umeda/,2026-12-25,
+/gyms/drtraining/umeda,梅田ANNEX,③その他,住所,大阪市北区中崎1丁目6-17松一ビル3階,,公式に記載なし,https://drtraining.jp/location/umeda/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/drtraining/umeda,梅田ANNEX,③その他,アクセス,"中崎町駅 徒歩1分
+梅田駅 徒歩10分
+※店舗より徒歩3分
+以内にコインパーキング有り(有料) なお、駐車料金は弊社で負担いたします。（月額4000円まで）",,公式に記載なし,https://drtraining.jp/location/umeda/,2026-12-25,本文に同じ駅・分数が見つからない：中崎町駅1分・梅田駅10分
+/gyms/drtraining/umeda,梅田ANNEX,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/umeda/,2026-12-25,
+/gyms/drtraining/umeda,梅田ANNEX,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：40,380円","40,380円",一致,https://drtraining.jp/location/umeda/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/umeda,梅田ANNEX,③その他,料金プラン,"ライフメイクプラン 月6回（60分）：49,580円","49,580円",一致,https://drtraining.jp/location/umeda/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/umeda,梅田ANNEX,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：58,780円","58,780円",一致,https://drtraining.jp/location/umeda/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/umeda,梅田ANNEX,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：148,800円","148,800円",一致,https://drtraining.jp/location/umeda/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/umeda,梅田ANNEX,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：213,600円","213,600円",一致,https://drtraining.jp/location/umeda/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/umeda,梅田ANNEX,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：275,200円","275,200円",一致,https://drtraining.jp/location/umeda/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/umeda,梅田ANNEX,③その他,体験,0円,0円,一致,https://drtraining.jp/location/umeda/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/yokohama,横浜店,③その他,店舗名,横浜店,横浜店,一致,https://drtraining.jp/location/yokohama/,2026-12-25,
+/gyms/drtraining/yokohama,横浜店,③その他,住所,神奈川県横浜市神奈川区鶴屋町２丁目12-１０ 千菊ビル 1F,横浜市神奈川区鶴屋町2-12-10,一致,https://drtraining.jp/location/yokohama/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/yokohama,横浜店,③その他,アクセス,"JR在来線 横浜駅きた西口 徒歩3分
+横浜市営地下鉄ブルーライン 横浜駅きた西口 徒歩3分
+横浜高速鉄道みなとみらい線 横浜駅きた西口 徒歩3分","JR在来線 横浜駅きた西口 徒歩3分
+横浜市営地下鉄ブルーライン 横浜駅きた西口 徒歩3分
+横浜高速鉄道みなとみらい線 横浜駅きた西口 徒歩3分",一致,https://drtraining.jp/location/yokohama/,2026-12-25,
+/gyms/drtraining/yokohama,横浜店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/yokohama/,2026-12-25,
+/gyms/drtraining/yokohama,横浜店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/yokohama/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/yokohama,横浜店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/yokohama/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/yokohama,横浜店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/yokohama/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/yokohama,横浜店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/yokohama/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/yokohama,横浜店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/yokohama/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/yokohama,横浜店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/yokohama/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/drtraining/yoyogi,代々木店,③その他,店舗名,代々木店,代々木店,一致,https://drtraining.jp/location/yoyogi/,2026-12-25,
+/gyms/drtraining/yoyogi,代々木店,③その他,住所,東京都渋谷区代々木1-32-9吉川代々木ビル3階,渋谷区代々木1-32-9,一致,https://drtraining.jp/location/yoyogi/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/drtraining/yoyogi,代々木店,③その他,アクセス,"JR・都営大江戸線代々木駅 徒歩1分
+小田急線南新宿駅 徒歩6分
+JR新宿駅 徒歩8分
+東京メトロ副都心線北参道駅 徒歩8分",,公式に記載なし,https://drtraining.jp/location/yoyogi/,2026-12-25,本文に同じ駅・分数が見つからない：新宿駅8分
+/gyms/drtraining/yoyogi,代々木店,③その他,営業時間,9:00~22:00,9:00~22:00,一致,https://drtraining.jp/location/yoyogi/,2026-12-25,
+/gyms/drtraining/yoyogi,代々木店,③その他,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円","39,600円",一致,https://drtraining.jp/location/yoyogi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/yoyogi,代々木店,③その他,料金プラン,"ライフメイクプラン 月8回（60分）：76,800円","76,800円",一致,https://drtraining.jp/location/yoyogi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/yoyogi,代々木店,③その他,料金プラン,"ワークアウトプラン（16回チケット・60分）：152,000円","152,000円",一致,https://drtraining.jp/location/yoyogi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/yoyogi,代々木店,③その他,料金プラン,"ワークアウトプラン（24回チケット・60分）：220,800円","220,800円",一致,https://drtraining.jp/location/yoyogi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/yoyogi,代々木店,③その他,料金プラン,"ワークアウトプラン（32回チケット・60分）：288,000円","288,000円",一致,https://drtraining.jp/location/yoyogi/ ／ https://drtraining.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/drtraining/yoyogi,代々木店,③その他,体験,0円,0円,一致,https://drtraining.jp/location/yoyogi/ ／ https://drtraining.jp/price/,2026-12-25,0円は「無料」の記載で確認

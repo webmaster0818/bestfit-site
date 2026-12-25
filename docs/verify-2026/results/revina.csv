@@ -1,0 +1,388 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/revina/aobadai,青葉台店,③その他,店舗名,青葉台店,青葉台店,一致,https://revina-personalgym.com/aobadai/,2026-12-25,
+/gyms/revina/aobadai,青葉台店,③その他,住所,神奈川県横浜市青葉区しらとり台1-27　NAGビル3F,横浜市青葉区しらとり台1-27,一致,https://revina-personalgym.com/aobadai/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/aobadai,青葉台店,③その他,アクセス,青葉台駅から徒歩5分,青葉台駅から徒歩5分,一致,https://revina-personalgym.com/aobadai/,2026-12-25,
+/gyms/revina/aobadai,青葉台店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/aobadai/,2026-12-25,
+/gyms/revina/aobadai,青葉台店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/aobadai/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/aobadai,青葉台店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/aobadai/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/aobadai,青葉台店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/aobadai/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/aobadai,青葉台店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/aobadai/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/aobadai,青葉台店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/aobadai/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/aobadai,青葉台店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/aobadai/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/ayase,綾瀬店,③その他,店舗名,綾瀬店,綾瀬店,一致,https://revina-personalgym.com/ayase,2026-12-25,
+/gyms/revina/ayase,綾瀬店,③その他,住所,東京都葛飾区西亀有2-9-3,葛飾区西亀有2-9-3,一致,https://revina-personalgym.com/ayase,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/ayase,綾瀬店,③その他,アクセス,綾瀬駅から徒歩7分,綾瀬駅から徒歩7分,一致,https://revina-personalgym.com/ayase,2026-12-25,
+/gyms/revina/ayase,綾瀬店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/ayase,2026-12-25,
+/gyms/revina/ayase,綾瀬店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/ayase ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/ayase,綾瀬店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/ayase ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/ayase,綾瀬店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/ayase ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/ayase,綾瀬店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/ayase ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/ayase,綾瀬店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/ayase ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/ayase,綾瀬店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/ayase ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/fujimino,ふじみ野店,③その他,店舗名,ふじみ野店,ふじみ野店,一致,https://revina-personalgym.com/fujimino,2026-12-25,
+/gyms/revina/fujimino,ふじみ野店,③その他,住所,埼玉県富士見市ふじみ野東3-14-1ホームラふじみ野1F,富士見市ふじみ野東3-14-1,一致,https://revina-personalgym.com/fujimino,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/fujimino,ふじみ野店,③その他,アクセス,ふじみ野駅から徒歩6分,ふじみ野駅から徒歩6分,一致,https://revina-personalgym.com/fujimino,2026-12-25,
+/gyms/revina/fujimino,ふじみ野店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/fujimino,2026-12-25,
+/gyms/revina/fujimino,ふじみ野店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/fujimino ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/fujimino,ふじみ野店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/fujimino ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/fujimino,ふじみ野店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/fujimino ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/fujimino,ふじみ野店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/fujimino ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/fujimino,ふじみ野店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/fujimino ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/fujimino,ふじみ野店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/fujimino ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/fukaya,深谷店,③その他,店舗名,深谷店,深谷店,一致,https://revina-personalgym.com/fukaya/,2026-12-25,
+/gyms/revina/fukaya,深谷店,③その他,住所,埼玉県深谷市西島町3丁目4番地9 深谷LBビル201,深谷市西島町3-4-9,一致,https://revina-personalgym.com/fukaya/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/fukaya,深谷店,③その他,アクセス,深谷駅から徒歩5分,深谷駅から徒歩5分,一致,https://revina-personalgym.com/fukaya/,2026-12-25,
+/gyms/revina/fukaya,深谷店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/fukaya/,2026-12-25,
+/gyms/revina/fukaya,深谷店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/fukaya/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/fukaya,深谷店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/fukaya/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/fukaya,深谷店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/fukaya/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/fukaya,深谷店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/fukaya/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/fukaya,深谷店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/fukaya/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/fukaya,深谷店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/fukaya/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/fuse,布施店,③その他,店舗名,布施店,布施店,一致,https://revina-personalgym.com/fuse/,2026-12-25,
+/gyms/revina/fuse,布施店,③その他,住所,大阪府東大阪市足代3丁目3-10 喜多ビル2F北,東大阪市足代3-3-10,一致,https://revina-personalgym.com/fuse/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/fuse,布施店,③その他,アクセス,布施駅から徒歩3分,布施駅から徒歩3分,一致,https://revina-personalgym.com/fuse/,2026-12-25,
+/gyms/revina/fuse,布施店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/fuse/,2026-12-25,
+/gyms/revina/fuse,布施店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/fuse/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/fuse,布施店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/fuse/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/fuse,布施店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/fuse/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/fuse,布施店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/fuse/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/fuse,布施店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/fuse/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/fuse,布施店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/fuse/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/goi,五井店,③その他,店舗名,五井店,五井店,一致,https://revina-personalgym.com/goi/,2026-12-25,
+/gyms/revina/goi,五井店,③その他,住所,千葉県市原市五井中央西1-2-4 第６東洋ビル1F,市原市五井中央西1-2-4,一致,https://revina-personalgym.com/goi/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/goi,五井店,③その他,アクセス,五井駅（JR内房線）から徒歩1分,五井駅（JR内房線）から徒歩1分,一致,https://revina-personalgym.com/goi/,2026-12-25,
+/gyms/revina/goi,五井店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/goi/,2026-12-25,
+/gyms/revina/goi,五井店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/goi/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/goi,五井店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/goi/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/goi,五井店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/goi/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/goi,五井店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/goi/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/goi,五井店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/goi/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/goi,五井店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/goi/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/hashimoto,橋本店,③その他,店舗名,橋本店,橋本店,一致,https://revina-personalgym.com/hashimoto,2026-12-25,
+/gyms/revina/hashimoto,橋本店,③その他,住所,神奈川県相模原市緑区橋本3-19-21ハピニス・ライフ3-B,相模原市緑区橋本3-19-21,一致,https://revina-personalgym.com/hashimoto,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/hashimoto,橋本店,③その他,アクセス,橋本駅から徒歩1分,橋本駅から徒歩1分,一致,https://revina-personalgym.com/hashimoto,2026-12-25,
+/gyms/revina/hashimoto,橋本店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/hashimoto,2026-12-25,
+/gyms/revina/hashimoto,橋本店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/hashimoto ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/hashimoto,橋本店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/hashimoto ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/hashimoto,橋本店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/hashimoto ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/hashimoto,橋本店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/hashimoto ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/hashimoto,橋本店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/hashimoto ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/hashimoto,橋本店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/hashimoto ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/inage,稲毛店,③その他,店舗の特定,千葉県千葉市稲毛区小仲台6-14－6高田ビル3F,,照合できない,https://revina-personalgym.com/abekawa/,,公式サイトの店舗一覧（トップ・/studio/）に該当店舗のページが無い（2026-12-25確認。稲毛は/studio/の表に住所のみ記載あり）
+/gyms/revina/iruma,入間店,③その他,店舗名,入間店,入間店,一致,https://revina-personalgym.com/iruma/,2026-12-25,
+/gyms/revina/iruma,入間店,③その他,住所,埼玉県入間市豊岡1-2-6 3F A号室,入間市豊岡1-2-63,一致,https://revina-personalgym.com/iruma/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/iruma,入間店,③その他,アクセス,入間市駅から徒歩4分,入間市駅から徒歩4分,一致,https://revina-personalgym.com/iruma/,2026-12-25,
+/gyms/revina/iruma,入間店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/iruma/,2026-12-25,
+/gyms/revina/iruma,入間店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/iruma/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/iruma,入間店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/iruma/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/iruma,入間店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/iruma/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/iruma,入間店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/iruma/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/iruma,入間店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/iruma/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/iruma,入間店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/iruma/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/iwatsuki,岩槻店,③その他,店舗の特定,埼玉県さいたま市岩槻区本町2丁目12-3 マルイ本店ビル 2FC,,照合できない,https://revina-personalgym.com/abekawa/,,公式サイトの店舗一覧（トップ・/studio/）に該当店舗のページが無い（2026-12-25確認。稲毛は/studio/の表に住所のみ記載あり）
+/gyms/revina/izumiotsu,泉大津店,③その他,店舗名,泉大津店,泉大津店,一致,https://revina-personalgym.com/izumiotsu/,2026-12-25,
+/gyms/revina/izumiotsu,泉大津店,③その他,住所,大阪府泉大津市春日町3-8 タタミビル2階,泉大津市春日町3-8,一致,https://revina-personalgym.com/izumiotsu/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/izumiotsu,泉大津店,③その他,アクセス,泉大津駅から徒歩3分,泉大津駅から徒歩3分,一致,https://revina-personalgym.com/izumiotsu/,2026-12-25,
+/gyms/revina/izumiotsu,泉大津店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/izumiotsu/,2026-12-25,
+/gyms/revina/izumiotsu,泉大津店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/izumiotsu/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/izumiotsu,泉大津店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/izumiotsu/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/izumiotsu,泉大津店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/izumiotsu/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/izumiotsu,泉大津店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/izumiotsu/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/izumiotsu,泉大津店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/izumiotsu/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/izumiotsu,泉大津店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/izumiotsu/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/kamagaya,鎌ヶ谷店,③その他,店舗名,鎌ヶ谷店,鎌ヶ谷店,一致,https://revina-personalgym.com/kamagaya/,2026-12-25,
+/gyms/revina/kamagaya,鎌ヶ谷店,③その他,住所,千葉県鎌ヶ谷市南初富6-1-7  第二谷村ビル2F,鎌ヶ谷市南初富6-1-7,一致,https://revina-personalgym.com/kamagaya/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/kamagaya,鎌ヶ谷店,③その他,アクセス,"初富駅（新京成線）から徒歩1分
+新鎌ヶ谷駅（北総鉄道/新京成/東武鉄道）から徒歩13分","初富駅（新京成線）から徒歩1分
+新鎌ヶ谷駅（北総鉄道/新京成/東武鉄道）から徒歩13分",一致,https://revina-personalgym.com/kamagaya/,2026-12-25,
+/gyms/revina/kamagaya,鎌ヶ谷店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/kamagaya/,2026-12-25,
+/gyms/revina/kamagaya,鎌ヶ谷店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/kamagaya/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/kamagaya,鎌ヶ谷店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/kamagaya/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/kamagaya,鎌ヶ谷店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/kamagaya/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/kamagaya,鎌ヶ谷店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/kamagaya/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/kamagaya,鎌ヶ谷店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/kamagaya/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/kamagaya,鎌ヶ谷店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/kamagaya/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/koga,古河店,③その他,店舗名,古河店,古河店,一致,https://revina-personalgym.com/koga,2026-12-25,
+/gyms/revina/koga,古河店,③その他,住所,茨城県古河市東1丁目14-23スカイハウス1F,古河市東1-14-23,一致,https://revina-personalgym.com/koga,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/koga,古河店,③その他,アクセス,古河駅から徒歩5分,古河駅から徒歩5分,一致,https://revina-personalgym.com/koga,2026-12-25,
+/gyms/revina/koga,古河店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/koga,2026-12-25,
+/gyms/revina/koga,古河店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/koga ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/koga,古河店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/koga ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/koga,古河店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/koga ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/koga,古河店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/koga ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/koga,古河店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/koga ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/koga,古河店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/koga ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/kokubunji,国分寺店,③その他,店舗名,国分寺店,国分寺店,一致,https://revina-personalgym.com/kokubunji/,2026-12-25,
+/gyms/revina/kokubunji,国分寺店,③その他,住所,東京都国分寺市南町2丁目1-28飯塚ビル301,国分寺市南町2-1-28,一致,https://revina-personalgym.com/kokubunji/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/kokubunji,国分寺店,③その他,アクセス,"国分
+寺駅から徒歩3分","国分
+寺駅から徒歩3分",一致,https://revina-personalgym.com/kokubunji/,2026-12-25,
+/gyms/revina/kokubunji,国分寺店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/kokubunji/,2026-12-25,
+/gyms/revina/kokubunji,国分寺店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/kokubunji/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/kokubunji,国分寺店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/kokubunji/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/kokubunji,国分寺店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/kokubunji/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/kokubunji,国分寺店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/kokubunji/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/kokubunji,国分寺店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/kokubunji/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/kokubunji,国分寺店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/kokubunji/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/kuki,久喜店,③その他,店舗名,久喜店,久喜店,一致,https://revina-personalgym.com/kuki/,2026-12-25,
+/gyms/revina/kuki,久喜店,③その他,住所,埼玉県久喜市久喜東 3丁目1-7 関口第一ビル 201,久喜市久喜東3-1-7,一致,https://revina-personalgym.com/kuki/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/kuki,久喜店,③その他,アクセス,久喜駅から徒歩3分,久喜駅から徒歩3分,一致,https://revina-personalgym.com/kuki/,2026-12-25,
+/gyms/revina/kuki,久喜店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/kuki/,2026-12-25,
+/gyms/revina/kuki,久喜店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/kuki/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/kuki,久喜店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/kuki/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/kuki,久喜店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/kuki/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/kuki,久喜店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/kuki/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/kuki,久喜店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/kuki/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/kuki,久喜店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/kuki/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/kwcmatsubara,河内松原店,③その他,店舗名,河内松原店,河内松原店,一致,https://revina-personalgym.com/kawachimatsubara/,2026-12-25,
+/gyms/revina/kwcmatsubara,河内松原店,③その他,住所,大阪府松原市上田3丁目3-13 萬田ビル3A,松原市上田3-3-13,一致,https://revina-personalgym.com/kawachimatsubara/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/kwcmatsubara,河内松原店,③その他,アクセス,河内松原駅から徒歩3分,河内松原駅から徒歩3分,一致,https://revina-personalgym.com/kawachimatsubara/,2026-12-25,
+/gyms/revina/kwcmatsubara,河内松原店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/kawachimatsubara/,2026-12-25,
+/gyms/revina/kwcmatsubara,河内松原店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/kawachimatsubara/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/kwcmatsubara,河内松原店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/kawachimatsubara/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/kwcmatsubara,河内松原店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/kawachimatsubara/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/kwcmatsubara,河内松原店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/kawachimatsubara/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/kwcmatsubara,河内松原店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/kawachimatsubara/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/kwcmatsubara,河内松原店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/kawachimatsubara/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/makuhari,幕張店,③その他,店舗名,幕張店,幕張店,一致,https://revina-personalgym.com/kaihimmakuhari/,2026-12-25,
+/gyms/revina/makuhari,幕張店,③その他,住所,千葉県千葉市花見川区幕張町5-417-151シャルムMK1F,千葉市花見川区幕張町5-417-151,一致,https://revina-personalgym.com/kaihimmakuhari/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/makuhari,幕張店,③その他,アクセス,幕張駅から徒歩6分,幕張駅から徒歩6分,一致,https://revina-personalgym.com/kaihimmakuhari/,2026-12-25,
+/gyms/revina/makuhari,幕張店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/kaihimmakuhari/,2026-12-25,
+/gyms/revina/makuhari,幕張店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/kaihimmakuhari/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/makuhari,幕張店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/kaihimmakuhari/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/makuhari,幕張店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/kaihimmakuhari/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/makuhari,幕張店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/kaihimmakuhari/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/makuhari,幕張店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/kaihimmakuhari/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/makuhari,幕張店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/kaihimmakuhari/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/misato,三郷店,③その他,店舗名,三郷店,三郷店,一致,https://revina-personalgym.com/misato/,2026-12-25,
+/gyms/revina/misato,三郷店,③その他,住所,埼玉県三郷市三郷1-1-12セレノビル3-2,三郷市三郷1-1-12,一致,https://revina-personalgym.com/misato/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/misato,三郷店,③その他,アクセス,三郷駅から徒歩3分,三郷駅から徒歩3分,一致,https://revina-personalgym.com/misato/,2026-12-25,
+/gyms/revina/misato,三郷店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/misato/,2026-12-25,
+/gyms/revina/misato,三郷店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/misato/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/misato,三郷店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/misato/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/misato,三郷店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/misato/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/misato,三郷店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/misato/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/misato,三郷店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/misato/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/misato,三郷店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/misato/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/mkhrhongo,幕張本郷店,③その他,店舗名,幕張本郷店,幕張本郷店,一致,https://revina-personalgym.com/makuharihongo/,2026-12-25,
+/gyms/revina/mkhrhongo,幕張本郷店,③その他,住所,千葉県千葉市花見川区幕張本郷2丁目6-9 第一本郷ビル201,千葉市花見川区幕張本郷2-6-9,一致,https://revina-personalgym.com/makuharihongo/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/mkhrhongo,幕張本郷店,③その他,アクセス,幕張本郷駅から徒歩5分,幕張本郷駅から徒歩5分,一致,https://revina-personalgym.com/makuharihongo/,2026-12-25,
+/gyms/revina/mkhrhongo,幕張本郷店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/makuharihongo/,2026-12-25,
+/gyms/revina/mkhrhongo,幕張本郷店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/makuharihongo/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/mkhrhongo,幕張本郷店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/makuharihongo/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/mkhrhongo,幕張本郷店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/makuharihongo/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/mkhrhongo,幕張本郷店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/makuharihongo/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/mkhrhongo,幕張本郷店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/makuharihongo/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/mkhrhongo,幕張本郷店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/makuharihongo/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/motoyawata,本八幡店,③その他,店舗名,本八幡店,本八幡店,一致,https://revina-personalgym.com/motoyawata/,2026-12-25,
+/gyms/revina/motoyawata,本八幡店,③その他,住所,千葉県市川市八幡2-16-20山﨑ビル 203,市川市八幡2-16-20,一致,https://revina-personalgym.com/motoyawata/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/motoyawata,本八幡店,③その他,アクセス,本八幡駅から徒歩2分,本八幡駅から徒歩2分,一致,https://revina-personalgym.com/motoyawata/,2026-12-25,
+/gyms/revina/motoyawata,本八幡店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/motoyawata/,2026-12-25,
+/gyms/revina/motoyawata,本八幡店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/motoyawata/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/motoyawata,本八幡店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/motoyawata/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/motoyawata,本八幡店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/motoyawata/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/motoyawata,本八幡店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/motoyawata/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/motoyawata,本八幡店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/motoyawata/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/motoyawata,本八幡店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/motoyawata/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/nagatsuta,長津田店,③その他,店舗名,長津田店,長津田店,一致,https://revina-personalgym.com/nagatsuta,2026-12-25,
+/gyms/revina/nagatsuta,長津田店,③その他,住所,神奈川県横浜市緑区長津田5-4-32スズキコーポラス201,,公式に記載なし,https://revina-personalgym.com/nagatsuta,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/revina/nagatsuta,長津田店,③その他,アクセス,長津田駅から徒歩3分,長津田駅から徒歩3分,一致,https://revina-personalgym.com/nagatsuta,2026-12-25,
+/gyms/revina/nagatsuta,長津田店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/nagatsuta,2026-12-25,
+/gyms/revina/nagatsuta,長津田店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/nagatsuta ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/nagatsuta,長津田店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/nagatsuta ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/nagatsuta,長津田店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/nagatsuta ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/nagatsuta,長津田店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/nagatsuta ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/nagatsuta,長津田店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/nagatsuta ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/nagatsuta,長津田店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/nagatsuta ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/nakayama,中山店,③その他,店舗名,中山店,中山店,一致,https://revina-personalgym.com/nakayama/,2026-12-25,
+/gyms/revina/nakayama,中山店,③その他,住所,神奈川県横浜市緑区三保町2157-3WAKABA弐番館 1階 B,横浜市緑区三保町2157-3,一致,https://revina-personalgym.com/nakayama/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/nakayama,中山店,③その他,アクセス,中山駅から徒歩5分,中山駅から徒歩5分,一致,https://revina-personalgym.com/nakayama/,2026-12-25,
+/gyms/revina/nakayama,中山店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/nakayama/,2026-12-25,
+/gyms/revina/nakayama,中山店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/nakayama/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/nakayama,中山店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/nakayama/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/nakayama,中山店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/nakayama/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/nakayama,中山店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/nakayama/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/nakayama,中山店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/nakayama/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/nakayama,中山店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/nakayama/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/neyagawa,寝屋川店,③その他,店舗の特定,大阪府寝屋川市八坂町10-30 コトブキビル2階,,照合できない,https://revina-personalgym.com/abekawa/,,公式サイトの店舗一覧（トップ・/studio/）に該当店舗のページが無い（2026-12-25確認。稲毛は/studio/の表に住所のみ記載あり）
+/gyms/revina/nishichiba,西千葉店,③その他,店舗名,西千葉店,西千葉店,一致,https://revina-personalgym.com/nishichiba/,2026-12-25,
+/gyms/revina/nishichiba,西千葉店,③その他,住所,千葉県千葉市稲毛区緑町1-18-1 秋葉ビル1F,千葉市稲毛区緑町1-18-1,一致,https://revina-personalgym.com/nishichiba/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/nishichiba,西千葉店,③その他,アクセス,西千葉駅から徒歩5分,西千葉駅から徒歩5分,一致,https://revina-personalgym.com/nishichiba/,2026-12-25,
+/gyms/revina/nishichiba,西千葉店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/nishichiba/,2026-12-25,
+/gyms/revina/nishichiba,西千葉店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/nishichiba/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/nishichiba,西千葉店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/nishichiba/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/nishichiba,西千葉店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/nishichiba/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/nishichiba,西千葉店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/nishichiba/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/nishichiba,西千葉店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/nishichiba/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/nishichiba,西千葉店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/nishichiba/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/okegawa,桶川店,③その他,店舗名,桶川店,桶川店,一致,https://revina-personalgym.com/okegawa/,2026-12-25,
+/gyms/revina/okegawa,桶川店,③その他,住所,埼玉県桶川市寿2丁目1-6　MGアーバンハイム寿3F,桶川市寿2-1-6,一致,https://revina-personalgym.com/okegawa/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/okegawa,桶川店,③その他,アクセス,桶川駅から徒歩3分,桶川駅から徒歩3分,一致,https://revina-personalgym.com/okegawa/,2026-12-25,
+/gyms/revina/okegawa,桶川店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/okegawa/,2026-12-25,
+/gyms/revina/okegawa,桶川店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/okegawa/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/okegawa,桶川店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/okegawa/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/okegawa,桶川店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/okegawa/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/okegawa,桶川店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/okegawa/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/okegawa,桶川店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/okegawa/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/okegawa,桶川店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/okegawa/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/oofuna,大船店,③その他,店舗名,大船店,大船店,一致,https://revina-personalgym.com/oofuna/,2026-12-25,
+/gyms/revina/oofuna,大船店,③その他,住所,神奈川県鎌倉市大船3-6-2 新道ビル3-A-3号室,鎌倉市大船3-6-2,一致,https://revina-personalgym.com/oofuna/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/oofuna,大船店,③その他,アクセス,大船駅から徒歩2分,,公式に記載なし,https://revina-personalgym.com/oofuna/,2026-12-25,本文に同じ駅・分数が見つからない：大船駅2分
+/gyms/revina/oofuna,大船店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/oofuna/,2026-12-25,
+/gyms/revina/oofuna,大船店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/oofuna/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/oofuna,大船店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/oofuna/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/oofuna,大船店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/oofuna/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/oofuna,大船店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/oofuna/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/oofuna,大船店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/oofuna/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/oofuna,大船店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/oofuna/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/oyumino,おゆみ野店,③その他,店舗名,おゆみ野店,おゆみ野店,一致,https://revina-personalgym.com/oyumino/,2026-12-25,
+/gyms/revina/oyumino,おゆみ野店,③その他,住所,千葉県千葉市緑区おゆみ野3-13-9 アプロード301,,公式に記載なし,https://revina-personalgym.com/oyumino/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/revina/oyumino,おゆみ野店,③その他,アクセス,鎌取駅（JR外房線）から徒歩5分,鎌取駅（JR外房線）から徒歩5分,一致,https://revina-personalgym.com/oyumino/,2026-12-25,
+/gyms/revina/oyumino,おゆみ野店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/oyumino/,2026-12-25,
+/gyms/revina/oyumino,おゆみ野店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/oyumino/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/oyumino,おゆみ野店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/oyumino/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/oyumino,おゆみ野店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/oyumino/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/oyumino,おゆみ野店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/oyumino/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/oyumino,おゆみ野店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/oyumino/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/oyumino,おゆみ野店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/oyumino/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/sakura,佐倉店,③その他,店舗名,佐倉店,佐倉店,一致,https://revina-personalgym.com/sakura/,2026-12-25,
+/gyms/revina/sakura,佐倉店,③その他,住所,千葉県佐倉市表町3-12-1サクラビル2階,佐倉市表町3-12-1,一致,https://revina-personalgym.com/sakura/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/sakura,佐倉店,③その他,アクセス,佐倉駅から徒歩1分,佐倉駅から徒歩1分,一致,https://revina-personalgym.com/sakura/,2026-12-25,
+/gyms/revina/sakura,佐倉店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/sakura/,2026-12-25,
+/gyms/revina/sakura,佐倉店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/sakura/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/sakura,佐倉店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/sakura/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/sakura,佐倉店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/sakura/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/sakura,佐倉店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/sakura/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/sakura,佐倉店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/sakura/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/sakura,佐倉店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/sakura/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/sano,佐野店,③その他,店舗名,佐野店,佐野店,一致,https://revina-personalgym.com/sano/,2026-12-25,
+/gyms/revina/sano,佐野店,③その他,住所,栃木県佐野市堀米町1639-1　メゾンドセラ103,佐野市堀米町1639-1,一致,https://revina-personalgym.com/sano/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/sano,佐野店,③その他,アクセス,佐野駅から徒歩15分,佐野駅から徒歩15分,一致,https://revina-personalgym.com/sano/,2026-12-25,
+/gyms/revina/sano,佐野店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/sano/,2026-12-25,
+/gyms/revina/sano,佐野店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/sano/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/sano,佐野店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/sano/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/sano,佐野店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/sano/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/sano,佐野店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/sano/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/sano,佐野店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/sano/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/sano,佐野店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/sano/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/sengendai,せんげん台店,③その他,店舗名,せんげん台店,せんげん台店,一致,https://revina-personalgym.com/sengendai/,2026-12-25,
+/gyms/revina/sengendai,せんげん台店,③その他,住所,埼玉県越谷市千間台西1-9-5 古小路ビル 201,越谷市千間台西1-9-5,一致,https://revina-personalgym.com/sengendai/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/sengendai,せんげん台店,③その他,アクセス,せんげん台駅から徒歩5分,せんげん台駅から徒歩5分,一致,https://revina-personalgym.com/sengendai/,2026-12-25,
+/gyms/revina/sengendai,せんげん台店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/sengendai/,2026-12-25,
+/gyms/revina/sengendai,せんげん台店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/sengendai/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/sengendai,せんげん台店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/sengendai/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/sengendai,せんげん台店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/sengendai/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/sengendai,せんげん台店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/sengendai/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/sengendai,せんげん台店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/sengendai/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/sengendai,せんげん台店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/sengendai/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/shinnagata,新長田店,③その他,店舗の特定,兵庫県神戸市長田区神楽町6-5-10 神楽町東出ビル3階,,照合できない,https://revina-personalgym.com/abekawa/,,公式サイトの店舗一覧（トップ・/studio/）に該当店舗のページが無い（2026-12-25確認。稲毛は/studio/の表に住所のみ記載あり）
+/gyms/revina/soga,蘇我店,③その他,店舗名,蘇我店,蘇我店,一致,https://revina-personalgym.com/soga/,2026-12-25,
+/gyms/revina/soga,蘇我店,③その他,住所,千葉県千葉市中央区南町2-10-1 若菜ビル3F,千葉市中央区南町2-10-1,一致,https://revina-personalgym.com/soga/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/soga,蘇我店,③その他,アクセス,蘇我駅（JR外房線/JR内房線）から徒歩1分,蘇我駅（JR外房線/JR内房線）から徒歩1分,一致,https://revina-personalgym.com/soga/,2026-12-25,
+/gyms/revina/soga,蘇我店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/soga/,2026-12-25,
+/gyms/revina/soga,蘇我店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/soga/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/soga,蘇我店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/soga/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/soga,蘇我店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/soga/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/soga,蘇我店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/soga/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/soga,蘇我店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/soga/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/soga,蘇我店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/soga/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/suita,吹田店,③その他,店舗名,吹田店,吹田店,一致,https://revina-personalgym.com/suita/,2026-12-25,
+/gyms/revina/suita,吹田店,③その他,住所,大阪府吹田市西の庄町11-5 chouette 1F,吹田市西の庄町11-5,一致,https://revina-personalgym.com/suita/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/suita,吹田店,③その他,アクセス,吹田駅から徒歩5分,吹田駅から徒歩5分,一致,https://revina-personalgym.com/suita/,2026-12-25,
+/gyms/revina/suita,吹田店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/suita/,2026-12-25,
+/gyms/revina/suita,吹田店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/suita/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/suita,吹田店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/suita/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/suita,吹田店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/suita/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/suita,吹田店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/suita/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/suita,吹田店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/suita/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/suita,吹田店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/suita/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/suminodo,住道店,③その他,店舗名,住道店,住道店,一致,https://revina-personalgym.com/suminodo/,2026-12-25,
+/gyms/revina/suminodo,住道店,③その他,住所,大阪府大東市住道1丁目9-8 メゾンリヴィエール上野,大東市住道1-9-8,一致,https://revina-personalgym.com/suminodo/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/suminodo,住道店,③その他,アクセス,住道駅から徒歩5分,住道駅から徒歩5分,一致,https://revina-personalgym.com/suminodo/,2026-12-25,
+/gyms/revina/suminodo,住道店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/suminodo/,2026-12-25,
+/gyms/revina/suminodo,住道店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/suminodo/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/suminodo,住道店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/suminodo/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/suminodo,住道店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/suminodo/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/suminodo,住道店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/suminodo/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/suminodo,住道店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/suminodo/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/suminodo,住道店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/suminodo/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/tagajo,多賀城店,③その他,店舗名,多賀城店,多賀城店,一致,https://revina-personalgym.com/tagajo/,2026-12-25,
+/gyms/revina/tagajo,多賀城店,③その他,住所,宮城県多賀城市八幡3丁目14-21キャトルセゾンM102,多賀城市八幡3-14-21,一致,https://revina-personalgym.com/tagajo/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/tagajo,多賀城店,③その他,アクセス,多賀城駅から徒歩7分,多賀城駅から徒歩7分,一致,https://revina-personalgym.com/tagajo/,2026-12-25,
+/gyms/revina/tagajo,多賀城店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/tagajo/,2026-12-25,
+/gyms/revina/tagajo,多賀城店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/tagajo/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tagajo,多賀城店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/tagajo/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tagajo,多賀城店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/tagajo/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tagajo,多賀城店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/tagajo/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/tagajo,多賀城店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/tagajo/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/tagajo,多賀城店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/tagajo/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/tamacenter,多摩センター店,③その他,店舗名,多摩センター店,多摩センター店,一致,https://revina-personalgym.com/tamacenter/,2026-12-25,
+/gyms/revina/tamacenter,多摩センター店,③その他,住所,東京都多摩市落合1-5-11 小林ビル301,多摩市落合1-5-11,一致,https://revina-personalgym.com/tamacenter/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/tamacenter,多摩センター店,③その他,アクセス,多摩センター駅から徒歩1分,多摩センター駅から徒歩1分,一致,https://revina-personalgym.com/tamacenter/,2026-12-25,
+/gyms/revina/tamacenter,多摩センター店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/tamacenter/,2026-12-25,
+/gyms/revina/tamacenter,多摩センター店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/tamacenter/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tamacenter,多摩センター店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/tamacenter/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tamacenter,多摩センター店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/tamacenter/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tamacenter,多摩センター店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/tamacenter/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/tamacenter,多摩センター店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/tamacenter/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/tamacenter,多摩センター店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/tamacenter/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/tarumi,垂水店,③その他,店舗名,垂水店,垂水店,一致,https://revina-personalgym.com/tarumi/,2026-12-25,
+/gyms/revina/tarumi,垂水店,③その他,住所,兵庫県神戸市垂水区平磯4-2-10 松栄ビル202,神戸市垂水区平磯4-2-10,一致,https://revina-personalgym.com/tarumi/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/tarumi,垂水店,③その他,アクセス,垂水駅から徒歩5分,垂水駅から徒歩5分,一致,https://revina-personalgym.com/tarumi/,2026-12-25,
+/gyms/revina/tarumi,垂水店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/tarumi/,2026-12-25,
+/gyms/revina/tarumi,垂水店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/tarumi/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tarumi,垂水店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/tarumi/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tarumi,垂水店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/tarumi/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tarumi,垂水店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/tarumi/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/tarumi,垂水店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/tarumi/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/tarumi,垂水店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/tarumi/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/tsuchiura,土浦店,③その他,店舗名,土浦店,土浦店,一致,https://revina-personalgym.com/tsuchiura/,2026-12-25,
+/gyms/revina/tsuchiura,土浦店,③その他,住所,茨城県土浦市大和町6-7鈴木店舗1F,土浦市大和町6-7,一致,https://revina-personalgym.com/tsuchiura/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/tsuchiura,土浦店,③その他,アクセス,土浦駅から徒歩5分,土浦駅から徒歩5分,一致,https://revina-personalgym.com/tsuchiura/,2026-12-25,
+/gyms/revina/tsuchiura,土浦店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/tsuchiura/,2026-12-25,
+/gyms/revina/tsuchiura,土浦店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/tsuchiura/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tsuchiura,土浦店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/tsuchiura/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tsuchiura,土浦店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/tsuchiura/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tsuchiura,土浦店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/tsuchiura/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/tsuchiura,土浦店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/tsuchiura/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/tsuchiura,土浦店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/tsuchiura/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/tsuga,都賀店,③その他,店舗名,都賀店,都賀店,一致,https://revina-personalgym.com/tsuga/,2026-12-25,
+/gyms/revina/tsuga,都賀店,③その他,住所,千葉県千葉市若葉区西都賀3-3-17 ライブリー都賀西口2F,千葉市若葉区西都賀3-3-17,一致,https://revina-personalgym.com/tsuga/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/tsuga,都賀店,③その他,アクセス,都賀駅から徒歩1分,都賀駅から徒歩1分,一致,https://revina-personalgym.com/tsuga/,2026-12-25,
+/gyms/revina/tsuga,都賀店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/tsuga/,2026-12-25,
+/gyms/revina/tsuga,都賀店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/tsuga/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tsuga,都賀店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/tsuga/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tsuga,都賀店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/tsuga/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tsuga,都賀店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/tsuga/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/tsuga,都賀店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/tsuga/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/tsuga,都賀店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/tsuga/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/tsujido,辻堂店,③その他,店舗名,辻堂店,辻堂店,一致,https://revina-personalgym.com/tsujido/,2026-12-25,
+/gyms/revina/tsujido,辻堂店,③その他,住所,神奈川県藤沢市辻堂2-1-2 アルウェットプティ3F,藤沢市辻堂2-1-2,一致,https://revina-personalgym.com/tsujido/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/tsujido,辻堂店,③その他,アクセス,辻堂駅から徒歩1分,辻堂駅から徒歩1分,一致,https://revina-personalgym.com/tsujido/,2026-12-25,
+/gyms/revina/tsujido,辻堂店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/tsujido/,2026-12-25,
+/gyms/revina/tsujido,辻堂店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/tsujido/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tsujido,辻堂店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/tsujido/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tsujido,辻堂店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/tsujido/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/tsujido,辻堂店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/tsujido/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/tsujido,辻堂店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/tsujido/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/tsujido,辻堂店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/tsujido/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/revina/yao,八尾店,③その他,店舗名,八尾店,,公式に記載なし,https://revina-personalgym.com/yao/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/revina/yao,八尾店,③その他,住所,大阪府八尾市東本町5丁目10番1号　片山ビル2F,,公式に記載なし,https://revina-personalgym.com/yao/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/revina/yao,八尾店,③その他,アクセス,近鉄八尾駅から徒歩2分,,公式に記載なし,https://revina-personalgym.com/yao/,2026-12-25,本文に同じ駅・分数が見つからない：八尾駅2分
+/gyms/revina/yao,八尾店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,,公式に記載なし,https://revina-personalgym.com/yao/,2026-12-25,本文に見つからない時刻：23:00・9:00
+/gyms/revina/yao,八尾店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/yao/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/yao,八尾店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/yao/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/yao,八尾店,③その他,料金プラン,"フルチェンジコース：88,000円",,公式に記載なし,https://revina-personalgym.com/yao/ ／ https://revina-personalgym.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/revina/yao,八尾店,③その他,入会金,"33,000円",,公式に記載なし,https://revina-personalgym.com/yao/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/yao,八尾店,③その他,体験,"5,500円","5,500円",一致,https://revina-personalgym.com/yao/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/yotsukaido,四街道店,③その他,店舗名,四街道店,四街道店,一致,https://revina-personalgym.com/yotsukaido/,2026-12-25,
+/gyms/revina/yotsukaido,四街道店,③その他,住所,千葉県四街道市四街道1-4-8  Aビル201号室,四街道市四街道1-4-8,一致,https://revina-personalgym.com/yotsukaido/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/revina/yotsukaido,四街道店,③その他,アクセス,四街道駅（JR総武本線）から徒歩2分,四街道駅（JR総武本線）から徒歩2分,一致,https://revina-personalgym.com/yotsukaido/,2026-12-25,
+/gyms/revina/yotsukaido,四街道店,③その他,営業時間,年中無休:9:00~23:00 定休日なし,年中無休:9:00~23:00 定休日なし,一致,https://revina-personalgym.com/yotsukaido/,2026-12-25,
+/gyms/revina/yotsukaido,四街道店,③その他,料金プラン,"マンスリー月4回：28,160円","28,160円",一致,https://revina-personalgym.com/yotsukaido/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/yotsukaido,四街道店,③その他,料金プラン,"マンスリー月8回：48,400円","48,400円",一致,https://revina-personalgym.com/yotsukaido/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/yotsukaido,四街道店,③その他,料金プラン,"フルチェンジコース：70,400円","70,400円",一致,https://revina-personalgym.com/yotsukaido/ ／ https://revina-personalgym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/revina/yotsukaido,四街道店,③その他,入会金,"11,000円","11,000円",一致,https://revina-personalgym.com/yotsukaido/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/yotsukaido,四街道店,③その他,入会金,"22,000円","22,000円",一致,https://revina-personalgym.com/yotsukaido/ ／ https://revina-personalgym.com/price/,2026-12-25,
+/gyms/revina/yotsukaido,四街道店,③その他,体験,0円,0円,一致,https://revina-personalgym.com/yotsukaido/ ／ https://revina-personalgym.com/price/,2026-12-25,0円は「無料」の記載で確認

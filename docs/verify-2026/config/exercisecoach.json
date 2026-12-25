@@ -1,0 +1,37 @@
+{
+ "brand": "exercisecoach",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/exercisecoach/jiyugaoka": "https://exercisecoach.co.jp/store/jiyugaoka/",
+  "/gyms/exercisecoach/ginza": "https://exercisecoach.co.jp/store/ginza/",
+  "/gyms/exercisecoach/shijyokarasuma": "https://exercisecoach.co.jp/store/shijyou/",
+  "/gyms/exercisecoach/hakata": "https://exercisecoach.co.jp/store/hakata/",
+  "/gyms/exercisecoach/umeda": "https://exercisecoach.co.jp/store/links/",
+  "/gyms/exercisecoach/shinagawa": "https://exercisecoach.co.jp/store/shinagawa/",
+  "/gyms/exercisecoach/tachikawa": "https://exercisecoach.co.jp/store/tachikawa/",
+  "/gyms/exercisecoach/ikebukuro": "https://exercisecoach.co.jp/store/nishiikebukuro/",
+  "/gyms/exercisecoach/naha": "https://exercisecoach.co.jp/store/naha/",
+  "/gyms/exercisecoach/tennouji": "https://exercisecoach.co.jp/store/tennoji/",
+  "/gyms/exercisecoach/sakae": "https://exercisecoach.co.jp/store/nagoyasakae/",
+  "/gyms/exercisecoach/mizonokuchi": "https://exercisecoach.co.jp/store/mizonokuchi/",
+  "/gyms/exercisecoach/yaesu": "https://exercisecoach.co.jp/store/yaesu/",
+  "/gyms/exercisecoach/funabashi": "https://exercisecoach.co.jp/store/funabashi/",
+  "/gyms/exercisecoach/sannnomiya": "https://exercisecoach.co.jp/store/sannomiya/",
+  "/gyms/exercisecoach/uruma": "https://exercisecoach.co.jp/store/urumamidorimachi/",
+  "/gyms/exercisecoach/kawasakidaisu": "https://exercisecoach.co.jp/store/kawasaki/",
+  "/gyms/exercisecoach/machida": "https://exercisecoach.co.jp/store/machida/",
+  "/gyms/exercisecoach/nanba": "https://exercisecoach.co.jp/store/nambaskyo/",
+  "/gyms/exercisecoach/shinjyukuwest": "https://exercisecoach.co.jp/store/nishisinjuku/",
+  "/gyms/exercisecoach/urayasu": "https://exercisecoach.co.jp/store/urayasu/",
+  "/gyms/exercisecoach/hiroshima": "https://exercisecoach.co.jp/store/hiroshima/"
+ },
+ "extra": [
+  "https://exercisecoach.co.jp/program",
+  "https://exercisecoach.co.jp/faq"
+ ],
+ "list_url": "https://exercisecoach.co.jp/store/funabashi/",
+ "note": "robots.txt は /wp-admin/ のみ不許可",
+ "memo": {
+  "price": "。公式は店舗ごとに月額が異なる（例 四条烏丸店 スタンダード月4回17,600円）。当サイトの金額がその店舗ページに無いもの"
+ }
+}

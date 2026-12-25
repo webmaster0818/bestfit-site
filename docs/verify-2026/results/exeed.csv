@@ -1,0 +1,80 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/exeed/akabane,赤羽店,③その他,店舗名,赤羽店,赤羽店,一致,https://exeed-yoyogi.jp/studiopage/akabane/,2026-12-25,
+/gyms/exeed/akabane,赤羽店,③その他,住所,東京都北区赤羽 2-4-9 東拓ビルB1,北区赤羽2-4-9,一致,https://exeed-yoyogi.jp/studiopage/akabane/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/exeed/akabane,赤羽店,③その他,アクセス,JR赤羽駅 徒歩3分,JR赤羽駅 徒歩3分,一致,https://exeed-yoyogi.jp/studiopage/akabane/,2026-12-25,
+/gyms/exeed/akabane,赤羽店,③その他,営業時間,年中無休:8:00~23:00 定休日なし,年中無休:8:00~23:00 定休日なし,一致,https://exeed-yoyogi.jp/studiopage/akabane/,2026-12-25,
+/gyms/exeed/akabane,赤羽店,③その他,料金プラン,"BODY MAKING PLAN【2ヵ月コース】：165,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/akabane/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/akabane,赤羽店,③その他,料金プラン,"BODY MAKING PLAN【3ヵ月コース】：244,200円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/akabane/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/akabane,赤羽店,③その他,料金プラン,"ACTIVE PLAN【11回券】：88,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/akabane/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/akabane,赤羽店,③その他,料金プラン,"ACTIVE PLAN【5回券】：40,700円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/akabane/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/akabane,赤羽店,③その他,体験,"5,500円","5,500円",一致,https://exeed-yoyogi.jp/studiopage/akabane/ ／ https://exeed-yoyogi.jp/program,2026-12-25,
+/gyms/exeed/hibarigaoka,ひばりヶ丘店,③その他,店舗名,ひばりヶ丘店,ひばりヶ丘店,一致,https://exeed-yoyogi.jp/studiopage/hibarigaoka/,2026-12-25,
+/gyms/exeed/hibarigaoka,ひばりヶ丘店,③その他,住所,東京都西東京市ひばりヶ丘1-3-10 第3内山ビル2F,西東京市ひばりヶ丘1-3-10,一致,https://exeed-yoyogi.jp/studiopage/hibarigaoka/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/exeed/hibarigaoka,ひばりヶ丘店,③その他,アクセス,ひばりヶ丘駅（西武池袋線）から徒歩3分,,公式に記載なし,https://exeed-yoyogi.jp/studiopage/hibarigaoka/,2026-12-25,本文に同じ駅・分数が見つからない：ひばりヶ丘駅3分
+/gyms/exeed/hibarigaoka,ひばりヶ丘店,③その他,営業時間,年中無休:8:00~23:00 定休日なし,年中無休:8:00~23:00 定休日なし,一致,https://exeed-yoyogi.jp/studiopage/hibarigaoka/,2026-12-25,
+/gyms/exeed/hibarigaoka,ひばりヶ丘店,③その他,料金プラン,"BODY MAKING PLAN【2ヵ月コース】：165,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/hibarigaoka/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/hibarigaoka,ひばりヶ丘店,③その他,料金プラン,"ACTIVE PLAN【11回券】：88,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/hibarigaoka/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/hibarigaoka,ひばりヶ丘店,③その他,料金プラン,"BODY MAKING PLAN【2ヵ月コース】：88,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/hibarigaoka/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/hibarigaoka,ひばりヶ丘店,③その他,料金プラン,"ACTIVE PLAN【1回5回券】：40,700円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/hibarigaoka/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/hibarigaoka,ひばりヶ丘店,③その他,体験,"5,500円","5,500円",一致,https://exeed-yoyogi.jp/studiopage/hibarigaoka/ ／ https://exeed-yoyogi.jp/program,2026-12-25,
+/gyms/exeed/kasukabe,春日部店,③その他,店舗名,春日部店,春日部店,一致,https://exeed-yoyogi.jp/studiopage/kasukabe/,2026-12-25,
+/gyms/exeed/kasukabe,春日部店,③その他,住所,埼玉県春日部市中央1-2-6 春日部M6ビル 505号室,春日部市中央1-2-6,一致,https://exeed-yoyogi.jp/studiopage/kasukabe/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/exeed/kasukabe,春日部店,③その他,アクセス,各線「春日部駅」西口より徒歩2分,各線「春日部駅」西口より徒歩2分,一致,https://exeed-yoyogi.jp/studiopage/kasukabe/,2026-12-25,
+/gyms/exeed/kasukabe,春日部店,③その他,営業時間,年中無休:8:00~23:00 定休日なし,年中無休:8:00~23:00 定休日なし,一致,https://exeed-yoyogi.jp/studiopage/kasukabe/,2026-12-25,
+/gyms/exeed/kasukabe,春日部店,③その他,料金プラン,"BODY MAKING PLAN【2ヵ月コース】：165,000円","165,000円",一致,https://exeed-yoyogi.jp/studiopage/kasukabe/ ／ https://exeed-yoyogi.jp/program,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/exeed/kasukabe,春日部店,③その他,料金プラン,"BODY MAKING PLAN【3ヵ月コース】：242,000円","242,000円",一致,https://exeed-yoyogi.jp/studiopage/kasukabe/ ／ https://exeed-yoyogi.jp/program,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/exeed/kasukabe,春日部店,③その他,料金プラン,"SUSTAINABLE PLAN【11回券】：88,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/kasukabe/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/kasukabe,春日部店,③その他,料金プラン,"SUSTAINABLE PLAN【5回券】：41,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/kasukabe/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/kasukabe,春日部店,③その他,体験,0円,0円,一致,https://exeed-yoyogi.jp/studiopage/kasukabe/ ／ https://exeed-yoyogi.jp/program,2026-12-25,0円は「無料」の記載で確認
+/gyms/exeed/nishiarai,西新井店,③その他,店舗名,西新井店,西新井店,一致,https://exeed-yoyogi.jp/studiopage/nishiarai/,2026-12-25,
+/gyms/exeed/nishiarai,西新井店,③その他,住所,東京都足立区梅島3-33-18 パークハイツ高山201号室,足立区梅島3-33-18,一致,https://exeed-yoyogi.jp/studiopage/nishiarai/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/exeed/nishiarai,西新井店,③その他,アクセス,"東武伊勢崎線西新井駅から徒歩1分
+東武伊勢崎線梅島駅から徒歩11分",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/nishiarai/,2026-12-25,本文に同じ駅・分数が見つからない：西新井駅1分・梅島駅11分
+/gyms/exeed/nishiarai,西新井店,③その他,営業時間,年中無休:8:00~23:00 定休日なし,年中無休:8:00~23:00 定休日なし,一致,https://exeed-yoyogi.jp/studiopage/nishiarai/,2026-12-25,
+/gyms/exeed/nishiarai,西新井店,③その他,料金プラン,"BODY MAKING PLAN【2ヵ月コース】：165,000円","165,000円",一致,https://exeed-yoyogi.jp/studiopage/nishiarai/ ／ https://exeed-yoyogi.jp/program,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/exeed/nishiarai,西新井店,③その他,料金プラン,"BODY MAKING PLAN【3ヵ月コース】：242,000円","242,000円",一致,https://exeed-yoyogi.jp/studiopage/nishiarai/ ／ https://exeed-yoyogi.jp/program,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/exeed/nishiarai,西新井店,③その他,料金プラン,"SUSTAINABLE PLAN【11回券】：88,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/nishiarai/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/nishiarai,西新井店,③その他,料金プラン,"SUSTAINABLE PLAN【5回券】：41,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/nishiarai/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/nishiarai,西新井店,③その他,体験,0円,0円,一致,https://exeed-yoyogi.jp/studiopage/nishiarai/ ／ https://exeed-yoyogi.jp/program,2026-12-25,0円は「無料」の記載で確認
+/gyms/exeed/oizumigakuen,大泉学園店,③その他,店舗名,大泉学園店,大泉学園店,一致,https://exeed-yoyogi.jp/studiopage/ooizumigakuen/,2026-12-25,
+/gyms/exeed/oizumigakuen,大泉学園店,③その他,住所,東京都練馬区東大泉4-1-6 SSビルⅡ3階,練馬区東大泉4-1-6,一致,https://exeed-yoyogi.jp/studiopage/ooizumigakuen/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/exeed/oizumigakuen,大泉学園店,③その他,アクセス,大泉学園駅から徒歩1分,,公式に記載なし,https://exeed-yoyogi.jp/studiopage/ooizumigakuen/,2026-12-25,本文に同じ駅・分数が見つからない：大泉学園駅1分
+/gyms/exeed/oizumigakuen,大泉学園店,③その他,営業時間,年中無休:8:00~23:00 定休日なし,年中無休:8:00~23:00 定休日なし,一致,https://exeed-yoyogi.jp/studiopage/ooizumigakuen/,2026-12-25,
+/gyms/exeed/oizumigakuen,大泉学園店,③その他,料金プラン,"BODY MAKING PLAN【2ヵ月コース】：165,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/ooizumigakuen/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/oizumigakuen,大泉学園店,③その他,料金プラン,"ACTIVE PLAN【11回券】：88,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/ooizumigakuen/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/oizumigakuen,大泉学園店,③その他,料金プラン,"BODY MAKING PLAN【2ヵ月コース】：88,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/ooizumigakuen/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/oizumigakuen,大泉学園店,③その他,料金プラン,"ACTIVE PLAN【1回5回券】：40,700円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/ooizumigakuen/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/oizumigakuen,大泉学園店,③その他,体験,"5,500円","5,500円",一致,https://exeed-yoyogi.jp/studiopage/ooizumigakuen/ ／ https://exeed-yoyogi.jp/program,2026-12-25,
+/gyms/exeed/shinkoshigaya,南越谷店,③その他,店舗名,南越谷店,南越谷店,一致,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/,2026-12-25,
+/gyms/exeed/shinkoshigaya,南越谷店,③その他,住所,埼玉県越谷市南越谷4-11-4 セントエルモ401,越谷市南越谷4-11-4,一致,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/exeed/shinkoshigaya,南越谷店,③その他,アクセス,"新越谷駅（東武スカイツリーライン）から徒歩1分
+南越谷（武蔵野線）から徒歩3分","新越谷駅（東武スカイツリーライン）から徒歩1分
+南越谷（武蔵野線）から徒歩3分",一致,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/,2026-12-25,
+/gyms/exeed/shinkoshigaya,南越谷店,③その他,営業時間,年中無休:8:00~23:00 定休日なし,年中無休:8:00~23:00 定休日なし,一致,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/,2026-12-25,
+/gyms/exeed/shinkoshigaya,南越谷店,③その他,料金プラン,"BODY MAKING PLAN【2ヵ月コース】：165,000円","165,000円",一致,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/ ／ https://exeed-yoyogi.jp/program,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/exeed/shinkoshigaya,南越谷店,③その他,料金プラン,"BODY MAKING PLAN【3ヵ月コース】：242,000円","242,000円",一致,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/ ／ https://exeed-yoyogi.jp/program,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/exeed/shinkoshigaya,南越谷店,③その他,料金プラン,"SUSTAINABLE PLAN【11回券】：88,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/shinkoshigaya,南越谷店,③その他,料金プラン,"SUSTAINABLE PLAN【5回券】：41,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/shinkoshigaya,南越谷店,③その他,体験,0円,0円,一致,https://exeed-yoyogi.jp/studiopage/shinkoshigaya/ ／ https://exeed-yoyogi.jp/program,2026-12-25,0円は「無料」の記載で確認
+/gyms/exeed/soka,草加店,③その他,店舗名,草加店,草加店,一致,https://exeed-yoyogi.jp/studiopage/souka/,2026-12-25,
+/gyms/exeed/soka,草加店,③その他,住所,埼玉県草加市氷川町2102福真ビル5階,,公式に記載なし,https://exeed-yoyogi.jp/studiopage/souka/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/exeed/soka,草加店,③その他,アクセス,東武スカイツリーライン草加駅から徒歩2分,東武スカイツリーライン草加駅から徒歩2分,一致,https://exeed-yoyogi.jp/studiopage/souka/,2026-12-25,
+/gyms/exeed/soka,草加店,③その他,営業時間,年中無休:8:00~23:00 定休日なし,年中無休:8:00~23:00 定休日なし,一致,https://exeed-yoyogi.jp/studiopage/souka/,2026-12-25,
+/gyms/exeed/soka,草加店,③その他,料金プラン,"BODY MAKING PLAN【2ヵ月コース】：165,000円","165,000円",一致,https://exeed-yoyogi.jp/studiopage/souka/ ／ https://exeed-yoyogi.jp/program,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/exeed/soka,草加店,③その他,料金プラン,"BODY MAKING PLAN【3ヵ月コース】：242,000円","242,000円",一致,https://exeed-yoyogi.jp/studiopage/souka/ ／ https://exeed-yoyogi.jp/program,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/exeed/soka,草加店,③その他,料金プラン,"SUSTAINABLE PLAN【11回券】：88,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/souka/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/soka,草加店,③その他,料金プラン,"SUSTAINABLE PLAN【5回券】：41,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/souka/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/soka,草加店,③その他,体験,0円,0円,一致,https://exeed-yoyogi.jp/studiopage/souka/ ／ https://exeed-yoyogi.jp/program,2026-12-25,0円は「無料」の記載で確認
+/gyms/exeed/yoyogi,代々木店,③その他,店舗名,代々木店,代々木店,一致,https://exeed-yoyogi.jp/studiopage/yoyogi/,2026-12-25,
+/gyms/exeed/yoyogi,代々木店,③その他,住所,東京都渋谷区代々木2丁目26-1 第2桑野ビル3-A,,公式に記載なし,https://exeed-yoyogi.jp/studiopage/yoyogi/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/exeed/yoyogi,代々木店,③その他,アクセス,"南新宿駅（小田急電鉄小田原線）から徒歩2分
+新宿駅（都営新宿線）から徒歩2分
+代々木駅（中央本線・山手線・大江戸線）から徒歩4分","南新宿駅（小田急電鉄小田原線）から徒歩2分
+新宿駅（都営新宿線）から徒歩2分
+代々木駅（中央本線・山手線・大江戸線）から徒歩4分",一致,https://exeed-yoyogi.jp/studiopage/yoyogi/,2026-12-25,
+/gyms/exeed/yoyogi,代々木店,③その他,営業時間,年中無休:8:00~23:00 定休日なし,年中無休:8:00~23:00 定休日なし,一致,https://exeed-yoyogi.jp/studiopage/yoyogi/,2026-12-25,
+/gyms/exeed/yoyogi,代々木店,③その他,料金プラン,"BODY MAKING PLAN【2ヵ月コース】：165,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/yoyogi/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/yoyogi,代々木店,③その他,料金プラン,"ACTIVE PLAN【11回券】：88,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/yoyogi/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/yoyogi,代々木店,③その他,料金プラン,"BODY MAKING PLAN【2ヵ月コース】：88,000円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/yoyogi/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/yoyogi,代々木店,③その他,料金プラン,"ACTIVE PLAN【1回5回券】：40,700円",,公式に記載なし,https://exeed-yoyogi.jp/studiopage/yoyogi/ ／ https://exeed-yoyogi.jp/program,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+/gyms/exeed/yoyogi,代々木店,③その他,体験,"5,500円","5,500円",一致,https://exeed-yoyogi.jp/studiopage/yoyogi/ ／ https://exeed-yoyogi.jp/program,2026-12-25,

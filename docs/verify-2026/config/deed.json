@@ -1,0 +1,23 @@
+{
+ "brand": "deed",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/deed/higashiginza": "https://deed-gym.com/shop-list/h-ginza_tsukiji/",
+  "/gyms/deed/higashishinjyuku": "https://deed-gym.com/shop-list/higashishinjyuku/",
+  "/gyms/deed/akabane": "https://deed-gym.com/shop-list/akabane/",
+  "/gyms/deed/roppongi": "https://deed-gym.com/shop-list/roppongi/",
+  "/gyms/deed/nerima": "https://deed-gym.com/shop-list/nerima/",
+  "/gyms/deed/funabashi": "https://deed-gym.com/shop-list/funabashi/",
+  "/gyms/deed/nishishinjyuku": "https://deed-gym.com/shop-list/nishishinjyuku/",
+  "/gyms/deed/kanazawa": "https://deed-gym.com/shop-list/kanazawa/",
+  "/gyms/deed/wakamatsukawada": "https://deed-gym.com/shop-list/wakamatsuwaseda/",
+  "/gyms/deed/ikebukuro": "https://deed-gym.com/shop-list/ikebukuromejiro/",
+  "/gyms/deed/shinjyukugyoen": "https://deed-gym.com/shop-list/shinjyukuyotsuya/"
+ },
+ "extra": [
+  "https://deed-gym.com/price",
+  "https://deed-gym.com/guide/price"
+ ],
+ "list_url": "https://deed-gym.com/shop-list/akabane/",
+ "note": "robots.txt は /wp-admin/ のみ不許可"
+}

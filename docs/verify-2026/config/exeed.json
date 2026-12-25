@@ -1,0 +1,22 @@
+{
+ "brand": "exeed",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/exeed/hibarigaoka": "https://exeed-yoyogi.jp/studiopage/hibarigaoka/",
+  "/gyms/exeed/soka": "https://exeed-yoyogi.jp/studiopage/souka/",
+  "/gyms/exeed/akabane": "https://exeed-yoyogi.jp/studiopage/akabane/",
+  "/gyms/exeed/shinkoshigaya": "https://exeed-yoyogi.jp/studiopage/shinkoshigaya/",
+  "/gyms/exeed/oizumigakuen": "https://exeed-yoyogi.jp/studiopage/ooizumigakuen/",
+  "/gyms/exeed/kasukabe": "https://exeed-yoyogi.jp/studiopage/kasukabe/",
+  "/gyms/exeed/yoyogi": "https://exeed-yoyogi.jp/studiopage/yoyogi/",
+  "/gyms/exeed/nishiarai": "https://exeed-yoyogi.jp/studiopage/nishiarai/"
+ },
+ "extra": [
+  "https://exeed-yoyogi.jp/program"
+ ],
+ "list_url": "https://exeed-yoyogi.jp/dokkyoudaigakumae/",
+ "note": "robots.txt は /wp-admin/ のみ不許可",
+ "memo": {
+  "price": "。公式店舗ページの料金は 32,800円・64,800円・96,000円・126,400円・156,000円・145,000円等（代々木店で確認）で、当サイトの165,000円・244,200円・88,000円・40,700円は公式本文に無い"
+ }
+}

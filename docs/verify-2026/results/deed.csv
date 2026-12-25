@@ -1,0 +1,171 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/deed/akabane,赤羽店,③その他,店舗名,赤羽店,赤羽店,一致,https://deed-gym.com/shop-list/akabane/,2026-12-25,
+/gyms/deed/akabane,赤羽店,③その他,住所,東京都北区赤羽2-24-2英ビルB1,北区赤羽2-24-2,一致,https://deed-gym.com/shop-list/akabane/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/deed/akabane,赤羽店,③その他,アクセス,"赤羽駅から徒歩5分
+赤羽岩淵駅から徒歩8分","赤羽駅から徒歩5分
+赤羽岩淵駅から徒歩8分",一致,https://deed-gym.com/shop-list/akabane/,2026-12-25,
+/gyms/deed/akabane,赤羽店,③その他,営業時間,"平日:8:00~22:30
+土日祝:8:00~21:00
+不定休あり
+完全予約制のため予約がない時は閉まっていることもございますので、ご見学の際は事前にご連絡ください","平日:8:00~22:30
+土日祝:8:00~21:00
+不定休あり
+完全予約制のため予約がない時は閉まっていることもございますので、ご見学の際は事前にご連絡ください",一致,https://deed-gym.com/shop-list/akabane/,2026-12-25,
+/gyms/deed/akabane,赤羽店,③その他,料金プラン,"定額2回コース(月2回)：17,600円","17,600円",一致,https://deed-gym.com/shop-list/akabane/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/akabane,赤羽店,③その他,料金プラン,"定額4回コース(週1コース/月4回)：34,000円","34,000円",一致,https://deed-gym.com/shop-list/akabane/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/akabane,赤羽店,③その他,料金プラン,"定額6回コース(週1〜2日/月6回)：49,200円","49,200円",一致,https://deed-gym.com/shop-list/akabane/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/akabane,赤羽店,③その他,料金プラン,"定額8回コース(週2/月8回)：61,600円","61,600円",一致,https://deed-gym.com/shop-list/akabane/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/akabane,赤羽店,③その他,体験,0円,0円,一致,https://deed-gym.com/shop-list/akabane/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,0円は「無料」の記載で確認
+/gyms/deed/funabashi,船橋店,③その他,店舗名,船橋店,船橋店,一致,https://deed-gym.com/shop-list/funabashi/,2026-12-25,
+/gyms/deed/funabashi,船橋店,③その他,住所,千葉県船橋市本町2-25-17高橋ビル202,船橋市本町2-25-17,一致,https://deed-gym.com/shop-list/funabashi/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/deed/funabashi,船橋店,③その他,アクセス,"京成船橋駅から徒歩3分
+JR船橋駅から徒歩5分","京成船橋駅から徒歩3分
+JR船橋駅から徒歩5分",一致,https://deed-gym.com/shop-list/funabashi/,2026-12-25,
+/gyms/deed/funabashi,船橋店,③その他,営業時間,"平日:8:00~22:30
+土日・祝日:8:00~21:00","平日:8:00~22:30
+土日・祝日:8:00~21:00",一致,https://deed-gym.com/shop-list/funabashi/,2026-12-25,
+/gyms/deed/funabashi,船橋店,③その他,料金プラン,"定額2回コース(月2回)：17,600円","17,600円",一致,https://deed-gym.com/shop-list/funabashi/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/funabashi,船橋店,③その他,料金プラン,"定額4回コース(週1コース/月4回)：34,000円","34,000円",一致,https://deed-gym.com/shop-list/funabashi/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/funabashi,船橋店,③その他,料金プラン,"定額6回コース(週1〜2日/月6回)：49,200円","49,200円",一致,https://deed-gym.com/shop-list/funabashi/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/funabashi,船橋店,③その他,料金プラン,"定額8回コース(週2/月8回)：61,600円","61,600円",一致,https://deed-gym.com/shop-list/funabashi/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/funabashi,船橋店,③その他,体験,0円,0円,一致,https://deed-gym.com/shop-list/funabashi/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,0円は「無料」の記載で確認
+/gyms/deed/higashiginza,東銀座・築地店,③その他,店舗名,東銀座・築地店,東銀座・築地店,一致,https://deed-gym.com/shop-list/h-ginza_tsukiji/,2026-12-25,
+/gyms/deed/higashiginza,東銀座・築地店,③その他,住所,東京都中央区築地4-14-18 妙泉寺ビル104,中央区築地4-14-18,一致,https://deed-gym.com/shop-list/h-ginza_tsukiji/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/deed/higashiginza,東銀座・築地店,③その他,アクセス,"築地駅から徒歩5分
+築地市場駅から徒歩5分
+東銀座駅から徒歩7分","築地駅から徒歩5分
+築地市場駅から徒歩5分
+東銀座駅から徒歩7分",一致,https://deed-gym.com/shop-list/h-ginza_tsukiji/,2026-12-25,
+/gyms/deed/higashiginza,東銀座・築地店,③その他,営業時間,"平日:08:00~23:00
+土日・祝日:8:00~21:00",,公式に記載なし,https://deed-gym.com/shop-list/h-ginza_tsukiji/,2026-12-25,本文に見つからない時刻：23:00
+/gyms/deed/higashiginza,東銀座・築地店,③その他,料金プラン,"定額2回コース(月2回)：17,600円","17,600円",一致,https://deed-gym.com/shop-list/h-ginza_tsukiji/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/higashiginza,東銀座・築地店,③その他,料金プラン,"定額4回コース(週1コース/月4回)：34,000円","34,000円",一致,https://deed-gym.com/shop-list/h-ginza_tsukiji/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/higashiginza,東銀座・築地店,③その他,料金プラン,"定額6回コース(週1〜2日/月6回)：49,200円","49,200円",一致,https://deed-gym.com/shop-list/h-ginza_tsukiji/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/higashiginza,東銀座・築地店,③その他,料金プラン,"定額8回コース(週2/月8回)：61,600円","61,600円",一致,https://deed-gym.com/shop-list/h-ginza_tsukiji/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/higashiginza,東銀座・築地店,③その他,体験,0円,0円,一致,https://deed-gym.com/shop-list/h-ginza_tsukiji/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,0円は「無料」の記載で確認
+/gyms/deed/higashishinjyuku,東新宿店,③その他,店舗名,東新宿店,東新宿店,一致,https://deed-gym.com/shop-list/higashishinjyuku/,2026-12-25,
+/gyms/deed/higashishinjyuku,東新宿店,③その他,住所,東京都新宿区大久保1-1-45新宿セントラルハイツ203,新宿区大久保1-1-45,一致,https://deed-gym.com/shop-list/higashishinjyuku/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/deed/higashishinjyuku,東新宿店,③その他,アクセス,"東新宿駅（東京メトロ副都心線・都営地下鉄大江戸線）から徒歩1分
+新大久保駅（JR山手線）から徒歩10分
+新宿駅（JR・東京メトロ・都電）から徒歩15分
+若松河田駅（都営地下鉄大江戸線）から徒歩8分
+西早稲田駅（東京メトロ副都心線）から徒歩8分",,公式に記載なし,https://deed-gym.com/shop-list/higashishinjyuku/,2026-12-25,本文に同じ駅・分数が見つからない：若松河田駅8分・西早稲田駅8分
+/gyms/deed/higashishinjyuku,東新宿店,③その他,営業時間,"平日:8:00~22:30
+土日祝:8:00~21:00
+不定休あり
+完全予約制のため予約がない時は閉まっていることもございますので、ご見学の際は事前にご連絡ください","平日:8:00~22:30
+土日祝:8:00~21:00
+不定休あり
+完全予約制のため予約がない時は閉まっていることもございますので、ご見学の際は事前にご連絡ください",一致,https://deed-gym.com/shop-list/higashishinjyuku/,2026-12-25,
+/gyms/deed/higashishinjyuku,東新宿店,③その他,料金プラン,"定額2回コース(月2回)：17,600円","17,600円",一致,https://deed-gym.com/shop-list/higashishinjyuku/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/higashishinjyuku,東新宿店,③その他,料金プラン,"定額4回コース(週1コース/月4回)：34,000円","34,000円",一致,https://deed-gym.com/shop-list/higashishinjyuku/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/higashishinjyuku,東新宿店,③その他,料金プラン,"定額6回コース(週1〜2日/月6回)：49,200円","49,200円",一致,https://deed-gym.com/shop-list/higashishinjyuku/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/higashishinjyuku,東新宿店,③その他,料金プラン,"定額8回コース(週2/月8回)：61,600円","61,600円",一致,https://deed-gym.com/shop-list/higashishinjyuku/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/higashishinjyuku,東新宿店,③その他,体験,0円,0円,一致,https://deed-gym.com/shop-list/higashishinjyuku/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,0円は「無料」の記載で確認
+/gyms/deed/ikebukuro,池袋・目白店,③その他,店舗名,池袋・目白店,池袋・目白店,一致,https://deed-gym.com/shop-list/ikebukuromejiro/,2026-12-25,
+/gyms/deed/ikebukuro,池袋・目白店,③その他,住所,東京都豊島区目白1-7-17 清幸ビル3F,豊島区目白1-7-17,一致,https://deed-gym.com/shop-list/ikebukuromejiro/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/deed/ikebukuro,池袋・目白店,③その他,アクセス,"雑司が谷駅（副都心線）から徒歩1分
+目白駅（JR山手線）から徒歩5分
+池袋駅（JR・東京メトロ各線）から徒歩15分","雑司が谷駅（副都心線）から徒歩1分
+目白駅（JR山手線）から徒歩5分
+池袋駅（JR・東京メトロ各線）から徒歩15分",一致,https://deed-gym.com/shop-list/ikebukuromejiro/,2026-12-25,
+/gyms/deed/ikebukuro,池袋・目白店,③その他,営業時間,"平日:8:00~22:30
+土日祝:8:00~21:00
+不定休あり
+完全予約制のため予約がない時は閉まっていることもございますので、ご見学の際は事前にご連絡ください","平日:8:00~22:30
+土日祝:8:00~21:00
+不定休あり
+完全予約制のため予約がない時は閉まっていることもございますので、ご見学の際は事前にご連絡ください",一致,https://deed-gym.com/shop-list/ikebukuromejiro/,2026-12-25,
+/gyms/deed/ikebukuro,池袋・目白店,③その他,料金プラン,"定額2回コース(月2回)：17,600円","17,600円",一致,https://deed-gym.com/shop-list/ikebukuromejiro/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/ikebukuro,池袋・目白店,③その他,料金プラン,"定額4回コース(週1コース/月4回)：34,000円","34,000円",一致,https://deed-gym.com/shop-list/ikebukuromejiro/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/ikebukuro,池袋・目白店,③その他,料金プラン,"定額6回コース(週1〜2日/月6回)：49,200円","49,200円",一致,https://deed-gym.com/shop-list/ikebukuromejiro/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/ikebukuro,池袋・目白店,③その他,料金プラン,"定額8回コース(週2/月8回)：61,600円","61,600円",一致,https://deed-gym.com/shop-list/ikebukuromejiro/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/ikebukuro,池袋・目白店,③その他,体験,0円,0円,一致,https://deed-gym.com/shop-list/ikebukuromejiro/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,0円は「無料」の記載で確認
+/gyms/deed/kanazawa,金沢店,③その他,店舗名,金沢店,金沢店,一致,https://deed-gym.com/shop-list/kanazawa/,2026-12-25,
+/gyms/deed/kanazawa,金沢店,③その他,住所,石川県金沢市安江町17-1 1F,金沢市安江町17-11,一致,https://deed-gym.com/shop-list/kanazawa/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/deed/kanazawa,金沢店,③その他,アクセス,金沢駅から徒歩10分,金沢駅から徒歩10分,一致,https://deed-gym.com/shop-list/kanazawa/,2026-12-25,
+/gyms/deed/kanazawa,金沢店,③その他,営業時間,"平日 8時00分~22時30分
+土日・祝日 8時00分?21時00分",,照合できない,https://deed-gym.com/shop-list/kanazawa/,,当サイトに時刻の記載なし
+/gyms/deed/kanazawa,金沢店,③その他,料金プラン,"定額2回コース(月2回)：16,500円","16,500円",一致,https://deed-gym.com/shop-list/kanazawa/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/kanazawa,金沢店,③その他,料金プラン,"定額4回コース(週1コース/月4回)：32,560円","32,560円",一致,https://deed-gym.com/shop-list/kanazawa/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/kanazawa,金沢店,③その他,料金プラン,"定額6回コース(週1〜2日/月6回)：47,520円","47,520円",一致,https://deed-gym.com/shop-list/kanazawa/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/kanazawa,金沢店,③その他,料金プラン,"定額8回コース(週2/月8回)：60,720円","60,720円",一致,https://deed-gym.com/shop-list/kanazawa/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/kanazawa,金沢店,③その他,体験,0円,0円,一致,https://deed-gym.com/shop-list/kanazawa/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,0円は「無料」の記載で確認
+/gyms/deed/nerima,練馬店,③その他,店舗名,練馬店,練馬店,一致,https://deed-gym.com/shop-list/nerima/,2026-12-25,
+/gyms/deed/nerima,練馬店,③その他,住所,東京都練馬区練馬1-13-10 ダイヤコーポB101?,練馬区練馬1-13-10,一致,https://deed-gym.com/shop-list/nerima/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/deed/nerima,練馬店,③その他,アクセス,練馬駅（西武池袋線）から徒歩1分,練馬駅（西武池袋線）から徒歩1分,一致,https://deed-gym.com/shop-list/nerima/,2026-12-25,
+/gyms/deed/nerima,練馬店,③その他,営業時間,"平日:8:00~22:30
+土日祝:8:00~21:00
+不定休あり
+完全予約制のため予約がない時は閉まっていることもございますので、ご見学の際は事前にご連絡ください","平日:8:00~22:30
+土日祝:8:00~21:00
+不定休あり
+完全予約制のため予約がない時は閉まっていることもございますので、ご見学の際は事前にご連絡ください",一致,https://deed-gym.com/shop-list/nerima/,2026-12-25,
+/gyms/deed/nerima,練馬店,③その他,料金プラン,"定額2回コース(月2回)：17,600円","17,600円",一致,https://deed-gym.com/shop-list/nerima/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/nerima,練馬店,③その他,料金プラン,"定額4回コース(週1コース/月4回)：34,000円","34,000円",一致,https://deed-gym.com/shop-list/nerima/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/nerima,練馬店,③その他,料金プラン,"定額6回コース(週1〜2日/月6回)：49,200円","49,200円",一致,https://deed-gym.com/shop-list/nerima/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/nerima,練馬店,③その他,料金プラン,"定額8回コース(週2/月8回)：61,600円","61,600円",一致,https://deed-gym.com/shop-list/nerima/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/nerima,練馬店,③その他,体験,0円,0円,一致,https://deed-gym.com/shop-list/nerima/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,0円は「無料」の記載で確認
+/gyms/deed/nishishinjyuku,西新宿店,③その他,店舗名,西新宿店,西新宿店,一致,https://deed-gym.com/shop-list/nishishinjyuku/,2026-12-25,
+/gyms/deed/nishishinjyuku,西新宿店,③その他,住所,東京都新宿区西新宿4-17-5 TKビルディング B1F,新宿区西新宿4-17-5,一致,https://deed-gym.com/shop-list/nishishinjyuku/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/deed/nishishinjyuku,西新宿店,③その他,アクセス,"西新宿五丁目駅（都営大江戸線）から徒歩5分
+都庁前駅（都営大江戸線）から徒歩5分
+西新宿駅（東京メトロ丸の内線）から徒歩10分
+初台駅（京王電鉄京王線）から徒歩10分","西新宿五丁目駅（都営大江戸線）から徒歩5分
+都庁前駅（都営大江戸線）から徒歩5分
+西新宿駅（東京メトロ丸の内線）から徒歩10分
+初台駅（京王電鉄京王線）から徒歩10分",一致,https://deed-gym.com/shop-list/nishishinjyuku/,2026-12-25,
+/gyms/deed/nishishinjyuku,西新宿店,③その他,営業時間,"月?金、日:8:00〜22:30
+土祝:8:00〜21:00
+不定休あり時間外対応可能
+※要相談完全予約制の為、ご予約の無い時間帯につきましては、営業時間を変更する場合がございます。","月?金、日:8:00〜22:30
+土祝:8:00〜21:00
+不定休あり時間外対応可能
+※要相談完全予約制の為、ご予約の無い時間帯につきましては、営業時間を変更する場合がございます。",一致,https://deed-gym.com/shop-list/nishishinjyuku/,2026-12-25,
+/gyms/deed/nishishinjyuku,西新宿店,③その他,料金プラン,"定額2回コース(月2回)：17,600円","17,600円",一致,https://deed-gym.com/shop-list/nishishinjyuku/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/nishishinjyuku,西新宿店,③その他,料金プラン,"定額4回コース(週1コース/月4回)：34,000円","34,000円",一致,https://deed-gym.com/shop-list/nishishinjyuku/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/nishishinjyuku,西新宿店,③その他,料金プラン,"定額6回コース(週1〜2日/月6回)：49,200円","49,200円",一致,https://deed-gym.com/shop-list/nishishinjyuku/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/nishishinjyuku,西新宿店,③その他,料金プラン,"定額8回コース(週2/月8回)：61,600円","61,600円",一致,https://deed-gym.com/shop-list/nishishinjyuku/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/nishishinjyuku,西新宿店,③その他,体験,0円,0円,一致,https://deed-gym.com/shop-list/nishishinjyuku/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,0円は「無料」の記載で確認
+/gyms/deed/roppongi,六本木一丁目店,③その他,店舗名,六本木一丁目店,六本木一丁目店,一致,https://deed-gym.com/shop-list/roppongi/,2026-12-25,
+/gyms/deed/roppongi,六本木一丁目店,③その他,住所,東京都港区六本木3-4-6 Katohouse1階,港区六本木3-4-6,一致,https://deed-gym.com/shop-list/roppongi/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/deed/roppongi,六本木一丁目店,③その他,アクセス,六本木駅から徒歩6分,六本木駅から徒歩6分,一致,https://deed-gym.com/shop-list/roppongi/,2026-12-25,
+/gyms/deed/roppongi,六本木一丁目店,③その他,営業時間,"平日:08:00~23:00
+土日・祝日:8:00~21:00",,公式に記載なし,https://deed-gym.com/shop-list/roppongi/,2026-12-25,本文に見つからない時刻：23:00
+/gyms/deed/roppongi,六本木一丁目店,③その他,料金プラン,"定額2回コース(月2回)：17,600円","17,600円",一致,https://deed-gym.com/shop-list/roppongi/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/roppongi,六本木一丁目店,③その他,料金プラン,"定額4回コース(週1コース/月4回)：34,000円","34,000円",一致,https://deed-gym.com/shop-list/roppongi/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/roppongi,六本木一丁目店,③その他,料金プラン,"定額6回コース(週1〜2日/月6回)：49,200円","49,200円",一致,https://deed-gym.com/shop-list/roppongi/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/roppongi,六本木一丁目店,③その他,料金プラン,"定額8回コース(週2/月8回)：61,600円","61,600円",一致,https://deed-gym.com/shop-list/roppongi/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/roppongi,六本木一丁目店,③その他,体験,0円,0円,一致,https://deed-gym.com/shop-list/roppongi/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,0円は「無料」の記載で確認
+/gyms/deed/shinjyukugyoen,新宿御苑・四谷三丁目店,③その他,店舗名,新宿御苑・四谷三丁目店,新宿御苑・四谷三丁目店,一致,https://deed-gym.com/shop-list/shinjyukuyotsuya/,2026-12-25,
+/gyms/deed/shinjyukugyoen,新宿御苑・四谷三丁目店,③その他,住所,東京都新宿区四谷4-28-6 6F,新宿区四谷4-28-66,一致,https://deed-gym.com/shop-list/shinjyukuyotsuya/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/deed/shinjyukugyoen,新宿御苑・四谷三丁目店,③その他,アクセス,"新宿御苑駅（東京メトロ丸ノ内線）から徒歩5分
+四谷三丁目駅（東京メトロ丸ノ内線）から徒歩5分
+千駄ヶ谷駅（JR中央線、中央・総武線）から徒歩10分
+信濃町駅（JR中央線、中央・総武線）から徒歩10分
+曙橋駅（都営地下鉄新宿線）から徒歩10分",,公式に記載なし,https://deed-gym.com/shop-list/shinjyukuyotsuya/,2026-12-25,本文に同じ駅・分数が見つからない：千駄ヶ谷駅10分・信濃町駅10分
+/gyms/deed/shinjyukugyoen,新宿御苑・四谷三丁目店,③その他,営業時間,"平日:8:00~22:30
+土日祝:8:00~21:00
+不定休あり 完全予約制のため予約がない時は閉まっていることもございますので、ご見学の際は事前にご連絡ください",,公式に記載なし,https://deed-gym.com/shop-list/shinjyukuyotsuya/,2026-12-25,本文に見つからない時刻：21:00
+/gyms/deed/shinjyukugyoen,新宿御苑・四谷三丁目店,③その他,料金プラン,"定額2回コース(月2回)：17,600円","17,600円",一致,https://deed-gym.com/shop-list/shinjyukuyotsuya/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/shinjyukugyoen,新宿御苑・四谷三丁目店,③その他,料金プラン,"定額4回コース(週1コース/月4回)：34,000円","34,000円",一致,https://deed-gym.com/shop-list/shinjyukuyotsuya/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/shinjyukugyoen,新宿御苑・四谷三丁目店,③その他,料金プラン,"定額6回コース(週1〜2日/月6回)：49,200円","49,200円",一致,https://deed-gym.com/shop-list/shinjyukuyotsuya/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/shinjyukugyoen,新宿御苑・四谷三丁目店,③その他,料金プラン,"定額8回コース(週2/月8回)：61,600円","61,600円",一致,https://deed-gym.com/shop-list/shinjyukuyotsuya/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/shinjyukugyoen,新宿御苑・四谷三丁目店,③その他,体験,0円,0円,一致,https://deed-gym.com/shop-list/shinjyukuyotsuya/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,0円は「無料」の記載で確認
+/gyms/deed/wakamatsukawada,若松河田・早稲田店,③その他,店舗名,若松河田・早稲田店,若松河田・早稲田店,一致,https://deed-gym.com/shop-list/wakamatsuwaseda/,2026-12-25,
+/gyms/deed/wakamatsukawada,若松河田・早稲田店,③その他,住所,東京都新宿区若松町24-10シャンベール若松町102B,新宿区若松町24-10,一致,https://deed-gym.com/shop-list/wakamatsuwaseda/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/deed/wakamatsukawada,若松河田・早稲田店,③その他,アクセス,"若松河田駅から徒歩3分
+早稲田駅から徒歩10分","若松河田駅から徒歩3分
+早稲田駅から徒歩10分",一致,https://deed-gym.com/shop-list/wakamatsuwaseda/,2026-12-25,
+/gyms/deed/wakamatsukawada,若松河田・早稲田店,③その他,営業時間,"平日:8:00~22:00
+土日祝:8:00~21:00
+不定休あり
+完全予約制のため予約がない時は閉まっていることもございますので、ご見学の際は事前にご連絡ください","平日:8:00~22:00
+土日祝:8:00~21:00
+不定休あり
+完全予約制のため予約がない時は閉まっていることもございますので、ご見学の際は事前にご連絡ください",一致,https://deed-gym.com/shop-list/wakamatsuwaseda/,2026-12-25,
+/gyms/deed/wakamatsukawada,若松河田・早稲田店,③その他,料金プラン,"定額2回コース(月2回)：17,600円","17,600円",一致,https://deed-gym.com/shop-list/wakamatsuwaseda/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/wakamatsukawada,若松河田・早稲田店,③その他,料金プラン,"定額4回コース(週1コース/月4回)：34,000円","34,000円",一致,https://deed-gym.com/shop-list/wakamatsuwaseda/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/wakamatsukawada,若松河田・早稲田店,③その他,料金プラン,"定額6回コース(週1〜2日/月6回)：49,200円","49,200円",一致,https://deed-gym.com/shop-list/wakamatsuwaseda/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/wakamatsukawada,若松河田・早稲田店,③その他,料金プラン,"定額8回コース(週2/月8回)：61,600円","61,600円",一致,https://deed-gym.com/shop-list/wakamatsuwaseda/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/deed/wakamatsukawada,若松河田・早稲田店,③その他,体験,0円,0円,一致,https://deed-gym.com/shop-list/wakamatsuwaseda/ ／ https://deed-gym.com/price ／ https://deed-gym.com/guide/price,2026-12-25,0円は「無料」の記載で確認

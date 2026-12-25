@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""ブランド別の本文照合（区分③の多ブランド向け。group2.py と同じ方式）。
+設定 JSON：{"brand": slug, "kubun": "③その他", "note": 規約・robots の確認メモ, "stores": {店舗パス: 公式店舗URL or ""}, "extra": [料金ページ等のURL], "memo": {項目: 追記メモ}}
+取得HTMLは <dir>/pages/<URLをファイル名化>.html（fetch_pages.sh で作成）
+当サイトの値が公式ページ本文にある → 一致／無い → 公式に記載なし（要目視）。店舗URLが無い店 → 照合できない
+使い方：python3 scripts/verify/textmatch.py <設定JSON> <取得HTMLフォルダ>
+"""
+import sys, os, re, json, unicodedata
+sys.path.insert(0, os.path.dirname(__file__))
+from common import *
+cfg = json.load(open(sys.argv[1], encoding="utf-8")); SRC = sys.argv[2]; DATE = "2026-12-25"
+BR = cfg["brand"]; K = cfg.get("kubun", "③その他"); MEMO = cfg.get("memo", {})
+W = Writer(BR, DATE)
+def fn(u): return re.sub(r"[^A-Za-z0-9_-]", "_", re.sub(r"^https?://", "", u))
+def R(u):
+    p = os.path.join(SRC, "pages", fn(u) + ".html")
+    if not u or not os.path.exists(p) or os.path.getsize(p) < 500: return ""
+    return re.sub(r"\s+", "", unicodedata.normalize("NFKC", text(open(p, encoding="utf-8", errors="ignore").read())))
+EX = "".join(R(u) for u in cfg.get("extra", []))
+S = stores(); summary = {}
+def yen(x): return {f"{x:,}", str(x)}
+for path in sorted(cfg["stores"]):
+    url = cfg["stores"][path]; v = S.get(path, {}); nm = v.get("name", "")
+    raw = R(url)
+    if not raw:
+        W.add(path, nm, K, "店舗の特定", v.get("address", ""), "", "照合できない", url or cfg.get("list_url", ""), MEMO.get("nostore", "公式の店舗一覧に該当する店舗ページが無い") if not url else "公式の店舗ページを取得できない")
+        summary[path] = "照合できない"; continue
+    page = norm(raw); allraw = raw + EX; pool = page + norm(EX); srcs = " ／ ".join([url] + cfg.get("extra", []))
+    base = re.sub(r"店$", "", nm.split("・")[0].split("（")[0]); hit = norm(base) in page
+    W.add(path, nm, K, "店舗名", nm, nm if hit else "", "一致" if hit else "公式に記載なし", url, "" if hit else "公式ページ本文に店名が見つからない（要目視）")
+    a = v.get("address", ""); cut = re.sub(r"^.*?[都道府県]", "", addr_core(a)).split("(")[0]
+    if not a: W.add(path, nm, K, "住所", "", "", "照合できない", url, "当サイトに住所の記載なし")
+    else:
+        hit = bool(cut) and norm(cut) in page
+        if not hit:  # 都道府県・市区町村を除いた町名＋番地でも探す
+            c2 = re.sub(r"^.*?[市区町村郡]", "", cut); hit = len(c2) >= 4 and norm(c2) in page
+        W.add(path, nm, K, "住所", a, cut if hit else "", "一致" if hit else "公式に記載なし", url, "番地まで一致（建物名は未照合）" if hit else "公式ページ本文に同じ番地が見つからない（要目視）")
+    acc = access_parts(v.get("access", ""))
+    if not acc: W.add(path, nm, K, "アクセス", v.get("access", ""), "", "照合できない", url, "当サイトの表記から駅と徒歩分数を読み取れない" if v.get("access") else "当サイトにアクセスの記載なし")
+    else:
+        miss = [f"{s}駅{m}分" for s, m in acc if not re.search(re.escape(norm(s)) + r"[^分]{0,40}?" + rf"(?<!\d){m}分", page)]
+        W.add(path, nm, K, "アクセス", v.get("access", ""), "" if miss else v.get("access", ""), "一致" if not miss else "公式に記載なし", url, ("本文に同じ駅・分数が見つからない：" + "・".join(miss)) if miss else "")
+    oh = v.get("openingHours", ""); times = sorted(set(re.findall(r"\d{1,2}:\d{2}", norm(oh))))
+    if not times: W.add(path, nm, K, "営業時間", oh, "", "照合できない" if oh else "公式に記載なし", url, "当サイトに時刻の記載なし")
+    else:
+        miss = [t for t in times if not re.search(rf"(?<!\d)0?{re.escape(t.lstrip('0') or t)}", pool)]
+        W.add(path, nm, K, "営業時間", oh, "" if miss else oh, "一致" if not miss else "公式に記載なし", url, ("本文に見つからない時刻：" + "・".join(miss)) if miss else "")
+    for p in v.get("pricePlans") or []:
+        if p.get("price") is None: continue
+        hit = any(x in allraw for x in yen(p["price"]))
+        W.add(path, nm, K, "料金プラン", f'{p["name"]}：{p["price"]:,}円', f'{p["price"]:,}円' if hit else "", "一致" if hit else "公式に記載なし", srcs, ("金額のみ照合（プラン名の対応は未確認）" if hit else "公式ページ本文に同じ金額が見つからない（要目視）" + MEMO.get("price", "")))
+    for x in sorted({p.get("membershipFee") for p in v.get("pricePlans") or [] if p.get("membershipFee")}):
+        hit = any(y in allraw for y in yen(x))
+        W.add(path, nm, K, "入会金", f"{x:,}円", f"{x:,}円" if hit else "", "一致" if hit else "公式に記載なし", srcs)
+    tp = v.get("trialPlan1Price")
+    if tp not in (None, ""):
+        tp = int(tp); hit = (tp == 0 and ("無料" in allraw or "0円" in allraw)) or (tp > 0 and any(y in allraw for y in yen(tp)))
+        W.add(path, nm, K, "体験", f"{tp:,}円", f"{tp:,}円" if hit else "", "一致" if hit else "公式に記載なし", srcs, "0円は「無料」の記載で確認" if hit and tp == 0 else "")
+    summary[path] = "照合済み"
+p = W.save(); json.dump(summary, open(os.path.join(ROOT, f"docs/verify-2026/results/{BR}.status.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+os.makedirs(os.path.join(ROOT, "docs/verify-2026/config"), exist_ok=True)
+json.dump(cfg, open(os.path.join(ROOT, f"docs/verify-2026/config/{BR}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+from collections import Counter
+print(BR, Counter(summary.values()), dict(Counter((r[3], r[6]) for r in W.rows)))

@@ -1,0 +1,41 @@
+{
+ "brand": "drtraining",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/drtraining/nanba": "https://drtraining.jp/location/namba/",
+  "/gyms/drtraining/ikebukuro": "https://drtraining.jp/location/ikebukuro/",
+  "/gyms/drtraining/azabujyuban": "https://drtraining.jp/location/azabu/",
+  "/gyms/drtraining/kichijoji": "https://drtraining.jp/location/kichijoji/",
+  "/gyms/drtraining/fukuokatenjin": "https://drtraining.jp/location/tenjin/",
+  "/gyms/drtraining/aoyama": "https://drtraining.jp/location/aoyama/",
+  "/gyms/drtraining/tamaplaza": "https://drtraining.jp/location/tamaplaza/",
+  "/gyms/drtraining/nakameguro": "https://drtraining.jp/location/nakameguro/",
+  "/gyms/drtraining/jiyugaoka": "https://drtraining.jp/location/jiyugaoka/",
+  "/gyms/drtraining/takatsuki": "https://drtraining.jp/location/takatsuki/",
+  "/gyms/drtraining/futakotamagawa": "https://drtraining.jp/location/futakotamagawa/",
+  "/gyms/drtraining/denenchofu": "https://drtraining.jp/location/denenchoufu/",
+  "/gyms/drtraining/shinsaibashi": "https://drtraining.jp/location/shinsaibashi/",
+  "/gyms/drtraining/tennoji": "https://drtraining.jp/location/tennoji/",
+  "/gyms/drtraining/yoyogi": "https://drtraining.jp/location/yoyogi/",
+  "/gyms/drtraining/ebisu": "https://drtraining.jp/location/ebisu/",
+  "/gyms/drtraining/mejiro": "https://drtraining.jp/location/mejiro/",
+  "/gyms/drtraining/jingusannomiya": "https://drtraining.jp/location/sannomiya/",
+  "/gyms/drtraining/gakugeidaigaku": "https://drtraining.jp/location/gakugeidaigaku/",
+  "/gyms/drtraining/sangenchaya": "https://drtraining.jp/location/sancha/",
+  "/gyms/drtraining/gotanda": "https://drtraining.jp/location/gotanda/",
+  "/gyms/drtraining/roppongi": "https://drtraining.jp/location/roppongi/",
+  "/gyms/drtraining/meguro": "https://drtraining.jp/location/meguro/",
+  "/gyms/drtraining/ginza": "https://drtraining.jp/location/ginza/",
+  "/gyms/drtraining/shibuya": "https://drtraining.jp/location/shibuya/",
+  "/gyms/drtraining/musashikosugi": "https://drtraining.jp/location/musashikosugi/",
+  "/gyms/drtraining/shimokitazawa": "https://drtraining.jp/location/shimokita/",
+  "/gyms/drtraining/umeda": "https://drtraining.jp/location/umeda/",
+  "/gyms/drtraining/okusawa": "https://drtraining.jp/location/okusawa/",
+  "/gyms/drtraining/yokohama": "https://drtraining.jp/location/yokohama/"
+ },
+ "extra": [
+  "https://drtraining.jp/price/"
+ ],
+ "list_url": "https://drtraining.jp/location/aoyama/",
+ "note": "robots.txt に不許可なし"
+}

@@ -1,0 +1,29 @@
+{
+ "brand": "eaglebase",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/eaglebase/musashikoyama": "https://gym.eaglebase-gym.com/access/musashikoyama/",
+  "/gyms/eaglebase/akatsuka": "https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/",
+  "/gyms/eaglebase/oyamadai": "https://gym.eaglebase-gym.com/access/oyamadai/",
+  "/gyms/eaglebase/komagome": "https://gym.eaglebase-gym.com/access/komagome/",
+  "/gyms/eaglebase/motoyama": "https://gym.eaglebase-gym.com/access/motoyama/",
+  "/gyms/eaglebase/hiyoshi": "https://gym.eaglebase-gym.com/access/hiyoshi/",
+  "/gyms/eaglebase/gotanda": "https://gym.eaglebase-gym.com/access/gotanda/",
+  "/gyms/eaglebase/ookayama": "https://gym.eaglebase-gym.com/access/ookayama/",
+  "/gyms/eaglebase/todoroki": "https://gym.eaglebase-gym.com/access/todoroki/",
+  "/gyms/eaglebase/ookayamaannex": "https://gym.eaglebase-gym.com/access/annex/",
+  "/gyms/eaglebase/ishikawadai": "https://gym.eaglebase-gym.com/access/ishikawadai/",
+  "/gyms/eaglebase/nishikoyama": "https://gym.eaglebase-gym.com/access/nishikoyama/",
+  "/gyms/eaglebase/nakanobu": "https://gym.eaglebase-gym.com/access/ebaranakanobu/",
+  "/gyms/eaglebase/motosumiyoshi": "https://gym.eaglebase-gym.com/access/motosumiyoshi/",
+  "/gyms/eaglebase/hoshikawa": "https://gym.eaglebase-gym.com/access/hoshikawa/"
+ },
+ "extra": [
+  "https://gym.eaglebase-gym.com/price/"
+ ],
+ "list_url": "https://gym.eaglebase-gym.com/access/annex/",
+ "note": "robots.txt は管理画面のみ不許可",
+ "memo": {
+  "price": "。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+ }
+}

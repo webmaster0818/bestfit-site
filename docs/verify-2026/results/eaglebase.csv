@@ -1,0 +1,193 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,③その他,店舗名,赤塚・下赤塚店,赤塚・下赤塚店,一致,https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/,2026-12-25,
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,③その他,住所,東京都板橋区赤塚新町1-25-6 第2千種ビル102号室,板橋区赤塚新町1-25-6,一致,https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,③その他,アクセス,下赤塚駅から徒歩1分,下赤塚駅から徒歩1分,一致,https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/,2026-12-25,
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,③その他,営業時間,"平日祝:10:00-23:00
+土日:9:00-20:00","平日祝:10:00-23:00
+土日:9:00-20:00",一致,https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/,2026-12-25,
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/akatsuka,赤塚・下赤塚店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/shimoakatsuka-akatsuka/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/eaglebase/gotanda,五反田店,③その他,店舗名,五反田店,五反田店,一致,https://gym.eaglebase-gym.com/access/gotanda/,2026-12-25,
+/gyms/eaglebase/gotanda,五反田店,③その他,住所,東京都品川区東五反田5-22-32 サンテラス池田山102,品川区東五反田5-22-32,一致,https://gym.eaglebase-gym.com/access/gotanda/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/eaglebase/gotanda,五反田店,③その他,アクセス,五反田駅（JR山手線・東急池上線）から徒歩3分,五反田駅（JR山手線・東急池上線）から徒歩3分,一致,https://gym.eaglebase-gym.com/access/gotanda/,2026-12-25,
+/gyms/eaglebase/gotanda,五反田店,③その他,営業時間,"平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし","平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし",一致,https://gym.eaglebase-gym.com/access/gotanda/,2026-12-25,
+/gyms/eaglebase/gotanda,五反田店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/gotanda/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/gotanda,五反田店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/gotanda/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/gotanda,五反田店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/gotanda/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/gotanda,五反田店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/gotanda/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/gotanda,五反田店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/gotanda/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/eaglebase/hiyoshi,日吉店,③その他,店舗名,日吉店,日吉店,一致,https://gym.eaglebase-gym.com/access/hiyoshi/,2026-12-25,
+/gyms/eaglebase/hiyoshi,日吉店,③その他,住所,神奈川県港北区日吉本町1-24-13 ヴィラ・マーレ1階,,公式に記載なし,https://gym.eaglebase-gym.com/access/hiyoshi/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/eaglebase/hiyoshi,日吉店,③その他,アクセス,日吉駅から徒歩3分,日吉駅から徒歩3分,一致,https://gym.eaglebase-gym.com/access/hiyoshi/,2026-12-25,
+/gyms/eaglebase/hiyoshi,日吉店,③その他,営業時間,"平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし","平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし",一致,https://gym.eaglebase-gym.com/access/hiyoshi/,2026-12-25,
+/gyms/eaglebase/hiyoshi,日吉店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/hiyoshi/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/hiyoshi,日吉店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/hiyoshi/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/hiyoshi,日吉店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/hiyoshi/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/hiyoshi,日吉店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/hiyoshi/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/hiyoshi,日吉店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/hiyoshi/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/eaglebase/hoshikawa,星川店,③その他,店舗名,星川店,星川店,一致,https://gym.eaglebase-gym.com/access/hoshikawa/,2026-12-25,
+/gyms/eaglebase/hoshikawa,星川店,③その他,住所,神奈川県横浜市保土ヶ谷区星川2-3-25 安藤ビル1F,,公式に記載なし,https://gym.eaglebase-gym.com/access/hoshikawa/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/eaglebase/hoshikawa,星川店,③その他,アクセス,星川駅から徒歩2分,星川駅から徒歩2分,一致,https://gym.eaglebase-gym.com/access/hoshikawa/,2026-12-25,
+/gyms/eaglebase/hoshikawa,星川店,③その他,営業時間,"平日祝:10:00-23:00
+土日:9:00-20:00","平日祝:10:00-23:00
+土日:9:00-20:00",一致,https://gym.eaglebase-gym.com/access/hoshikawa/,2026-12-25,
+/gyms/eaglebase/hoshikawa,星川店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/hoshikawa/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/hoshikawa,星川店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/hoshikawa/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/hoshikawa,星川店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/hoshikawa/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/hoshikawa,星川店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/hoshikawa/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/hoshikawa,星川店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/hoshikawa/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/eaglebase/ishikawadai,石川台店,③その他,店舗名,石川台店,石川台店,一致,https://gym.eaglebase-gym.com/access/ishikawadai/,2026-12-25,
+/gyms/eaglebase/ishikawadai,石川台店,③その他,住所,東京都大田区東雪谷2-22-3 南部ビル１F,大田区東雪谷2-22-3,一致,https://gym.eaglebase-gym.com/access/ishikawadai/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/eaglebase/ishikawadai,石川台店,③その他,アクセス,石川台駅から徒歩1分,石川台駅から徒歩1分,一致,https://gym.eaglebase-gym.com/access/ishikawadai/,2026-12-25,
+/gyms/eaglebase/ishikawadai,石川台店,③その他,営業時間,"平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし","平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし",一致,https://gym.eaglebase-gym.com/access/ishikawadai/,2026-12-25,
+/gyms/eaglebase/ishikawadai,石川台店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/ishikawadai/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/ishikawadai,石川台店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/ishikawadai/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/ishikawadai,石川台店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/ishikawadai/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/ishikawadai,石川台店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/ishikawadai/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/ishikawadai,石川台店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/ishikawadai/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/eaglebase/komagome,駒込店,③その他,店舗名,駒込店,駒込店,一致,https://gym.eaglebase-gym.com/access/komagome/,2026-12-25,
+/gyms/eaglebase/komagome,駒込店,③その他,住所,東京都北区中里1-11-3 萩原ビル103,北区中里1-11-3,一致,https://gym.eaglebase-gym.com/access/komagome/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/eaglebase/komagome,駒込店,③その他,アクセス,駒込駅（山手線・南北線）から徒歩3分,駒込駅（山手線・南北線）から徒歩3分,一致,https://gym.eaglebase-gym.com/access/komagome/,2026-12-25,
+/gyms/eaglebase/komagome,駒込店,③その他,営業時間,"平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし","平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし",一致,https://gym.eaglebase-gym.com/access/komagome/,2026-12-25,
+/gyms/eaglebase/komagome,駒込店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/komagome/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/komagome,駒込店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/komagome/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/komagome,駒込店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/komagome/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/komagome,駒込店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/komagome/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/komagome,駒込店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/komagome/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/eaglebase/motosumiyoshi,元住吉店,③その他,店舗名,元住吉店,元住吉店,一致,https://gym.eaglebase-gym.com/access/motosumiyoshi/,2026-12-25,
+/gyms/eaglebase/motosumiyoshi,元住吉店,③その他,住所,神奈川県中原区木月住吉町7-48 メゾンFM102号室,中原区木月住吉町7-48,一致,https://gym.eaglebase-gym.com/access/motosumiyoshi/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/eaglebase/motosumiyoshi,元住吉店,③その他,アクセス,元住吉駅から徒歩4分,元住吉駅から徒歩4分,一致,https://gym.eaglebase-gym.com/access/motosumiyoshi/,2026-12-25,
+/gyms/eaglebase/motosumiyoshi,元住吉店,③その他,営業時間,"平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし","平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし",一致,https://gym.eaglebase-gym.com/access/motosumiyoshi/,2026-12-25,
+/gyms/eaglebase/motosumiyoshi,元住吉店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/motosumiyoshi/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/motosumiyoshi,元住吉店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/motosumiyoshi/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/motosumiyoshi,元住吉店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/motosumiyoshi/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/motosumiyoshi,元住吉店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/motosumiyoshi/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/motosumiyoshi,元住吉店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/motosumiyoshi/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/eaglebase/motoyama,本山店,③その他,店舗名,本山店,本山店,一致,https://gym.eaglebase-gym.com/access/motoyama/,2026-12-25,
+/gyms/eaglebase/motoyama,本山店,③その他,住所,愛知県名古屋市千種区稲舟通1丁目13番 坪井ビル2階,名古屋市千種区稲舟通1-13,一致,https://gym.eaglebase-gym.com/access/motoyama/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/eaglebase/motoyama,本山店,③その他,アクセス,本山駅から徒歩4分,本山駅から徒歩4分,一致,https://gym.eaglebase-gym.com/access/motoyama/,2026-12-25,
+/gyms/eaglebase/motoyama,本山店,③その他,営業時間,"平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし","平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし",一致,https://gym.eaglebase-gym.com/access/motoyama/,2026-12-25,
+/gyms/eaglebase/motoyama,本山店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/motoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/motoyama,本山店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/motoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/motoyama,本山店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/motoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/motoyama,本山店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/motoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/motoyama,本山店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/motoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/eaglebase/musashikoyama,武蔵小山店,③その他,店舗名,武蔵小山店,武蔵小山店,一致,https://gym.eaglebase-gym.com/access/musashikoyama/,2026-12-25,
+/gyms/eaglebase/musashikoyama,武蔵小山店,③その他,住所,東京都目黒区目黒本町4-3-14 ミチノサキ5F,目黒区目黒本町4-3-14,一致,https://gym.eaglebase-gym.com/access/musashikoyama/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/eaglebase/musashikoyama,武蔵小山店,③その他,アクセス,"武蔵小山（東急目黒線）から徒歩7分
+西小山（東急目黒線）から徒歩11分",,照合できない,https://gym.eaglebase-gym.com/access/musashikoyama/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/eaglebase/musashikoyama,武蔵小山店,③その他,営業時間,"平日:9:00〜23:00
+土日祝:8:00〜22:00
+定休日なし",,公式に記載なし,https://gym.eaglebase-gym.com/access/musashikoyama/,2026-12-25,本文に見つからない時刻：22:00・8:00
+/gyms/eaglebase/musashikoyama,武蔵小山店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/musashikoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/musashikoyama,武蔵小山店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/musashikoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/musashikoyama,武蔵小山店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/musashikoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/musashikoyama,武蔵小山店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/musashikoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/musashikoyama,武蔵小山店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/musashikoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/eaglebase/nakanobu,荏原中延店,③その他,店舗名,荏原中延店,荏原中延店,一致,https://gym.eaglebase-gym.com/access/ebaranakanobu/,2026-12-25,
+/gyms/eaglebase/nakanobu,荏原中延店,③その他,住所,東京都品川区中延3-1-5 ノイ荏原中延1F,品川区中延3-1-5,一致,https://gym.eaglebase-gym.com/access/ebaranakanobu/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/eaglebase/nakanobu,荏原中延店,③その他,アクセス,荏原中延駅から徒歩1分,荏原中延駅から徒歩1分,一致,https://gym.eaglebase-gym.com/access/ebaranakanobu/,2026-12-25,
+/gyms/eaglebase/nakanobu,荏原中延店,③その他,営業時間,"平日:9:00〜23:00
+土日祝:8:00〜22:00
+定休日なし",,公式に記載なし,https://gym.eaglebase-gym.com/access/ebaranakanobu/,2026-12-25,本文に見つからない時刻：22:00・8:00
+/gyms/eaglebase/nakanobu,荏原中延店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/ebaranakanobu/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/nakanobu,荏原中延店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/ebaranakanobu/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/nakanobu,荏原中延店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/ebaranakanobu/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/nakanobu,荏原中延店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/ebaranakanobu/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/nakanobu,荏原中延店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/ebaranakanobu/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/eaglebase/nishikoyama,西小山店,③その他,店舗名,西小山店,西小山店,一致,https://gym.eaglebase-gym.com/access/nishikoyama/,2026-12-25,
+/gyms/eaglebase/nishikoyama,西小山店,③その他,住所,東京都品川区小山6-7-11 カメリア・コート西小山,品川区小山6-7-11,一致,https://gym.eaglebase-gym.com/access/nishikoyama/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/eaglebase/nishikoyama,西小山店,③その他,アクセス,西小山駅から徒歩2分,,公式に記載なし,https://gym.eaglebase-gym.com/access/nishikoyama/,2026-12-25,本文に同じ駅・分数が見つからない：西小山駅2分
+/gyms/eaglebase/nishikoyama,西小山店,③その他,営業時間,"平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし","平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし",一致,https://gym.eaglebase-gym.com/access/nishikoyama/,2026-12-25,
+/gyms/eaglebase/nishikoyama,西小山店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/nishikoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/nishikoyama,西小山店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/nishikoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/nishikoyama,西小山店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/nishikoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/nishikoyama,西小山店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/nishikoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/nishikoyama,西小山店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/nishikoyama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/eaglebase/ookayama,大岡山店,③その他,店舗名,大岡山店,大岡山店,一致,https://gym.eaglebase-gym.com/access/ookayama/,2026-12-25,
+/gyms/eaglebase/ookayama,大岡山店,③その他,住所,東京都大田区北千束1-56-9 コミチテラス02号室,大田区北千束1-56-9,一致,https://gym.eaglebase-gym.com/access/ookayama/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/eaglebase/ookayama,大岡山店,③その他,アクセス,"大岡山（東急目黒線・東急大井町線）から徒歩3分
+緑ヶ丘（東急大井町線）から徒歩11分
+洗足（東急目黒線）から徒歩13分",,照合できない,https://gym.eaglebase-gym.com/access/ookayama/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/eaglebase/ookayama,大岡山店,③その他,営業時間,"平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし","平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし",一致,https://gym.eaglebase-gym.com/access/ookayama/,2026-12-25,
+/gyms/eaglebase/ookayama,大岡山店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/ookayama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/ookayama,大岡山店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/ookayama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/ookayama,大岡山店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/ookayama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/ookayama,大岡山店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/ookayama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/ookayama,大岡山店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/ookayama/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,③その他,店舗名,大岡山ANNEX店,大岡山ANNEX店,一致,https://gym.eaglebase-gym.com/access/annex/,2026-12-25,
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,③その他,住所,東京都大田区北千束1-55-7 誠ビル201号室,,公式に記載なし,https://gym.eaglebase-gym.com/access/annex/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,③その他,アクセス,"大岡山（東急目黒線・東急大井町線）から徒歩3分
+緑ヶ丘（東急大井町線）から徒歩11分
+洗足（東急目黒線）から徒歩13分",,照合できない,https://gym.eaglebase-gym.com/access/annex/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,③その他,営業時間,"平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし","平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし",一致,https://gym.eaglebase-gym.com/access/annex/,2026-12-25,
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/annex/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/annex/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/annex/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/annex/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/annex/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/eaglebase/oyamadai,尾山台店,③その他,店舗名,尾山台店,尾山台店,一致,https://gym.eaglebase-gym.com/access/oyamadai/,2026-12-25,
+/gyms/eaglebase/oyamadai,尾山台店,③その他,住所,東京都世田谷区等々力5丁目3-3 マウントハイツ102,世田谷区等々力5-3-3,一致,https://gym.eaglebase-gym.com/access/oyamadai/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/eaglebase/oyamadai,尾山台店,③その他,アクセス,尾山台駅から徒歩3分,尾山台駅から徒歩3分,一致,https://gym.eaglebase-gym.com/access/oyamadai/,2026-12-25,
+/gyms/eaglebase/oyamadai,尾山台店,③その他,営業時間,"平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし","平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし",一致,https://gym.eaglebase-gym.com/access/oyamadai/,2026-12-25,
+/gyms/eaglebase/oyamadai,尾山台店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/oyamadai/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/oyamadai,尾山台店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/oyamadai/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/oyamadai,尾山台店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/oyamadai/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/oyamadai,尾山台店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/oyamadai/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/oyamadai,尾山台店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/oyamadai/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/eaglebase/todoroki,等々力店,③その他,店舗名,等々力店,等々力店,一致,https://gym.eaglebase-gym.com/access/todoroki/,2026-12-25,
+/gyms/eaglebase/todoroki,等々力店,③その他,住所,東京都世田谷区等々力2-39-21　ファミール等々力101号室,世田谷区等々力2-39-21,一致,https://gym.eaglebase-gym.com/access/todoroki/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/eaglebase/todoroki,等々力店,③その他,アクセス,等々力駅から徒歩1分,,公式に記載なし,https://gym.eaglebase-gym.com/access/todoroki/,2026-12-25,本文に同じ駅・分数が見つからない：等々力駅1分
+/gyms/eaglebase/todoroki,等々力店,③その他,営業時間,"平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし","平日祝:10:00-23:00
+土日:9:00-20:00
+定休日なし",一致,https://gym.eaglebase-gym.com/access/todoroki/,2026-12-25,
+/gyms/eaglebase/todoroki,等々力店,③その他,料金プラン,"ダイヤモンドコース：264,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/todoroki/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/todoroki,等々力店,③その他,料金プラン,"ゴールドコース：204,600円",,公式に記載なし,https://gym.eaglebase-gym.com/access/todoroki/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/todoroki,等々力店,③その他,料金プラン,"スタンダードコース：149,000円",,公式に記載なし,https://gym.eaglebase-gym.com/access/todoroki/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,"公式ページ本文に同じ金額が見つからない（要目視）。公式/price/の本文は 149,600円・77,000円・33,000円等（2026-12-25確認）。当サイトのスタンダード149,000円は公式の149,600円と600円違い、ダイヤモンド264,000円・ゴールド204,600円は公式本文に無い"
+/gyms/eaglebase/todoroki,等々力店,③その他,料金プラン,"月4回プラン：31,900円","31,900円",一致,https://gym.eaglebase-gym.com/access/todoroki/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/eaglebase/todoroki,等々力店,③その他,体験,0円,0円,一致,https://gym.eaglebase-gym.com/access/todoroki/ ／ https://gym.eaglebase-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
