@@ -1,0 +1,709 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,店舗名,北新地・堂島店,北新地・堂島店,一致,https://b-concept.tokyo/clublist/umeda/,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,住所,大阪府大阪市北区曽根崎新地2-1,大阪府大阪市北区 曽根崎新地2-1,一致,https://b-concept.tokyo/clublist/umeda/,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,アクセス,"大阪駅から徒歩8分
+新地駅から徒歩2分
+西梅田駅から徒歩3分
+梅田駅から徒歩8分
+東梅田駅から徒歩9分",北新地駅→徒歩2分,公式に記載なし,https://b-concept.tokyo/clublist/umeda/,2026-12-25,公式に記載の無い駅：大阪・新地・西梅田・梅田・東梅田
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,営業時間,年中無休:7:00~23:00定休日あり,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/umeda/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/umeda/,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/dojima,北新地・堂島店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/umeda/,2026-12-25,公式の表現ではない
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,店舗名,恵比寿店,恵比寿店,一致,https://b-concept.tokyo/clublist/ebisu/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,住所,東京都渋谷区恵比寿4-7,東京都渋谷区恵比寿4-7,一致,https://b-concept.tokyo/clublist/ebisu/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,アクセス,JR恵比寿駅東口から徒歩2分,JR恵比寿駅東口→徒歩2分,一致,https://b-concept.tokyo/clublist/ebisu/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,営業時間,年中無休:7:00〜23:00 定休日なし,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/ebisu/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/ebisu/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ebisu,恵比寿店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/ebisu/,2026-12-25,公式の表現ではない
+/gyms/bconcept/hakata,博多店,①広告リンクあり,店舗名,博多店,博多店,一致,https://b-concept.tokyo/clublist/hakata/,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,住所,福岡県福岡市博多区博多駅前3-10-2 ?ウーブル博多701,,不一致,https://b-concept.tokyo/clublist/hakata/,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,アクセス,"福岡市地下鉄七隈線?博多駅より徒歩5分
+鹿児島本線?博多駅より徒歩7分
+福岡市地下鉄七隈線?櫛田神社駅より徒歩10分
+福岡市地下鉄空港線?祇園駅より徒歩10分",福岡市博多区博多駅前3-10-2 / ウーブル博多701 / 福岡市地下鉄七隈線 『博多駅 』→徒歩５分,公式に記載なし,https://b-concept.tokyo/clublist/hakata/,2026-12-25,公式に記載の無い駅：?博多・?博多・?櫛田神社・?祇園
+/gyms/bconcept/hakata,博多店,①広告リンクあり,営業時間,年中無休:7:00〜23:00 定休日なし,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/hakata/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/hakata,博多店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/hakata,博多店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/hakata,博多店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/hakata,博多店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/hakata,博多店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/hakata,博多店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/hakata/,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/hakata,博多店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/hakata/,2026-12-25,公式の表現ではない
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,店舗名,市川店,市川店,一致,https://b-concept.tokyo/clublist/ichikawa/,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,住所,千葉県市川市市川1-1-2 カネムラNo.2ビルディング401,千葉県市川市市川1-1-2 カネムラNo.2ビルディング401,一致,https://b-concept.tokyo/clublist/ichikawa/,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,アクセス,"市川駅（JR線）から徒歩1分
+市川真間駅（京成電鉄）から徒歩7分",JR総武快速線 市川駅→徒歩1分,一致,https://b-concept.tokyo/clublist/ichikawa/,2026-12-25,公式に記載の無い駅：市川真間
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,営業時間,年中無休:7:00〜23:00 定休日なし,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/ichikawa/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/ichikawa/,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichikawa,市川店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/ichikawa/,2026-12-25,公式の表現ではない
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,店舗名,一宮店,一宮店,一致,https://b-concept.tokyo/clublist/ichinomiya/,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,住所,愛知県一宮市栄4-1-5 aaaビル6F,愛知県一宮市栄4-1-5 aaaビル6F,一致,https://b-concept.tokyo/clublist/ichinomiya/,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,アクセス,"JR尾張一宮駅から徒歩2分
+名鉄一宮駅から徒歩2分",JR尾張一宮駅→徒歩2分,一致,https://b-concept.tokyo/clublist/ichinomiya/,2026-12-25,公式に記載の無い駅：一宮
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,営業時間,年中無休:7:00〜23:00 定休日なし,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/ichinomiya/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/ichinomiya/,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ichinomiya,一宮店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/ichinomiya/,2026-12-25,公式の表現ではない
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,店舗名,池袋店,池袋店,一致,https://b-concept.tokyo/clublist/ikebukuro/,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,住所,東京都豊島区池袋2-51-16?双葉ビル701,東京都豊島区池袋2-51-16 双葉ビル702,不一致,https://b-concept.tokyo/clublist/ikebukuro/,2026-12-25,番地は一致・建物名や階の表記が異なる
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,アクセス,"JR山手線池袋駅から徒歩4分
+東京メトロ副都心線池袋駅から徒歩4分",JR池袋駅→徒歩4分,一致,https://b-concept.tokyo/clublist/ikebukuro/,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,営業時間,年中無休:7:00〜23:00 定休日なし,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/ikebukuro/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/ikebukuro/,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/ikebukuro,池袋店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/ikebukuro/,2026-12-25,公式の表現ではない
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,店舗名,金山店,金山店,一致,https://b-concept.tokyo/clublist/kanayama/,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,住所,愛知県名古屋市熱田区新尾頭 1-10-6 ヴィラフローラ302号室,愛知県名古屋市熱田区新尾頭 1-10-6 ヴィラフローラ302号室,一致,https://b-concept.tokyo/clublist/kanayama/,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,アクセス,金山駅（JR東海道本線・名鉄名古屋本線・地下鉄名城線）から徒歩6分,「金山」駅南口から徒歩6分,照合できない,https://b-concept.tokyo/clublist/kanayama/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,営業時間,年中無休:7:00〜23:00 定休日なし,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/kanayama/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/kanayama/,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kanayama,金山店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/kanayama/,2026-12-25,公式の表現ではない
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,店舗名,吉祥寺店,吉祥寺店,一致,https://b-concept.tokyo/clublist/kichijoji/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,住所,東京都武蔵野市吉祥寺南町1-4-1 井の頭ビル803,東京都武蔵野市吉祥寺南町１丁目４−１ 井の頭ビル 803,一致,https://b-concept.tokyo/clublist/kichijoji/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,アクセス,吉祥寺駅南口から徒歩1分,吉祥寺→徒歩1分,一致,https://b-concept.tokyo/clublist/kichijoji/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,営業時間,年中無休:7:00〜23:00,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/kichijoji/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/kichijoji/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kichijoji,吉祥寺店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/kichijoji/,2026-12-25,公式の表現ではない
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,店舗名,錦糸町店,錦糸町店,一致,https://b-concept.tokyo/clublist/kinshicho/,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,住所,東京都墨田区錦糸１丁目１１－２日本住宅錦糸町ビル５０１,東京都墨田区錦糸１丁目11-2 日本住宅錦糸町ビル501,一致,https://b-concept.tokyo/clublist/kinshicho/,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,アクセス,"錦糸町駅から徒歩6分
+両国駅 徒歩13分",JR錦糸町駅→徒歩6分,一致,https://b-concept.tokyo/clublist/kinshicho/,2026-12-25,公式に記載の無い駅：両国
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,営業時間,年中無休:7:00〜23:00,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/kinshicho/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/kinshicho/,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kinshicho,錦糸町店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/kinshicho/,2026-12-25,公式の表現ではない
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,店舗名,小倉店,小倉店,一致,https://b-concept.tokyo/clublist/kokura/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,住所,福岡県北九州市小倉北区京町1丁目5番7号 小林ビル402,福岡県北九州市小倉北区京町１丁目5番7号 小林ビル402,一致,https://b-concept.tokyo/clublist/kokura/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,アクセス,小倉駅から徒歩5分,JR鹿児島本線小倉駅→徒歩5分,一致,https://b-concept.tokyo/clublist/kokura/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,営業時間,年中無休:7:00〜23:00 定休日なし,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/kokura/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/kokura/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/kokura,小倉店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/kokura/,2026-12-25,公式の表現ではない
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,店舗名,名古屋駅店,名古屋駅店,一致,https://b-concept.tokyo/clublist/nagoya/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,住所,愛知県名古屋市中村区椿町1-3チサンマンション名古屋第一ビル8F,愛知県名古屋市中村区椿町1-3チサンマンション名古屋第一ビル8F,一致,https://b-concept.tokyo/clublist/nagoya/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,アクセス,"JR名古屋駅太閤通口から徒歩3分
+名古屋市営地下鉄東山線・桜通線 名古屋駅 徒歩4分",JR名古屋駅→徒歩3分,不一致,https://b-concept.tokyo/clublist/nagoya/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,営業時間,年中無休:7:00〜23:00 定休日なし,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/nagoya/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/nagoya/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/meieki,名古屋駅店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/nagoya/,2026-12-25,公式の表現ではない
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,店舗名,練馬店,練馬店,一致,https://b-concept.tokyo/clublist/nerima/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,住所,東京都練馬区豊玉北5-18-10 プリマヴェーラ602,東京都練馬区豊玉北5-18-10 プリマヴェーラ602,一致,https://b-concept.tokyo/clublist/nerima/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,アクセス,"西武池袋線練馬駅(西武有楽町線/副都心線直通利用可)　中央口　徒歩1分
+大江戸線練馬駅　A1/A2出口　徒歩1分",大江戸線練馬駅→徒歩1分,一致,https://b-concept.tokyo/clublist/nerima/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,営業時間,年中無休:7:00〜23:00 定休日なし,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/nerima/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/nerima/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/nerima,練馬店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/nerima/,2026-12-25,公式の表現ではない
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,店舗名,大宮店,大宮店,一致,https://b-concept.tokyo/clublist/omiya/,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,住所,埼玉県さいたま市大宮区宮町2-141 コスモプレイス一ノ宮503,埼玉県さいたま市大宮区宮町２丁目１４１ コスモプレイス一の宮 503,不一致,https://b-concept.tokyo/clublist/omiya/,2026-12-25,番地は一致・建物名や階の表記が異なる
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,アクセス,大宮駅 東口から徒歩6分,JR大宮駅→徒歩5分,不一致,https://b-concept.tokyo/clublist/omiya/,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,営業時間,年中無休:7:00〜23:00 定休日なし,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/omiya/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,営業状況,掲載中,【新規会員様募集停止中】,不一致,https://b-concept.tokyo/clublist/omiya/,2026-12-25,公式の店舗一覧に新規募集停止と表示
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,レンタル,ウェア:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/omiya/,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/omiya,大宮店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/omiya/,2026-12-25,公式の表現ではない
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,店舗名,札幌大通店,札幌大通り店,一致,https://b-concept.tokyo/clublist/sapporo-odori/,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,住所,北海道札幌市中央区南３条西6丁目3-3 ジャラン狸小路302号室,北海道札幌市中央区南３条西6丁目3-3 ジャラン狸小路302号室,一致,https://b-concept.tokyo/clublist/sapporo-odori/,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,アクセス,"大通駅から徒歩5分
+すすきの駅から徒歩5分
+資生館小学校前駅から徒歩4分
+西8丁目駅から徒歩5分
+狸小路駅から徒歩5分",札幌大通り→徒歩5分,公式に記載なし,https://b-concept.tokyo/clublist/sapporo-odori/,2026-12-25,公式に記載の無い駅：大通・すすきの・資生館小学校前・西8丁目・狸小路
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,営業時間,年中無休:7:00〜23:00,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/sapporo-odori/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,料金プラン,"太ももダイエットコース：179,685円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/sapporo-odori/,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/sapporo,札幌大通店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/sapporo-odori/,2026-12-25,公式の表現ではない
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,店舗名,新宿店,新宿店,一致,https://b-concept.tokyo/clublist/shinjyuku/,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,住所,東京都新宿区西新宿7-7-28,東京都新宿区西新宿７丁目７−28 第二 山本ビル 102,不一致,https://b-concept.tokyo/clublist/shinjyuku/,2026-12-25,番地は一致・建物名や階の表記が異なる
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,アクセス,"新宿西口駅（D5出口）から徒歩5分
+JR各線新宿駅（B16出口）から徒歩7分",JR新宿駅→徒歩5分,不一致,https://b-concept.tokyo/clublist/shinjyuku/,2026-12-25,公式に記載の無い駅：新宿西口
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,営業時間,年中無休:7:00〜23:00 定休日なし,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/shinjyuku/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/shinjyuku/,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/shinjyuku,新宿店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/shinjyuku/,2026-12-25,公式の表現ではない
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,店舗名,立川店,立川店,一致,https://b-concept.tokyo/clublist/tachikawa/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,住所,東京都立川市曙町2丁目32-3 サンパレス立川701,東京都立川市曙町２丁目３２−３ サンパレス立川 701,一致,https://b-concept.tokyo/clublist/tachikawa/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,アクセス,立川駅から徒歩4分,立川駅→徒歩4分,一致,https://b-concept.tokyo/clublist/tachikawa/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,営業時間,年中無休:7:00〜23:00 定休日なし,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/tachikawa/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/tachikawa/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tachikawa,立川店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/tachikawa/,2026-12-25,公式の表現ではない
+/gyms/bconcept/teine,手稲店,①広告リンクあり,店舗名,手稲店,手稲店,一致,https://b-concept.tokyo/clublist/teine/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,住所,北海道札幌市手稲区手稲本町2条2丁目4－8ボヌール手稲905,北海道札幌市手稲区手稲本町２条２丁目４－８ ボヌール手稲９０５,一致,https://b-concept.tokyo/clublist/teine/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,アクセス,JR函館本線手稲駅南1出口から徒歩3分,JR函館本線 「手稲駅」 南１出口→徒歩３分,一致,https://b-concept.tokyo/clublist/teine/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,営業時間,年中無休:7:00〜23:00 定休日なし,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/teine/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/teine,手稲店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/teine,手稲店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/teine,手稲店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/teine,手稲店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/teine,手稲店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/teine,手稲店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/teine/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/teine,手稲店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/teine/,2026-12-25,公式の表現ではない
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,店舗名,福岡天神大名店,福岡天神大名店,一致,https://b-concept.tokyo/clublist/tenjin/,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,住所,福岡県福岡市中央区大名1-10-33 東峰マンション大名105,福岡県福岡市中央区大名１丁目１０−３３ 東峰マンション大名 105,一致,https://b-concept.tokyo/clublist/tenjin/,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,アクセス,"福岡市地下鉄空港線赤坂駅から徒歩5分
+西鉄天神大牟田線西鉄福岡（天神）駅から徒歩8分
+福岡市地下鉄空港線天神駅から徒歩9分
+福岡市地下鉄空港線天神南駅から徒歩10分
+福岡市地下鉄空港線薬院大通駅から徒歩12分",福岡市地下鉄空港線  赤坂駅→徒歩5分,一致,https://b-concept.tokyo/clublist/tenjin/,2026-12-25,公式に記載の無い駅：天神・天神南・薬院大通
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,営業時間,年中無休:7:00〜23:00 定休日なし,7:00～23:00（月火水木金土日）,一致,https://b-concept.tokyo/clublist/tenjin/,2026-12-25,公式は月〜日の7日とも記載（定休日の記載なし）
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,料金プラン,"太ももダイエットコース：199,650円・18回・75分・入会金0","太ももダイエットプログラム 179,685円（税込）・入会金0円（75分 2ヶ月16回／18回）",不一致,https://b-concept.tokyo/course/,2026-12-25,回数・時間は公式内でも表記が揺れている
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,料金プラン,"スタイル保証付きプログラム：221,760円・22回・75分・入会金40700","リバウンド防止付プログラム 221,760円（税込）・75分 2ヶ月16回＋アフターフォロー6か月（全22回）・入会金40,700円→22,000円",一致,https://b-concept.tokyo/course/,2026-12-25,"公式の名称は「リバウンド防止付プログラム」。入会金は割引後22,000円の表示"
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,料金プラン,"美容運動コース：107,360円・16回・45分・入会金38500",,公式に記載なし,https://b-concept.tokyo/course/,2026-12-25,"公式のコースは3つ（太ももダイエット／リバウンド防止付／トライアルプラン月額44,000円・4回・入会金38,500円→当日入会0円）"
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,料金プラン（当サイト未掲載）,,"トライアルプラン 月額44,000円（税込）・75分×4回・入会金38,500円（カウンセリング当日入会で0円）",不一致,https://b-concept.tokyo/course/,2026-12-25,公式にあり当サイトに無いプラン
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,一括：銀行振込・クレジットカード（VISA・MASTER・JCB・AMEX）／分割払い,不一致,https://b-concept.tokyo/course/,2026-12-25,Diners Club は公式に記載なし
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,体験,料金0円・カウンセリング30分・トレーニング30分,無料カウンセリング・カウンセリング当日に体験レッスン可（体験の料金・分数は記載なし）,公式に記載なし,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,レンタル,ウェア:レンタル不可,タオル・ウェア・シューズ・ソックスすべて無料,不一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,レンタル,シューズ:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,レンタル,タオル:無料,タオル・ウェア・シューズ・ソックスすべて無料,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,子連れOK,"お子様連れOK・託児所費用1回1,000円まで補助",一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,毎日,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,LINE,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,食事報告自由,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,食事制限管理,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,女性専用,女性専用パーソナルジム,一致,https://b-concept.tokyo/clublist/tenjin/,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,食事指導,食事指導（無料サービス）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,入会金不要,太ももダイエットプログラムは入会金0円（他のプランは入会金あり）,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,モニタープラン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,完全個室,完全個室,一致,https://b-concept.tokyo/faq/,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,シャワー,シャワールーム完備,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,手ぶらOK,手ぶらでOK,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,産後ダイエット,産後ママ応援キャンペーン,一致,https://b-concept.tokyo/course/,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,カロリー計算,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
+/gyms/bconcept/tenjin,福岡天神大名店,①広告リンクあり,キャッチコピー（書き換えない）,6ヶ月間の無料アフターサポート付き！スタイル保証のボディメイクプログラム,,公式に記載なし,https://b-concept.tokyo/clublist/tenjin/,2026-12-25,公式の表現ではない
+,人形町店,（公式のみ）,掲載なし,,東京都中央区日本橋堀留町1-8-4 人形町448ビル 5階 501,公式に記載なし,https://b-concept.tokyo/clublist/ningyocho/,2026-12-25,公式にあり当サイトに無い店舗（参考）

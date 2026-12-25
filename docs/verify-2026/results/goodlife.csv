@@ -1,0 +1,775 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,店舗名,浅草店,浅草店,一致,https://goodlifegym.jp/asakusa/,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,住所,東京都台東区浅草6-47-5 ?永井ビル1階,東京都台東区浅草６丁目４７−５ 永井ビル １階,不一致,https://goodlifegym.jp/asakusa/,2026-12-25,番地は一致・建物名や階の表記が異なる
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,アクセス,浅草駅（都営浅草線）から徒歩12分,浅草駅　徒歩12分 / 浅草・浅草橋・馬喰町 各駅よりバス / 今戸バス停 徒歩2分 / 上野駅よりバス 浅草五丁目バス停 徒歩4分 / 錦糸町・押上 各駅よりバス 二天門バス停 徒歩6分,一致,https://goodlifegym.jp/asakusa/,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,営業時間・定休日,"平日:9:00-22:00
+土日祝:10:00-18:00
+定休日:第4土曜・第4日曜",平日 9:00～22:00 / 土日祝 10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/asakusa/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/asakusa/,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,体験,料金3000円・カウンセリング10分・トレーニング30~40分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/asakusa/,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/asakusa/,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/asakusa/,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/asakusa,浅草店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/asakusa/,2026-12-25,公式の表現ではない
+/gyms/goodlife/ebisu,恵比寿広尾店,①広告リンクあり,店舗の特定,東京都渋谷区恵比寿2-6-26 TQ恵比寿B1F,,照合できない,https://goodlifegym.jp/store/,,公式の店舗一覧に住所・店名が一致する店舗が見つからない
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,店舗名,五反野店,五反野店,一致,https://goodlifegym.jp/gotanno/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,住所,東京都足立区弘道2-13-1,東京都足立区弘道2-13-1,一致,https://goodlifegym.jp/gotanno/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,アクセス,五反野駅（東武伊勢崎線）から徒歩7分,五反野駅徒歩7分,一致,https://goodlifegym.jp/gotanno/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,営業時間・定休日,"平日:9:00-22:00
+土祝:10:00-18:00定休日:日",平日9:00～22:00 / 土祝10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/gotanno/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/gotanno/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,体験,料金3000円・カウンセリング10分・トレーニング30~40分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/gotanno/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/gotanno/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/gotanno/,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/gotanno,五反野店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/gotanno/,2026-12-25,公式の表現ではない
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,店舗名,八丁堀店,八丁堀店,一致,https://goodlifegym.jp/hatchobori/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,住所,東京都中央区八丁堀3-11-8美和ビル601,東京都中央区八丁堀３丁目１１−８ 美和ビル ６０１,一致,https://goodlifegym.jp/hatchobori/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,アクセス,"八丁堀駅から徒歩3分
+宝町駅から徒歩4分",,公式に記載なし,https://goodlifegym.jp/hatchobori/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,営業時間・定休日,"平日:9:00-22:00
+土日祝:9:00-18:00",平日 9:00～22:00 / 土日祝 10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/hatchobori/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/hatchobori/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,体験,料金3000円・カウンセリング10分・トレーニング30~40分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/hatchobori/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/hatchobori/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/hatchobori/,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hachoubori,八丁堀店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/hatchobori/,2026-12-25,公式の表現ではない
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,店舗名,東日本橋店,東日本橋店,一致,https://goodlifegym.jp/higashinihonbashi/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,住所,東京都中央区日本橋小伝馬町14-10 宮本ビル3階,東京都中央区日本橋小伝馬町１４−１０ 宮本ビル ３階,一致,https://goodlifegym.jp/higashinihonbashi/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,アクセス,"小伝馬町駅（東京メトロ日比谷線）から徒歩2分
+馬喰町駅（JR総武本線）から徒歩2分
+馬喰横山駅（東京メトロ新宿線）から徒歩3分
+東日本橋駅（東京メトロ浅草線）から徒歩5分
+浅草橋駅（JR中央線）から徒歩7分",: 小伝馬町駅　徒歩2分 / 馬喰町駅　徒歩２分 / 馬喰横山駅　徒歩３分 / 東日本橋駅　徒歩5分 / 浅草橋駅　徒歩7分 / 秋葉原駅　徒歩９分,一致,https://goodlifegym.jp/higashinihonbashi/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,営業時間・定休日,"平日:9:00-22:00
+土日祝:10:00-18:00
+定休日:第2土曜・第2日曜",平日 9:00～22:00 / 土日祝 10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/higashinihonbashi/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/higashinihonbashi/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,体験,料金3000円・カウンセリング10分・トレーニング30~40分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/higashinihonbashi/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/higashinihonbashi/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/higashinihonbashi/,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/higashinihonbashi,東日本橋店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/higashinihonbashi/,2026-12-25,公式の表現ではない
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,店舗名,平塚明石町店,平塚明石町店,一致,https://goodlifegym.jp/hiratsuka_akashicho/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,住所,神奈川県平塚市明石町24-33 藤和シティコープ湘南平塚201-B,神奈川県平塚市明石町２４−３３ 藤和シティコープ湘南平塚201-B,一致,https://goodlifegym.jp/hiratsuka_akashicho/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,アクセス,平塚駅から徒歩4分,JR平塚駅西口4分 / 北口5分,一致,https://goodlifegym.jp/hiratsuka_akashicho/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,営業時間・定休日,"月火水金土:9:00-22:00
+土日:9:00-19:30
+定休日:木、祝日",平日9:00～22:00 / 土日祝9:00～19:30 / 定休日：木曜,不一致,https://goodlifegym.jp/hiratsuka_akashicho/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/hiratsuka_akashicho/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,体験,料金0円・カウンセリング25分・トレーニング25分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/hiratsuka_akashicho/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/hiratsuka_akashicho/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,施設,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,子連れOK,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,駐車場,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,食事指導,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,パウダールーム,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/hiratsuka_akashicho/,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/hiratsuka,平塚明石町店,①広告リンクあり,キャッチコピー（書き換えない）,平塚で最安！楽しく続けられるセミパーソナルジム ― Good Life Gym平塚明石町店,,公式に記載なし,https://goodlifegym.jp/hiratsuka_akashicho/,2026-12-25,公式の表現ではない
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,店舗名,台東入谷店,台東入谷店,一致,https://goodlifegym.jp/taitoiriya/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,住所,東京都台東区竜泉1-25-1,東京都台東区竜泉１丁目２５−１,一致,https://goodlifegym.jp/taitoiriya/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,アクセス,"入谷駅（東京メトロ日比谷線）から徒歩4分
+三ノ輪駅（東京メトロ日比谷線）から徒歩9分",: 入谷駅　徒歩4分 / 三ノ輪駅　徒歩9分,一致,https://goodlifegym.jp/taitoiriya/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,営業時間・定休日,"月火木金:9:00-22:00
+土日祝:10:00-18:00
+定休日:水",平日 9:00～22:00 / 土日祝 10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/taitoiriya/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/taitoiriya/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,体験,料金3000円・カウンセリング10分・トレーニング30~40分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/taitoiriya/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/taitoiriya/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/taitoiriya/,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/iriya,台東入谷店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/taitoiriya/,2026-12-25,公式の表現ではない
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,店舗名,足立江北店,足立江北店,一致,https://goodlifegym.jp/adachikouhoku/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,住所,東京都足立区椿2-10-11,東京都足立区椿2-10-11,一致,https://goodlifegym.jp/adachikouhoku/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,アクセス,西新井大師西駅（日暮里・舎人ライナー）から徒歩15分,,公式に記載なし,https://goodlifegym.jp/adachikouhoku/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,営業時間・定休日,"平日:9:00-22:00
+土祝:10:00-18:00定休日:日",平日9:00～22:00 / 土祝10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/adachikouhoku/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/adachikouhoku/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,体験,料金3000円・カウンセリング10分・トレーニング30~40分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,レンタル,シューズ:無料,ウェア・シューズの無料レンタルあり（料金ページ）,一致,https://goodlifegym.jp/adachikouhoku/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/adachikouhoku/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/adachikouhoku/,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kohoku,足立江北店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/adachikouhoku/,2026-12-25,公式の表現ではない
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,店舗名,国府津店,小田原国府津店,不一致,https://goodlifegym.jp/kozu/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,住所,神奈川県小田原市国府津2丁目5-2 BLEND WORK 1F,神奈川県小田原市国府津２丁目５−２ 1F BLEND WORK,不一致,https://goodlifegym.jp/kozu/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,アクセス,国府津駅から徒歩7分,,公式に記載なし,https://goodlifegym.jp/kozu/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,営業時間・定休日,"月火水金土:9:00-22:00
+土日:9:00-19:30
+定休日:木、祝日",平日9:00～22:00 / 土日祝9:00～19:30 / 定休日：月曜,不一致,https://goodlifegym.jp/kozu/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/kozu/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,体験,料金0円・カウンセリング25分・トレーニング25分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/kozu/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/kozu/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,施設,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,子連れOK,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,駐車場,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,食事指導,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,パウダールーム,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/kozu/,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/kouzu,国府津店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/kozu/,2026-12-25,公式の表現ではない
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,店舗名,南千住駅前店,南千住駅前店,一致,https://goodlifegym.jp/minamisenju/,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,住所,東京都荒川区南千住7-1-1 アクレスティ南千住 地下1階,東京都荒川区南千住７丁目１−１ ブランズタワー南千住 地下１階,不一致,https://goodlifegym.jp/minamisenju/,2026-12-25,番地は一致・建物名や階の表記が異なる
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,アクセス,南千住駅（JR常磐線）から徒歩1分,,公式に記載なし,https://goodlifegym.jp/minamisenju/,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,営業時間・定休日,"平日:9:00-22:00
+土日祝:9:00-18:00
+不定休",平日9:00～22:00 / 土日祝9:00～17:00 / 定休日：不定休,不一致,https://goodlifegym.jp/minamisenju/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/minamisenju/,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,体験,料金3000円・カウンセリング10分・トレーニング分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/minamisenju/,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/minamisenju/,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/minamisenju/,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,有酸素マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/minamisenju,南千住駅前店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/minamisenju/,2026-12-25,公式の表現ではない
+/gyms/goodlife/nakano,中野店,①広告リンクあり,店舗名,中野店,中野店,一致,https://goodlifegym.jp/nakanoarai/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,住所,東京都中野区新井1-34-16 アネックス新井201,東京都中野区新井１丁目３４−１６ アネックス新井 ２０１,一致,https://goodlifegym.jp/nakanoarai/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,アクセス,"新井薬師前駅（西武新宿線）から徒歩7分
+中野駅（JR中央線）から徒歩12分",,公式に記載なし,https://goodlifegym.jp/nakanoarai/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,営業時間・定休日,"火水木金:9:00-22:00
+土日祝:10:00-18:00
+定休日:月",平日9:00～22:00 / 土日祝10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/nakanoarai/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/nakano,中野店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/nakano,中野店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/nakanoarai/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,体験,料金3000円・カウンセリング10分・トレーニング30~40分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/nakano,中野店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/nakanoarai/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/nakanoarai/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/nakanoarai/,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nakano,中野店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/nakanoarai/,2026-12-25,公式の表現ではない
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,店舗名,日暮里店,日暮里店,一致,https://goodlifegym.jp/nippori/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,住所,東京都荒川区東日暮里5-32-7リーフハイツ日暮里104,東京都荒川区東日暮里５丁目３２−７ リーフハイツ日暮里 １０４,一致,https://goodlifegym.jp/nippori/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,アクセス,日暮里駅から徒歩6分,,公式に記載なし,https://goodlifegym.jp/nippori/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,営業時間・定休日,"平日:9:00-22:00
+土日祝:9:00-18:00",平日09:00～22:00 / 土日祝09:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/nippori/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/nippori/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,体験,料金3000円・カウンセリング10分・トレーニング30~40分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/nippori/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/nippori/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/nippori/,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nippori,日暮里店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/nippori/,2026-12-25,公式の表現ではない
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,店舗名,西新井大師店,西新井大師店,一致,https://goodlifegym.jp/nishiarai/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,住所,東京都足立区西新井6-23-24 1階,東京都足立区西新井6-23-24 1階,一致,https://goodlifegym.jp/nishiarai/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,アクセス,"西新井大師西駅（日暮里・舎人ライナー）から徒歩9分
+大師前駅（東武大師線）から徒歩9分",,公式に記載なし,https://goodlifegym.jp/nishiarai/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,営業時間・定休日,"平日:9:00-22:00
+土祝:10:00-18:00定休日:日",平日9:00～22:00 / 土祝10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/nishiarai/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/nishiarai/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,体験,料金3000円・カウンセリング10分・トレーニング30~40分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,レンタル,シューズ:無料,ウェア・シューズの無料レンタルあり（料金ページ）,一致,https://goodlifegym.jp/nishiarai/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/nishiarai/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/nishiarai/,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiaraidaishi,西新井大師店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/nishiarai/,2026-12-25,公式の表現ではない
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,店舗名,西麻布店,prime西麻布店,不一致,https://goodlifegym.jp/nishiazabu/,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,住所,東京都港区西麻布2丁目15番7号 東一ビル 302号室,東京都港区西麻布2丁目15番7号 東一ビル 302号室,一致,https://goodlifegym.jp/nishiazabu/,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,アクセス,乃木坂駅から徒歩12分,六本木駅2番出口より徒歩11分 / 乃木坂駅5番出口より徒歩8分 / 表参道駅A4出口より徒歩12分,不一致,https://goodlifegym.jp/nishiazabu/,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,営業時間・定休日,"月水木金:9:00-22:00
+土日祝:9:00-19:30
+定休日:火",平日10:00～22:00 / 土10:00～18:00 / 日祝10:00～20:00 / 定休日：月曜,不一致,https://goodlifegym.jp/nishiazabu/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,料金プラン,"セミパ通い放題：24,800円・無制限回・40分・入会金30000","19,800円（税込）",不一致,https://goodlifegym.jp/price/,2026-12-25,共通料金表と比較。店舗ごとの料金（画像）は確認できない
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,料金プラン,"マンツーマン通い放題：44,800円・無制限回・50分・入会金30000","34,800円（税込）",不一致,https://goodlifegym.jp/price/,2026-12-25,共通料金表と比較。店舗ごとの料金（画像）は確認できない
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：59,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/nishiazabu/,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,体験,料金3000円・カウンセリング25分・トレーニング25分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/nishiazabu/,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/nishiazabu/,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,子連れOK,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/nishiazabu/,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,運動不足解消,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiazabu,西麻布店,①広告リンクあり,キャッチコピー（書き換えない）,西麻布交差点すぐ！人が集うコミュニティ型パーソナルジム,,公式に記載なし,https://goodlifegym.jp/nishiazabu/,2026-12-25,公式の表現ではない
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,店舗名,西荻窪善福寺店,西荻窪善福寺店,一致,https://goodlifegym.jp/nishiogikubo/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,住所,東京都杉並区善福寺1-1-14 荻窪コーポ1F,東京都杉並区善福寺１丁目１−１４ 荻窪コーポ １階,一致,https://goodlifegym.jp/nishiogikubo/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,アクセス,西荻窪駅から徒歩15分,,公式に記載なし,https://goodlifegym.jp/nishiogikubo/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,営業時間・定休日,"月?金:9:00-22:00
+土祝:10:00-18:00",平日9:00～22:00 / 土日祝10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/nishiogikubo/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/nishiogikubo/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,体験,料金3000円・カウンセリング25分・トレーニング25分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/nishiogikubo/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/nishiogikubo/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,食事指導,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,完全個室,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/nishiogikubo/,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,健康・体型維持,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,運動不足解消,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nishiogikubo,西荻窪善福寺店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/nishiogikubo/,2026-12-25,公式の表現ではない
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,店舗名,中野野方店,中野野方店,一致,https://goodlifegym.jp/nogata/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,住所,東京都中野区野方2-23-5 ルース中野B1階,東京都中野区大和町２丁目２−１４ ラ・フェリーチェ中野 １０２,不一致,https://goodlifegym.jp/nogata/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,アクセス,"野方駅（西武新宿線）から徒歩13分
+高円寺駅（JR中央線）から徒歩15分",,公式に記載なし,https://goodlifegym.jp/nogata/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,営業時間・定休日,"月火木金:9:00-22:00
+土日祝:10:00-18:00
+定休日:水",平日9:00～22:00 / 土日祝10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/nogata/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/nogata/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,体験,料金3000円・カウンセリング10分・トレーニング30~40分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/nogata/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/nogata/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/nogata/,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/nogata,中野野方店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/nogata/,2026-12-25,公式の表現ではない
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,店舗名,小田原駅東口店,小田原駅東口店,一致,https://goodlifegym.jp/odawarahigashi/,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,住所,神奈川県小田原市栄町2-11-5  カクヨー栄町ビル2F,神奈川県小田原市栄町２丁目１１−５ カクヨー栄町ビル 2F,一致,https://goodlifegym.jp/odawarahigashi/,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,アクセス,小田原駅から徒歩4分,,公式に記載なし,https://goodlifegym.jp/odawarahigashi/,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,営業時間・定休日,"月火水金土:9:00-22:00
+土日:9:00-19:30
+定休日:木、祝日",平日9:00～22:00 / 土日祝10:00～18:00 / 定休日：木曜,不一致,https://goodlifegym.jp/odawarahigashi/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/odawarahigashi/,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,体験,料金0円・カウンセリング25分・トレーニング25分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/odawarahigashi/,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/odawarahigashi/,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,施設,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,子連れOK,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,食事指導,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,パウダールーム,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/odawara,小田原駅東口店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/odawarahigashi/,2026-12-25,公式の表現ではない
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,店舗名,六町店,六町店,一致,https://goodlifegym.jp/rokucho/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,住所,東京都足立区保塚町2-20,東京都足立区保塚町2-20,一致,https://goodlifegym.jp/rokucho/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,アクセス,六町駅（つくばエクスプレス）から徒歩13分,,公式に記載なし,https://goodlifegym.jp/rokucho/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,営業時間・定休日,"平日:9:00-22:00
+土祝:10:00-18:00定休日:日",平日9:00～22:00 / 土祝10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/rokucho/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/rokucho/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,体験,料金3000円・カウンセリング10分・トレーニング30~40分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,レンタル,ウェア:無料,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,レンタル,シューズ:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページ）,不一致,https://goodlifegym.jp/rokucho/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/rokucho/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/rokucho/,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/rokucho,六町店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/rokucho/,2026-12-25,公式の表現ではない
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,店舗名,新御徒町店,新御徒町店,一致,https://goodlifegym.jp/shinokachimachi/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,住所,東京都台東区東上野1-2-13 カーニープレイス新御徒町202,東京都台東区東上野１丁目２−１３ カーニープレイス新御徒町 ２０２,一致,https://goodlifegym.jp/shinokachimachi/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,アクセス,"新御徒町駅（都営大江戸線）から徒歩1分
+御徒町駅（JR山手線）から徒歩9分
+上野駅（JR山手線）から徒歩10分",,公式に記載なし,https://goodlifegym.jp/shinokachimachi/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,営業時間・定休日,"月水木金:9:00-22:00
+土日祝:10:00-18:00
+定休日:火",平日 9:00～22:00 / 土日祝 10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/shinokachimachi/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/shinokachimachi/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,体験,料金3000円・カウンセリング10分・トレーニング30~40分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/shinokachimachi/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/shinokachimachi/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/shinokachimachi/,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/shinokachimachi,新御徒町店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/shinokachimachi/,2026-12-25,公式の表現ではない
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,店舗名,静岡駿河店,静岡駿河店,一致,https://goodlifegym.jp/shizuoka_surugaku/,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,住所,静岡県静岡市駿河区新川1丁目11-28  MAビル2F,静岡県静岡市駿河区新川1-11-28 MAビル2階,一致,https://goodlifegym.jp/shizuoka_surugaku/,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,アクセス,静岡駅から徒歩20分,,公式に記載なし,https://goodlifegym.jp/shizuoka_surugaku/,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,営業時間・定休日,"月?金:9:00-22:00
+土祝:9:00-19:30
+定休日:日",平日9:00～22:00 / 土祝9:00～20:00 / 定休日：日曜,不一致,https://goodlifegym.jp/shizuoka_surugaku/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/shizuoka_surugaku/,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,体験,料金0円・カウンセリング25分・トレーニング25分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/shizuoka_surugaku/,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/shizuoka_surugaku/,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,施設,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,子連れOK,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,駐車場,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,食事指導,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,ウォーターサーバー,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,パウダールーム,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,シューズ預かり,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,健康・体型維持,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,運動不足解消,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/suruga,静岡駿河店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/shizuoka_surugaku/,2026-12-25,公式の表現ではない
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,店舗名,戸越公園店,戸越公園店,一致,https://goodlifegym.jp/togoshikouen/,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,住所,東京都品川区戸越5-18-6 セレニティ戸越201,東京都品川区戸越５丁目１８−６ セレニティ戸越 201号室,不一致,https://goodlifegym.jp/togoshikouen/,2026-12-25,番地は一致・建物名や階の表記が異なる
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,アクセス,戸越公園駅から徒歩1分,,公式に記載なし,https://goodlifegym.jp/togoshikouen/,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,営業時間・定休日,"月水木金:9:00-22:00
+土日祝:9:00-19:30
+定休日:火",平日 10:00～22:00 / 土日祝 10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/togoshikouen/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,料金プラン,"マンツーマン通い放題：44,800円・無制限回・50分・入会金30000","34,800円（税込）",不一致,https://goodlifegym.jp/price/,2026-12-25,共通料金表と比較。店舗ごとの料金（画像）は確認できない
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/togoshikouen/,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,体験,料金3000円・カウンセリング25分・トレーニング25分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/togoshikouen/,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/togoshikouen/,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/togoshikouen/,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,運動不足解消,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/togoshi,戸越公園店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/togoshikouen/,2026-12-25,公式の表現ではない
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,店舗名,代々木店,代々木店,一致,https://goodlifegym.jp/yoyogi/,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,住所,東京都渋谷区代々木3-46-16 小野木ビル607号室,東京都渋谷区代々木３丁目４６−１６ 小野木ビル ６０７,不一致,https://goodlifegym.jp/yoyogi/,2026-12-25,番地は一致・建物名や階の表記が異なる
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,アクセス,"南新宿駅から徒歩4分
+参宮橋駅から徒歩4分
+代々木駅から徒歩7分
+初台駅から徒歩12分",: 代々木駅 徒歩7分／​南新宿駅・参宮橋駅 徒歩4分／初台駅 徒歩12分,一致,https://goodlifegym.jp/yoyogi/,2026-12-25,公式に記載の無い駅：南新宿・参宮橋
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,営業時間・定休日,"平日:9:00-22:00
+土日祝:10:00-18:00
+定休日:第2日曜・第4水曜",平日 9:00～22:00 / 土日祝 10:00～18:00 / 定休日：不定休,不一致,https://goodlifegym.jp/yoyogi/,2026-12-25,時刻の組み合わせと定休日の曜日で比較
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,料金プラン,"セミパ通い放題：19,800円・無制限回・40分・入会金30000","19,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,料金プラン,"セミパ週1回：14,800円・4〜5回・40分・入会金30000","14,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,料金プラン,"マンツーマン週1回：24,800円・4〜5回・50分・入会金30000","24,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,料金プラン,"マンツーマン通い放題：34,800円・無制限回・50分・入会金30000","34,800円（税込）",一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,料金プラン,"マンツーマン/セミパどっちも通い放題：49,800円・無制限回・None分・入会金30000",,公式に記載なし,https://goodlifegym.jp/price/,2026-12-25,共通料金表に無いプラン。店舗ページの料金表は画像のため文字で確認できない
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,入会金,"30,000円","入会金33,000円＋事務手数料5,500円（税込）。体験当日入会で入会金22,000円引きの店舗あり",不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club,銀行振込またはクレジットカード（VISA/master/AMEX/JCB/Diners/Discover）,一致,https://goodlifegym.jp/yoyogi/,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,体験,料金3000円・カウンセリング10分・トレーニング30~40分,"初回体験 3,300円（税込）／カウンセリング5分・体験トレーニング40分・フィードバック10分",不一致,https://goodlifegym.jp/price/,2026-12-25,"公式は3,300円（税込）。分数も公式と異なる場合はこの行で確認"
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,レンタル,ウェア:レンタル不可,ウェア・シューズの無料レンタルあり（料金ページの体験の流れ）,不一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,レンタル,シューズ:無料,無料レンタルシューズ,一致,https://goodlifegym.jp/yoyogi/,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,レンタル,タオル:レンタル不可,,公式に記載なし,https://goodlifegym.jp/yoyogi/,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,月額制,月額料金（週1回コース・通い放題コース）,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,トレーナー変動制,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,通い放題,通い放題コース,一致,https://goodlifegym.jp/price/,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,シューズ預かり,無料マイシューズ保管,一致,https://goodlifegym.jp/yoyogi/,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,脱・リバウンド,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,姿勢改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,アンチエイジング,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,健康診断の数値改善,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,ストレス発散,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,産後ダイエット,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,フリーウエイト,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,チューブ,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,マシン,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,自重,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,特徴タグ,HIIT,,公式に記載なし,,2026-12-25,
+/gyms/goodlife/yoyogi,代々木店,①広告リンクあり,キャッチコピー（書き換えない）,最大4名までの少人数制！一人ひとりに合わせたセミパーソナルトレーニング,,公式に記載なし,https://goodlifegym.jp/yoyogi/,2026-12-25,公式の表現ではない
+,代田橋店,（公式のみ）,掲載なし,,東京都杉並区和泉１丁目４６−５スターホームズ代田橋102,公式に記載なし,https://goodlifegym.jp/daitabashi/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,福岡大橋店,（公式のみ）,掲載なし,,福岡県福岡市南区大橋４丁目２−３ ライフビル 2階,公式に記載なし,https://goodlifegym.jp/fukuoka_ohashi/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,五本木店,（公式のみ）,掲載なし,,東京都目黒区五本木２丁目５２−１４ 山本ビル2階,公式に記載なし,https://goodlifegym.jp/gohongi/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,平和島店,（公式のみ）,掲載なし,,東京都大田区大森西2-33-2川嵜ビルB棟1階,公式に記載なし,https://goodlifegym.jp/heiwajima/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,本郷三丁目店,（公式のみ）,掲載なし,,文京区本郷3-43-8 湯島武蔵野マンション102,公式に記載なし,https://goodlifegym.jp/hongosanchome/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,本駒込店,（公式のみ）,掲載なし,,東京都文京区本駒込３丁目40-11 パルテールカテン101,公式に記載なし,https://goodlifegym.jp/honkomagome/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,池袋東口店,（公式のみ）,掲載なし,,東京都豊島区南池袋３丁目１８−４４ プレイスリボン １０２,公式に記載なし,https://goodlifegym.jp/ikebukurohigashi/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,池尻大橋店,（公式のみ）,掲載なし,,東京都世田谷区池尻4-13-14FLAT TEN 1階,公式に記載なし,https://goodlifegym.jp/ikejiriohashi/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,福岡・城南別府店,（公式のみ）,掲載なし,,福岡県福岡市城南区別府１丁目２１−６ アストア別府 201,公式に記載なし,https://goodlifegym.jp/jonanbeppu/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,十条店,（公式のみ）,掲載なし,,東京都北区上十条１丁目４−１７ ザ・パークハウス 103,公式に記載なし,https://goodlifegym.jp/jujo/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,上板橋店,（公式のみ）,掲載なし,,東京都板橋区上板橋２丁目３１−１６ サンコウビル 2階,公式に記載なし,https://goodlifegym.jp/kamiitabashi/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,春日後楽園店,（公式のみ）,掲載なし,,東京都文京区本郷4-25-8 レッチフィールド本郷4丁目9階,公式に記載なし,https://goodlifegym.jp/kasuga/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,木場店,（公式のみ）,掲載なし,,東京都江東区木場２丁目２１−２ 加島ビル 地下1階,公式に記載なし,https://goodlifegym.jp/kiba/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,北千住店,（公式のみ）,掲載なし,,東京都足立区千住旭町２２−４ もつ焼きやまぴー2階,公式に記載なし,https://goodlifegym.jp/kitasenju/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,馬込店,（公式のみ）,掲載なし,,東京都大田区北馬込2-18-5 ケーズビル1階,公式に記載なし,https://goodlifegym.jp/magome/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,三鷹店,（公式のみ）,掲載なし,,東京都三鷹市下連雀4-14-20PLENDY三鷹2階,公式に記載なし,https://goodlifegym.jp/mitaka/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,流山おおたかの森東店,（公式のみ）,掲載なし,,千葉県柏市豊四季135-73,公式に記載なし,https://goodlifegym.jp/nagareyamaootakanomorihigashi/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,中井駅前店,（公式のみ）,掲載なし,,東京都新宿区中落合1-18-4中井ビル2階,公式に記載なし,https://goodlifegym.jp/nakai/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,成増店,（公式のみ）,掲載なし,,東京都板橋区赤塚３丁目１５−６ 内田ビル 2階,公式に記載なし,https://goodlifegym.jp/narimasu/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,練馬店,（公式のみ）,掲載なし,,東京都練馬区豊玉北５丁目７−１５ Ysビル3階,公式に記載なし,https://goodlifegym.jp/nerima/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,西新井店,（公式のみ）,掲載なし,,東京都足立区西新井栄町２丁目２６−１０,公式に記載なし,https://goodlifegym.jp/nishiarai-n/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,綾瀬店,（公式のみ）,掲載なし,,東京都葛飾区西亀有2丁目３０−１　コープ野口２,公式に記載なし,https://goodlifegym.jp/nishikameari/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,西新宿五丁目店,（公式のみ）,掲載なし,,東京都渋谷区本町4-17-2寺嶋ビル2階,公式に記載なし,https://goodlifegym.jp/nishishinjuku/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,落合南長崎店,（公式のみ）,掲載なし,,東京都新宿区中落合3-29-12 第5新栄ビル102,公式に記載なし,https://goodlifegym.jp/ochiaiminami/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,大田区池上店,（公式のみ）,掲載なし,,東京都大田区池上６丁目３７−１都営池上６丁目アパート１号棟 1F,公式に記載なし,https://goodlifegym.jp/odakuikegami/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,小田原市役所前店,（公式のみ）,掲載なし,,神奈川県小田原市荻窪298-2 宮路ビル2F,公式に記載なし,https://goodlifegym.jp/odawaracityhall/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,大磯二宮店,（公式のみ）,掲載なし,,神奈川県中郡大磯町国府本郷938-3 2F,公式に記載なし,https://goodlifegym.jp/ohisoninomiya/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,大森山王店,（公式のみ）,掲載なし,,東京都大田区山王4-19-9引地ビル101,公式に記載なし,https://goodlifegym.jp/omorisano/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,大塚店,（公式のみ）,掲載なし,,東京都豊島区東池袋２丁目７−９ ハイプラザ東池袋 101,公式に記載なし,https://goodlifegym.jp/otsuka/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,両国店,（公式のみ）,掲載なし,,東京都墨田区亀沢４丁目１６−７ 鈴木ビル 203,公式に記載なし,https://goodlifegym.jp/ryogoku/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,千駄ヶ谷店,（公式のみ）,掲載なし,,東京都渋谷区千駄ヶ谷1-28-8 ニュー千駄ヶ谷マンション地下005,公式に記載なし,https://goodlifegym.jp/sendagaya/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,東京スカイツリー前店,（公式のみ）,掲載なし,,東京都墨田区向島３丁目３１−８ レイコービル 201,公式に記載なし,https://goodlifegym.jp/skytree/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,草加店,（公式のみ）,掲載なし,,埼玉県草加市住吉1-13-7第五ノースビルB1階,公式に記載なし,https://goodlifegym.jp/souka/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,水道橋店,（公式のみ）,掲載なし,,東京都文京区本郷1丁目25-2 TRUST VALUE本郷2階,公式に記載なし,https://goodlifegym.jp/suidobashi/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,立会川店,（公式のみ）,掲載なし,,東京都品川区南大井4-4-5バストーク南大井201号室,公式に記載なし,https://goodlifegym.jp/tachiaigawa/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,竹ノ塚店,（公式のみ）,掲載なし,,東京都足立区竹ノ塚3丁目−16−11,公式に記載なし,https://goodlifegym.jp/takenotsuka/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,田無店,（公式のみ）,掲載なし,,東京都西東京市西原町1-2-4 ケープロックパレス1階,公式に記載なし,https://goodlifegym.jp/tanashi/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,梅ヶ丘店,（公式のみ）,掲載なし,,東京都世田谷区梅丘１丁目３４−４　梅丘エミネント 202号室,公式に記載なし,https://goodlifegym.jp/umegaoka/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,梅島店,（公式のみ）,掲載なし,,東京都足立区梅島1-15-2 Erflog1階,公式に記載なし,https://goodlifegym.jp/umejima/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,早稲田店,（公式のみ）,掲載なし,,東京都新宿区喜久井町２ アパ早稲田ビル５階,公式に記載なし,https://goodlifegym.jp/waseda/,2026-12-25,公式にあり当サイトに無い店舗（参考）
+,谷塚店,（公式のみ）,掲載なし,,埼玉県草加市瀬崎3-44-1,公式に記載なし,https://goodlifegym.jp/yatsuka/,2026-12-25,公式にあり当サイトに無い店舗（参考）
