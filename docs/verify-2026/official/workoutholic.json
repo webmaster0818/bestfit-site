@@ -1,0 +1,48 @@
+{
+ "tamachi": {
+  "url": "https://workoutholic.tokyo/locations/mita/",
+  "name": "田町・三田店",
+  "hours": "8:00–22:00",
+  "closed": "年中無休",
+  "tel": "050-1003-4159",
+  "address": "東京都港区芝5丁目20-7 グランドメゾン三田603号室",
+  "stations": [
+   [
+    "三田駅",
+    "1"
+   ],
+   [
+    "田町駅",
+    "3"
+   ]
+  ]
+ },
+ "shimokitazawa": {
+  "url": "https://workoutholic.tokyo/locations/shimokitazawa/",
+  "name": "下北沢店",
+  "hours": "8:00–22:00",
+  "closed": "年中無休",
+  "tel": "050-1003-4159",
+  "address": "東京都世田谷区北沢2丁目23-12 アドレス下北沢101号室",
+  "stations": [
+   [
+    "下北沢駅",
+    "1"
+   ]
+  ]
+ },
+ "yokohama": {
+  "url": "https://workoutholic.tokyo/locations/yokohama/",
+  "name": "横浜店",
+  "hours": "8:00–22:00",
+  "closed": "年中無休",
+  "tel": "050-1003-4159",
+  "address": "神奈川県横浜市西区南幸2丁目10-17 ブリラール横浜801号室",
+  "stations": [
+   [
+    "横浜駅",
+    "5"
+   ]
+  ]
+ }
+}
