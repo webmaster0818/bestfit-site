@@ -43,7 +43,7 @@
 /gyms/drtraining/denenchofu,田園調布店,レンタル,ウェア:有料・シューズ:レンタル不可・タオル:有料,ウェア上下500円・タオル大300円／小200円（税込）。シューズは不要（裸足でトレーニング）,一致,,https://drtraining.jp/location/denenchoufu/#price,2026-12-25,,
 /gyms/drtraining/ebisu,恵比寿プライベート店,店舗名,恵比寿プライベート店,恵比寿店,不一致,店名を「恵比寿店」に直す,https://drtraining.jp/location/ebisu/,2026-12-25,店名の プライベート の有無が公式と違う,
 /gyms/drtraining/ebisu,恵比寿プライベート店,住所,東京都渋谷区恵比寿西1-30-1 シーズ代官山1F,東京都渋谷区恵比寿西1-30-1 シーズ代官山 1F,一致,,https://drtraining.jp/location/ebisu/,2026-12-25,番地まで一致,
-/gyms/drtraining/ebisu,恵比寿プライベート店,アクセス,恵比寿駅　徒歩3分,JR山手線「恵比寿駅」JR西口改札から徒歩5分／JR埼京線「恵比寿駅」JR西口改札から徒歩5分／JR湘南新宿ライン「恵比寿駅」JR西口改札から徒歩5分／東京メトロ日比谷線「恵比寿駅」出口2から徒歩4分／東急東横線「代官山駅」東口から徒歩4分,不一致,アクセスを「JR山手線「恵比寿駅」JR西口改札から徒歩5分／JR埼京線「恵比寿駅」JR西口改札から徒歩5分／JR湘南新宿ライン「恵比寿駅」JR西口改札から徒歩5分／東京メトロ日比谷線「恵比寿駅」出口2から徒歩4分／東急東横線「代官山駅」東口から徒歩4分」に直す,https://drtraining.jp/location/ebisu/,2026-12-25,公式と違う：恵比寿駅3分,
+/gyms/drtraining/ebisu,恵比寿プライベート店,アクセス,恵比寿駅　徒歩3分,JR山手線「恵比寿駅」JR西口改札から徒歩5分／JR埼京線「恵比寿駅」JR西口改札から徒歩5分／JR湘南新宿ライン「恵比寿駅」JR西口改札から徒歩5分／東京メトロ日比谷線「恵比寿駅」出口2から徒歩4分／東急東横線「代官山駅」東口から徒歩4分,不一致,アクセスを「JR山手線「恵比寿駅」JR西口改札から徒歩5分/JR埼京線「恵比寿駅」JR西口改札から徒歩5分/JR湘南新宿ライン「恵比寿駅」JR西口改札から徒歩5分/東京メトロ日比谷線「恵比寿駅」出口2から徒歩4分/東急東横線「代官山駅」東口から徒歩4分」に直す,https://drtraining.jp/location/ebisu/,2026-12-25,公式と違う：恵比寿駅3分,
 /gyms/drtraining/ebisu,恵比寿プライベート店,営業時間,9:00~22:00,9:00～22:00,一致,,https://drtraining.jp/location/ebisu/,2026-12-25,,
 /gyms/drtraining/ebisu,恵比寿プライベート店,定休日,（記載なし）,,公式に記載なし,,https://drtraining.jp/location/ebisu/,2026-12-25,,
 /gyms/drtraining/ebisu,恵比寿プライベート店,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円・4回・60分","ライフメイクプラン（定額） 4回 60分 39,600円（税込）",一致,,https://drtraining.jp/location/ebisu/#price,2026-12-25,,
@@ -185,7 +185,7 @@
 /gyms/drtraining/jiyugaoka,自由が丘店,住所,東京都世田谷区奥沢5丁目41-15 自由が丘店舗・事務所ビル201号室,東京都世田谷区奥沢5丁目41-15 自由が丘店舗・事務所ビル 201号室,一致,,https://drtraining.jp/location/jiyugaoka/,2026-12-25,番地まで一致,
 /gyms/drtraining/jiyugaoka,自由が丘店,アクセス,"自由が丘駅徒歩3分
 　奥沢駅徒歩4分
-　九品仏駅徒歩6分",東急東横線「自由ヶ丘駅」南口から徒歩3分／東急目黒線「奥沢駅」から徒歩8分／東急大井町線「九品仏駅」から徒歩8分,不一致,アクセスを「東急東横線「自由ヶ丘駅」南口から徒歩3分／東急目黒線「奥沢駅」から徒歩8分／東急大井町線「九品仏駅」から徒歩8分」に直す,https://drtraining.jp/location/jiyugaoka/,2026-12-25,公式と違う：奥沢駅4分・九品仏駅6分,
+　九品仏駅徒歩6分",東急東横線「自由ヶ丘駅」南口から徒歩3分／東急目黒線「奥沢駅」から徒歩8分／東急大井町線「九品仏駅」から徒歩8分,不一致,アクセスを「東急東横線「自由ヶ丘駅」南口から徒歩3分/東急目黒線「奥沢駅」から徒歩8分/東急大井町線「九品仏駅」から徒歩8分」に直す,https://drtraining.jp/location/jiyugaoka/,2026-12-25,公式と違う：奥沢駅4分・九品仏駅6分,
 /gyms/drtraining/jiyugaoka,自由が丘店,営業時間,9:00~22:00,9:00〜22:00,一致,,https://drtraining.jp/location/jiyugaoka/,2026-12-25,,
 /gyms/drtraining/jiyugaoka,自由が丘店,定休日,（記載なし）,,公式に記載なし,,https://drtraining.jp/location/jiyugaoka/,2026-12-25,,
 /gyms/drtraining/jiyugaoka,自由が丘店,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円・4回・60分","ライフメイクプラン（定額） 4回 60分 39,600円（税込）",一致,,https://drtraining.jp/location/jiyugaoka/#price,2026-12-25,,
@@ -217,7 +217,7 @@
 /gyms/drtraining/kichijoji,吉祥寺店ANNEX店,レンタル,ウェア:有料・シューズ:レンタル不可・タオル:有料,ウェア上下500円・タオル大300円／小200円（税込）。シューズは不要（裸足でトレーニング）,一致,,https://drtraining.jp/location/kichijoji-annex/#price,2026-12-25,,
 /gyms/drtraining/meguro,目黒店,店舗名,目黒店,目黒店,一致,,https://drtraining.jp/location/meguro/,2026-12-25,,
 /gyms/drtraining/meguro,目黒店,住所,東京都品川区上大崎2丁目10-32 フラワープラザビル 2F,東京都品川区上大崎2丁目10−32 フラワープラザビル 2F,一致,,https://drtraining.jp/location/meguro/,2026-12-25,番地まで一致,
-/gyms/drtraining/meguro,目黒店,アクセス,目黒駅徒歩2分,JR山手線「目黒駅」東口から徒歩3分／東急目黒線・東京メトロ南北線・都営地下鉄三田線「目黒駅」東口／から徒歩3分,不一致,アクセスを「JR山手線「目黒駅」東口から徒歩3分／東急目黒線・東京メトロ南北線・都営地下鉄三田線「目黒駅」東口／から徒歩3分」に直す,https://drtraining.jp/location/meguro/,2026-12-25,公式と違う：目黒駅2分,
+/gyms/drtraining/meguro,目黒店,アクセス,目黒駅徒歩2分,JR山手線「目黒駅」東口から徒歩3分／東急目黒線・東京メトロ南北線・都営地下鉄三田線「目黒駅」東口／から徒歩3分,不一致,アクセスを「JR山手線「目黒駅」東口から徒歩3分/東急目黒線・東京メトロ南北線・都営地下鉄三田線「目黒駅」東口/から徒歩3分」に直す,https://drtraining.jp/location/meguro/,2026-12-25,公式と違う：目黒駅2分,
 /gyms/drtraining/meguro,目黒店,営業時間,9:00~22:00,9:00-22:00,一致,,https://drtraining.jp/location/meguro/,2026-12-25,,
 /gyms/drtraining/meguro,目黒店,定休日,（記載なし）,,公式に記載なし,,https://drtraining.jp/location/meguro/,2026-12-25,,
 /gyms/drtraining/meguro,目黒店,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円・4回・60分","ライフメイクプラン（定額） 4回 60分 39,600円（税込）",一致,,https://drtraining.jp/location/meguro/#price,2026-12-25,,
@@ -488,7 +488,7 @@ JR横須賀線 武蔵小杉駅 西口 徒歩5分
 /gyms/drtraining/yoyogi,代々木店,アクセス,"JR・都営大江戸線代々木駅 徒歩1分
 小田急線南新宿駅 徒歩6分
 JR新宿駅 徒歩8分
-東京メトロ副都心線北参道駅 徒歩8分",JR・都営大江戸線「代々木駅」西口から徒歩1分／小田急線「南新宿駅」から徒歩6分／東京メトロ副都心線「北参道駅」1番出口から徒歩8分,不一致,アクセスを「JR・都営大江戸線「代々木駅」西口から徒歩1分／小田急線「南新宿駅」から徒歩6分／東京メトロ副都心線「北参道駅」1番出口から徒歩8分」に直す,https://drtraining.jp/location/yoyogi/,2026-12-25,公式と違う：新宿駅8分,
+東京メトロ副都心線北参道駅 徒歩8分",JR・都営大江戸線「代々木駅」西口から徒歩1分／小田急線「南新宿駅」から徒歩6分／東京メトロ副都心線「北参道駅」1番出口から徒歩8分,不一致,アクセスを「JR・都営大江戸線「代々木駅」西口から徒歩1分/小田急線「南新宿駅」から徒歩6分/東京メトロ副都心線「北参道駅」1番出口から徒歩8分」に直す,https://drtraining.jp/location/yoyogi/,2026-12-25,公式と違う：新宿駅8分,
 /gyms/drtraining/yoyogi,代々木店,営業時間,9:00~22:00,9:00-22:00,一致,,https://drtraining.jp/location/yoyogi/,2026-12-25,,
 /gyms/drtraining/yoyogi,代々木店,定休日,（記載なし）,,公式に記載なし,,https://drtraining.jp/location/yoyogi/,2026-12-25,,
 /gyms/drtraining/yoyogi,代々木店,料金プラン,"ライフメイクプラン 月4回（60分）：39,600円・4回・60分","ライフメイクプラン（定額） 4回 60分 39,600円（税込）",一致,,https://drtraining.jp/location/yoyogi/#price,2026-12-25,,

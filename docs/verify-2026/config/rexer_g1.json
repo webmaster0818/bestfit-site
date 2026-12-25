@@ -1,0 +1,22 @@
+{
+ "brand": "rexer",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/rexer/106": "https://personal.rexer-group.com/store/tenroku",
+  "/gyms/rexer/akasaka": "https://personal.rexer-group.com/store/akasaka",
+  "/gyms/rexer/ashiya": "https://personal.rexer-group.com/store/ashiya-kurakuen",
+  "/gyms/rexer/gotanda": "https://personal.rexer-group.com/store/gotanda",
+  "/gyms/rexer/honmachi": "https://personal.rexer-group.com/store/honmachi",
+  "/gyms/rexer/nishimiya": "https://personal.rexer-group.com/store/nishinomiya",
+  "/gyms/rexer/umeda": "https://personal.rexer-group.com/store/umenaka"
+ },
+ "extra": [
+  "https://personal.rexer-group.com/",
+  "https://personal.rexer-group.com/store/",
+  "https://personal.rexer-group.com/plan",
+  "https://personal.rexer-group.com/faq",
+  "https://personal.rexer-group.com/about"
+ ],
+ "list_url": "https://personal.rexer-group.com/store/",
+ "note": "robots.txt は /wp-admin/ のみ不許可（2026-12-25確認）。/store/honmachi は一覧に無い（推定URL）"
+}

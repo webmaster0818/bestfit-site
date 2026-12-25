@@ -1,0 +1,13 @@
+{
+ "brand": "arisanfit",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/arisanfit/shibuya": "https://arisanfit.com/s-shibuya"
+ },
+ "extra": [
+  "https://arisanfit.com/",
+  "https://arisanfit.com/top/info"
+ ],
+ "list_url": "https://arisanfit.com/",
+ "note": "robots.txt は /wp-admin/ のみ不許可（2026-12-25確認）"
+}

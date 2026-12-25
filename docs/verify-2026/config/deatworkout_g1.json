@@ -1,0 +1,15 @@
+{
+ "brand": "deatworkout",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/deatworkout/umeda": "https://deatworkout.com/access/"
+ },
+ "extra": [
+  "https://deatworkout.com/",
+  "https://deatworkout.com/menu/",
+  "https://deatworkout.com/faq/",
+  "https://deatworkout.com/beginner/service/"
+ ],
+ "list_url": "https://deatworkout.com/",
+ "note": "robots.txt は /admin/ のみ不許可（2026-12-25確認）"
+}

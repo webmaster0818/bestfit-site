@@ -97,7 +97,8 @@
    "text": "事務手数料 1,000円→0円（現在キャンペーン中につき無料）",
    "src": "https://functional-trainig-nexus.com/menu/",
    "until": null
-  }
+  },
+  "plans_note": "コース受講者は最低2ヶ月の継続が必要"
  },
  "stores": {
   "/gyms/nexus/yokohama": {
@@ -106,7 +107,9 @@
    "address": "〒231‐0862 神奈川県横浜市中区山手町27-5 ベイステージ元町 507",
    "access": "JR根岸線・JR京浜東北線「石川町駅」南口より徒歩4分／みなとみらい線「元町・中華街駅」5番出口より徒歩10分",
    "hours": "7：00～23：00",
-   "closed": "不定休"
+   "closed": "不定休",
+   "src": "https://functional-trainig-nexus.com/access/",
+   "name_mismatch": true
   },
   "/gyms/nexus/akasaka": {
    "name": "赤坂店",
@@ -114,7 +117,8 @@
    "address": "〒107‐0052 東京都港区赤坂8-12-16 NOZY赤坂601",
    "access": "東京メトロ千代田線「赤坂駅」徒歩5分／「乃木坂駅」徒歩4分",
    "hours": "7：00～23：00",
-   "closed": "不定休"
+   "closed": "不定休",
+   "src": "https://functional-trainig-nexus.com/access/"
   }
  }
 }

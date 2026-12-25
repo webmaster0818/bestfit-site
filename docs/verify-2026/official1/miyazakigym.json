@@ -1,0 +1,4597 @@
+{
+ "brand": "miyazakigym",
+ "checked": "2026-12-25",
+ "list_url": "https://miyazaki-gym.jp/shop/",
+ "common": {},
+ "stores": {
+  "/gyms/miyazakigym/akasaka": {
+   "src": "https://miyazaki-gym.jp/shop/akasaka/",
+   "price_src": "https://miyazaki-gym.jp/shop/akasaka/",
+   "trial_src": "https://miyazaki-gym.jp/shop/akasaka/",
+   "name": "赤坂店",
+   "address": "東京都港区赤坂５丁目５−１５アカシヤビル202",
+   "access": "千代田線／■赤坂駅　徒歩3分／■乃木坂駅　徒歩8分／丸の内線、銀座線／■赤坂見附駅　徒歩15分／日比谷線／■六本木駅　徒歩11分／赤坂5丁目交番横。スギ薬局との間のビルにあります。／赤坂周辺の住宅地からですとどこからも通いやすい場所にあります。／階段で2階に上がった右のフロアになります。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/akasaka/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/gotanda": {
+   "src": "https://miyazaki-gym.jp/shop/gotanda/",
+   "price_src": "https://miyazaki-gym.jp/shop/gotanda/",
+   "trial_src": "https://miyazaki-gym.jp/shop/gotanda/",
+   "name": "五反田店",
+   "address": "東京都品川区西五反田２丁目１８−３グレイス五反田903",
+   "access": "■五反田駅 【JR山手線】徒歩3分 【地下鉄】A2出口徒歩1分／■目黒駅 徒歩12分／入り口の階段を上ってすぐにエレベーターがございます。／通りの横の入り口から入ると階段しか見つからないのでご注意下さい。／五反田駅から歩くとまいばすけっとの手前のビルになります。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/gotanda/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/gotanda2": {
+   "src": "https://miyazaki-gym.jp/shop/gotanda-2/",
+   "price_src": "https://miyazaki-gym.jp/shop/gotanda-2/",
+   "trial_src": "https://miyazaki-gym.jp/shop/gotanda-2/",
+   "name": "五反田ANNEX店",
+   "address": "東京都品川区西五反田２丁目５−１ イレブン五反田 502",
+   "access": "JR線／■五反田駅 徒歩2分／地下鉄A2出口徒歩1分／■目黒駅 徒歩12分／エレベーターが2階にあります。階段上って左に曲がった先の不動産屋の横にあります。／エレベーターで5階に上がってください。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/gotanda-2/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/hamadayama": {
+   "src": "https://miyazaki-gym.jp/shop/hamadayama/",
+   "price_src": "https://miyazaki-gym.jp/shop/hamadayama/",
+   "trial_src": "https://miyazaki-gym.jp/shop/hamadayama/",
+   "name": "浜田山店",
+   "address": "東京都杉並区浜田山２丁目１４−１４ ゲラン浜田山　地下1階",
+   "access": "井の頭線／■浜田山駅　徒歩4分／浜田山駅を出て右に商店街を進んでいき、駅の端にある踏切を渡ります。／3つ目の交差点を左に曲がり、次のT字路を右に曲がると右手側2件目にあります。／ジムは地下1階になります。／入口のオートロックを入って一番奥の階段を下りたところになります。／入って左手側は普通の住居になっているのでお気を付けください。／夜間は足元が少しくらいので十分ご注意下さい。／建物の入り口はオートロックですので、到着されたらインターフォンを鳴らしてください（オートロック００番と書いてありますが不具合が多い為使用せず、その左にある地下1階用のインターホンを押してください）",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/hamadayama/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/ichigaya": {
+   "src": "https://miyazaki-gym.jp/shop/ichigaya/",
+   "price_src": "https://miyazaki-gym.jp/shop/ichigaya/",
+   "trial_src": "https://miyazaki-gym.jp/shop/ichigaya/",
+   "name": "市ヶ谷店",
+   "address": "東京都千代田区四番町４−１３　 I・S四番町ビル3階",
+   "access": "■市ヶ谷駅／徒歩3分／■麹町駅／徒歩4分／■半蔵門駅／徒歩8分／■四ツ谷駅／徒歩9分／市ヶ谷と麹町の間の4番町。複数路線が使えて非常に便利な立地です。／JR市ヶ谷駅からは出口を出て右に進むと3分ほどになります。ナチュラルローソンが見えたらその先のビルになります。／ビルは入り口も少し小さく見落としやすいのでご注意ください。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/ichigaya/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/iidabashi": {
+   "src": "https://miyazaki-gym.jp/shop/iidabashi/",
+   "price_src": "https://miyazaki-gym.jp/shop/iidabashi/",
+   "trial_src": "https://miyazaki-gym.jp/shop/iidabashi/",
+   "name": "飯田橋店",
+   "address": "東京都千代田区飯田橋１丁目７−８ サンハイツ九段201号室",
+   "access": "JR総武線／■飯田橋駅　徒歩5分／東西線、大江戸線／■飯田橋駅　徒歩3分／半蔵門線／■九段下駅　徒歩6分／飯田橋駅から目白通りを九段下、靖国神社方面に歩いていきます。／JRからだと5分ほど、東西線や大江戸線のA５出口からですと3分ほどです。／九段下駅からですと6分ほどの立地にあります。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/iidabashi/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/ikebukuro": {
+   "src": "https://miyazaki-gym.jp/shop/ikebukuro/",
+   "price_src": "https://miyazaki-gym.jp/shop/ikebukuro/",
+   "trial_src": "https://miyazaki-gym.jp/shop/ikebukuro/",
+   "name": "池袋店",
+   "address": "東京都豊島区南池袋1-12-7　MIビル5階",
+   "access": "■池袋駅：東口　徒歩5分／池袋駅の東口を出て右に明治通りを進みます。／南の方に進む形になります。／左手側にジュンク堂を見ながらもう少し進むと、道路に囲まれて三角形になっている部分にビルがございます。／大通り沿いではなくビルの裏手が入り口なのでご注意下さい。／大通りの向かい側には武蔵野調理師専門学校があるのが目印です。／ビルの斜め裏にはグランドミレーニアという大きなマンションがあります。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/ikebukuro/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/jiyugaoka": {
+   "src": "https://miyazaki-gym.jp/shop/jiyugaoka/",
+   "price_src": "https://miyazaki-gym.jp/shop/jiyugaoka/",
+   "trial_src": "https://miyazaki-gym.jp/shop/jiyugaoka/",
+   "name": "自由が丘店",
+   "address": "東京都目黒区緑が丘2-24-20リバティヒル104",
+   "access": "東急東横線、大井町線／■自由が丘駅 徒歩4分／■緑ヶ丘駅　徒歩12分／自由が丘駅北口を出て自由が丘グリーンロードをヤマダ電機方面に歩いていきます。／資生堂パーラーを過ぎた先の路地を左に曲がり30秒ほど歩くとございます。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/jiyugaoka/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/kachidoki": {
+   "src": "https://miyazaki-gym.jp/shop/kachidoki/",
+   "price_src": "https://miyazaki-gym.jp/shop/kachidoki/",
+   "trial_src": "https://miyazaki-gym.jp/shop/kachidoki/",
+   "name": "勝どき店",
+   "address": "東京都中央区勝どき２丁目８−１２ 東京ビュック中銀 303",
+   "access": "■勝どき駅　徒歩1分／■月島駅　徒歩6分／勝どき駅A2a出口を出て交差点を渡らず左に曲がり2区画目です。／東京ビュックというホテルの3階部分にございます。／エントランスは階段を上り、ホテルの受付を正面に見て左手側にエレベーターがございます。／階段でもすぐです。／※勝どきは近隣2店舗あり、申し込みの際はこちらで空きのある店舗をご案内させていただきます。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/kachidoki/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/kagurazaka": {
+   "src": "https://miyazaki-gym.jp/shop/kagurazaka/",
+   "price_src": "https://miyazaki-gym.jp/shop/kagurazaka/",
+   "trial_src": "https://miyazaki-gym.jp/shop/kagurazaka/",
+   "name": "神楽坂店",
+   "address": "東京都新宿区新小川町９−７　第3服部ビルB棟202号室",
+   "access": "■飯田橋駅　C1出口　徒歩5分　JR線改札から徒歩8分／■神楽坂駅　徒歩8分／■牛込神楽坂駅　徒歩8分／神楽坂駅からは東、飯田橋からは西側の新宿新小川町にございます。／どちらからも歩いて通える場所となっております。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/kagurazaka/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/kasuga": {
+   "src": "https://miyazaki-gym.jp/shop/kasuga/",
+   "price_src": "https://miyazaki-gym.jp/shop/kasuga/",
+   "trial_src": "https://miyazaki-gym.jp/shop/kasuga/",
+   "name": "春日・後楽園店",
+   "address": "東京都文京区小石川２丁目２５−１０パークホームズ小石川103‐2",
+   "address_memo": "店舗ページの住所の下に「※マンション内ではなく、1階路面のテナントが並んでいる部分にあります。」",
+   "access": "都営三田線、都営大江戸線／■春日駅　徒歩５分／東京メトロ丸ノ内線、南北線／■後楽園駅　徒歩６分／春日駅や後楽園駅から近く電車でも通いやすい立地にあります。／落ち着いた小石川アドレスにあり、大規模なマンションの１階路面テナントなので場所も非常にわかりやすいかと思います。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/kasuga/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/kawasaki": {
+   "src": "https://miyazaki-gym.jp/shop/kawasaki/",
+   "price_src": "https://miyazaki-gym.jp/shop/kawasaki/",
+   "trial_src": "https://miyazaki-gym.jp/shop/kawasaki/",
+   "name": "川崎店",
+   "address": "神奈川県川崎市川崎区宮本町３－６　TOP川崎第3　101号室",
+   "access": "■JR川崎駅　徒歩7分／■京急川崎駅　徒歩4分／JR川崎駅北口から約7分ほどのところにある1階の路面店です。／大通りを歩くため、体感はあまり遠く感じないように思います。／京急川崎駅からは更に近く、電車で通いやすい立地になっています。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/kawasaki/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/kichijoji": {
+   "src": "https://miyazaki-gym.jp/shop/kichijozi/",
+   "price_src": "https://miyazaki-gym.jp/shop/kichijozi/",
+   "trial_src": "https://miyazaki-gym.jp/shop/kichijozi/",
+   "name": "吉祥寺店",
+   "address": "東京都武蔵野市吉祥寺本町１丁目１１ー３０サンロードプラザ ダイアパレス吉祥寺407号室",
+   "access": "吉祥寺駅北口を出て、正面の吉祥寺サンロード商店街の中を進みます。／2分ほど歩くと道路があり、渡らずにすぐ左の建物の407号室がMIYAZAKI GYM吉祥寺店です。角にあるので非常に分かりやすいと思います。／3階にはネットカフェの快活CLUBが入っています。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/kichijozi/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/meguro": {
+   "src": "https://miyazaki-gym.jp/shop/meguro/",
+   "price_src": "https://miyazaki-gym.jp/shop/meguro/",
+   "trial_src": "https://miyazaki-gym.jp/shop/meguro/",
+   "name": "目黒店",
+   "address": "東京都目黒区目黒１丁目４−８ニュー目黒ビル7階B号室",
+   "access": "山手線／■目黒駅　徒歩2分／山手線西口を出て目の前の交差点を渡り、坂を下ります。／２分ほど歩くと右手にございます。新目黒東急ビルの2つ隣です。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/meguro/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/mejiro": {
+   "src": "https://miyazaki-gym.jp/shop/mejiro/",
+   "price_src": "https://miyazaki-gym.jp/shop/mejiro/",
+   "trial_src": "https://miyazaki-gym.jp/shop/mejiro/",
+   "name": "目白店",
+   "address": "東京都豊島区目白３丁目５−１２目白コアビル5階A室",
+   "access": "JR線／■目白駅　徒歩2分／目白駅を出て左に曲がり、目白通りをまっすぐ進みます。／3分ほど歩くと1階が歯医者さんのビルがございます。同じビルにタイ料理やピラティスのお店が入っています。／ケンタッキーまで進んでしまうと行き過ぎです。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/mejiro/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/musako": {
+   "src": "https://miyazaki-gym.jp/shop/kosugi/",
+   "price_src": "https://miyazaki-gym.jp/shop/kosugi/",
+   "trial_src": "https://miyazaki-gym.jp/shop/kosugi/",
+   "name": "武蔵小杉店",
+   "address": "神奈川県川崎市中原区新丸子東2-909-10",
+   "access": "■武蔵小杉駅：北口 徒歩3分／JR南武線、JR横須賀線、JR湘南新宿ライン／東急東横線、東急目黒線／■新丸子駅：東口 徒歩3分／東急東横線、東急目黒線／※戸建ての建物の一部（奥側の入り口）がMIYAZAKI GYMとなっています。 来店の際はご予約時に伝える担当トレーナーまでお電話下さい。／※武蔵小杉は近隣2店舗あり、申し込みの際はこちらで空きのある店舗をご案内させていただきます。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/kosugi/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/nakano": {
+   "src": "https://miyazaki-gym.jp/shop/nakano/",
+   "price_src": "https://miyazaki-gym.jp/shop/nakano/",
+   "trial_src": "https://miyazaki-gym.jp/shop/nakano/",
+   "name": "中野店",
+   "address": "東京都中野区中野５丁目３２−１１　シティプラザ中野205号室",
+   "access": "中野駅北口を出て、すぐ右の線路沿いの道を進みます。／駅からは1分程度になります。／1階に中華料理屋の入っているビルの2階になります。／ビルが少し古いですが、中は綺麗に作り直しているのでご安心ください。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/nakano/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/nedu": {
+   "src": "https://miyazaki-gym.jp/shop/nezu/",
+   "price_src": "https://miyazaki-gym.jp/shop/nezu/",
+   "trial_src": "https://miyazaki-gym.jp/shop/nezu/",
+   "name": "根津店",
+   "address": "東京都文京区根津２丁目３６−１３スカイハイツ八重垣102",
+   "access": "千代田線／■根津駅　徒歩4分／■千駄木駅　徒歩8分／南北線／■東大前駅　徒歩9分／不忍通りの根津神社前交差点の信号を藍染大通りに入ってすぐのところにあります。／根津駅からも近く、路面にあるので分かりやすいです。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/nezu/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/ningyocho": {
+   "src": "https://miyazaki-gym.jp/shop/ningyoutyou/",
+   "price_src": "https://miyazaki-gym.jp/shop/ningyoutyou/",
+   "trial_src": "https://miyazaki-gym.jp/shop/ningyoutyou/",
+   "name": "人形町店",
+   "address": "東京都中央区日本橋人形町2丁目24-24 日本橋澤井ビル 2階",
+   "access": "人形町駅A3出口を出て右に進みます。2つ目の交差点を右折し、そこから2つ先の交差点を左に曲がると、右手側のビルです。1階に「海鮮居酒屋 うおっこ」の看板が出ているのが目印です。／浜町駅から徒歩7分、水天宮前駅から徒歩6分でもお越しいただけます。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "access_memo": "ページのタイトルは「人形町駅徒歩3分」。店舗情報のアクセス欄には人形町駅の徒歩分数の記載が 7分",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/ningyoutyou/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/nishimagome": {
+   "src": "https://miyazaki-gym.jp/shop/nishimagome/",
+   "price_src": "https://miyazaki-gym.jp/shop/nishimagome/",
+   "trial_src": "https://miyazaki-gym.jp/shop/nishimagome/",
+   "name": "西馬込店",
+   "address": "東京都大田区西馬込２丁目２０−５　グローイングビル202",
+   "access": "都営浅草線　西馬込駅から徒歩３０秒。／南口を出て大通りを渡った先にあるビルです。／１階がローソン、２階に歯医者さんが入っているビルの２階です。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/nishimagome/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/ogikubo": {
+   "src": "https://miyazaki-gym.jp/shop/nishiogi/",
+   "price_src": "https://miyazaki-gym.jp/shop/nishiogi/",
+   "trial_src": "https://miyazaki-gym.jp/shop/nishiogi/",
+   "name": "西荻窪店",
+   "address": "東京都杉並区西荻南３丁目８−９畠中ビル5階",
+   "access": "総武線／■西荻窪駅　徒歩30秒／西荻窪駅南口を出てすぐの場所にございます。／商店街のアーケードの中ではなく、一つ隣の通りになります。／4階もパーソナルジムが入っているので間違えないようご注意ください。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/nishiogi/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/oimachi": {
+   "src": "https://miyazaki-gym.jp/shop/ooimachi/",
+   "price_src": "https://miyazaki-gym.jp/shop/ooimachi/",
+   "trial_src": "https://miyazaki-gym.jp/shop/ooimachi/",
+   "name": "大井町店",
+   "address": "東京都品川区東大井5-7‐3ラビアンナメキ101",
+   "access": "■JR・大井町線／大井町駅　徒歩4分／JR大井町駅東口を出て左手に進みます。商店街の中を進む形です。／ゼームス坂上の信号を超え、3つ目の細い路地を左に入り、少し進んだ突き当りを右に曲がるとございます。／建物向かいは品川区立品川保育園があります。／1階の路面にございます。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/ooimachi/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/oosaki": {
+   "src": "https://miyazaki-gym.jp/shop/oosaki/",
+   "price_src": "https://miyazaki-gym.jp/shop/oosaki/",
+   "trial_src": "https://miyazaki-gym.jp/shop/oosaki/",
+   "name": "大崎店",
+   "address": "東京都品川区大崎１丁目２０−８ ＩＮＯビル707",
+   "access": "JR山手線／■大崎駅　徒歩1分／ゲートシティ大崎の向かい、山手通り沿いにあります。／駅から近く、新東口を出て1分ほどです。買い物のついでにも通いやすい立地です。／エニタイムフィットネスが2階に入っているビルの7階になります。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/oosaki/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/otsuka": {
+   "src": "https://miyazaki-gym.jp/shop/otuka/",
+   "price_src": "https://miyazaki-gym.jp/shop/otuka/",
+   "trial_src": "https://miyazaki-gym.jp/shop/otuka/",
+   "name": "大塚店",
+   "address": "東京都豊島区北大塚2‐12‐3ドルミ大塚801",
+   "access": "■JR大塚駅　徒歩1分／大塚駅の北口を出て、斜め前の繁華街に入るとすぐです。／隣がカラオケで1階はラーメン屋さんが入っているビルになります。／※ビルが少し古く、エントランスも暗めなので心配かもしれませんが、店内は綺麗にしているのでご安心ください。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/otuka/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/sangenchaya": {
+   "src": "https://miyazaki-gym.jp/shop/sancha/",
+   "price_src": "https://miyazaki-gym.jp/shop/sancha/",
+   "trial_src": "https://miyazaki-gym.jp/shop/sancha/",
+   "name": "三軒茶屋店",
+   "address": "東京都世田谷区太子堂４丁目４−２ラウスパレス三軒茶屋301",
+   "access": "田園都市線／■三軒茶屋駅　徒歩3分／世田谷通り沿いにございます。／三軒茶屋駅からは北口Aまたは三茶パティオのA側の出口から出ます。／キャロットタワーがある方向です。／3分ほど歩くとございます。／マンションタイプでエレベーターで3階に上がると右手にMIYAZAKI GYM三軒茶屋店のプレートが貼ってあるドアがございます。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/sancha/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/shibuya": {
+   "src": "https://miyazaki-gym.jp/shop/shibuya/",
+   "price_src": "https://miyazaki-gym.jp/shop/shibuya/",
+   "trial_src": "https://miyazaki-gym.jp/shop/shibuya/",
+   "name": "渋谷店",
+   "address": "東京都渋谷区渋谷1-1-10 ニューハイツ青山1003",
+   "access": "■渋谷駅／【JR】東口・宮益坂口　徒歩7分／【地下鉄】12番出口　徒歩5分／■表参道駅／B2出口　徒歩7分／青山通りに面したビルの最上階にあります。1階は山田帽子店です。／※入り口が通り沿いではなく横に入ったところにあるのでご注意ください。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/shibuya/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/shinjuku": {
+   "src": "https://miyazaki-gym.jp/shop/shinjuku/",
+   "price_src": "https://miyazaki-gym.jp/shop/shinjuku/",
+   "trial_src": "https://miyazaki-gym.jp/shop/shinjuku/",
+   "name": "新宿店",
+   "address": "東京都新宿区西新宿7-8-11　中川ビル4-B",
+   "access": "都営大江戸線新宿西口駅：徒歩2分／JR新宿駅：徒歩5分",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/shinjuku/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/shinjuku2": {
+   "src": "https://miyazaki-gym.jp/shop/shinjuku2/",
+   "price_src": "https://miyazaki-gym.jp/shop/shinjuku2/",
+   "trial_src": "https://miyazaki-gym.jp/shop/shinjuku2/",
+   "name": "新宿ANNEX店",
+   "address": "東京都新宿区西新宿７丁目１−７新宿ダイカンプラザA館501",
+   "access": "山手線／■新宿駅　徒歩3分／大江戸線／■新宿西口駅　徒歩1分／新宿駅西口から小滝橋通りを真っすぐ進み、青梅街道と交差する大ガード下の大きな交差点を渡るとすぐです。／小規模な店舗や事務所が多数入っているビルになります。／新宿1号店からも徒歩2分程度になります。／※お申込みの際は「新宿店」での申し込みで大丈夫です。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/shinjuku2/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/shintomi": {
+   "src": "https://miyazaki-gym.jp/shop/sintomi/",
+   "price_src": "https://miyazaki-gym.jp/shop/sintomi/",
+   "trial_src": "https://miyazaki-gym.jp/shop/sintomi/",
+   "name": "新富町店",
+   "address": "東京都中央区湊3丁目4-8　サットンプレイス102",
+   "access": "■新富町駅　徒歩3分／■八丁堀駅　徒歩8分／■築地駅　徒歩10分／■月島駅　徒歩12分／■東銀座駅　徒歩15分／佃大橋の入り口付近の向かって左側にあります。／新富町が近いですが周辺の徒歩圏内に多くの駅があるエリアなので、色々なところから通いやすい立地になっています。／新富町駅からですと、5番または7番出口を出てまっすぐ3分ほど歩くとございます。／まいばすけっとまで進んでしまうと行き過ぎです。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/sintomi/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/whitegold": {
+   "src": "https://miyazaki-gym.jp/shop/shirokanetakanawa/",
+   "price_src": "https://miyazaki-gym.jp/shop/shirokanetakanawa/",
+   "trial_src": "https://miyazaki-gym.jp/shop/shirokanetakanawa/",
+   "name": "白金高輪店",
+   "address": "東京都港区高輪１丁目２−１６ フラットウェル高輪 ３－D",
+   "access": "東京メトロ南北線・都営三田線／■白金高輪駅　徒歩１分／白金高輪駅すぐの場所にございます。／大通りを挟んで向かいにプラチナタワーやクイーンズ伊勢丹などがございます。／1階は自転車屋さんがあるビルになります。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/shirokanetakanawa/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/yoga": {
+   "src": "https://miyazaki-gym.jp/shop/youga/",
+   "price_src": "https://miyazaki-gym.jp/shop/youga/",
+   "trial_src": "https://miyazaki-gym.jp/shop/youga/",
+   "name": "用賀店",
+   "address": "東京都世田谷区用賀２丁目３９−１７ 用賀駅ビルマンション 405号室",
+   "access": "田園都市線／■用賀駅　徒歩30秒／用賀駅東口の上にあるビルです。／東口を出て右手にあるファミリーマートの向かい辺りにエレベーターの入り口があります。／駅から非常に近いので通いやすい立地です。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/youga/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/yokohama": {
+   "src": "https://miyazaki-gym.jp/shop/yokohama/",
+   "price_src": "https://miyazaki-gym.jp/shop/yokohama/",
+   "trial_src": "https://miyazaki-gym.jp/shop/yokohama/",
+   "name": "横浜店",
+   "address": "神奈川県横浜市神奈川区鶴屋町2丁目 9-7 グローリア初穂横浜504",
+   "access": "横浜駅きた西口を出てすぐ右手側にある鶴屋橋を渡り、2分ほど歩くと環状1号線があり、鶴屋町2丁目の信号があります。／渡って30秒ほど歩くとT字路にあたるので、その右側に建物がございます。／入口はオートロックになっているため、エントランスで504を押してください。室内からスタッフが開錠いたします。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/yokohama/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  },
+  "/gyms/miyazakigym/yoyogi": {
+   "src": "https://miyazaki-gym.jp/shop/yoyogi/",
+   "price_src": "https://miyazaki-gym.jp/shop/yoyogi/",
+   "trial_src": "https://miyazaki-gym.jp/shop/yoyogi/",
+   "name": "代々木店",
+   "address": "東京都渋谷区代々木３丁目４６−１６小野木ビル608",
+   "access": "■代々木駅／徒歩7分／■参宮橋駅／東口　徒歩6分／■南新宿駅／徒歩7分／JR代々木駅西口を出て参宮橋方面にまっすぐ歩きます。／小田急線を下からくぐった先の坂の途中に／参宮橋、南新宿駅からもすぐです。",
+   "hours": "7:00 ～ 23:00",
+   "hours_memo": "特定商取引法に基づく表記：「営業時間の目安は 7:00～23:00（店舗により異なる場合あり）。」",
+   "closed": "無し",
+   "plans": [
+    {
+     "label": "月額プラン 60分 月2回 18,700円（税込・1回あたり9,350円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 18700,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月4回 35,200円（税込・1回あたり8,800円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 35200,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月8回 66,000円（税込・1回あたり8,250円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 66000,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 60分 月12回 92,400円（税込・1回あたり7,700円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 92400,
+     "src": "https://miyazaki-gym.jp/plan/"
+    },
+    {
+     "label": "月額プラン 30分 月4回 デイプラン 15,400円（税込・1回あたり3,850円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 15400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」　デイプランは「平日の日中を中心にご利用いただく30分のプラン」"
+    },
+    {
+     "label": "月額プラン 30分 月4回 19,800円（税込・1回あたり4,950円）",
+     "count": 4,
+     "minutes": 30,
+     "price": 19800,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "月額プラン 30分 月8回 37,400円（税込・1回あたり4,675円）",
+     "count": 8,
+     "minutes": 30,
+     "price": 37400,
+     "src": "https://miyazaki-gym.jp/plan/",
+     "memo": "公式：「30分プランに対応していない店舗もございます。詳しくはお問い合わせください。」"
+    },
+    {
+     "label": "回数券 10回 99,000円（税込）",
+     "count": 10,
+     "minutes": null,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載（料金ページには「回数券・90分のプランもあります。体験時にご案内します。」）"
+    },
+    {
+     "label": "月額プラン準備中の店舗：回数券 8回 70,400円（税込・1回8,800円・有効期限6か月）",
+     "count": 8,
+     "minutes": null,
+     "price": 70400,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "料金ページ・店舗ページ：「※月額プラン準備中の店舗では、8回70,400円（1回8,800円・有効期限6か月）の回数券でご案内します。」どの店舗が準備中かの記載なし"
+    },
+    {
+     "label": "90分 月2回 28,050円（税込）",
+     "count": 2,
+     "minutes": 90,
+     "price": 28050,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月4回 52,800円（税込）",
+     "count": 4,
+     "minutes": 90,
+     "price": 52800,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月8回 99,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 99000,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    },
+    {
+     "label": "90分 月12回 138,600円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 138600,
+     "src": "https://miyazaki-gym.jp/tokusyoho/",
+     "memo": "特定商取引法に基づく表記に記載"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。体験当日のご入会で0円（後日のご入会は33,000円（税込））",
+    "prices": [
+     33000,
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/plan/"
+   },
+   "trial": {
+    "text": "体験レッスン（60〜90分・お一人様1回）0円。カウンセリングを含みます。2回目以降は5,500円（税込）です。",
+    "prices": [
+     0
+    ],
+    "src": "https://miyazaki-gym.jp/shop/yoyogi/"
+   },
+   "payment": {
+    "text": "クレジットカード／銀行振込／分割払い（提携信販会社）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ],
+    "src": "https://miyazaki-gym.jp/tokusyoho/",
+    "memo": "よくある質問：「お支払いは8回分ずつも可能です。信販会社の分割払いをご希望の場合は、体験時にご相談ください。」"
+   },
+   "rental": null
+  }
+ }
+}

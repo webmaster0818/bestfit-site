@@ -87,6 +87,24 @@ def name_fix(ours, off):
     m = re.search(r"([^\s　A-Za-z0-9＋+&\-|｜/／]+(?:本店|店))$", o2)
     if m and m.group(1) not in ("店", "本店"): return f"店名を「{m.group(1)}」に直す" + ("（ジム名と重ねない）" if m.group(1) != o2 else "")
     return "店名の欄を空にして、ジム名だけを表示する（公式に店名の記載なし）"
+def stale_campaign(cp, today):
+    """季節・年月が過ぎたキャンペーンの理由を返す（tomomi-2 1585969230166233242：HIGHNESS「2026春」など）。過ぎていなければ ""。"""
+    t = nf(cp.get("text", "")); u = nf(str(cp.get("until") or "")); Y, M, Dd = (int(x) for x in today.split("-"))
+    m = re.search(r"(20\d\d)[-/年.](\d{1,2})(?:[-/月.](\d{1,2}))?", u) or re.search(r"(20\d\d)[-/年.](\d{1,2})[-/月.](\d{1,2})日?まで", t)
+    if m:
+        y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3) or 31)
+        if (y, mo, d) < (Y, M, Dd): return f"期限（{m.group(0)}）を過ぎている"
+    m = re.search(r"(?<![\d/])(\d{1,2})/(\d{1,2})(?:まで|迄|$)", u + " " + t)
+    if m and not re.search(r"20\d\d", u) and (int(m.group(1)), int(m.group(2))) < (M, Dd) and int(m.group(1)) >= M - 6: return f"期限（{m.group(0)}）を過ぎている"
+    ys = [int(y) for y in re.findall(r"(20\d\d)", t)]
+    if ys and max(ys) < Y: return f"{max(ys)}年のキャンペーン"
+    END = [("春", 5), ("GW", 5), ("ゴールデンウィーク", 5), ("夏", 8), ("お盆", 8), ("秋", 11), ("ハロウィン", 10), ("BLACK ?FRIDAY", 11), ("ブラックフライデー", 11)]
+    for w, e in END:
+        if re.search(w, t, re.I) and (str(Y) in t or not ys) and e < M and not re.search(r"新春", t) if w == "春" else re.search(w, t, re.I) and (str(Y) in t or not ys) and e < M:
+            return f"「{w.replace(' ?', ' ')}」のキャンペーン（{Y}年{M}月の時点で時期が過ぎている）"
+    for mm in re.findall(r"(?<!\d)(\d{1,2})月(?:限定|末まで|中|のキャンペーン|キャンペーン)", t):
+        if int(mm) < M and int(mm) >= M - 6 and not re.search(str(Y + 1), t): return f"{mm}月のキャンペーン（時期が過ぎている）"
+    return ""
 DOW = "月火水木金土日祝"
 def closed_days(s):
     s = nf(s)
@@ -241,7 +259,8 @@ def run(brand):
             _cp = [q for q in plans if re.search(CAMP_RE, q.get("label", ""))]
             plans = [q for q in plans if not re.search(CAMP_RE, q.get("label", ""))]
             for q in _cp:
-                add(p, "キャンペーン（条件つき料金）", "", q["label"], "当サイト未掲載", "料金表には入れない。載せるならキャンペーン欄に条件と一緒に書く", q.get("src", psrc), ("モニター・学生限定・初回限定・期間限定・人数限定などの条件つき価格　" + (q.get("memo") or "")).strip(), q.get("until", ""))
+                _stq = stale_campaign({"text": q["label"], "until": q.get("until")}, D)
+                add(p, "キャンペーン（条件つき料金）", "", q["label"], "当サイト未掲載", f"載せない（{_stq}）" if _stq else "料金表には入れない。載せるならキャンペーン欄に条件と一緒に書く", q.get("src", psrc), ("モニター・学生限定・初回限定・期間限定・人数限定などの条件つき価格　" + (q.get("memo") or "")).strip(), q.get("until", ""))
         # 受付状況など、公開時に載せる公式のお知らせ
         if o.get("notice"):
             add(p, "受付状況（公開時に載せる）", "", o["notice"]["text"], "当サイト未掲載", "載せる：" + short_text(o["notice"]["text"]) + f"（{D}確認）", o["notice"].get("src", src), "利用者に大事な情報")
@@ -271,7 +290,7 @@ def run(brand):
             if rest: add(p, "料金プラン（当サイト未掲載）", "", "／".join(q["label"] for q in rest), "当サイト未掲載", "", _ps(rest), _img)
             if rest or any(r[0] == p and r[2] == "料金プラン" and r[5] == "不一致" for r in rows):
                 full = [q["label"] for q in plans if not q.get("exclude")]
-                add(p, "料金表（載せ直し案）", "", "／".join(full), "修正案", "店舗ページの料金表を公式の表に合わせて丸ごと載せ直す：" + "／".join(full), _ps([q for q in plans if not q.get("exclude")]), "ストレッチのみ・法人向け・物販・オプションは除外" + ("。" + C.get("plans_unlisted") if C.get("plans_unlisted") else "") + ("。" + _img if _img else ""))
+                add(p, "料金表（載せ直し案）", "", "／".join(full), "修正案", "店舗ページの料金表を公式の表に合わせて丸ごと載せ直す：" + "／".join(full) + (("。料金表に添える：" + o.get("plans_note", C.get("plans_note"))) if o.get("plans_note", C.get("plans_note")) else ""), _ps([q for q in plans if not q.get("exclude")]), "ストレッチのみ・法人向け・物販・オプションは除外" + ("。" + C.get("plans_unlisted") if C.get("plans_unlisted") else "") + ("。" + _img if _img else ""))
         # 入会金
         fee = o.get("fee", C.get("fee"))
         uf = sorted({pl.get("membershipFee") for pl in v.get("pricePlans") or [] if pl.get("membershipFee") is not None})
@@ -324,7 +343,19 @@ def run(brand):
             else: add(p, "レンタル", us, rn["text"], "一致" if not bad else "不一致", "" if not bad else "レンタルを公式どおり（" + "・".join(f"{k}:{rn['items'][k]}" for k in bad) + "）に直す。条件：" + short_text(rn["text"]), rn.get("src", psrc))
         # キャンペーン
         cp = o.get("campaign", C.get("campaign"))
-        if cp: add(p, "キャンペーン", "", cp["text"], "当サイト未掲載", "通常価格を主にし、「" + short_text(cp["text"]) + f"（{D}確認・" + (cp.get("until") or "期限の記載なし") + "）」を添える。期限を過ぎていたら載せない", cp.get("src", psrc), "", cp.get("until") or "期限の記載なし")
+        _st = stale_campaign(cp, D) if cp else ""
+        if cp and _st: add(p, "キャンペーン", "", cp["text"], "当サイト未掲載", f"載せない（{_st}）", cp.get("src", psrc), "季節・年月が過ぎたキャンペーンは載せない（tomomi-2 1585969230166233242）", cp.get("until") or "期限の記載なし")
+        elif cp and (_sd := re.search(r"(20\d\d)[-/年.](\d{1,2})[-/月.](\d{1,2})日?(?:\([^)]*\))?\s*[〜~～]", nf(cp["text"]))) and tuple(int(x) for x in _sd.groups()) > tuple(int(x) for x in D.split("-")):
+            add(p, "キャンペーン", "", cp["text"], "当サイト未掲載", f"まだ始まっていない（{_sd.group(1)}/{_sd.group(2)}/{_sd.group(3)}〜）。始まってから載せる", cp.get("src", psrc), "", cp.get("until") or "期限の記載なし")
+        elif cp: add(p, "キャンペーン", "", cp["text"], "当サイト未掲載", "通常価格を主にし、「" + short_text(cp["text"]) + f"（{D}確認・" + (cp.get("until") or "期限の記載なし") + "）」を添える。期限を過ぎていたら載せない", cp.get("src", psrc), "", cp.get("until") or "期限の記載なし")
+        # 住所を公式のものに更新する店は、判定が「一致」でもアクセスを公式の内容に丸ごと差し替える。公式に無ければ空欄（tomomi-2 1585969230166233242・①〜③共通）
+        if any(r[0] == p and r[2] == "住所" and r[6].startswith("公式の住所に更新") for r in rows):
+            _oc = o.get("access", "")
+            for r in rows:
+                if r[0] == p and r[2] == "アクセス":
+                    r[4] = _oc; r[5] = "不一致"
+                    r[6] = f"アクセスを公式の内容に丸ごと差し替える：{short_where(_oc)}" if _oc else "アクセスの欄を空にする（公式にアクセスの記載なし）"
+                    r[9] = ("住所を公式のものに更新するため、前の場所のアクセスを残さない　" + r[9]).strip()
         mine = [r for r in rows if r[0] == p]
         nm = sum(r[5] == "不一致" for r in mine)
         if o.get("hold"): hold.append(o["hold"])

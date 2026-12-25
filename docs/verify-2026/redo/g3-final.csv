@@ -1,0 +1,111 @@
+﻿バッチ,ブランド,店舗URL,店舗名,分類,理由・要点,不一致の項目
+batch3,blueoceangym,/gyms/blueoceangym/sannomiya,神戸三宮店,閉店（公式で確認）,公式トップのお知らせに「当店舗は【2026年11月30日（月）】をもちまして閉店いたしました」（2026-12-25確認）。店舗一覧・メニューにも神戸三宮店が無い（サイト名の【…神戸三宮】だけ残る）,店舗の状態
+batch5,studiobalance,/gyms/studiobalance/tenma,天満店,閉店（公式で確認）,公式のお知らせ「谷町四丁目・寺田町にスタジオを移転しました！」（2025.11.14、https://sss-balance.com/relocation/）に「2025年5月末までは天満エリアで営業しておりましたが、8月以降は２ヶ所のエリアで営業再開」とあり、当サイトの天満店（北区池田町9-7 3階）は営業終了。公式のアクセスには別住所の「天満店（準備中）大阪市北区天神橋4-7-11 KAISEI HIGASHI UMEDA（6F）」があるが準備中（2026-12-25確認）。新しい天満店の開業後に別店舗として載せ直すかは判断待ち,店舗の状態
+batch2,alesco,/gyms/alesco/hisayaoodori,久屋大通店,閉店・移転の疑い,久屋大通店は会社概要（/outline/）の店舗欄にだけ載り、トップの店舗一覧・申込フォームの選択肢に無い（2026-12-25確認）,店舗の状態
+batch3,bosty,/gyms/bosty/omiya,大宮スタジオ,閉店・移転の疑い,公式の店舗一覧（/store/）とトップの体験導線（六本木・恵比寿・銀座）に大宮スタジオが無い。保存した公式ページに「大宮」の文字なし。閉店の告知も見当たらない（2026-12-25確認）,店舗の状態
+batch3,brillio,/gyms/brillio/urawa,浦和店,閉店・移転の疑い,公式トップ・/plan の店舗一覧（西川口店・川口店・大宮店・所沢店・南浦和店）とメニューに浦和店が無い。当サイトの住所（東仲町25-11）も公式サイト内に無い。閉店の告知は保存したページに無い（2026-12-25確認）,店舗の状態
+batch3,chancegym,/gyms/chancegym/gotanda,五反田店,閉店・移転の疑い,公式の各店舗ページのメニュー「店舗一覧」（中目黒店・新宿店・心斎橋店）に五反田店が無い。保存したページに五反田の記載なし。閉店の告知は未確認（2026-12-25確認）,店舗の状態
+batch3,chicken,/gyms/chicken/machida,町田店,閉店・移転の疑い,公式サイト（chicken-gym.jp・1ページのみ）の店舗一覧は池袋店だけで、町田店の記載が無い。閉店の告知も無い（2026-12-25確認）,店舗の状態
+batch3,chicken,/gyms/chicken/okayama,岡山店,閉店・移転の疑い,公式サイト（chicken-gym.jp・1ページのみ）の店舗一覧は池袋店だけで、岡山店の記載が無い。閉店の告知も無い（2026-12-25確認）,店舗の状態
+batch3,chicken,/gyms/chicken/shinsaibashi,心斎橋店,閉店・移転の疑い,公式サイト（chicken-gym.jp・1ページのみ）の店舗一覧は池袋店だけで、心斎橋店の記載が無い。閉店の告知も無い（2026-12-25確認）,店舗の状態
+batch4,daction,/gyms/daction/omotesando,表参道店,閉店・移転の疑い,公式サイトは整体サロンのみで、トップ・メニューにパーソナルジム／パーソナルトレーニングの記載なし。以前のジム案内ページ d-action.co/studio/ は404（2026-12-25確認）。ジムの閉鎖・業態変更の疑い,店舗の状態
+batch4,globalfitness,/gyms/globalfitness/shibuya,渋谷店,閉店・移転の疑い,公式サイトの店舗案内に渋谷店が無い（2026-12-25確認）。松濤1-28-6 VORT渋谷松濤RESIDENCE 201 は会社概要の所在地・個人情報の問い合わせ先として載るのみで、店舗としての案内（営業時間・アクセス）は無い。サイトのタイトルには「銀座・渋谷松濤のプライベートジム」とある。閉店の告知は保存したページに無い,店舗の状態
+batch2,kbt,/gyms/kbt/yurakucho,有楽町ルミネ店,閉店・移転の疑い,公式の店舗一覧（/shop/・トップ・コース一覧のStore欄）に有楽町ルミネ店が無い（2026-12-25確認）。閉店の告知は保存したページに無い,店舗の状態
+batch4,leading,/gyms/leading/nerima,練馬店,閉店・移転の疑い,公式の店舗一覧（/location/・全ページ共通のメニュー・フッター）は大泉学園店・石神井公園店の2店のみ。当サイトの練馬店（練馬1-20-3 Nビル301）は公式の保存ページのどこにも無い（閉店の告知も見当たらない。2026-12-25確認）,店舗の状態
+batch4,lim,/gyms/lim/ebisu,恵比寿店,閉店・移転の疑い,公式の店舗一覧（/studio/）は心斎橋店1店のみ（全ページ共通メニューも「心斎橋本店」のみ）。当サイトの恵比寿店（恵比寿4-11-8）は公式の保存ページのどこにも無い（閉店の告知も見当たらない。2026-12-25確認）,店舗の状態
+batch4,lim,/gyms/lim/umeda,大阪梅田店,閉店・移転の疑い,公式の店舗一覧（/studio/）は心斎橋店1店のみ（全ページ共通メニューも「心斎橋本店」のみ）。当サイトの大阪梅田店（西天満4-15-18）は公式の保存ページのどこにも無い（閉店の告知も見当たらない。2026-12-25確認）,店舗の状態
+batch3,limit,/gyms/limit/shirokane,白金高輪店,閉店・移転の疑い,公式トップのメニュー・お問い合わせの店舗選択（目黒店・目黒アネックス店・武蔵小山店・府中店）に白金高輪店が無い。当サイトの住所（港区白金3-9-8 鈴木ビル202）は公式の4店舗ページのどれにも無い（目黒ANNEX店は上大崎2-13-1 グリーンビュー白金401）。閉店の告知は保存したページに無い（2026-12-25確認）,店舗の状態
+batch4,peachgym,/gyms/peachgym/azabujuban,麻布十番店,閉店・移転の疑い,公式の店舗一覧（/stores/）に麻布十番店が無い（2026-12-25確認）。旧店舗ページ https://peach-gym.com/stores/azabujuban/ は https://the-personal-gym.com/studio/azabujuban-annex/ へ301転送され、転送先は別ブランド「THE PERSONAL GYM 麻布十番店ANNEX」（住所は当サイトと同じ 港区麻布十番3-2-7 リゾーム麻布十番201）。peach-gym.com/azabu-juban-gym/ は周辺ジムの紹介記事,店舗の状態
+batch2,rprecious,/gyms/rprecious/kawaguchi,川口店,閉店・移転の疑い,公式トップの店舗情報・STUDIO LIST（氷川参道本店・大宮西口店・浦和店・川越クレアモール店・熊谷店・春日部店・所沢店・前橋店・宇都宮店）に川口店が無い（2026-12-25確認）。トップの予約フォームの一つに「川口店」の選択肢だけが残る,店舗の状態
+batch2,rprecious,/gyms/rprecious/takasaki,高崎店,閉店・移転の疑い,公式トップの店舗情報・STUDIO LIST（氷川参道本店・大宮西口店・浦和店・川越クレアモール店・熊谷店・春日部店・所沢店・前橋店・宇都宮店）に高崎店が無い（2026-12-25確認）,店舗の状態
+batch4,afford,/gyms/afford/takaido,高井戸店,確認できない,公式サイトを特定できない（2026-12-25）。検索（「AFFORD 高井戸」「高井戸東3-27-13」）とドメイン推測で、店名「AFFORD」と住所「杉並区高井戸東3-27-13 アールトップビル3F」が一致する公式ページが見つからない（地図サイト等の掲載のみ）,
+batch4,aim,/gyms/aim/yoyogi,代々木店,確認できない,公式サイトを特定できない（2026-12-25）。検索で見つかるのはポータル（fitmap）の「パーソナルジム AIM」掲載のみで、公式サイトへのリンクなし。なお同掲載の住所は「代々木1-2-9アーバンパーク代々木306」で、当サイトの建物名「アボーデ代々木パークサイド306」と違う（公式で未確認）,
+batch4,ales,/gyms/ales/kawasaki,川崎店,確認できない,公式サイトを特定できない（2026-12-25）。検索（「ALES 川崎」「駅前本町18-2 金子ダイヤモンドビル」）とドメイン推測で、店名と住所が一致する公式ページが見つからない（比較記事の掲載のみ）,
+batch4,alivegym,/gyms/alivegym/sannomiya,神戸三宮店,確認できない,公式サイトを確定できない（2026-12-25）。候補の alive-gym.com（ALIVE GYM 24H・三宮の24時間ジム）の所在地は「神戸市中央区磯上通 5-1-20 IPSX NORTH 201」で、当サイトの「御幸通6-1-31 5F」と違う。移転・別店舗の別は公式に記載がなく判断しない。ポータルには「栄町通1-1-24」とする掲載もある,
+batch4,allstargym,/gyms/allstargym/tenjin,天神南店,確認できない,公式サイトを特定できない（2026-12-25）。config の候補 nexus-gym.com（NEXUS）のトップには「天神南店代表トレーナー」の画像説明があるだけで、店名「天神南店」・住所「渡辺通5-24-37 天神JOEビル503」の画面表示なし。検索でも ALL STAR GYM／当サイトの住所に一致する公式ページは見つからず。名称と住所の一致を確認できないため照合しない,
+batch4,ambition,/gyms/ambition/akasaka,赤坂店,確認できない,ブランド名＋店舗名・住所（赤坂2-16-7 カイザー赤坂／天神町63-1 ヴェラハイツ神楽坂／六本木5-16-50 六本木デュープレックスM's）でWeb検索し、紹介記事の公式リンク（https://ambition-akasaka.studio.site/）とドメイン候補を確認したが、studio.site は HTTP 404（Studio の Page not found）で、ほかに名前と住所が当サイトと一致する公式サイトを特定できない（2026-12-25）。推測で埋めない,
+batch4,ambition,/gyms/ambition/kagurazaka,神楽坂店,確認できない,ブランド名＋店舗名・住所（赤坂2-16-7 カイザー赤坂／天神町63-1 ヴェラハイツ神楽坂／六本木5-16-50 六本木デュープレックスM's）でWeb検索し、紹介記事の公式リンク（https://ambition-akasaka.studio.site/）とドメイン候補を確認したが、studio.site は HTTP 404（Studio の Page not found）で、ほかに名前と住所が当サイトと一致する公式サイトを特定できない（2026-12-25）。推測で埋めない,
+batch4,ambition,/gyms/ambition/roppongi,六本木店,確認できない,ブランド名＋店舗名・住所（赤坂2-16-7 カイザー赤坂／天神町63-1 ヴェラハイツ神楽坂／六本木5-16-50 六本木デュープレックスM's）でWeb検索し、紹介記事の公式リンク（https://ambition-akasaka.studio.site/）とドメイン候補を確認したが、studio.site は HTTP 404（Studio の Page not found）で、ほかに名前と住所が当サイトと一致する公式サイトを特定できない（2026-12-25）。推測で埋めない,
+batch4,ashiyase,/gyms/ashiyase/ikebukuro,池袋店,確認できない,公式サイトを特定できない（2026-12-25）。「脚やせ専門プライベートジム ASHIYASE（南池袋2-47-4 エミナス池袋）」はポータル（fitmap）掲載のみで公式サイトへのリンクなし。ashiyase.jp は別業態（脚やせ専門エステ「リフィート」）,
+batch3,axis,/gyms/axis/gifu,岐阜店,確認できない,公式サイト（http://www.axis-ts.com/）のドメインが名前解決できず（DNS応答なし）、公式ページを確認できない（2026-12-25）。MUKTA の『AXIS TRAINING STUDIO 一宮店・岐阜店・可児店』ページも404で、MUKTA の店舗一覧に無い。閉店か移転かは公式の文字で確認できない,
+batch3,axis,/gyms/axis/hara,原店,確認できない,公式サイト（http://www.axis-ts.com/）のドメインが名前解決できず（DNS応答なし）、公式ページを確認できない（2026-12-25）。MUKTA の『AXIS TRAINING STUDIO 一宮店・岐阜店・可児店』ページも404で、MUKTA の店舗一覧に無い。閉店か移転かは公式の文字で確認できない,
+batch3,axis,/gyms/axis/heiwa,平和店,確認できない,公式サイト（http://www.axis-ts.com/）のドメインが名前解決できず（DNS応答なし）、公式ページを確認できない（2026-12-25）。MUKTA の『AXIS TRAINING STUDIO 一宮店・岐阜店・可児店』ページも404で、MUKTA の店舗一覧に無い。閉店か移転かは公式の文字で確認できない,
+batch3,axis,/gyms/axis/honmati,本町店,確認できない,公式サイト（http://www.axis-ts.com/）のドメインが名前解決できず（DNS応答なし）、公式ページを確認できない（2026-12-25）。MUKTA の『AXIS TRAINING STUDIO 一宮店・岐阜店・可児店』ページも404で、MUKTA の店舗一覧に無い。閉店か移転かは公式の文字で確認できない,
+batch3,axis,/gyms/axis/kaji,可児店,確認できない,公式サイト（http://www.axis-ts.com/）のドメインが名前解決できず（DNS応答なし）、公式ページを確認できない（2026-12-25）。MUKTA の『AXIS TRAINING STUDIO 一宮店・岐阜店・可児店』ページも404で、MUKTA の店舗一覧に無い。閉店か移転かは公式の文字で確認できない,
+batch4,bejyu,/gyms/bejyu/kannai,ビジュウ,確認できない,公式サイトを特定できない（2026-12-25）。検索（「ビジュウ 関内」「不老町1-6-9 第一HBビル」）とドメイン推測で、店名と住所が一致する公式ページが見つからない,
+batch4,belion,/gyms/belion/sakae,栄店,確認できない,公式サイトを特定できない（2026-12-25）。BELION（ビリオン・名古屋の丸の内・覚王山）は比較記事・口コミサイトに掲載があるが公式サイトのURLが見つからず、栄店・住所「栄3-35-47 サン・栄三丁目ビル B101」を公式で確認できない,
+batch4,belloamuscolo,/gyms/belloamuscolo/sakae,栄店,確認できない,公式サイトを特定できない（2026-12-25）。検索（「Bello a Muscolo」「栄3-23-24 NAGOYA FLAT」）とドメイン推測で、店名と住所が一致する公式ページが見つからない,
+batch4,bewell,/gyms/bewell/fukuoka,福岡店,確認できない,公式サイト（bewell-personal.com → www.bewell-personal.com）が curl に HTTP 403「Checking Your Request」（ボット確認画面）を返し、トップ・robots.txt とも読めない（2026-12-25）,
+batch4,blc,/gyms/blc/nogizaka,六本木店,確認できない,"公式サイト blc-personalgym.jp（ClassPass掲載の公式URL・住所 赤坂9-6-30 乃木坂プレース401）は fetch_pages.sh（curl, UA Mozilla/5.0）で HTTP 403。robots.txt も403で読めない。値は転記していない（2026-12-25）",
+batch4,bodyleap,/gyms/bodyleap/okazaki,岡崎店,確認できない,公式サイト body-leap.com（検索で特定・岡崎市緑丘2丁目8-6の Body Leap）は curl で HTTP 403（Cloudflare等のボット確認画面「Checking Your Request」）。値は転記していない（2026-12-25）,
+batch4,bravo,/gyms/bravo/hamamatsucho,浜松町店,確認できない,公式サイト studio-bravo.jp（STUDIO BRAVO。検索結果では浜松町店＝芝1-9-6 マツラビル2F）は curl で接続エラー（HTTP/2 PROTOCOL_ERROR・HTTP/1.1でも応答なし）。値は転記していない（2026-12-25）,
+batch2,brlabo,/gyms/brlabo/asakadai,朝霞台店,確認できない,公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要,
+batch2,brlabo,/gyms/brlabo/higashikawaguchi,東川口店,確認できない,公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要,
+batch2,brlabo,/gyms/brlabo/kawaguchi,川口店,確認できない,公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要,
+batch2,brlabo,/gyms/brlabo/kawaguchinishi,川口西口店,確認できない,公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要,
+batch2,brlabo,/gyms/brlabo/kitaurawa,北浦和店,確認できない,公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要,
+batch2,brlabo,/gyms/brlabo/minamikoshigaya,南越谷店,確認できない,公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要,
+batch2,brlabo,/gyms/brlabo/minamiurawa,南浦和店,確認できない,公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要,
+batch2,brlabo,/gyms/brlabo/soka,草加店,確認できない,公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要,
+batch4,chf,/gyms/chf/naha,那覇店,確認できない,公式サイト cocohackgym.com（検索結果で COCO HACK FITNESS の公式とされるURL）の robots.txt が「User-agent: * / Disallow: /」のため取得しない（2026-12-25）。なお第三者サイトでは住所が国場686-1と真地171エコパレスイラハ205で食い違う,
+batch4,ciabody,/gyms/ciabody/gihu,岐阜店,確認できない,比較サイトに載る公式URL cia-body.com が DNS で解決できない（NXDOMAIN・2026-12-25）。ほかに公式サイトを特定できず。閉店か移転かは判断できない,
+batch1,drtraining,/gyms/drtraining/mejiro,目白店,確認できない,公式の店舗ページが404（削除済み）,
+batch4,entwulf,/gyms/entwulf/ebisu,恵比寿店,確認できない,公式サイト entwurf.jp／entwurf-body-design.jp（検索で特定・GranDuo恵比寿Ⅳ601）はどちらも curl で HTTP 403。値は転記していない（2026-12-25）,
+batch4,esthree,/gyms/esthree/hokkaido,札幌店,確認できない,旧公式とみられる esthree.jp は無関係の整体紹介サイト（seitai-osusume-select.com）へ転送され、esthree.com はドメイン駐車ページ（/lander）。Web検索でも名前と住所が当サイトと一致する公式サイトを特定できない（比較サイトの掲載のみ。2026-12-25）。推測で埋めない,
+batch4,esthree,/gyms/esthree/kinshicho,錦糸町・押上店,確認できない,旧公式とみられる esthree.jp は無関係の整体紹介サイト（seitai-osusume-select.com）へ転送され、esthree.com はドメイン駐車ページ（/lander）。Web検索でも名前と住所が当サイトと一致する公式サイトを特定できない（比較サイトの掲載のみ。2026-12-25）。推測で埋めない,
+batch4,esthree,/gyms/esthree/shinjyuku,新宿店,確認できない,旧公式とみられる esthree.jp は無関係の整体紹介サイト（seitai-osusume-select.com）へ転送され、esthree.com はドメイン駐車ページ（/lander）。Web検索でも名前と住所が当サイトと一致する公式サイトを特定できない（比較サイトの掲載のみ。2026-12-25）。推測で埋めない,
+batch5,felicitas,/gyms/felicitas/ueno,上野店,確認できない,公式サイトを特定できない（2026-12-25）。検索（「felicitas パーソナルジム 上野」「フェリシタス 上野」「東上野3-22-2 クレアツィオーネ上野」）とドメイン推測（felicitas-gym.com・felicitas-ueno.com は応答なし）で、店名 felicitas と住所「台東区東上野3丁目22番2号クレアツィオーネ上野201」が一致する公式ページが見つからない（比較記事にも掲載なし）,
+batch4,force,/gyms/force/kamata,蒲田店,確認できない,ブランド名＋店舗住所（西蒲田7-65-9 第三青木ビル301／上原1-18-7 第五大貴ビル502）でWeb検索し、ドメイン候補も確認したが、名前と住所が当サイトと一致する公式サイトを特定できない（比較サイト fitmap.jp の掲載のみ。2026-12-25）。推測で埋めない,
+batch4,force,/gyms/force/yoyogiuehara,代々木上原店,確認できない,ブランド名＋店舗住所（西蒲田7-65-9 第三青木ビル301／上原1-18-7 第五大貴ビル502）でWeb検索し、ドメイン候補も確認したが、名前と住所が当サイトと一致する公式サイトを特定できない（比較サイト fitmap.jp の掲載のみ。2026-12-25）。推測で埋めない,
+batch5,forme,/gyms/forme/ginza,銀座店,確認できない,公式サイトを特定できない（2026-12-25）。検索（「FORME パーソナルジム 銀座」「銀座2-12-4」「東銀座 24時間対応」）とドメイン推測（forme-gym.com・forme-ginza.com は応答なし）で、店名 FORME と住所「中央区銀座2-12-4-1302」が一致する公式ページが見つからない,
+batch5,fukury,/gyms/fukury/kasukabe,フクリー,確認できない,公式サイトを特定できない（2026-12-25）。検索で見つかるのは口コミサイト（エキテン）とランキング記事の「Personal beauty studio FUKU-RY（フクリー）春日部店」の掲載のみで公式サイトへのリンクなし。fukury.com は /lander へ飛ぶ駐車ドメイン、fuku-ry.com・fuku-ry.jp は応答なし。住所「春日部市中央1-52-2 石沢ビル302」を公式で確認できない,
+batch5,gofit,/gyms/gofit/shinagawa,品川店,確認できない,公式サイトを特定できない（2026-12-25）。以前の公式とされる gofitshinagawa.com は応答なし（名前解決できない）。検索（「GO FIT SHINAGAWA」「高輪4-18-9」）でも公式ページが見つからず、ポータル・クーポン掲載のみ。閉店の可能性はあるが公式の告知は確認できないため closed にはしない,
+batch4,halle,/gyms/halle/kagurazaka,神楽坂店,確認できない,公式サイトを特定できない（推測で埋めない）。Web検索（「Halle/ハレ パーソナルジム 四ツ谷 三栄町 萬寿ビル」「天神町77-1」）と候補ドメイン（halle-gym.com 等）で探したが、当サイトの店名・住所（四ツ谷三栄町2-1 萬寿ビル102／天神町77-1 Jビル1階）と一致する公式サイトなし。検索で出た「PersonalstudioHalle」は四谷4-3-1 ワールド四谷ビルB1F で住所が一致しないため採らない,
+batch4,halle,/gyms/halle/yotsuya,四ツ谷店,確認できない,公式サイトを特定できない（推測で埋めない）。Web検索（「Halle/ハレ パーソナルジム 四ツ谷 三栄町 萬寿ビル」「天神町77-1」）と候補ドメイン（halle-gym.com 等）で探したが、当サイトの店名・住所（四ツ谷三栄町2-1 萬寿ビル102／天神町77-1 Jビル1階）と一致する公式サイトなし。検索で出た「PersonalstudioHalle」は四谷4-3-1 ワールド四谷ビルB1F で住所が一致しないため採らない,
+batch5,hirooplatinum,/gyms/hirooplatinum/hiroo,広尾店,確認できない,公式サイトを特定できない（2026-12-25）。config の候補 kingplatinum-gym.jp は「platina-GYM」（2018年から麻布十番のフィットネスジム）で、HIROO PLATINUM GYM・広尾店・住所「南麻布4-12-26 草間ビルB1F」の掲載なし。検索で見つかるのはホットペッパービューティー・fitmap 等の掲載のみ。ドメイン推測（hiroo-platinum.com 等）も応答なし,
+batch5,improvement,/gyms/improvement/nakano,中野店,確認できない,公式サイト improvementstudio.jp（ポータル fitmap の掲載で公式とされるURL）が読めない（2026-12-25：ドメインはムームードメインのネームサーバーに登録されているがアドレス（Aレコード）が無く、https/http/www いずれも接続不可）。robots.txt も取得不可。閉店の可能性はあるが公式の告知を確認できないため closed にはしない,
+batch5,ivy,/gyms/ivy/sannnomiya,三ノ宮本店,確認できない,公式サイトを特定できない（2026-12-25）。以前の公式 ivy-u.com/honten/（三ノ宮本店・八幡通4-2-9）は404、ivy-u.com のトップは「ピラティス開業セミナー」で女性専門プライベートジム IVY・三ノ宮本店の掲載なし。diet-ivy.jp は応答なし。検索でも求人（株式会社IVY U・八幡通4-2-9）とランキング記事のみ。店名と住所の一致を公式で確認できないため照合しない（閉店の告知も確認できないため closed にはしない）,
+batch5,kenz,/gyms/kenz/shinjyuku,新宿店,確認できない,公式サイトを特定できない（2026-12-25）。kenz-gym.com は名前解決できない（NXDOMAIN）、kenz.tokyo は江戸川区の別会社、www.kenz-gym.jp は Xserver の初期ページ（中身なし）。検索（「KENZ 新宿」「新宿2-5-11 千寿新宿ビル」）で見つかるのはポータル（fitmap）掲載のみで、店名と住所が一致する公式ページなし,
+batch5,kogym,/gyms/kogym/yokohama,横浜店,確認できない,公式サイトを特定できない（2026-12-25）。検索（「K.O.GYM 横浜」「山下町28-2 ライオンズプラザ山下公園」）で見つかるのはポータル（住所のみ）と予約サイト（reserva.be）だけ。ko-gym.com は調布・高幡不動のキックボクシングジム「KNOCK OUT GYM」で別のジム,
+batch5,kokyu,/gyms/kokyu/osaka,大阪福島店,確認できない,公式の店舗ページなし（2026-12-25）。kokyu.life は運営会社（株式会社KOKYU）の化粧品通販サイトで、会社所在地（福島区福島3-14-29 アルティジア新福島ビル4F）は当サイトの住所と一致し、パーソナルトレーニング事業の記載もあるが、ジムの店舗ページ・営業時間・料金の記載なし。照合できる値がない,
+batch4,libertex,/gyms/libertex/kobetorroad,神戸トアロード店,確認できない,公式サイトを特定できない（推測で埋めない）。Web検索（「身体工房LIBERTEX」公式・神戸トアロード・西明石）で公式サイトが見つからない（第三者の紹介記事 fitmap のみ。神戸トアロード店の住所は当サイトと同じだが公式ではない）。候補ドメイン（libertex.jp 等）も該当なし,
+batch4,libertex,/gyms/libertex/nishiakashi,西明石店,確認できない,公式サイトを特定できない（推測で埋めない）。Web検索（「身体工房LIBERTEX」公式・神戸トアロード・西明石）で公式サイトが見つからない（第三者の紹介記事 fitmap のみ。神戸トアロード店の住所は当サイトと同じだが公式ではない）。候補ドメイン（libertex.jp 等）も該当なし,
+batch5,makeinbody,/gyms/makeinbody/fukuoka,福岡店,確認できない,公式サイトが読めない（2026-12-25）。make-inbody.com・www.make-inbody.com とも名前解決できず接続不可。プレスリリースで運営会社が当サイトと同じ住所（天神4-4-18 ヒット天神ビル）にあることは確認できるが、ジムの営業時間・料金を公式で確認できない,
+batch5,memott,/gyms/memott/nakano,メモット,確認できない,公式サイトが読めない（2026-12-25）。me-mott-gym.com が robots.txt・トップとも HTTP 403（Xserver のアクセス拒否画面）を返す（http・https とも）。公式の値を確認できない,
+batch4,mp,/gyms/mp/date,伊達店,確認できない,公式サイトを特定できない（推測で埋めない）。Web検索（「MPトレーニング」「MP TRANING」福島・伊達・南福島・鳥谷野字舘）で公式サイトが見つからない（求人情報・比較記事のみ）。候補ドメイン（mp-training.jp 等）も該当なし（mp-training.com はドイツの別事業者）,
+batch4,mp,/gyms/mp/mfukushima,南福島店,確認できない,公式サイトを特定できない（推測で埋めない）。Web検索（「MPトレーニング」「MP TRANING」福島・伊達・南福島・鳥谷野字舘）で公式サイトが見つからない（求人情報・比較記事のみ）。候補ドメイン（mp-training.jp 等）も該当なし（mp-training.com はドイツの別事業者）,
+batch3,palms,/gyms/palms/kyoto,京都店,確認できない,公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）,
+batch3,palms,/gyms/palms/roppongi,六本木店,確認できない,公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）,
+batch3,palms,/gyms/palms/shibuya,渋谷店,確認できない,公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）,
+batch3,palms,/gyms/palms/shinjuku,新宿三丁目店,確認できない,公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）,
+batch3,palms,/gyms/palms/shonan,湘南平塚店,確認できない,公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）,
+batch3,palms,/gyms/palms/takatsuki,高槻店,確認できない,公式サイト（https://www.palms-gym.com/）がトップ・/robots.txt とも HTTP 400（Cloudflare・本文なし）を返し、自動取得では本文を確認できない（2026-12-25・fetch_pages.sh で再試行1回）,
+batch5,prest,/gyms/prest/misotenjin,味噌天神店,確認できない,公式候補 prest-fit.com は https://lamua-fit.com/kumamoto へ転送され、表示は「LAMUA水前寺・大江店」（熊本市中央区大江3丁目2-40 ゆめマート大江1階）。PREST・味噌天神店・当サイトの住所（大江5丁目3-33 シティネットビル2F A号室）の記載が無く、店名・住所の一致する公式ページを特定できない。移転・ブランド変更の告知も画面の文字には無い（2026-12-25）。値は転記していない,
+batch4,rdcgym,/gyms/rdcgym/kanda,神田小川町店,確認できない,公式サイトを特定できない（推測で埋めない）。Web検索（「RDC GYM」目黒・神田小川町・OUTDOOR PLAZA・低酸素）で公式サイトが見つからない（地域情報サイト・紹介記事のみ）。候補ドメイン（rdc-gym.com 等）も該当なし,
+batch4,rdcgym,/gyms/rdcgym/meguro,目黒店,確認できない,公式サイトを特定できない（推測で埋めない）。Web検索（「RDC GYM」目黒・神田小川町・OUTDOOR PLAZA・低酸素）で公式サイトが見つからない（地域情報サイト・紹介記事のみ）。候補ドメイン（rdc-gym.com 等）も該当なし,
+batch5,rebogym,/gyms/rebogym/chiba,千葉店,確認できない,公式サイト（第三者サイトが公式として掲載する https://rebogym.com/）は DNS で NXDOMAIN（ドメインが存在しない）・2026-12-25 確認。当サイトの住所（千葉市中央区登戸1-1-1 登戸K1ビル4階）と照合できる公式ページが無い。Instagram（@rebo_personalgym）は存在するが公式サイトではないため照合に使っていない。値は転記していない,
+batch1,revina,/gyms/revina/inage,稲毛店,確認できない,公式の店舗一覧に該当する店舗ページが無い,
+batch1,revina,/gyms/revina/iwatsuki,岩槻店,確認できない,公式の店舗一覧に該当する店舗ページが無い,
+batch1,revina,/gyms/revina/neyagawa,寝屋川店,確認できない,公式の店舗一覧に該当する店舗ページが無い,
+batch1,revina,/gyms/revina/shinnagata,新長田店,確認できない,公式の店舗一覧に該当する店舗ページが無い,
+batch1,revina,/gyms/revina/yao,八尾店,確認できない,店舗ページに店舗情報欄が見つからない,
+batch4,salus,/gyms/salus/jiyugaoka,自由が丘店,確認できない,FitMap の特集記事「Body make studio salus」に載る公式リンク http://studiovif.com/ はドメイン売買サイト（hugedomains.com）へ転送され失効している。Web検索・ドメイン候補でも名前と住所が当サイトと一致する公式サイトを特定できない（2026-12-25）。推測で埋めない,
+batch4,salus,/gyms/salus/kawasaki,川崎店,確認できない,FitMap の特集記事「Body make studio salus」に載る公式リンク http://studiovif.com/ はドメイン売買サイト（hugedomains.com）へ転送され失効している。Web検索・ドメイン候補でも名前と住所が当サイトと一致する公式サイトを特定できない（2026-12-25）。推測で埋めない,
+batch4,salus,/gyms/salus/meguro,目黒店,確認できない,FitMap の特集記事「Body make studio salus」に載る公式リンク http://studiovif.com/ はドメイン売買サイト（hugedomains.com）へ転送され失効している。Web検索・ドメイン候補でも名前と住所が当サイトと一致する公式サイトを特定できない（2026-12-25）。推測で埋めない,
+batch5,seazons,/gyms/seazons/omiya,大宮店,確認できない,公式サイト（第三者サイトが公式として掲載する https://seazons.jp/）は DNS で NXDOMAIN（ドメインが存在しない）・2026-12-25 確認。当サイトの住所（さいたま市大宮区宮町4丁目116-1 第16ナミキビル2F）と照合できる公式ページが無い。同じ住所は現在 BumpUp 大宮本店（bumpup-japan.com/omiya/）の公式住所として検索に出る（閉店・入替の可能性。公式の告知は確認できない）。値は転記していない,
+batch4,shine,/gyms/shine/kashiwa,柏店,確認できない,公式サイトを特定できない（推測で埋めない）。Web検索（「SHINE パーソナルジム 柏 牛久 上柏田」「柏2-9-7」）で公式サイトが見つからない（比較記事のみ）。検索では柏2-9-7 は別施設（アルシェ柏）の住所として出る。候補ドメイン（shine-gym.jp 等）も該当なし,
+batch4,shine,/gyms/shine/ushiku,牛久店,確認できない,公式サイトを特定できない（推測で埋めない）。Web検索（「SHINE パーソナルジム 柏 牛久 上柏田」「柏2-9-7」）で公式サイトが見つからない（比較記事のみ）。検索では柏2-9-7 は別施設（アルシェ柏）の住所として出る。候補ドメイン（shine-gym.jp 等）も該当なし,
+batch5,tommy,/gyms/tommy/meguro,目黒店,確認できない,公式サイト（https://tommyworkout.jp/）が curl にトップ・robots.txt とも HTTP 403 を返し本文を読めない（2026-12-25）。検索ではランキング記事に「TOMMY WORKOUT GYM 目黒店」の掲載はあるが住所の記載がなく、当サイトの「下目黒3-4-2 タムラビル1F」との一致を公式で確認できない,
+batch5,trainforlife,/gyms/trainforlife/nagoya,名古屋店,確認できない,公式サイトを特定できない（2026-12-25）。検索（「Train For Life 名古屋 鶴舞」「千代田3-18-6」）とドメイン推測（trainforlife.jp・trainforlife-nagoya.com 等は応答なし）で、店名と住所が一致する公式ページが見つからない,
+batch5,unkibakuage,/gyms/unkibakuage/yokohama,横浜店,確認できない,公式サイトを特定できない（2026-12-25）。検索（「運気爆上げジム 横浜」「台町13-20 カーサブランカ601」）とドメイン推測（unkibakuage.com 等は応答なし）で、店名と住所が一致する公式ページが見つからない。なお当サイトの閉店確認用データ（Google）ではこの店の照合先が別店（MIYAZAKI GYM横浜店・鶴屋町2-9-7）になっている,
+batch5,ver,/gyms/ver/umesima,西新井店,確認できない,公式サイトを特定できない（2026-12-25）。Google の店舗情報には「身体新変論VER【ヴェル】足立区栗原3-10-14 上村・山崎共同ビル1階」があるが、検索（「身体新変論 VER 西新井」「栗原3-10-14」）とドメイン推測で公式サイトが見つからない（ポータルのみ）,
+batch5,w,/gyms/w/roppongi,六本木店,確認できない,公式サイトを特定できない（2026-12-25）。検索（「パーソナルトレーニング W 六本木」「六本木3-17-12 朝日サテライト六本木302」）とドメイン推測（personal-w.com 等は該当なし）で、店名と住所が一致する公式ページが見つからない。当サイトの閉店確認用データ（Google）の照合先は別店（Woot! 六本木・六本木4-12-12）で、Google の口コミは1件（5年前）のみ,
+batch4,3cfitness,/gyms/3cfitness/itabashi,板橋店,要確認（公開しない）,公式の中で月曜の扱い（10:00~22:00営業／月曜定休日）が食い違う,入会金・営業時間・定休日・支払い方法・料金プラン
+batch4,bellpha,/gyms/bellpha/shinjuku,薬王寺町店,要確認（公開しない）,営業しているか確かめられない：公式の題名が「出張・オンライントレーニングジム」で、お知らせの最新が2021年（tomomi-2 1585959540984258611）,体験・入会金・定休日
+batch4,drfitplus,/gyms/drfitplus/kakogawa,加古川店,要確認（公開しない）,公式の中で住所（819-1／819-5-1）と平日午前の営業時間（〜14:00／〜15:00）が食い違う,アクセス・住所・営業時間・定休日・支払い方法・料金プラン
+batch5,luana,/gyms/luana/kawagoe,川越店,要確認（公開しない）,公式の中で所在地が食い違う（スタジオページ＝新富町1-9-3・川越駅徒歩15分／2023.03.03 店舗移転のお知らせ＝川越駅東口徒歩4分）,体験・入会金・定休日・支払い方法・料金プラン
+batch1,revina,/gyms/revina/nagatsuta,長津田店,要確認（公開しない）,公式の中で住所が食い違う（当サイトの住所（津田5-4-32）が公式の別ページ（top.html）に出ている → 店舗の取り違えか公式内の食い違い。）,レンタル・住所・定休日・支払い方法
+batch1,revina,/gyms/revina/oyumino,おゆみ野店,要確認（公開しない）,公式の中で住所が食い違う（当サイトの住所（み野3-13-9）が公式の別ページ（top.html）に出ている → 店舗の取り違えか公式内の食い違い。）,レンタル・住所・定休日・支払い方法
+batch5,shials,/gyms/shials/shinsaibashi,心斎橋店,要確認（公開しない）,公式ページの題名が「LP プレビュー」で、仮のページかもしれない,アクセス・営業時間・定休日・店舗名・支払い方法・料金プラン
+batch4,soragym,/gyms/soragym/chitosekarasuyama,千歳烏山店,要確認（公開しない）,住所を確かめられる文字が公式に無い（埋め込み地図のみ。tomomi-2 も地図を確認 1585959540984258611）,レンタル・定休日
+batch4,soragym,/gyms/soragym/todoroki,等々力店,要確認（公開しない）,住所を確かめられる文字が公式に無い（埋め込み地図のみ。tomomi-2 も地図を確認 1585959540984258611）,レンタル・定休日

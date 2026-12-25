@@ -1,0 +1,19 @@
+{
+ "brand": "nine",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/nine/hamamatsu": null
+ },
+ "extra": [
+  "https://www.ninegym.online/",
+  "https://www.ninegym.online/nine-hamamatsu-aoihigasi/",
+  "https://www.ninegym.online/nine-hamamatsu-kaba/",
+  "https://www.ninegym.online/nine-hamamatsu-ohiradai/",
+  "https://www.ninegym.online/nine-hamamatsu-takabayashi/",
+  "https://www.ninegym.online/price/",
+  "https://www.ninegym.online/qa/",
+  "https://www.ninegym.online/about/"
+ ],
+ "list_url": "https://www.ninegym.online/",
+ "note": "robots.txt は /wp/wp-admin/ のみ不許可（2026-12-25確認）"
+}

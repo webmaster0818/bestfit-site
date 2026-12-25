@@ -1,0 +1,19 @@
+{
+ "brand": "1to1",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/1to1/ebisu": "https://azure-collaboration.co.jp/studios/ebisu",
+  "/gyms/1to1/ikebukuro": "https://azure-collaboration.co.jp/studios/ikebukuro",
+  "/gyms/1to1/kokura": "https://azure-collaboration.co.jp/studios/kokura"
+ },
+ "extra": [
+  "https://azure-collaboration.co.jp/",
+  "https://azure-collaboration.co.jp/studios",
+  "https://azure-collaboration.co.jp/price",
+  "https://azure-collaboration.co.jp/faq",
+  "https://azure-collaboration.co.jp/flow",
+  "https://azure-collaboration.co.jp/company"
+ ],
+ "list_url": "https://azure-collaboration.co.jp/studios",
+ "note": "robots.txt は /wp-admin/ のみ不許可（2026-12-25確認）"
+}

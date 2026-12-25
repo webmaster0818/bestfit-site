@@ -1,0 +1,34 @@
+{
+ "brand": "outline",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/outline/chiba": "https://www.outline-gym.com/gym/chiba",
+  "/gyms/outline/ebisu": "https://www.outline-gym.com/gym/ebisu",
+  "/gyms/outline/fujisawa": "https://www.outline-gym.com/gym/fujisawa",
+  "/gyms/outline/funabashi": "https://www.outline-gym.com/gym/funabashi",
+  "/gyms/outline/ikebukuro": "https://www.outline-gym.com/gym/ikebukuro",
+  "/gyms/outline/kamata": "https://www.outline-gym.com/gym/kamata",
+  "/gyms/outline/kinshicho": "https://www.outline-gym.com/gym/kinshicho",
+  "/gyms/outline/kitasenju": "https://www.outline-gym.com/gym/kitasenju",
+  "/gyms/outline/nanba": "https://www.outline-gym.com/gym/nanba",
+  "/gyms/outline/nerima": "https://www.outline-gym.com/gym/nerima",
+  "/gyms/outline/shinjuku": "https://www.outline-gym.com/gym/shinjuku",
+  "/gyms/outline/totuka": "https://www.outline-gym.com/gym/totuka",
+  "/gyms/outline/utsunomiya": "https://www.outline-gym.com/gym/utsunomiya",
+  "/gyms/outline/yokohama": "https://www.outline-gym.com/gym/yokohama"
+ },
+ "extra": [
+  "https://www.outline-gym.com/",
+  "https://www.outline-gym.com/gym",
+  "https://www.outline-gym.com/service",
+  "https://www.outline-gym.com/faq",
+  "https://www.outline-gym.com/tokushoho",
+  "https://www.outline-gym.com/gym/kawasaki",
+  "https://www.outline-gym.com/gym/totsuka",
+  "https://www.outline-gym.com/gym/namba",
+  "https://www.outline-gym.com/counseling",
+  "https://www.outline-gym.com/flow"
+ ],
+ "list_url": "https://www.outline-gym.com/gym",
+ "note": "robots.txt は /wp-admin/ のみ不許可（2026-12-25確認）。トップのリンクは chiba/ebisu/funabashi/ikebukuro/kamata/kawasaki/kitasenju/nerima/shinjuku/utsunomiya/yokohama。fujisawa/kinshicho/nanba/totuka は当サイトの slug から推定したURL"
+}

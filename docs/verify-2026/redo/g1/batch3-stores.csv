@@ -42,7 +42,7 @@ beyond,/gyms/beyond/ichikawa,市川店,公開候補,12,1,0,1,支払い方法,不
 beyond,/gyms/beyond/iidabashi,飯田橋神楽坂店,公開候補,12,1,0,1,支払い方法,不一致1件の修正案あり
 beyond,/gyms/beyond/ikebukuro,池袋店,公開候補,11,2,0,1,営業時間・支払い方法,不一致2件の修正案あり
 beyond,/gyms/beyond/ikebukuroanex,池袋ANNEX店,公開候補,12,1,0,1,支払い方法,不一致1件の修正案あり
-beyond,/gyms/beyond/itabashi,板橋店,公開候補,11,2,0,1,住所・支払い方法,不一致2件の修正案あり
+beyond,/gyms/beyond/itabashi,板橋店,公開候補,10,3,0,1,アクセス・住所・支払い方法,不一致3件の修正案あり
 beyond,/gyms/beyond/iwaki,いわき店,公開候補,12,1,0,1,支払い方法,不一致1件の修正案あり
 beyond,/gyms/beyond/jiyugaoka,自由が丘店,公開候補,10,3,0,1,アクセス・営業時間・支払い方法,不一致3件の修正案あり
 beyond,/gyms/beyond/kakogawa,加古川店,公開候補,11,2,0,1,営業時間・支払い方法,不一致2件の修正案あり
@@ -60,13 +60,13 @@ beyond,/gyms/beyond/kasugai,春日井店,公開候補,12,1,0,1,支払い方法,�
 beyond,/gyms/beyond/kasukabe,春日部店,公開候補,11,2,0,1,営業時間・支払い方法,不一致2件の修正案あり
 beyond,/gyms/beyond/kawaguchi,川口東口店,公開候補,11,2,0,1,店舗名・支払い方法,不一致2件の修正案あり
 beyond,/gyms/beyond/kawaguchinishi,川口西口店,閉店・移転の疑い,0,1,0,0,店舗の状態,公式の店舗一覧に川口西口店（川口4丁目5-9）が無い。閉店の告知はお知らせ（/news/）に見当たらない
-beyond,/gyms/beyond/kawasaki,川崎店,公開候補,10,3,0,1,住所・営業時間・支払い方法,不一致3件の修正案あり
+beyond,/gyms/beyond/kawasaki,川崎店,公開候補,9,4,0,1,アクセス・住所・営業時間・支払い方法,不一致4件の修正案あり
 beyond,/gyms/beyond/kiba,木場店,公開候補,12,1,0,1,支払い方法,不一致1件の修正案あり
 beyond,/gyms/beyond/kichijoji,吉祥寺店,公開候補,11,2,0,1,アクセス・支払い方法,不一致2件の修正案あり
 beyond,/gyms/beyond/kichijojiannex,吉祥寺ANNEX店,公開候補,11,2,0,1,アクセス・支払い方法,不一致2件の修正案あり
 beyond,/gyms/beyond/kinshicho,錦糸町店,公開候補,11,2,0,1,営業時間・支払い方法,不一致2件の修正案あり
 beyond,/gyms/beyond/kinsichouannex,錦糸町ANNEX店,公開候補,11,1,1,1,支払い方法,不一致1件の修正案あり
-beyond,/gyms/beyond/kisarazu,木更津店,公開候補,11,2,0,1,住所・支払い方法,不一致2件の修正案あり
+beyond,/gyms/beyond/kisarazu,木更津店,公開候補,10,3,0,1,アクセス・住所・支払い方法,不一致3件の修正案あり
 beyond,/gyms/beyond/kitahorie,心斎橋店,公開候補,12,1,0,1,支払い方法,不一致1件の修正案あり
 beyond,/gyms/beyond/kitasenju,北千住,公開候補,11,2,0,1,営業時間・支払い方法,不一致2件の修正案あり
 beyond,/gyms/beyond/kobe,神戸元町店,公開候補,12,1,0,1,支払い方法,不一致1件の修正案あり

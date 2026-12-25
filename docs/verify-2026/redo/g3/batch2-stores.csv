@@ -36,8 +36,8 @@ exeed,/gyms/exeed/kasukabe,春日部店,公開候補,8,5,0,1,営業時間・定�
 exeed,/gyms/exeed/nishiarai,西新井店,公開候補,7,6,0,1,アクセス・営業時間・定休日・支払い方法・料金プラン,不一致6件の修正案あり
 exeed,/gyms/exeed/oizumigakuen,大泉学園店,公開候補,4,9,0,1,アクセス・レンタル・営業時間・定休日・支払い方法・料金プラン,不一致9件の修正案あり
 exeed,/gyms/exeed/shinkoshigaya,南越谷店,公開候補,7,6,0,1,アクセス・営業時間・定休日・支払い方法・料金プラン,不一致6件の修正案あり
-exeed,/gyms/exeed/soka,草加店,公開候補,7,6,0,1,住所・営業時間・定休日・支払い方法・料金プラン,不一致6件の修正案あり
-exeed,/gyms/exeed/yoyogi,代々木店,公開候補,3,10,0,1,レンタル・住所・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致10件の修正案あり
+exeed,/gyms/exeed/soka,草加店,公開候補,6,7,0,1,アクセス・住所・営業時間・定休日・支払い方法・料金プラン,不一致7件の修正案あり
+exeed,/gyms/exeed/yoyogi,代々木店,公開候補,2,11,0,1,アクセス・レンタル・住所・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致11件の修正案あり
 bodydesigngym,/gyms/bodydesigngym/chigasaki,茅ヶ崎店,公開候補,9,1,1,5,支払い方法,不一致1件の修正案あり
 bodydesigngym,/gyms/bodydesigngym/chuorinkan,中央林間店,公開候補,9,1,1,5,支払い方法,不一致1件の修正案あり
 bodydesigngym,/gyms/bodydesigngym/ebina,海老名店,公開候補,9,1,1,5,支払い方法,不一致1件の修正案あり
@@ -57,7 +57,7 @@ kbt,/gyms/kbt/machida,町田小田急店,公開候補,5,2,4,0,体験・支払い
 kbt,/gyms/kbt/melsaginza,銀座マロニエゲート1店,公開候補,5,2,4,0,体験・支払い方法,不一致2件の修正案あり
 kbt,/gyms/kbt/shinjuku,新宿京王店,公開候補,5,2,4,0,体験・支払い方法,不一致2件の修正案あり
 kbt,/gyms/kbt/umeda,うめだ阪急店,公開候補,4,3,4,0,アクセス・体験・支払い方法,不一致3件の修正案あり
-kbt,/gyms/kbt/yokonewman,横浜NEWoMan店,公開候補,3,4,4,0,住所・体験・店舗名・支払い方法,不一致4件の修正案あり
+kbt,/gyms/kbt/yokonewman,横浜NEWoMan店,公開候補,2,5,4,0,アクセス・住所・体験・店舗名・支払い方法,不一致5件の修正案あり
 kbt,/gyms/kbt/yurakucho,有楽町ルミネ店,閉店・移転の疑い,0,1,0,0,店舗の状態,公式の店舗一覧（/shop/・トップ・コース一覧のStore欄）に有楽町ルミネ店が無い（2026-12-25確認）。閉店の告知は保存したページに無い
 rprecious,/gyms/rprecious/honten,氷川参道本店,公開候補,4,7,0,1,レンタル・体験・入会金・営業時間・定休日・料金プラン,不一致7件の修正案あり
 rprecious,/gyms/rprecious/kawagoe,川越クレアモール店,公開候補,4,7,0,1,レンタル・体験・入会金・営業時間・定休日・料金プラン,不一致7件の修正案あり
@@ -77,7 +77,7 @@ alesco,/gyms/alesco/hisayaoodori,久屋大通店,閉店・移転の疑い,0,1,0,
 alesco,/gyms/alesco/ichinomiya,一宮女性専門店,公開候補,4,8,2,2,アクセス・入会金・定休日・料金プラン,不一致8件の修正案あり
 alesco,/gyms/alesco/kanayama,金山店,公開候補,5,7,2,2,入会金・営業時間・定休日・料金プラン,不一致7件の修正案あり
 alesco,/gyms/alesco/midoriku,緑区店,公開候補,4,9,2,2,アクセス・入会金・営業時間・定休日・料金プラン,不一致9件の修正案あり
-alesco,/gyms/alesco/nagoya,名古屋駅前店,公開候補,4,8,2,2,住所・入会金・営業時間・定休日・料金プラン,不一致8件の修正案あり
+alesco,/gyms/alesco/nagoya,名古屋駅前店,公開候補,3,9,2,2,アクセス・住所・入会金・営業時間・定休日・料金プラン,不一致9件の修正案あり
 alesco,/gyms/alesco/yokkaichi,四日市店,公開候補,4,8,2,2,アクセス・入会金・営業時間・定休日・料金プラン,不一致8件の修正案あり
 ezil,/gyms/ezil/fukuoka,福岡店,公開候補,11,2,0,1,定休日・支払い方法,不一致2件の修正案あり
 ezil,/gyms/ezil/ginza,銀座店,公開候補,9,4,0,1,アクセス・定休日・店舗名・支払い方法,不一致4件の修正案あり

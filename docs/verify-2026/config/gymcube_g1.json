@@ -1,0 +1,18 @@
+{
+ "brand": "gymcube",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/gymcube/gotanda": "https://gym-cube.com/gym",
+  "/gyms/gymcube/omotesando": "https://gym-cube.com/gym",
+  "/gyms/gymcube/roppongi": "https://gym-cube.com/gym"
+ },
+ "extra": [
+  "https://gym-cube.com/",
+  "https://gym-cube.com/price",
+  "https://gym-cube.com/tokutei",
+  "https://gym-cube.com/kiyaku",
+  "https://gym-cube.com/lesson"
+ ],
+ "list_url": "https://gym-cube.com/gym",
+ "note": "robots.txt なし（404、2026-12-25確認）。店舗ごとのページは無く /gym の一覧に3店"
+}

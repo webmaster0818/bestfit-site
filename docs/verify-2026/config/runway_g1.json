@@ -1,0 +1,11 @@
+{
+ "brand": "runway",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/runway/akasaka": null,
+  "/gyms/runway/ebisu": null
+ },
+ "extra": [],
+ "list_url": "https://fsrunway.com/",
+ "note": "robots.txt に「User-agent: GPTBot / Disallow: /」（2026-12-25確認）→ 取得しない"
+}

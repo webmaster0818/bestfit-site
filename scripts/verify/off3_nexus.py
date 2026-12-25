@@ -32,6 +32,9 @@ out = {"brand": "nexus", "list_url": B, "common": C, "stores": {
     "/gyms/nexus/akasaka": {"name": "赤坂店", "name_memo": "公式は「NEXUS（ネクサス）パーソナルジム 赤坂店」",
         "address": "〒107‐0052 東京都港区赤坂8-12-16 NOZY赤坂601",
         "access": "東京メトロ千代田線「赤坂駅」徒歩5分／「乃木坂駅」徒歩4分"}}}
-for _o in out["stores"].values(): _o.update({"hours": C["hours"], "closed": C["closed"]})  # 店ごとの欄に入れる（redo3 は営業時間・定休日を店の値で比べる）
+assert "※コース受講者は最低2ヶ月の継続が必要です。" in mn
+C["plans_note"] = "コース受講者は最低2ヶ月の継続が必要"
+for _o in out["stores"].values(): _o.update({"hours": C["hours"], "closed": C["closed"], "src": C["src"]})  # 店ごとの欄に入れる（redo3 は営業時間・定休日・出典を店の値で見る）
+out["stores"]["/gyms/nexus/yokohama"]["name_mismatch"] = True  # tomomi-2 1585969230166233242：横浜店 → 公式の「横浜元町店」  # 店ごとの欄に入れる（redo3 は営業時間・定休日を店の値で比べる）
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/nexus.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(len(PL), "plans")

@@ -84,5 +84,5 @@ def short_where(t):
     t = re.sub(r"[（(]\s*※?\s*([^（）()]+?)に?ご来店の際は、?事前にお問い合わせください[）)]", r"（\1は要事前問い合わせ）", t)
     segs = re.split(r"\s*[／/]\s*", t)
     keep = [seg for seg in segs if not re.search(r"いただけます|ください|ございます|おります", seg)]
-    t = "／".join(keep) if keep else t
+    if keep and len(keep) < len(segs): t = "／".join(keep)  # 外す区切りがあるときだけつなぎ直す（「本線/駅」の / はそのまま）
     return t.strip()

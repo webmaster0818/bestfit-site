@@ -14,7 +14,7 @@ gs,/gyms/gs/nishishinjuku,西新宿店,公開候補,4,7,2,1,アクセス・定�
 gym,/gyms/gym/jiyugaoka,自由が丘店,公開候補,8,1,2,1,支払い方法,不一致1件の修正案あり
 hangout,/gyms/hangout/yokohama,横浜店,公開候補,5,5,2,1,定休日・店舗名・支払い方法・料金プラン,不一致5件の修正案あり
 hebgym,/gyms/hebgym/nishinomiya,西宮店,公開候補,4,6,3,1,営業時間・定休日・店舗名・料金プラン,不一致6件の修正案あり
-highlight,/gyms/highlight/sendai,仙台店,公開候補,4,7,2,2,住所・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致7件の修正案あり
+highlight,/gyms/highlight/sendai,仙台店,公開候補,4,8,1,2,アクセス・住所・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致8件の修正案あり
 highness,/gyms/highness/nanba,難波店,公開候補,5,8,0,6,アクセス・レンタル・入会金・定休日・店舗名・支払い方法・料金プラン,不一致8件の修正案あり
 hirooplatinum,/gyms/hirooplatinum/hiroo,広尾店,確認できない,0,0,0,0,,公式サイトを特定できない（2026-12-25）。config の候補 kingplatinum-gym.jp は「platina-GYM」（2018年から麻布十番のフィットネスジム）で、HIROO PLATINUM GYM・広尾店・住所「南麻布4-12-26 草間ビルB1F」の掲載なし。検索で見つかるのはホットペッパービューティー・fitmap 等の掲載のみ。ドメイン推測（hiroo-platinum.com 等）も応答なし
 improvement,/gyms/improvement/nakano,中野店,確認できない,0,0,0,0,,公式サイト improvementstudio.jp（ポータル fitmap の掲載で公式とされるURL）が読めない（2026-12-25：ドメインはムームードメインのネームサーバーに登録されているがアドレス（Aレコード）が無く、https/http/www いずれも接続不可）。robots.txt も取得不可。閉店の可能性はあるが公式の告知を確認できないため closed にはしない
@@ -75,12 +75,12 @@ steelo,/gyms/steelo/sakai,堺店,公開候補,11,2,0,2,店舗名・支払い方�
 stepupstyle,/gyms/stepupstyle/umeda,梅田店,公開候補,3,8,1,1,アクセス・体験・入会金・店舗名・支払い方法・料金プラン,不一致8件の修正案あり
 studioaunn,/gyms/studioaunn/odawara,小田原店,公開候補,5,6,1,1,アクセス・営業時間・店舗名・支払い方法・料金プラン,不一致6件の修正案あり
 studiobalance,/gyms/studiobalance/tenma,天満店,閉店（公式で確認）,0,1,0,0,店舗の状態,公式のお知らせ「谷町四丁目・寺田町にスタジオを移転しました！」（2025.11.14、https://sss-balance.com/relocation/）に「2025年5月末までは天満エリアで営業しておりましたが、8月以降は２ヶ所のエリアで営業再開」とあり、当サイトの天満店（北区池田町9-7 3階）は営業終了。公式のアクセスには別住所の「天満店（準備中）大阪市北区天神橋4-7-11 KAISEI HIGASHI UMEDA（6F）」があるが準備中（2026-12-25確認）。新しい天満店の開業後に別店舗として載せ直すかは判断待ち
-studiojplus,/gyms/studiojplus/sangenchaya,三軒茶屋店,公開候補,2,9,1,1,住所・体験・入会金・定休日・店舗名・支払い方法・料金プラン,不一致9件の修正案あり
+studiojplus,/gyms/studiojplus/sangenchaya,三軒茶屋店,公開候補,2,10,0,1,アクセス・住所・体験・入会金・定休日・店舗名・支払い方法・料金プラン,不一致10件の修正案あり
 styleshown,/gyms/styleshown/akasaka,赤坂店,公開候補,9,4,1,2,レンタル・定休日・料金プラン,不一致4件の修正案あり
 switchbody,/gyms/switchbody/fukuyama,福山駅前店,公開候補,9,5,1,1,営業時間・定休日・支払い方法・料金プラン,不一致5件の修正案あり
 switchibody,/gyms/switchibody/okayama,岡山駅前店,公開候補,9,5,1,1,営業時間・定休日・支払い方法・料金プラン,不一致5件の修正案あり
 tommy,/gyms/tommy/meguro,目黒店,確認できない,0,0,0,0,,公式サイト（https://tommyworkout.jp/）が curl にトップ・robots.txt とも HTTP 403 を返し本文を読めない（2026-12-25）。検索ではランキング記事に「TOMMY WORKOUT GYM 目黒店」の掲載はあるが住所の記載がなく、当サイトの「下目黒3-4-2 タムラビル1F」との一致を公式で確認できない
-tonedbody,/gyms/tonedbody/mie,三重店,公開候補,5,3,4,0,住所・定休日・支払い方法,不一致3件の修正案あり
+tonedbody,/gyms/tonedbody/mie,三重店,公開候補,5,4,3,0,アクセス・住所・定休日・支払い方法,不一致4件の修正案あり
 trainforlife,/gyms/trainforlife/nagoya,名古屋店,確認できない,0,0,0,0,,公式サイトを特定できない（2026-12-25）。検索（「Train For Life 名古屋 鶴舞」「千代田3-18-6」）とドメイン推測（trainforlife.jp・trainforlife-nagoya.com 等は応答なし）で、店名と住所が一致する公式ページが見つからない
 trigger,/gyms/trigger/sapporo,札幌本店,公開候補,3,11,1,1,アクセス・営業時間・定休日・店舗名・支払い方法・料金プラン,不一致11件の修正案あり
 unkibakuage,/gyms/unkibakuage/yokohama,横浜店,確認できない,0,0,0,0,,公式サイトを特定できない（2026-12-25）。検索（「運気爆上げジム 横浜」「台町13-20 カーサブランカ601」）とドメイン推測（unkibakuage.com 等は応答なし）で、店名と住所が一致する公式ページが見つからない。なお当サイトの閉店確認用データ（Google）ではこの店の照合先が別店（MIYAZAKI GYM横浜店・鶴屋町2-9-7）になっている
@@ -92,4 +92,4 @@ w,/gyms/w/roppongi,六本木店,確認できない,0,0,0,0,,公式サイトを�
 will,/gyms/will/befu,別府店,公開候補,3,9,1,1,体験・入会金・定休日・店舗名・支払い方法・料金プラン,不一致9件の修正案あり
 wivo,/gyms/wivo/higashiyamakoeneki,東山公園駅店,公開候補,6,2,3,0,営業時間・店舗名,不一致2件の修正案あり
 nexus,/gyms/nexus/akasaka,赤坂店,公開候補,5,10,0,2,アクセス・入会金・定休日・支払い方法・料金プラン,不一致10件の修正案あり
-nexus,/gyms/nexus/yokohama,横浜店,公開候補,6,9,0,2,入会金・定休日・支払い方法・料金プラン,不一致9件の修正案あり
+nexus,/gyms/nexus/yokohama,横浜店,公開候補,5,10,0,2,入会金・定休日・店舗名・支払い方法・料金プラン,不一致10件の修正案あり

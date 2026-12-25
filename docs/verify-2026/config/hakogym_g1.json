@@ -1,0 +1,14 @@
+{
+ "brand": "hakogym",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/hakogym/nakasu": "https://hacogym.jp/fukuoka/nakasu"
+ },
+ "extra": [
+  "https://hacogym.jp/course",
+  "https://hacogym.jp/fukuoka",
+  "https://hacogym.jp/locations"
+ ],
+ "list_url": "https://hacogym.jp/locations",
+ "note": "robots.txt は /wordpress/wp-admin/ と一部LP（/lps/opcp2_nakasu 等）のみ不許可（2026-12-25確認）。LPは開かない"
+}

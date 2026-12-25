@@ -1,0 +1,21 @@
+{
+ "brand": "habit",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/habit/ebisu": "https://habit-training.com/studio/ebisu/",
+  "/gyms/habit/ikejiri": "https://habit-training.com/studio/ikejiriohashi/",
+  "/gyms/habit/nakameguro": "https://habit-training.com/studio/nakameguro/",
+  "/gyms/habit/shirokane": "https://habit-training.com/studio/shirokanetakanawa/",
+  "/gyms/habit/uehara": "https://habit-training.com/studio/yoyogiuehara/"
+ },
+ "extra": [
+  "https://habit-training.com/",
+  "https://habit-training.com/studio/",
+  "https://habit-training.com/price",
+  "https://habit-training.com/faq",
+  "https://habit-training.com/tokushoho",
+  "https://habit-training.com/kiyaku"
+ ],
+ "list_url": "https://habit-training.com/studio/",
+ "note": "robots.txt は /wp-admin/ のみ不許可（2026-12-25確認）"
+}

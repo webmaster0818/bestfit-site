@@ -1,0 +1,21 @@
+{
+ "brand": "ritastyle",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/ritastyle/hakata": "https://rita-style.co.jp/gym/fukuoka/hakata/",
+  "/gyms/ritastyle/kumakami": "https://rita-style.co.jp/gym/kumamoto/kamitori/",
+  "/gyms/ritastyle/ogura": "https://rita-style.co.jp/gym/fukuoka/kokura/",
+  "/gyms/ritastyle/tenjin": "https://rita-style.co.jp/gym/fukuoka/tenjin/"
+ },
+ "extra": [
+  "https://rita-style.co.jp/",
+  "https://rita-style.co.jp/gym/",
+  "https://rita-style.co.jp/price/",
+  "https://rita-style.co.jp/faq/",
+  "https://rita-style.co.jp/commercial-law/",
+  "https://rita-style.co.jp/notes/",
+  "https://rita-style.co.jp/service/"
+ ],
+ "list_url": "https://rita-style.co.jp/gym/",
+ "note": "robots.txt は /wp-admin/ のみ不許可（2026-12-25確認）"
+}

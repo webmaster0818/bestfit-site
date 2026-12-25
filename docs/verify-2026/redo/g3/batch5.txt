@@ -1,7 +1,7 @@
 バッチ5：94店（exercisecoarch・felicitas・forh・forme・fukury・future・gasy・gis・gofit・grance・grap・gs・gym・hangout・hebgym・highlight・highness・hirooplatinum・improvement・infinitystyle・inrc・into9・ivy・kayg・kenz・kogym・kokyu・lamuda・lifetime・lore・lotusmoon・luana・luxxs・m16tokyo・makeinbody・marbellgym・memott・miles・mileswoman・miostile・miurajuku・mizukamigym・myno・nexfit・nexusfitness・oz・pearlfitness・personalland・playgrand・prest・privatefit・privegym・pulse・rashiku・raysgym・rdcbodylab・rebogym・regnas・reraise・revon24・rifegym・rinorise・rise・rivill・rizapwoman・rpresious・sakuragym・sante・seazons・shials・sinyou・skillupgym・steelo・stepupstyle・studioaunn・studiobalance・studiojplus・styleshown・switchbody・switchibody・tommy・tonedbody・trainforlife・trigger・unkibakuage・upb・veatm・ver・vibrun・w・will・wivo・nexus）
 分類：公開候補 71／確認できない 20／要確認（公開しない） 2／閉店（公式で確認） 1
-項目の判定：不一致 481／一致 380／当サイト未掲載 131／公式に記載なし 90／修正案 69／照合できない 20
-不一致の項目（行数）：料金プラン 202／支払い方法 58／定休日 49／営業時間 34／入会金 33／店舗名 31／体験 30／アクセス 23／レンタル 13／住所 7／店舗の状態 1
+項目の判定：不一致 485／一致 379／当サイト未掲載 131／公式に記載なし 87／修正案 69／照合できない 20
+不一致の項目（行数）：料金プラン 202／支払い方法 58／定休日 49／営業時間 34／入会金 33／店舗名 32／体験 30／アクセス 26／レンタル 13／住所 7／店舗の状態 1
   exercisecoarch: 1店 公開候補1
   felicitas: 1店 確認できない1
   forh: 1店 公開候補1

@@ -1,0 +1,13 @@
+{
+ "brand": "lastyle",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/lastyle/ikebukuro": "https://www.last-style.com/ikebukuro/"
+ },
+ "extra": [
+  "https://www.last-style.com/",
+  "https://www.last-style.com/company/"
+ ],
+ "list_url": "https://www.last-style.com/",
+ "note": "robots.txt は Disallow 空（2026-12-25確認）"
+}
