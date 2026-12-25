@@ -1,0 +1,15 @@
+{
+ "brand": "nextbody",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/nextbody/hatsukaichi": "https://nextbody-gym.com/",
+  "/gyms/nextbody/hiroshimalect": "",
+  "/gyms/nextbody/hiroshima": "https://nextbody-gym.com/"
+ },
+ "extra": [
+  "https://nextbody-gym.com/price/"
+ ],
+ "list_url": "https://nextbody-gym.com/",
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式トップの内部リンクから自動割当（スラッグ／番地／店名）",
+ "skip_unmatched": true
+}

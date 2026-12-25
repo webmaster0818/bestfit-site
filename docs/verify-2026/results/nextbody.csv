@@ -1,0 +1,28 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/nextbody/hatsukaichi,ゆめタウン廿日市店,③その他,店舗名,ゆめタウン廿日市店,ゆめタウン廿日市店,一致,https://nextbody-gym.com/,2026-12-25,
+/gyms/nextbody/hatsukaichi,ゆめタウン廿日市店,③その他,住所,広島県廿日市市下平良2-2-1 ゆめタウン廿日市2階,廿日市市下平良2-2-1,一致,https://nextbody-gym.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/nextbody/hatsukaichi,ゆめタウン廿日市店,③その他,アクセス,"廿日市市役所前駅から徒歩13分
+宮内駅から徒歩16分",,公式に記載なし,https://nextbody-gym.com/,2026-12-25,本文に同じ駅・分数が見つからない：廿日市市役所前駅13分・宮内駅16分
+/gyms/nextbody/hatsukaichi,ゆめタウン廿日市店,③その他,営業時間,10:00〜21:00,10:00〜21:00,一致,https://nextbody-gym.com/,2026-12-25,
+/gyms/nextbody/hatsukaichi,ゆめタウン廿日市店,③その他,料金プラン,"2週間トライアルコース：29,800円","29,800円",一致,https://nextbody-gym.com/ ／ https://nextbody-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextbody/hatsukaichi,ゆめタウン廿日市店,③その他,料金プラン,"シェイプアップコース16回：174,240円","174,240円",一致,https://nextbody-gym.com/ ／ https://nextbody-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextbody/hatsukaichi,ゆめタウン廿日市店,③その他,料金プラン,"シェイプアップコース24回：255,552円","255,552円",一致,https://nextbody-gym.com/ ／ https://nextbody-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextbody/hatsukaichi,ゆめタウン廿日市店,③その他,料金プラン,"スロウシェイプアップコース12回：145,200円",,公式に記載なし,https://nextbody-gym.com/ ／ https://nextbody-gym.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextbody/hatsukaichi,ゆめタウン廿日市店,③その他,料金プラン,"ウエディングコース16回：174,240円","174,240円",一致,https://nextbody-gym.com/ ／ https://nextbody-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextbody/hatsukaichi,ゆめタウン廿日市店,③その他,体験,0円,0円,一致,https://nextbody-gym.com/ ／ https://nextbody-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/nextbody/hiroshima,広島店,③その他,店舗名,広島店,広島店,一致,https://nextbody-gym.com/,2026-12-25,
+/gyms/nextbody/hiroshima,広島店,③その他,住所,広島県広島市中区三川町5丁目15番地 山崎ビル2階,広島市中区三川町5-15,一致,https://nextbody-gym.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/nextbody/hiroshima,広島店,③その他,アクセス,"八丁堀駅（広電電車）から徒歩5分
+本通駅（アストラムライン）から徒歩10分
+八丁堀（広島バス）から徒歩2分
+広島駅（JR広島駅）から徒歩20分",,公式に記載なし,https://nextbody-gym.com/,2026-12-25,本文に同じ駅・分数が見つからない：八丁堀駅5分・本通駅10分・広島駅20分
+/gyms/nextbody/hiroshima,広島店,③その他,営業時間,"月~土:10:00〜22:00
+日:10:00〜18:00
+定休日なし
+お盆・年末年始はカウンセリングのみ受け付けしております。",,公式に記載なし,https://nextbody-gym.com/,2026-12-25,本文に見つからない時刻：18:00・22:00
+/gyms/nextbody/hiroshima,広島店,③その他,料金プラン,"2週間トライアルコース：29,800円","29,800円",一致,https://nextbody-gym.com/ ／ https://nextbody-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextbody/hiroshima,広島店,③その他,料金プラン,"シェイプアップコース16回：174,240円","174,240円",一致,https://nextbody-gym.com/ ／ https://nextbody-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextbody/hiroshima,広島店,③その他,料金プラン,"シェイプアップコース24回：255,552円","255,552円",一致,https://nextbody-gym.com/ ／ https://nextbody-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextbody/hiroshima,広島店,③その他,料金プラン,"スロウシェイプアップコース12回：145,200円",,公式に記載なし,https://nextbody-gym.com/ ／ https://nextbody-gym.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextbody/hiroshima,広島店,③その他,料金プラン,"ウエディングコース16回：174,240円","174,240円",一致,https://nextbody-gym.com/ ／ https://nextbody-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextbody/hiroshima,広島店,③その他,体験,0円,0円,一致,https://nextbody-gym.com/ ／ https://nextbody-gym.com/price/,2026-12-25,0円は「無料」の記載で確認

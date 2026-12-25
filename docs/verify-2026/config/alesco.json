@@ -1,0 +1,16 @@
+{
+ "brand": "alesco",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/alesco/ichinomiya": "https://alesco.fit/ichinomiya/",
+  "/gyms/alesco/yokkaichi": "https://alesco.fit/yokkaichi/",
+  "/gyms/alesco/hisayaoodori": "https://alesco.fit/outline/",
+  "/gyms/alesco/midoriku": "https://alesco.fit/",
+  "/gyms/alesco/kanayama": "https://alesco.fit/kanayama/",
+  "/gyms/alesco/nagoya": "https://alesco.fit/nagoya/"
+ },
+ "extra": [],
+ "list_url": "https://alesco.fit/",
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式トップの内部リンクから自動割当（スラッグ／番地／店名）",
+ "skip_unmatched": true
+}

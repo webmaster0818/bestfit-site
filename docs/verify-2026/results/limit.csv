@@ -1,0 +1,25 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/limit/fuchu,府中店,③その他,店舗名,府中店,府中店,一致,https://limit-fitness.com/fuchu/,2026-12-25,
+/gyms/limit/fuchu,府中店,③その他,住所,東京都府中市府中町2-3-4 仲山ビル2階,府中市府中町2-3-4,一致,https://limit-fitness.com/fuchu/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/limit/fuchu,府中店,③その他,アクセス,府中駅から徒歩1分,府中駅から徒歩1分,一致,https://limit-fitness.com/fuchu/,2026-12-25,
+/gyms/limit/fuchu,府中店,③その他,営業時間,07:00~23:00,07:00~23:00,一致,https://limit-fitness.com/fuchu/,2026-12-25,
+/gyms/limit/fuchu,府中店,③その他,料金プラン,"月4回プラン：29,920円","29,920円",一致,https://limit-fitness.com/fuchu/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/limit/fuchu,府中店,③その他,料金プラン,"月8回プラン：57,640円","57,640円",一致,https://limit-fitness.com/fuchu/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/limit/fuchu,府中店,③その他,入会金,"16,500円","16,500円",一致,https://limit-fitness.com/fuchu/,2026-12-25,
+/gyms/limit/fuchu,府中店,③その他,体験,0円,0円,一致,https://limit-fitness.com/fuchu/,2026-12-25,0円は「無料」の記載で確認
+/gyms/limit/meguro,目黒店,③その他,店舗名,目黒店,目黒店,一致,https://limit-fitness.com/,2026-12-25,
+/gyms/limit/meguro,目黒店,③その他,住所,東京都品川区上大崎2-13-1 グリーンビュー白金701,品川区上大崎2-13-1,一致,https://limit-fitness.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/limit/meguro,目黒店,③その他,アクセス,目黒駅（山手線）から徒歩1分,目黒駅（山手線）から徒歩1分,一致,https://limit-fitness.com/,2026-12-25,
+/gyms/limit/meguro,目黒店,③その他,営業時間,07:00~23:00,07:00~23:00,一致,https://limit-fitness.com/,2026-12-25,
+/gyms/limit/meguro,目黒店,③その他,料金プラン,"月4回プラン：29,920円","29,920円",一致,https://limit-fitness.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/limit/meguro,目黒店,③その他,料金プラン,"月8回プラン：57,640円","57,640円",一致,https://limit-fitness.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/limit/meguro,目黒店,③その他,入会金,"16,500円","16,500円",一致,https://limit-fitness.com/,2026-12-25,
+/gyms/limit/meguro,目黒店,③その他,体験,0円,0円,一致,https://limit-fitness.com/,2026-12-25,0円は「無料」の記載で確認
+/gyms/limit/musako,武蔵小山店,③その他,店舗名,武蔵小山店,武蔵小山店,一致,https://limit-fitness.com/musashikoyama/,2026-12-25,
+/gyms/limit/musako,武蔵小山店,③その他,住所,東京都品川区小山3丁目7-2ワールドパレス武蔵小山2 103号,品川区小山3-7-2,一致,https://limit-fitness.com/musashikoyama/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/limit/musako,武蔵小山店,③その他,アクセス,武蔵小山駅から徒歩4分,,公式に記載なし,https://limit-fitness.com/musashikoyama/,2026-12-25,本文に同じ駅・分数が見つからない：武蔵小山駅4分
+/gyms/limit/musako,武蔵小山店,③その他,営業時間,07:00~23:00,07:00~23:00,一致,https://limit-fitness.com/musashikoyama/,2026-12-25,
+/gyms/limit/musako,武蔵小山店,③その他,料金プラン,"月4回プラン：29,920円","29,920円",一致,https://limit-fitness.com/musashikoyama/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/limit/musako,武蔵小山店,③その他,料金プラン,"月8回プラン：57,640円","57,640円",一致,https://limit-fitness.com/musashikoyama/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/limit/musako,武蔵小山店,③その他,入会金,"16,500円","16,500円",一致,https://limit-fitness.com/musashikoyama/,2026-12-25,
+/gyms/limit/musako,武蔵小山店,③その他,体験,0円,0円,一致,https://limit-fitness.com/musashikoyama/,2026-12-25,0円は「無料」の記載で確認

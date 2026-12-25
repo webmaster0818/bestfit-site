@@ -1,0 +1,9 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/soragym/todoroki,等々力店,③その他,店舗名,等々力店,等々力店,一致,https://soragym.com/todoroki/,2026-12-25,
+/gyms/soragym/todoroki,等々力店,③その他,住所,東京都世田谷区等々力2-2-8-4  spread302,,公式に記載なし,https://soragym.com/todoroki/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/soragym/todoroki,等々力店,③その他,アクセス,"等々力駅（東急大井町線）から徒歩２分
+尾山台駅（東急大井町線）から徒歩４分",,公式に記載なし,https://soragym.com/todoroki/,2026-12-25,本文に同じ駅・分数が見つからない：等々力駅2分・尾山台駅4分
+/gyms/soragym/todoroki,等々力店,③その他,営業時間,9:00~21:00 不定休,,公式に記載なし,https://soragym.com/todoroki/,2026-12-25,本文に見つからない時刻：21:00
+/gyms/soragym/todoroki,等々力店,③その他,料金プラン,"2か月コース：176,000円","176,000円",一致,https://soragym.com/todoroki/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/soragym/todoroki,等々力店,③その他,入会金,"55,000円","55,000円",一致,https://soragym.com/todoroki/,2026-12-25,
+/gyms/soragym/todoroki,等々力店,③その他,体験,"5,000円","5,000円",一致,https://soragym.com/todoroki/,2026-12-25,

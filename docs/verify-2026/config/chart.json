@@ -1,0 +1,17 @@
+{
+ "brand": "chart",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/chart/mejiro": "https://chart-happiness.com/mejiro/",
+  "/gyms/chart/nakaitabashi": "https://chart-happiness.com/nakaitabashi/",
+  "/gyms/chart/higashinagasaki": "https://chart-happiness.com/higashinagasaki/",
+  "/gyms/chart/ooyama": "https://chart-happiness.com/oyama/",
+  "/gyms/chart/nishiochiai": "https://chart-happiness.com/nishiochiai/",
+  "/gyms/chart/omotesamdo": "https://chart-happiness.com/omotesando/",
+  "/gyms/chart/senkawa": "https://chart-happiness.com/senkawa/"
+ },
+ "extra": [],
+ "list_url": "https://chart-happiness.com/",
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式トップの内部リンクから自動割当（スラッグ／番地／店名）",
+ "skip_unmatched": true
+}

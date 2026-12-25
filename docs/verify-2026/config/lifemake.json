@@ -1,0 +1,15 @@
+{
+ "brand": "lifemake",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/lifemake/unumakakamigahara": "https://personalkoba2019.com/studio/",
+  "/gyms/lifemake/hashima": "https://personalkoba2019.com/",
+  "/gyms/lifemake/motosu": "https://personalkoba2019.com/"
+ },
+ "extra": [
+  "https://personalkoba2019.com/price/"
+ ],
+ "list_url": "https://personalkoba2019.com/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+}

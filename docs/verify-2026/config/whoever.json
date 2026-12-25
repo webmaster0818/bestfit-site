@@ -1,0 +1,19 @@
+{
+ "brand": "whoever",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/whoever/tsunashima": "https://www.whoever.jp/shop/tsunashima/",
+  "/gyms/whoever/yokohama": "https://www.whoever.jp/shop/yokohama/",
+  "/gyms/whoever/shinyokohama": "https://www.whoever.jp/shop/shin-yokohama/",
+  "/gyms/whoever/kosugi": "https://www.whoever.jp/",
+  "/gyms/whoever/kosugi2": "https://www.whoever.jp/shop/musashi-kosugi/"
+ },
+ "extra": [
+  "https://www.whoever.jp/beforeafter-course/bodymake-3month/",
+  "https://www.whoever.jp/beforeafter-course/quick-diet-2month/",
+  "https://www.whoever.jp/beforeafter-course/quick-diet-3month/"
+ ],
+ "list_url": "https://www.whoever.jp/",
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式トップの内部リンクから自動割当（スラッグ／番地／店名）",
+ "skip_unmatched": true
+}

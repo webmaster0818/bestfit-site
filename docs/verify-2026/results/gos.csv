@@ -1,0 +1,49 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/gos/ginza,銀座店,③その他,店舗名,銀座店,銀座店,一致,https://gos-gym.com/ginza/,2026-12-25,
+/gyms/gos/ginza,銀座店,③その他,住所,東京都中央区銀座3-14-17　kobikissGINZA 9F,中央区銀座3-14-17,一致,https://gos-gym.com/ginza/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/gos/ginza,銀座店,③その他,アクセス,東銀座駅から徒歩4分,,公式に記載なし,https://gos-gym.com/ginza/,2026-12-25,本文に同じ駅・分数が見つからない：東銀座駅4分
+/gyms/gos/ginza,銀座店,③その他,営業時間,年中無休:10:00~22:00 定休日なし,年中無休:10:00~22:00 定休日なし,一致,https://gos-gym.com/ginza/,2026-12-25,
+/gyms/gos/ginza,銀座店,③その他,料金プラン,"【1番人気】ボディメイキング 16回コース：217,000円",,公式に記載なし,https://gos-gym.com/ginza/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/ginza,銀座店,③その他,料金プラン,"【パーソナルストレッチ付】16回ロングコース：327,800円",,公式に記載なし,https://gos-gym.com/ginza/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/ginza,銀座店,③その他,料金プラン,"【ジム×エステ】レディスプラン：217,000円",,公式に記載なし,https://gos-gym.com/ginza/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/ginza,銀座店,③その他,料金プラン,"【シェービング付き】ブライダルコース：217,000円",,公式に記載なし,https://gos-gym.com/ginza/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/ginza,銀座店,③その他,料金プラン,"【痛み改善】シニアコース（60分／8回）：132,000円","132,000円",一致,https://gos-gym.com/ginza/ ／ https://gos-gym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/gos/ginza,銀座店,③その他,料金プラン,会員様向け専用継続コース：0円,0円,一致,https://gos-gym.com/ginza/ ／ https://gos-gym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/gos/ginza,銀座店,③その他,体験,0円,0円,一致,https://gos-gym.com/ginza/ ／ https://gos-gym.com/course/,2026-12-25,0円は「無料」の記載で確認
+/gyms/gos/nakameguro,中目黒店,③その他,店舗名,中目黒店,中目黒店,一致,https://gos-gym.com/nakameguro/,2026-12-25,
+/gyms/gos/nakameguro,中目黒店,③その他,住所,東京都目黒区上目黒3-28-15 コンフォート諏訪山 1F＆2F,目黒区上目黒3-28-15,一致,https://gos-gym.com/nakameguro/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/gos/nakameguro,中目黒店,③その他,アクセス,中目黒駅（日比谷線、東急東横線）から徒歩5分,中目黒駅（日比谷線、東急東横線）から徒歩5分,一致,https://gos-gym.com/nakameguro/,2026-12-25,
+/gyms/gos/nakameguro,中目黒店,③その他,営業時間,年中無休:10:00~22:00 定休日なし,年中無休:10:00~22:00 定休日なし,一致,https://gos-gym.com/nakameguro/,2026-12-25,
+/gyms/gos/nakameguro,中目黒店,③その他,料金プラン,"【1番人気】ボディメイキング 16回コース：217,000円",,公式に記載なし,https://gos-gym.com/nakameguro/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/nakameguro,中目黒店,③その他,料金プラン,"【パーソナルストレッチ付】16回ロングコース：327,800円",,公式に記載なし,https://gos-gym.com/nakameguro/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/nakameguro,中目黒店,③その他,料金プラン,"【ジム×エステ】レディスプラン：217,000円",,公式に記載なし,https://gos-gym.com/nakameguro/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/nakameguro,中目黒店,③その他,料金プラン,"【シェービング付き】ブライダルコース：217,000円",,公式に記載なし,https://gos-gym.com/nakameguro/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/nakameguro,中目黒店,③その他,料金プラン,"【痛み改善】シニアコース（60分／8回）：132,000円","132,000円",一致,https://gos-gym.com/nakameguro/ ／ https://gos-gym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/gos/nakameguro,中目黒店,③その他,料金プラン,会員様向け専用継続コース：0円,0円,一致,https://gos-gym.com/nakameguro/ ／ https://gos-gym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/gos/nakameguro,中目黒店,③その他,体験,0円,0円,一致,https://gos-gym.com/nakameguro/ ／ https://gos-gym.com/course/,2026-12-25,0円は「無料」の記載で確認
+/gyms/gos/shinagawa,品川店,③その他,店舗名,品川店,品川店,一致,https://gos-gym.com/shinagawa/,2026-12-25,
+/gyms/gos/shinagawa,品川店,③その他,住所,東京都港区高輪4-21-13 クレードル高輪2F,港区高輪4-21-13,一致,https://gos-gym.com/shinagawa/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/gos/shinagawa,品川店,③その他,アクセス,品川駅（JR各線、京急本線）から徒歩4分,品川駅（JR各線、京急本線）から徒歩4分,一致,https://gos-gym.com/shinagawa/,2026-12-25,
+/gyms/gos/shinagawa,品川店,③その他,営業時間,年中無休:10:00~22:00 定休日なし,年中無休:10:00~22:00 定休日なし,一致,https://gos-gym.com/shinagawa/,2026-12-25,
+/gyms/gos/shinagawa,品川店,③その他,料金プラン,"【1番人気】ボディメイキング 16回コース：217,000円",,公式に記載なし,https://gos-gym.com/shinagawa/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/shinagawa,品川店,③その他,料金プラン,"【パーソナルストレッチ付】16回ロングコース：327,800円",,公式に記載なし,https://gos-gym.com/shinagawa/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/shinagawa,品川店,③その他,料金プラン,"【ジム×エステ】レディスプラン：217,000円",,公式に記載なし,https://gos-gym.com/shinagawa/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/shinagawa,品川店,③その他,料金プラン,"【シェービング付き】ブライダルコース：217,000円",,公式に記載なし,https://gos-gym.com/shinagawa/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/shinagawa,品川店,③その他,料金プラン,"【痛み改善】シニアコース（60分／8回）：132,000円","132,000円",一致,https://gos-gym.com/shinagawa/ ／ https://gos-gym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/gos/shinagawa,品川店,③その他,料金プラン,会員様向け専用継続コース：0円,0円,一致,https://gos-gym.com/shinagawa/ ／ https://gos-gym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/gos/shinagawa,品川店,③その他,体験,0円,0円,一致,https://gos-gym.com/shinagawa/ ／ https://gos-gym.com/course/,2026-12-25,0円は「無料」の記載で確認
+/gyms/gos/yokohamahonkan,横浜元町店,③その他,店舗名,横浜元町店,横浜元町店,一致,https://gos-gym.com/,2026-12-25,
+/gyms/gos/yokohamahonkan,横浜元町店,③その他,住所,神奈川県横浜市中区元町3丁目115 百段館 3F＆6F,横浜市中区元町3-115,一致,https://gos-gym.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/gos/yokohamahonkan,横浜元町店,③その他,アクセス,"元町・中華街駅（みなとみらい線）から徒歩4分
+石川町（JR根岸線）から徒歩7分","元町・中華街駅（みなとみらい線）から徒歩4分
+石川町（JR根岸線）から徒歩7分",一致,https://gos-gym.com/,2026-12-25,
+/gyms/gos/yokohamahonkan,横浜元町店,③その他,営業時間,"年中無休:10:00~22:00 定休日なし
+年末年始のみお休み","年中無休:10:00~22:00 定休日なし
+年末年始のみお休み",一致,https://gos-gym.com/,2026-12-25,
+/gyms/gos/yokohamahonkan,横浜元町店,③その他,料金プラン,"【1番人気】ボディメイキング 16回コース：217,000円",,公式に記載なし,https://gos-gym.com/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/yokohamahonkan,横浜元町店,③その他,料金プラン,"【パーソナルストレッチ付】16回ロングコース：327,800円",,公式に記載なし,https://gos-gym.com/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/yokohamahonkan,横浜元町店,③その他,料金プラン,"【ジム×エステ】レディスプラン：217,000円",,公式に記載なし,https://gos-gym.com/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/yokohamahonkan,横浜元町店,③その他,料金プラン,"【シェービング付き】ブライダルコース：217,000円",,公式に記載なし,https://gos-gym.com/ ／ https://gos-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/gos/yokohamahonkan,横浜元町店,③その他,料金プラン,"【痛み改善に】シニアコース（60分／8回）：132,000円","132,000円",一致,https://gos-gym.com/ ／ https://gos-gym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/gos/yokohamahonkan,横浜元町店,③その他,料金プラン,会員様向け専用継続コース：0円,0円,一致,https://gos-gym.com/ ／ https://gos-gym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/gos/yokohamahonkan,横浜元町店,③その他,体験,0円,0円,一致,https://gos-gym.com/ ／ https://gos-gym.com/course/,2026-12-25,0円は「無料」の記載で確認

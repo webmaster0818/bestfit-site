@@ -1,0 +1,31 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/peachgym/akihabara,秋葉原・神田店,③その他,店舗名,秋葉原・神田店,秋葉原・神田店,一致,https://peach-gym.com/,2026-12-25,
+/gyms/peachgym/akihabara,秋葉原・神田店,③その他,住所,東京都千代田区神田須田町1丁目18-31 Bekka須田町 702,千代田区神田須田町1-18-31,一致,https://peach-gym.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/peachgym/akihabara,秋葉原・神田店,③その他,アクセス,"神田駅から徒歩1分
+岩本町駅から徒歩4分
+小川町駅から徒歩4分
+秋葉原駅から徒歩6分",,公式に記載なし,https://peach-gym.com/,2026-12-25,本文に同じ駅・分数が見つからない：岩本町駅4分・小川町駅4分・秋葉原駅6分
+/gyms/peachgym/akihabara,秋葉原・神田店,③その他,営業時間,"8:00〜22:00
+定休日：月曜日","8:00〜22:00
+定休日：月曜日",一致,https://peach-gym.com/,2026-12-25,
+/gyms/peachgym/akihabara,秋葉原・神田店,③その他,料金プラン,"月額プラン(2回)：27,500円","27,500円",一致,https://peach-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/peachgym/akihabara,秋葉原・神田店,③その他,料金プラン,"月額プラン(4回)：55,000円","55,000円",一致,https://peach-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/peachgym/akihabara,秋葉原・神田店,③その他,料金プラン,"月額プラン(8回)：88,000円","88,000円",一致,https://peach-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/peachgym/akihabara,秋葉原・神田店,③その他,料金プラン,"回数券(8回)：105,600円","105,600円",一致,https://peach-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/peachgym/akihabara,秋葉原・神田店,③その他,料金プラン,"回数券(16回)：176,000円","176,000円",一致,https://peach-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/peachgym/akihabara,秋葉原・神田店,③その他,料金プラン,"回数券(24回)：237,600円","237,600円",一致,https://peach-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/peachgym/akihabara,秋葉原・神田店,③その他,料金プラン,"回数券(32回)：288,000円","288,000円",一致,https://peach-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/peachgym/akihabara,秋葉原・神田店,③その他,料金プラン,"回数券(40回)：328,000円","328,000円",一致,https://peach-gym.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/peachgym/akihabara,秋葉原・神田店,③その他,体験,"5,500円","5,500円",一致,https://peach-gym.com/,2026-12-25,
+/gyms/peachgym/azabujuban,麻布十番店,③その他,店舗名,麻布十番店,麻布十番店,一致,https://peach-gym.com/azabu-juban-gym/,2026-12-25,
+/gyms/peachgym/azabujuban,麻布十番店,③その他,住所,東京都港区麻布十番3丁目2-7 リゾーム麻布十番 201,港区麻布十番3-2-7,一致,https://peach-gym.com/azabu-juban-gym/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/peachgym/azabujuban,麻布十番店,③その他,アクセス,"麻布十番駅から徒歩3分
+赤羽橋駅から徒歩12分",,公式に記載なし,https://peach-gym.com/azabu-juban-gym/,2026-12-25,本文に同じ駅・分数が見つからない：赤羽橋駅12分
+/gyms/peachgym/azabujuban,麻布十番店,③その他,営業時間,年中無休:8:00〜21:00 定休日なし,年中無休:8:00〜21:00 定休日なし,一致,https://peach-gym.com/azabu-juban-gym/,2026-12-25,
+/gyms/peachgym/azabujuban,麻布十番店,③その他,料金プラン,"月額プラン(2回)：27,500円","27,500円",一致,https://peach-gym.com/azabu-juban-gym/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/peachgym/azabujuban,麻布十番店,③その他,料金プラン,"月額プラン(4回)：55,000円","55,000円",一致,https://peach-gym.com/azabu-juban-gym/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/peachgym/azabujuban,麻布十番店,③その他,料金プラン,"月額プラン(8回)：88,000円",,公式に記載なし,https://peach-gym.com/azabu-juban-gym/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/peachgym/azabujuban,麻布十番店,③その他,料金プラン,"ウェディングプラン(12回)：211,200円",,公式に記載なし,https://peach-gym.com/azabu-juban-gym/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/peachgym/azabujuban,麻布十番店,③その他,料金プラン,"ウェディングプラン(16回)：264,000円","264,000円",一致,https://peach-gym.com/azabu-juban-gym/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/peachgym/azabujuban,麻布十番店,③その他,料金プラン,"ウェディングプラン(24回)：369,600円",,公式に記載なし,https://peach-gym.com/azabu-juban-gym/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/peachgym/azabujuban,麻布十番店,③その他,体験,"5,500円","5,500円",一致,https://peach-gym.com/azabu-juban-gym/,2026-12-25,

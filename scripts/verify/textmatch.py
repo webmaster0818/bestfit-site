@@ -22,6 +22,7 @@ def yen(x): return {f"{x:,}", str(x)}
 for path in sorted(cfg["stores"]):
     url = cfg["stores"][path]; v = S.get(path, {}); nm = v.get("name", "")
     raw = R(url)
+    if not url and cfg.get("skip_unmatched"): continue  # 自動割当で見つからない店は「残り」のまま（手作業で再確認）
     if not raw:
         W.add(path, nm, K, "店舗の特定", v.get("address", ""), "", "照合できない", url or cfg.get("list_url", ""), MEMO.get("nostore", "公式の店舗一覧に該当する店舗ページが無い") if not url else "公式の店舗ページを取得できない")
         summary[path] = "照合できない"; continue

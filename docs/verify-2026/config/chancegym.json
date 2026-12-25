@@ -1,0 +1,13 @@
+{
+ "brand": "chancegym",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/chancegym/gotanda": "",
+  "/gyms/chancegym/nakameguro": "https://chance-gym.com/nakameguro/",
+  "/gyms/chancegym/shinjuku": "https://chance-gym.com/shinjuku/"
+ },
+ "extra": [],
+ "list_url": "https://chance-gym.com/",
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式トップの内部リンクから自動割当（スラッグ／番地／店名）",
+ "skip_unmatched": true
+}

@@ -1,0 +1,64 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/bodydesigngym/chigasaki,茅ヶ崎店,③その他,店舗名,茅ヶ崎店,茅ヶ崎店,一致,https://bodydesigngym.com/gym/chigasaki/,2026-12-25,
+/gyms/bodydesigngym/chigasaki,茅ヶ崎店,③その他,住所,神奈川県茅ヶ崎市十間坂1丁目3-36 エンパイヤ茅ヶ崎102号室,茅ヶ崎市十間坂1-3-36,一致,https://bodydesigngym.com/gym/chigasaki/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/bodydesigngym/chigasaki,茅ヶ崎店,③その他,アクセス,茅ヶ崎駅から徒歩5分,茅ヶ崎駅から徒歩5分,一致,https://bodydesigngym.com/gym/chigasaki/,2026-12-25,
+/gyms/bodydesigngym/chigasaki,茅ヶ崎店,③その他,営業時間,9:00〜23:00,9:00〜23:00,一致,https://bodydesigngym.com/gym/chigasaki/,2026-12-25,
+/gyms/bodydesigngym/chigasaki,茅ヶ崎店,③その他,料金プラン,"トライヤル8：92,400円","92,400円",一致,https://bodydesigngym.com/gym/chigasaki/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/chigasaki,茅ヶ崎店,③その他,料金プラン,"スタンダード16：184,800円","184,800円",一致,https://bodydesigngym.com/gym/chigasaki/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/chigasaki,茅ヶ崎店,③その他,料金プラン,"スタンダード24：277,200円","277,200円",一致,https://bodydesigngym.com/gym/chigasaki/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/chigasaki,茅ヶ崎店,③その他,入会金,"33,000円","33,000円",一致,https://bodydesigngym.com/gym/chigasaki/ ／ https://bodydesigngym.com/price/,2026-12-25,
+/gyms/bodydesigngym/chigasaki,茅ヶ崎店,③その他,体験,"4,950円",,公式に記載なし,https://bodydesigngym.com/gym/chigasaki/ ／ https://bodydesigngym.com/price/,2026-12-25,
+/gyms/bodydesigngym/chuorinkan,中央林間店,③その他,店舗名,中央林間店,中央林間店,一致,https://bodydesigngym.com/gym/,2026-12-25,
+/gyms/bodydesigngym/chuorinkan,中央林間店,③その他,住所,神奈川県大和市中央林間４丁目１７-６　レイクウッド1F,大和市中央林間4-17-6,一致,https://bodydesigngym.com/gym/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/bodydesigngym/chuorinkan,中央林間店,③その他,アクセス,中央林間駅（東急田園都市線）から徒歩2分,中央林間駅（東急田園都市線）から徒歩2分,一致,https://bodydesigngym.com/gym/,2026-12-25,
+/gyms/bodydesigngym/chuorinkan,中央林間店,③その他,営業時間,9:00〜23:00,9:00〜23:00,一致,https://bodydesigngym.com/gym/,2026-12-25,
+/gyms/bodydesigngym/chuorinkan,中央林間店,③その他,料金プラン,"トライヤル8：92,400円","92,400円",一致,https://bodydesigngym.com/gym/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/chuorinkan,中央林間店,③その他,料金プラン,"スタンダード16：184,800円","184,800円",一致,https://bodydesigngym.com/gym/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/chuorinkan,中央林間店,③その他,料金プラン,"スタンダード24：277,200円","277,200円",一致,https://bodydesigngym.com/gym/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/chuorinkan,中央林間店,③その他,入会金,"33,000円","33,000円",一致,https://bodydesigngym.com/gym/ ／ https://bodydesigngym.com/price/,2026-12-25,
+/gyms/bodydesigngym/chuorinkan,中央林間店,③その他,体験,"4,950円",,公式に記載なし,https://bodydesigngym.com/gym/ ／ https://bodydesigngym.com/price/,2026-12-25,
+/gyms/bodydesigngym/ebina,海老名店,③その他,店舗名,海老名店,海老名店,一致,https://bodydesigngym.com/gym/ebina/,2026-12-25,
+/gyms/bodydesigngym/ebina,海老名店,③その他,住所,神奈川県海老名市中央2-9-50 レンブラントフィットネス内,海老名市中央2-9-50,一致,https://bodydesigngym.com/gym/ebina/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/bodydesigngym/ebina,海老名店,③その他,アクセス,海老名駅から徒歩8分,海老名駅から徒歩8分,一致,https://bodydesigngym.com/gym/ebina/,2026-12-25,
+/gyms/bodydesigngym/ebina,海老名店,③その他,営業時間,9:00〜23:00,9:00〜23:00,一致,https://bodydesigngym.com/gym/ebina/,2026-12-25,
+/gyms/bodydesigngym/ebina,海老名店,③その他,料金プラン,"トライヤル8：92,400円","92,400円",一致,https://bodydesigngym.com/gym/ebina/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/ebina,海老名店,③その他,料金プラン,"スタンダード16：184,800円","184,800円",一致,https://bodydesigngym.com/gym/ebina/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/ebina,海老名店,③その他,料金プラン,"スタンダード24：277,200円","277,200円",一致,https://bodydesigngym.com/gym/ebina/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/ebina,海老名店,③その他,入会金,"33,000円","33,000円",一致,https://bodydesigngym.com/gym/ebina/ ／ https://bodydesigngym.com/price/,2026-12-25,
+/gyms/bodydesigngym/ebina,海老名店,③その他,体験,"4,950円",,公式に記載なし,https://bodydesigngym.com/gym/ebina/ ／ https://bodydesigngym.com/price/,2026-12-25,
+/gyms/bodydesigngym/futamatagawa,二俣川店,③その他,店舗名,二俣川店,二俣川店,一致,https://bodydesigngym.com/gym/futamatagawa/,2026-12-25,
+/gyms/bodydesigngym/futamatagawa,二俣川店,③その他,住所,神奈川県横浜市旭区本村町108-7北井ビル202号室,横浜市旭区本村町108-7,一致,https://bodydesigngym.com/gym/futamatagawa/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/bodydesigngym/futamatagawa,二俣川店,③その他,アクセス,二俣川駅から徒歩5分,,公式に記載なし,https://bodydesigngym.com/gym/futamatagawa/,2026-12-25,本文に同じ駅・分数が見つからない：二俣川駅5分
+/gyms/bodydesigngym/futamatagawa,二俣川店,③その他,営業時間,9:00〜23:00,9:00〜23:00,一致,https://bodydesigngym.com/gym/futamatagawa/,2026-12-25,
+/gyms/bodydesigngym/futamatagawa,二俣川店,③その他,料金プラン,"トライヤル8：92,400円","92,400円",一致,https://bodydesigngym.com/gym/futamatagawa/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/futamatagawa,二俣川店,③その他,料金プラン,"スタンダード16：184,800円","184,800円",一致,https://bodydesigngym.com/gym/futamatagawa/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/futamatagawa,二俣川店,③その他,料金プラン,"スタンダード24：277,200円","277,200円",一致,https://bodydesigngym.com/gym/futamatagawa/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/futamatagawa,二俣川店,③その他,入会金,"33,000円","33,000円",一致,https://bodydesigngym.com/gym/futamatagawa/ ／ https://bodydesigngym.com/price/,2026-12-25,
+/gyms/bodydesigngym/futamatagawa,二俣川店,③その他,体験,"4,950円",,公式に記載なし,https://bodydesigngym.com/gym/futamatagawa/ ／ https://bodydesigngym.com/price/,2026-12-25,
+/gyms/bodydesigngym/minamimachida,南町田店,③その他,店舗名,南町田店,南町田店,一致,https://bodydesigngym.com/gym/minamimachida/,2026-12-25,
+/gyms/bodydesigngym/minamimachida,南町田店,③その他,住所,東京都町田市鶴間8丁目6-8 エクレール南町田 1F,町田市鶴間8-6-8,一致,https://bodydesigngym.com/gym/minamimachida/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/bodydesigngym/minamimachida,南町田店,③その他,アクセス,南町田グランベリーパークから徒歩5分,,照合できない,https://bodydesigngym.com/gym/minamimachida/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/bodydesigngym/minamimachida,南町田店,③その他,営業時間,9:00〜23:00,9:00〜23:00,一致,https://bodydesigngym.com/gym/minamimachida/,2026-12-25,
+/gyms/bodydesigngym/minamimachida,南町田店,③その他,料金プラン,"トライヤル8：92,400円","92,400円",一致,https://bodydesigngym.com/gym/minamimachida/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/minamimachida,南町田店,③その他,料金プラン,"スタンダード16：184,800円","184,800円",一致,https://bodydesigngym.com/gym/minamimachida/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/minamimachida,南町田店,③その他,料金プラン,"スタンダード24：277,200円","277,200円",一致,https://bodydesigngym.com/gym/minamimachida/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/minamimachida,南町田店,③その他,入会金,"33,000円","33,000円",一致,https://bodydesigngym.com/gym/minamimachida/ ／ https://bodydesigngym.com/price/,2026-12-25,
+/gyms/bodydesigngym/minamimachida,南町田店,③その他,体験,"4,950円",,公式に記載なし,https://bodydesigngym.com/gym/minamimachida/ ／ https://bodydesigngym.com/price/,2026-12-25,
+/gyms/bodydesigngym/shonandai,湘南台店,③その他,店舗名,湘南台店,湘南台店,一致,https://bodydesigngym.com/gym/shonandai/,2026-12-25,
+/gyms/bodydesigngym/shonandai,湘南台店,③その他,住所,神奈川県藤沢市湘南台２丁目1-１ 第５３田中ビル 108,藤沢市湘南台2-1-1,一致,https://bodydesigngym.com/gym/shonandai/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/bodydesigngym/shonandai,湘南台店,③その他,アクセス,湘南台駅から徒歩2分,,公式に記載なし,https://bodydesigngym.com/gym/shonandai/,2026-12-25,本文に同じ駅・分数が見つからない：湘南台駅2分
+/gyms/bodydesigngym/shonandai,湘南台店,③その他,営業時間,9:00〜23:00,9:00〜23:00,一致,https://bodydesigngym.com/gym/shonandai/,2026-12-25,
+/gyms/bodydesigngym/shonandai,湘南台店,③その他,料金プラン,"トライヤル8：92,400円","92,400円",一致,https://bodydesigngym.com/gym/shonandai/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/shonandai,湘南台店,③その他,料金プラン,"スタンダード16：184,800円","184,800円",一致,https://bodydesigngym.com/gym/shonandai/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/shonandai,湘南台店,③その他,料金プラン,"スタンダード24：277,200円","277,200円",一致,https://bodydesigngym.com/gym/shonandai/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/shonandai,湘南台店,③その他,入会金,"33,000円","33,000円",一致,https://bodydesigngym.com/gym/shonandai/ ／ https://bodydesigngym.com/price/,2026-12-25,
+/gyms/bodydesigngym/shonandai,湘南台店,③その他,体験,"4,950円",,公式に記載なし,https://bodydesigngym.com/gym/shonandai/ ／ https://bodydesigngym.com/price/,2026-12-25,
+/gyms/bodydesigngym/yamato,大和店,③その他,店舗名,大和店,大和店,一致,https://bodydesigngym.com/gym/yamato/,2026-12-25,
+/gyms/bodydesigngym/yamato,大和店,③その他,住所,神奈川県大和市中央3-8-26 グランディール606,大和市中央3-8-26,一致,https://bodydesigngym.com/gym/yamato/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/bodydesigngym/yamato,大和店,③その他,アクセス,大和駅（小田急江ノ島線・相鉄本線）から徒歩5分,大和駅（小田急江ノ島線・相鉄本線）から徒歩5分,一致,https://bodydesigngym.com/gym/yamato/,2026-12-25,
+/gyms/bodydesigngym/yamato,大和店,③その他,営業時間,9:00〜23:00,9:00〜23:00,一致,https://bodydesigngym.com/gym/yamato/,2026-12-25,
+/gyms/bodydesigngym/yamato,大和店,③その他,料金プラン,"トライヤル8：92,400円","92,400円",一致,https://bodydesigngym.com/gym/yamato/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/yamato,大和店,③その他,料金プラン,"スタンダード16：184,800円","184,800円",一致,https://bodydesigngym.com/gym/yamato/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/yamato,大和店,③その他,料金プラン,"スタンダード24：277,200円","277,200円",一致,https://bodydesigngym.com/gym/yamato/ ／ https://bodydesigngym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bodydesigngym/yamato,大和店,③その他,入会金,"33,000円","33,000円",一致,https://bodydesigngym.com/gym/yamato/ ／ https://bodydesigngym.com/price/,2026-12-25,
+/gyms/bodydesigngym/yamato,大和店,③その他,体験,"4,950円",,公式に記載なし,https://bodydesigngym.com/gym/yamato/ ／ https://bodydesigngym.com/price/,2026-12-25,

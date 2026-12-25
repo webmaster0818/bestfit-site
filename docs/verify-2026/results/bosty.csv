@@ -1,0 +1,40 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/bosty/ebisu,恵比寿スタジオ,③その他,店舗名,恵比寿スタジオ,恵比寿スタジオ,一致,https://bosty.jp/store/ebisu/,2026-12-25,
+/gyms/bosty/ebisu,恵比寿スタジオ,③その他,住所,東京都渋谷区恵比寿4-11-8 グランヌーノ201・202,渋谷区恵比寿4-11-8,一致,https://bosty.jp/store/ebisu/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/bosty/ebisu,恵比寿スタジオ,③その他,アクセス,"恵比寿駅（JR山手線）から徒歩5分
+恵比寿駅（東京メトロ日比谷線）から徒歩5分","恵比寿駅（JR山手線）から徒歩5分
+恵比寿駅（東京メトロ日比谷線）から徒歩5分",一致,https://bosty.jp/store/ebisu/,2026-12-25,
+/gyms/bosty/ebisu,恵比寿スタジオ,③その他,営業時間,8:00 - 23:00(パーソナルジム受付) 定休日なし,8:00 - 23:00(パーソナルジム受付) 定休日なし,一致,https://bosty.jp/store/ebisu/,2026-12-25,
+/gyms/bosty/ebisu,恵比寿スタジオ,③その他,料金プラン,"ボディメイクプラン(月4回)：49,800円","49,800円",一致,https://bosty.jp/store/ebisu/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/ebisu,恵比寿スタジオ,③その他,料金プラン,"ボディメイクプラン(月8回)：88,000円","88,000円",一致,https://bosty.jp/store/ebisu/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/ebisu,恵比寿スタジオ,③その他,料金プラン,"ボディメイク×姿勢改善プラン(月4回＋ストレッチ30分2回)：66,000円","66,000円",一致,https://bosty.jp/store/ebisu/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/ebisu,恵比寿スタジオ,③その他,料金プラン,"ピラティスプラン(月4回)：66,000円","66,000円",一致,https://bosty.jp/store/ebisu/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/ebisu,恵比寿スタジオ,③その他,料金プラン,"ピラティスプラン(月8回)：112,000円","112,000円",一致,https://bosty.jp/store/ebisu/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/ebisu,恵比寿スタジオ,③その他,入会金,"11,000円","11,000円",一致,https://bosty.jp/store/ebisu/ ／ https://bosty.jp/price/,2026-12-25,
+/gyms/bosty/ebisu,恵比寿スタジオ,③その他,体験,0円,0円,一致,https://bosty.jp/store/ebisu/ ／ https://bosty.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/bosty/ginza2,銀座スタジオ,③その他,店舗名,銀座スタジオ,銀座スタジオ,一致,https://bosty.jp/store/,2026-12-25,
+/gyms/bosty/ginza2,銀座スタジオ,③その他,住所,東京都中央区銀座2-3-18 銀座高孝ビルB1,中央区銀座2-3-18,一致,https://bosty.jp/store/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/bosty/ginza2,銀座スタジオ,③その他,アクセス,"銀座一丁目駅（東京メトロ有楽町線）から徒歩1分
+有楽町駅（JR山手線）から徒歩3分
+京橋駅（東京メトロ銀座線）から徒歩3分",,公式に記載なし,https://bosty.jp/store/,2026-12-25,本文に同じ駅・分数が見つからない：有楽町駅3分・京橋駅3分
+/gyms/bosty/ginza2,銀座スタジオ,③その他,営業時間,8:00 - 23:00(パーソナルジム受付) 定休日なし,,公式に記載なし,https://bosty.jp/store/,2026-12-25,本文に見つからない時刻：23:00・8:00
+/gyms/bosty/ginza2,銀座スタジオ,③その他,料金プラン,"ボディメイクプラン(月4回)：49,800円","49,800円",一致,https://bosty.jp/store/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/ginza2,銀座スタジオ,③その他,料金プラン,"ボディメイクプラン(月8回)：88,000円","88,000円",一致,https://bosty.jp/store/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/ginza2,銀座スタジオ,③その他,料金プラン,"ボディメイク×姿勢改善プラン(月4回＋ストレッチ30分2回)：66,000円","66,000円",一致,https://bosty.jp/store/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/ginza2,銀座スタジオ,③その他,料金プラン,"ピラティスプラン(月4回)：66,000円","66,000円",一致,https://bosty.jp/store/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/ginza2,銀座スタジオ,③その他,料金プラン,"ピラティスプラン(月8回)：112,000円","112,000円",一致,https://bosty.jp/store/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/ginza2,銀座スタジオ,③その他,入会金,"11,000円","11,000円",一致,https://bosty.jp/store/ ／ https://bosty.jp/price/,2026-12-25,
+/gyms/bosty/ginza2,銀座スタジオ,③その他,体験,0円,0円,一致,https://bosty.jp/store/ ／ https://bosty.jp/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/bosty/roppongi,六本木スタジオ,③その他,店舗名,六本木スタジオ,,公式に記載なし,https://bosty.jp/store/roppongi/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/bosty/roppongi,六本木スタジオ,③その他,住所,東京都港区西麻布1-11-6 ホテル＆レジデンス六本木1208号室,港区西麻布1-11-6,一致,https://bosty.jp/store/roppongi/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/bosty/roppongi,六本木スタジオ,③その他,アクセス,"日比谷線六本木2番出口から徒歩6分
+大江戸線六本木4b番出口から徒歩7分
+千代田線乃木坂5番出口から徒歩8分",,照合できない,https://bosty.jp/store/roppongi/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/bosty/roppongi,六本木スタジオ,③その他,営業時間,8:00 - 23:00(パーソナルジム受付) 定休日なし,8:00 - 23:00(パーソナルジム受付) 定休日なし,一致,https://bosty.jp/store/roppongi/,2026-12-25,
+/gyms/bosty/roppongi,六本木スタジオ,③その他,料金プラン,"ボディメイクプラン(月4回)：49,800円","49,800円",一致,https://bosty.jp/store/roppongi/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/roppongi,六本木スタジオ,③その他,料金プラン,"ボディメイクプラン(月8回)：88,000円","88,000円",一致,https://bosty.jp/store/roppongi/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/roppongi,六本木スタジオ,③その他,料金プラン,"ボディメイク×姿勢改善プラン(月4回＋ストレッチ30分2回)：66,000円","66,000円",一致,https://bosty.jp/store/roppongi/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/roppongi,六本木スタジオ,③その他,料金プラン,"ピラティスプラン(月4回)：66,000円","66,000円",一致,https://bosty.jp/store/roppongi/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/roppongi,六本木スタジオ,③その他,料金プラン,"ピラティスプラン(月8回)：112,000円","112,000円",一致,https://bosty.jp/store/roppongi/ ／ https://bosty.jp/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/bosty/roppongi,六本木スタジオ,③その他,入会金,"11,000円","11,000円",一致,https://bosty.jp/store/roppongi/ ／ https://bosty.jp/price/,2026-12-25,
+/gyms/bosty/roppongi,六本木スタジオ,③その他,体験,0円,0円,一致,https://bosty.jp/store/roppongi/ ／ https://bosty.jp/price/,2026-12-25,0円は「無料」の記載で確認

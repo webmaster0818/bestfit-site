@@ -1,0 +1,17 @@
+{
+ "brand": "bazooka",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/bazooka/jiyugaoka": "https://www.studiobazooka.com/jiyugaoka/",
+  "/gyms/bazooka/toritsuuniv": "https://www.studiobazooka.com/access/",
+  "/gyms/bazooka/shibuya": "https://www.studiobazooka.com/shibuya/",
+  "/gyms/bazooka/nakano": "https://www.studiobazooka.com/access/"
+ },
+ "extra": [
+  "https://www.studiobazooka.com/course/",
+  "https://www.studiobazooka.com/plan/"
+ ],
+ "list_url": "https://www.studiobazooka.com/access/",
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式トップの内部リンクから自動割当（スラッグ／番地／店名）",
+ "skip_unmatched": true
+}

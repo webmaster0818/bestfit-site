@@ -7,6 +7,7 @@ import sys, os, re, json, subprocess, time, unicodedata
 sys.path.insert(0, os.path.dirname(__file__))
 from common import *
 br, out, lst = sys.argv[1], sys.argv[2], sys.argv[3]; extra = sys.argv[4:]
+PREFER = {u.rstrip("/") for u in os.environ.get("PREFER", "").split() if u}
 os.makedirs(os.path.join(out, "pages"), exist_ok=True)
 def fn(u): return re.sub(r"[^A-Za-z0-9_-]", "_", re.sub(r"^https?://", "", u))
 cands = []
@@ -31,10 +32,14 @@ for path, v in S.items():
     if len(hit) > 1:  # 店舗一覧がフッターにあるサイトは全候補に番地が出る→ページ冒頭に番地か店名がある候補に絞る
         base0 = norm(re.sub(r"店$", "", v.get("name", "")))
         hit = [u for u in hit if norm(cut) in T[u][:1500] or (len(base0) >= 2 and base0 in T[u][:600])] or hit
+    if len(hit) > 1:  # まだ複数：店舗一覧（PREFER）→ URLが最も短いページ（単店サイトのトップ等）
+        pref = [u for u in hit if u.rstrip("/") in PREFER]
+        hit = pref[:1] if pref else sorted(hit, key=len)[:1]
+        how[path] = "address-multi"; res[path] = hit[0]; continue
     if len(hit) == 1: res[path] = hit[0]; how[path] = "address"; continue
     base = norm(re.sub(r"店$", "", v.get("name", "")))
     hit = [u for u, t in T.items() if len(base) >= 2 and (base + "店") in t[:3000]]
-    if len(hit) == 1: res[path] = hit[0]; how[path] = "name"; continue
+    # 店名だけの一致はナビ・フッターで誤割当が出る（soragym で発生）ため採用しない
     res[path] = ""; how[path] = "none"
 from collections import Counter
 cfg = {"brand": br, "kubun": "③その他", "stores": res, "extra": extra, "list_url": cands[0] if cands else ""}

@@ -1,0 +1,72 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/alesco/hisayaoodori,久屋大通店,③その他,店舗名,久屋大通店,久屋大通店,一致,https://alesco.fit/outline/,2026-12-25,
+/gyms/alesco/hisayaoodori,久屋大通店,③その他,住所,愛知県名古屋市中区丸の内3-15-21 セレス丸の内201,名古屋市中区丸の内3-15-21,一致,https://alesco.fit/outline/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/alesco/hisayaoodori,久屋大通店,③その他,アクセス,"久屋大通駅（地下鉄（名城線・桜通線））から徒歩4分
+丸の内駅（地下鉄（鶴舞線・桜通線））から徒歩5分",,公式に記載なし,https://alesco.fit/outline/,2026-12-25,本文に同じ駅・分数が見つからない：久屋大通駅4分・丸の内駅5分
+/gyms/alesco/hisayaoodori,久屋大通店,③その他,営業時間,年中無休:7:00〜24:00不定休,年中無休:7:00〜24:00不定休,一致,https://alesco.fit/outline/,2026-12-25,
+/gyms/alesco/hisayaoodori,久屋大通店,③その他,料金プラン,"スタンダード会員50分16回フルタイム：140,800円",,公式に記載なし,https://alesco.fit/outline/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/hisayaoodori,久屋大通店,③その他,料金プラン,"スタンダード会員50分16回デイタイム：123,200円",,公式に記載なし,https://alesco.fit/outline/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/hisayaoodori,久屋大通店,③その他,料金プラン,"ゴールド会員50分24回フルタイム：184,800円",,公式に記載なし,https://alesco.fit/outline/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/hisayaoodori,久屋大通店,③その他,料金プラン,"ゴールド会員50分24回デイタイム：158,400円",,公式に記載なし,https://alesco.fit/outline/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/hisayaoodori,久屋大通店,③その他,料金プラン,"メンテナンスプラン：14,300円",,公式に記載なし,https://alesco.fit/outline/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/hisayaoodori,久屋大通店,③その他,入会金,"44,000円",,公式に記載なし,https://alesco.fit/outline/,2026-12-25,
+/gyms/alesco/hisayaoodori,久屋大通店,③その他,体験,0円,0円,一致,https://alesco.fit/outline/,2026-12-25,0円は「無料」の記載で確認
+/gyms/alesco/ichinomiya,一宮女性専門店,③その他,店舗名,一宮女性専門店,,公式に記載なし,https://alesco.fit/ichinomiya/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/alesco/ichinomiya,一宮女性専門店,③その他,住所,愛知県一宮市本町3丁目5-6 本町ビル3F,一宮市本町3-5-6,一致,https://alesco.fit/ichinomiya/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/alesco/ichinomiya,一宮女性専門店,③その他,アクセス,"JR東海道本線尾張一宮駅から徒歩6分
+名鉄本線一宮駅から徒歩7分",,公式に記載なし,https://alesco.fit/ichinomiya/,2026-12-25,本文に同じ駅・分数が見つからない：一宮駅7分
+/gyms/alesco/ichinomiya,一宮女性専門店,③その他,営業時間,年中無休:9:00〜22:00不定休,年中無休:9:00〜22:00不定休,一致,https://alesco.fit/ichinomiya/,2026-12-25,
+/gyms/alesco/ichinomiya,一宮女性専門店,③その他,料金プラン,"短期集中コース　50分　全8回：99,000円",,公式に記載なし,https://alesco.fit/ichinomiya/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/ichinomiya,一宮女性専門店,③その他,料金プラン,"ボディメイク集中コース50分全16回：198,000円",,公式に記載なし,https://alesco.fit/ichinomiya/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/ichinomiya,一宮女性専門店,③その他,料金プラン,"ボディメイク集中コース50分全24回：255,300円",,公式に記載なし,https://alesco.fit/ichinomiya/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/ichinomiya,一宮女性専門店,③その他,料金プラン,"継続コース55分月2回：19,800円",,公式に記載なし,https://alesco.fit/ichinomiya/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/ichinomiya,一宮女性専門店,③その他,料金プラン,"継続コース55分月4回：38,500円",,公式に記載なし,https://alesco.fit/ichinomiya/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/ichinomiya,一宮女性専門店,③その他,入会金,"55,000円",,公式に記載なし,https://alesco.fit/ichinomiya/,2026-12-25,
+/gyms/alesco/ichinomiya,一宮女性専門店,③その他,体験,0円,0円,一致,https://alesco.fit/ichinomiya/,2026-12-25,0円は「無料」の記載で確認
+/gyms/alesco/kanayama,金山店,③その他,店舗名,金山店,金山店,一致,https://alesco.fit/kanayama/,2026-12-25,
+/gyms/alesco/kanayama,金山店,③その他,住所,愛知県名古屋市中区正木4丁目6-6 第13フクマルビル703,名古屋市中区正木4-6-6,一致,https://alesco.fit/kanayama/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/alesco/kanayama,金山店,③その他,アクセス,金山駅（名鉄名古屋本線・JR東海道本線・地下鉄名城線）から徒歩5分,,照合できない,https://alesco.fit/kanayama/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/alesco/kanayama,金山店,③その他,営業時間,年中無休:7:00〜24:00不定休,,公式に記載なし,https://alesco.fit/kanayama/,2026-12-25,本文に見つからない時刻：24:00
+/gyms/alesco/kanayama,金山店,③その他,料金プラン,"マンスリーコース：46,200円",,公式に記載なし,https://alesco.fit/kanayama/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/kanayama,金山店,③その他,料金プラン,"ボディメイクコース：176,000円","176,000円",一致,https://alesco.fit/kanayama/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/alesco/kanayama,金山店,③その他,料金プラン,"回数券コース：209,000円",,公式に記載なし,https://alesco.fit/kanayama/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/kanayama,金山店,③その他,料金プラン,"継続コース30分月8回：33,880円",,公式に記載なし,https://alesco.fit/kanayama/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/kanayama,金山店,③その他,料金プラン,"継続コース60分月4回：33,880円",,公式に記載なし,https://alesco.fit/kanayama/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/kanayama,金山店,③その他,入会金,"55,000円",,公式に記載なし,https://alesco.fit/kanayama/,2026-12-25,
+/gyms/alesco/kanayama,金山店,③その他,体験,"3,300円",,公式に記載なし,https://alesco.fit/kanayama/,2026-12-25,
+/gyms/alesco/midoriku,緑区店,③その他,店舗名,緑区店,緑区店,一致,https://alesco.fit/,2026-12-25,
+/gyms/alesco/midoriku,緑区店,③その他,住所,愛知県名古屋市緑区西神の倉2-217  フォレストサイドK 301,名古屋市緑区西神の倉2-217,一致,https://alesco.fit/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/alesco/midoriku,緑区店,③その他,アクセス,"徳重駅(名古屋市営地下鉄)から徒歩14分
+市バス西神の倉二丁目下車すぐ 専用駐車場店舗併設",,公式に記載なし,https://alesco.fit/,2026-12-25,本文に同じ駅・分数が見つからない：徳重駅14分
+/gyms/alesco/midoriku,緑区店,③その他,営業時間,年中無休:9:00〜22:00不定休,,公式に記載なし,https://alesco.fit/,2026-12-25,本文に見つからない時刻：22:00・9:00
+/gyms/alesco/midoriku,緑区店,③その他,料金プラン,"集中コース50分全18回：198,000円",,公式に記載なし,https://alesco.fit/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/midoriku,緑区店,③その他,料金プラン,"集中コース50分全24回：237,600円",,公式に記載なし,https://alesco.fit/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/midoriku,緑区店,③その他,料金プラン,"集中コース50分全12回：134,640円",,公式に記載なし,https://alesco.fit/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/midoriku,緑区店,③その他,料金プラン,"集中コース50分全16回：161,920円",,公式に記載なし,https://alesco.fit/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/midoriku,緑区店,③その他,料金プラン,"継続コース30分月8回：33,880円",,公式に記載なし,https://alesco.fit/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/midoriku,緑区店,③その他,料金プラン,"継続コース60分月4回：33,880円",,公式に記載なし,https://alesco.fit/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/midoriku,緑区店,③その他,入会金,"55,000円",,公式に記載なし,https://alesco.fit/,2026-12-25,
+/gyms/alesco/midoriku,緑区店,③その他,体験,0円,0円,一致,https://alesco.fit/,2026-12-25,0円は「無料」の記載で確認
+/gyms/alesco/nagoya,名古屋駅前店,③その他,店舗名,名古屋駅前店,名古屋駅前店,一致,https://alesco.fit/nagoya/,2026-12-25,
+/gyms/alesco/nagoya,名古屋駅前店,③その他,住所,愛知県名古屋市中村区名駅3丁目4-18 名駅小川ビル3F・4F・5F,,公式に記載なし,https://alesco.fit/nagoya/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/alesco/nagoya,名古屋駅前店,③その他,アクセス,名古屋駅から徒歩7分,名古屋駅から徒歩7分,一致,https://alesco.fit/nagoya/,2026-12-25,
+/gyms/alesco/nagoya,名古屋駅前店,③その他,営業時間,年中無休:7:00〜24:00不定休,,公式に記載なし,https://alesco.fit/nagoya/,2026-12-25,本文に見つからない時刻：24:00
+/gyms/alesco/nagoya,名古屋駅前店,③その他,料金プラン,"マンスリーコース：46,200円",,公式に記載なし,https://alesco.fit/nagoya/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/nagoya,名古屋駅前店,③その他,料金プラン,"ボディメイクコース：176,000円","176,000円",一致,https://alesco.fit/nagoya/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/alesco/nagoya,名古屋駅前店,③その他,料金プラン,"回数券コース：209,000円",,公式に記載なし,https://alesco.fit/nagoya/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/nagoya,名古屋駅前店,③その他,料金プラン,"継続コース30分月8回：33,880円",,公式に記載なし,https://alesco.fit/nagoya/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/nagoya,名古屋駅前店,③その他,料金プラン,"継続コース60分月4回：33,880円",,公式に記載なし,https://alesco.fit/nagoya/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/nagoya,名古屋駅前店,③その他,入会金,"55,000円",,公式に記載なし,https://alesco.fit/nagoya/,2026-12-25,
+/gyms/alesco/nagoya,名古屋駅前店,③その他,体験,"3,300円",,公式に記載なし,https://alesco.fit/nagoya/,2026-12-25,
+/gyms/alesco/yokkaichi,四日市店,③その他,店舗名,四日市店,四日市店,一致,https://alesco.fit/yokkaichi/,2026-12-25,
+/gyms/alesco/yokkaichi,四日市店,③その他,住所,三重県四日市市西新地13-13伊達ビル3階南号,,公式に記載なし,https://alesco.fit/yokkaichi/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/alesco/yokkaichi,四日市店,③その他,アクセス,"近鉄四日市駅から徒歩4分
+あすなろう四日市駅から徒歩7分",,公式に記載なし,https://alesco.fit/yokkaichi/,2026-12-25,本文に同じ駅・分数が見つからない：四日市駅4分・あすなろう四日市駅7分
+/gyms/alesco/yokkaichi,四日市店,③その他,営業時間,年中無休:7:00〜24:00不定休,,公式に記載なし,https://alesco.fit/yokkaichi/,2026-12-25,本文に見つからない時刻：24:00
+/gyms/alesco/yokkaichi,四日市店,③その他,料金プラン,"マンスリーコース：46,200円",,公式に記載なし,https://alesco.fit/yokkaichi/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/yokkaichi,四日市店,③その他,料金プラン,"ボディメイクコース：176,000円","176,000円",一致,https://alesco.fit/yokkaichi/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/alesco/yokkaichi,四日市店,③その他,料金プラン,"回数券コース：209,000円",,公式に記載なし,https://alesco.fit/yokkaichi/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/yokkaichi,四日市店,③その他,料金プラン,"継続コース30分月8回：33,880円",,公式に記載なし,https://alesco.fit/yokkaichi/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/yokkaichi,四日市店,③その他,料金プラン,"継続コース60分月4回：33,880円",,公式に記載なし,https://alesco.fit/yokkaichi/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/alesco/yokkaichi,四日市店,③その他,入会金,"55,000円",,公式に記載なし,https://alesco.fit/yokkaichi/,2026-12-25,
+/gyms/alesco/yokkaichi,四日市店,③その他,体験,"3,300円",,公式に記載なし,https://alesco.fit/yokkaichi/,2026-12-25,

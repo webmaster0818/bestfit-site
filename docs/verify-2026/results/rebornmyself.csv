@@ -1,0 +1,24 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/rebornmyself/ohorikouen,大濠公園店,③その他,店舗名,大濠公園店,大濠公園店,一致,https://reborn-myself.com/,2026-12-25,
+/gyms/rebornmyself/ohorikouen,大濠公園店,③その他,住所,福岡県福岡市中央区大濠公園2-35 THE APARTMENT 711号室,福岡市中央区大濠公園2-35,一致,https://reborn-myself.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/rebornmyself/ohorikouen,大濠公園店,③その他,アクセス,福岡市営地下鉄空港線『大濠公園駅』 (3番または6番出口)から徒歩3分,福岡市営地下鉄空港線『大濠公園駅』 (3番または6番出口)から徒歩3分,一致,https://reborn-myself.com/,2026-12-25,
+/gyms/rebornmyself/ohorikouen,大濠公園店,③その他,営業時間,"平日・祝日:10:00~22:00（最終受付21:00）
+土日:9:00~19:00（最終受付18:00）","平日・祝日:10:00~22:00（最終受付21:00）
+土日:9:00~19:00（最終受付18:00）",一致,https://reborn-myself.com/,2026-12-25,
+/gyms/rebornmyself/ohorikouen,大濠公園店,③その他,料金プラン,"ショートコース：202,400円","202,400円",一致,https://reborn-myself.com/ ／ https://reborn-myself.com/price/ ／ https://reborn-myself.com/price_umeda/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rebornmyself/ohorikouen,大濠公園店,③その他,料金プラン,"ベーシックコース：277,200円","277,200円",一致,https://reborn-myself.com/ ／ https://reborn-myself.com/price/ ／ https://reborn-myself.com/price_umeda/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rebornmyself/ohorikouen,大濠公園店,③その他,入会金,"22,000円","22,000円",一致,https://reborn-myself.com/ ／ https://reborn-myself.com/price/ ／ https://reborn-myself.com/price_umeda/,2026-12-25,
+/gyms/rebornmyself/ohorikouen,大濠公園店,③その他,体験,0円,0円,一致,https://reborn-myself.com/ ／ https://reborn-myself.com/price/ ／ https://reborn-myself.com/price_umeda/,2026-12-25,0円は「無料」の記載で確認
+/gyms/rebornmyself/umeda,梅田店,③その他,店舗名,梅田店,梅田店,一致,https://reborn-myself.com/,2026-12-25,
+/gyms/rebornmyself/umeda,梅田店,③その他,住所,大阪府大阪市北区芝田1-10-8 山中ビル2F,大阪市北区芝田1-10-8,一致,https://reborn-myself.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/rebornmyself/umeda,梅田店,③その他,アクセス,"阪急電車梅田駅から徒歩4分
+JR大阪駅から徒歩4分
+地下鉄谷町線東梅田駅から徒歩4分
+地下鉄中津駅から徒歩4分",,公式に記載なし,https://reborn-myself.com/,2026-12-25,本文に同じ駅・分数が見つからない：大阪駅4分・東梅田駅4分・中津駅4分
+/gyms/rebornmyself/umeda,梅田店,③その他,営業時間,"平日・祝日:10:00~22:00（最終受付21:00）
+土日:9:00~19:00（最終受付18:00）","平日・祝日:10:00~22:00（最終受付21:00）
+土日:9:00~19:00（最終受付18:00）",一致,https://reborn-myself.com/,2026-12-25,
+/gyms/rebornmyself/umeda,梅田店,③その他,料金プラン,"ショートコース：184,800円","184,800円",一致,https://reborn-myself.com/ ／ https://reborn-myself.com/price/ ／ https://reborn-myself.com/price_umeda/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rebornmyself/umeda,梅田店,③その他,料金プラン,"ベーシックコース：250,800円","250,800円",一致,https://reborn-myself.com/ ／ https://reborn-myself.com/price/ ／ https://reborn-myself.com/price_umeda/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rebornmyself/umeda,梅田店,③その他,入会金,"22,000円","22,000円",一致,https://reborn-myself.com/ ／ https://reborn-myself.com/price/ ／ https://reborn-myself.com/price_umeda/,2026-12-25,
+/gyms/rebornmyself/umeda,梅田店,③その他,体験,0円,0円,一致,https://reborn-myself.com/ ／ https://reborn-myself.com/price/ ／ https://reborn-myself.com/price_umeda/,2026-12-25,0円は「無料」の記載で確認

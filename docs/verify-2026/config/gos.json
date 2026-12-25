@@ -1,0 +1,16 @@
+{
+ "brand": "gos",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/gos/yokohamahonkan": "https://gos-gym.com/",
+  "/gyms/gos/shinagawa": "https://gos-gym.com/shinagawa/",
+  "/gyms/gos/nakameguro": "https://gos-gym.com/nakameguro/",
+  "/gyms/gos/ginza": "https://gos-gym.com/ginza/"
+ },
+ "extra": [
+  "https://gos-gym.com/course/"
+ ],
+ "list_url": "https://gos-gym.com/",
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式トップの内部リンクから自動割当（スラッグ／番地／店名）",
+ "skip_unmatched": true
+}

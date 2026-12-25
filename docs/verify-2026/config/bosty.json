@@ -1,0 +1,16 @@
+{
+ "brand": "bosty",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/bosty/roppongi": "https://bosty.jp/store/roppongi/",
+  "/gyms/bosty/omiya": "",
+  "/gyms/bosty/ginza2": "https://bosty.jp/store/",
+  "/gyms/bosty/ebisu": "https://bosty.jp/store/ebisu/"
+ },
+ "extra": [
+  "https://bosty.jp/price/"
+ ],
+ "list_url": "https://bosty.jp/",
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式トップの内部リンクから自動割当（スラッグ／番地／店名）",
+ "skip_unmatched": true
+}
