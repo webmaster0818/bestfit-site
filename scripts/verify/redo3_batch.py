@@ -9,7 +9,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import ROOT
 G1 = "--g1" in sys.argv
 if G1: sys.argv.remove("--g1")
-G = os.path.join(ROOT, "docs/verify-2026/redo/g1" if G1 else "docs/verify-2026/redo/g3"); n = sys.argv[1]; B = sys.argv[2:]
+G2 = "--g2" in sys.argv
+if G2: sys.argv.remove("--g2")
+G = os.path.join(ROOT, "docs/verify-2026/redo/g1" if G1 else "docs/verify-2026/redo/g2" if G2 else "docs/verify-2026/redo/g3"); n = sys.argv[1]; B = sys.argv[2:]
 rows = []; st = []; H = None
 BN = []
 for bt in B:

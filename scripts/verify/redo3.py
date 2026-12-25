@@ -15,7 +15,10 @@ from common import *
 from shortval import short_pay, short_text, short_where
 G1 = "--g1" in sys.argv  # 区分①のやり直し：official1/<brand>.json → redo/g1/<brand>.csv（③のファイルと混ぜない）
 if G1: sys.argv.remove("--g1")
-D = "2026-12-25"; OUT = os.path.join(ROOT, "docs/verify-2026/redo/g1" if G1 else "docs/verify-2026/redo/g3"); OFF = os.path.join(ROOT, "docs/verify-2026/official1" if G1 else "docs/verify-2026/official3")
+G2 = "--g2" in sys.argv  # 区分②のやり直し：official2/<brand>.json → redo/g2/<brand>.csv（tomomi-2 1585971039731720233）
+if G2: sys.argv.remove("--g2")
+_GN = "1" if G1 else "2" if G2 else "3"
+D = "2026-12-25"; OUT = os.path.join(ROOT, f"docs/verify-2026/redo/g{_GN}"); OFF = os.path.join(ROOT, f"docs/verify-2026/official{_GN}")
 os.makedirs(OUT, exist_ok=True)
 S = stores()
 PM = {}

@@ -10,7 +10,9 @@ G1 = "--g1" in sys.argv
 if G1: sys.argv.remove("--g1")
 R1 = "--redo1" in sys.argv  # ①のやり直し（redo/g1）
 if R1: sys.argv.remove("--redo1")
-G = os.path.join(ROOT, "docs/verify-2026/redo/g1" if R1 else "docs/verify-2026/results" if G1 else "docs/verify-2026/redo/g3")
+R2 = "--redo2" in sys.argv  # ②のやり直し（redo/g2）
+if R2: sys.argv.remove("--redo2")
+G = os.path.join(ROOT, "docs/verify-2026/redo/g2" if R2 else "docs/verify-2026/redo/g1" if R1 else "docs/verify-2026/results" if G1 else "docs/verify-2026/redo/g3")
 def nz(x):
     x = unicodedata.normalize("NFKC", x)
     for a, b in (("丁目", "-"), ("番地", "-"), ("番", "-"), ("号", ""), ("−", "-"), ("ー", "-"), ("‐", "-"), ("–", "-")): x = x.replace(a, b)

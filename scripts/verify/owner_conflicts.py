@@ -47,9 +47,10 @@ def scan(f, src):
 for f in sorted(glob.glob(os.path.join(V, "redo/g3/*.csv"))):
     if "batch" in f or "addr" in f: continue
     scan(f, "③照合し直し " + os.path.basename(f))
-for f in sorted(glob.glob(os.path.join(V, "redo/g1/*.csv"))):
+for _g, _lab in (("g1", "①"), ("g2", "②")):
+  for f in sorted(glob.glob(os.path.join(V, f"redo/{_g}/*.csv"))):
     if "batch" in f or "addr" in f: continue
-    scan(f, "①照合し直し " + os.path.basename(f))
+    scan(f, f"{_lab}照合し直し " + os.path.basename(f))
 for f in sorted(glob.glob(os.path.join(V, "results/*.csv"))): scan(f, "一巡目 " + os.path.basename(f))
 scan(os.path.join(V, "redo/rule45-g12.csv"), "①②追加判定 rule45-g12.csv")
 with open(os.path.join(V, "redo/owner-conflicts.csv"), "w", newline="", encoding="utf-8-sig") as fo:
