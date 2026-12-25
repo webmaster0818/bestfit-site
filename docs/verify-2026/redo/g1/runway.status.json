@@ -1,0 +1,10 @@
+{
+ "/gyms/runway/akasaka": {
+  "分類": "確認できない",
+  "要点": "robots.txt に「User-agent: GPTBot」「Disallow: /」（2026-12-25確認）。AIエージェントの取得を断っているため公式ページを取得していない"
+ },
+ "/gyms/runway/ebisu": {
+  "分類": "確認できない",
+  "要点": "robots.txt に「User-agent: GPTBot」「Disallow: /」（2026-12-25確認）。AIエージェントの取得を断っているため公式ページを取得していない"
+ }
+}

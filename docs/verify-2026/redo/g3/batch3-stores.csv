@@ -28,7 +28,7 @@ blueoceangym,/gyms/blueoceangym/shinmachi,新町店,公開候補,10,3,0,2,体験
 blueoceangym,/gyms/blueoceangym/tamade,玉出・帝塚山店,公開候補,10,3,0,1,体験・入会金・支払い方法,不一致3件の修正案あり
 blueoceangym,/gyms/blueoceangym/toyonaka,箕面豊中店,公開候補,9,3,0,2,体験・入会金・支払い方法,不一致3件の修正案あり
 bosty,/gyms/bosty/ebisu,恵比寿スタジオ,公開候補,9,4,0,3,レンタル・体験・入会金・定休日,不一致4件の修正案あり
-bosty,/gyms/bosty/ginza2,銀座スタジオ,公開候補,8,5,0,3,アクセス・レンタル・体験・入会金・定休日,不一致5件の修正案あり
+bosty,/gyms/bosty/ginza2,銀座スタジオ,公開候補,8,4,1,3,レンタル・体験・入会金・定休日,不一致4件の修正案あり
 bosty,/gyms/bosty/omiya,大宮スタジオ,閉店・移転の疑い,0,1,0,0,店舗の状態,公式の店舗一覧（/store/）とトップの体験導線（六本木・恵比寿・銀座）に大宮スタジオが無い。保存した公式ページに「大宮」の文字なし。閉店の告知も見当たらない（2026-12-25確認）
 bosty,/gyms/bosty/roppongi,六本木スタジオ,公開候補,8,5,0,3,レンタル・体験・入会金・定休日・店舗名,不一致5件の修正案あり
 brillio,/gyms/brillio/kawaguchi,西川口店,公開候補,7,6,0,1,アクセス・体験・入会金・営業時間・定休日・支払い方法,不一致6件の修正案あり

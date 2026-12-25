@@ -1,0 +1,18 @@
+{
+ "brand": "runway",
+ "checked": "2026-12-25",
+ "list_url": "https://fsrunway.com/",
+ "common": {},
+ "stores": {
+  "/gyms/runway/akasaka": {
+   "status": "refused",
+   "src": "https://fsrunway.com/robots.txt",
+   "memo": "robots.txt に「User-agent: GPTBot」「Disallow: /」（2026-12-25確認）。AIエージェントの取得を断っているため公式ページを取得していない"
+  },
+  "/gyms/runway/ebisu": {
+   "status": "refused",
+   "src": "https://fsrunway.com/robots.txt",
+   "memo": "robots.txt に「User-agent: GPTBot」「Disallow: /」（2026-12-25確認）。AIエージェントの取得を断っているため公式ページを取得していない"
+  }
+ }
+}

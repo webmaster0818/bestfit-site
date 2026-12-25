@@ -61,7 +61,7 @@ JR山手線神田駅から徒歩4分
 /gyms/247workout/chibashi,千葉店,店舗名,千葉店,千葉店,一致,,https://247-sports.jp/workout/gym/kantou/chiba/chiba.html,2026-12-25,,
 /gyms/247workout/chibashi,千葉店,住所,千葉県千葉市中央区富士見2-9-13 WTC富士見ビル 9F,千葉県千葉市中央区富士見２丁目９-１３ WTC千葉富士見ビル９F,一致,建物名・部屋番号を公式の表記「千葉県千葉市中央区富士見２丁目９-１３ WTC千葉富士見ビル９F」に合わせる,https://247-sports.jp/workout/gym/kantou/chiba/chiba.html,2026-12-25,番地まで一致・建物名等の表記が異なる,
 /gyms/247workout/chibashi,千葉店,アクセス,"JR千葉駅東口から徒歩7分
-京成線千葉中央駅東口から徒歩5分",千葉駅 東口から7分,不一致,アクセスを「千葉駅 東口から7分」に直す,https://247-sports.jp/workout/gym/kantou/chiba/chiba.html,2026-12-25,公式と違う：千葉中央駅5分,
+京成線千葉中央駅東口から徒歩5分",千葉駅 東口から7分,公式に記載なし,,https://247-sports.jp/workout/gym/kantou/chiba/chiba.html,2026-12-25,公式の駅（千葉駅7分）は一致。当サイトの 千葉中央駅5分 は公式に記載なし,
 /gyms/247workout/chibashi,千葉店,営業時間,7:00~24:00,7:00-24:00,一致,,https://247-sports.jp/workout/gym/kantou/chiba/chiba.html,2026-12-25,公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）,
 /gyms/247workout/chibashi,千葉店,定休日,（記載なし）,,公式に記載なし,,https://247-sports.jp/workout/gym/kantou/chiba/chiba.html,2026-12-25,,
 /gyms/247workout/chibashi,千葉店,料金プラン,"【マンツーマン】フリープランゴールド：71,632円・8回・50分","フリープラン 月8回 71,632円（税込・税抜65,120円・1回50分）",一致,,https://247-sports.jp/workout/course/,2026-12-25,,
@@ -1024,7 +1024,7 @@ JR常磐線三河島駅から徒歩8分
 /gyms/247workout/shinjyukuhigashi,新宿東口店,住所,東京都新宿区新宿5-15-7東晃ビル6階,東京都新宿区新宿5丁目15-7 東晃ビル6F,一致,,https://247-sports.jp/workout/gym/kantou/tokyo/shinjukuhigashiguchi.html,2026-12-25,番地まで一致,
 /gyms/247workout/shinjyukuhigashi,新宿東口店,アクセス,"丸ノ内線新宿三丁目駅から徒歩4分
 JR新宿駅から徒歩9分
-両駅同じ出口出ることが可能C8番出口300m",新宿三丁目駅 徒歩4分,不一致,アクセスを「新宿三丁目駅 徒歩4分」に直す,https://247-sports.jp/workout/gym/kantou/tokyo/shinjukuhigashiguchi.html,2026-12-25,公式と違う：新宿駅9分,
+両駅同じ出口出ることが可能C8番出口300m",新宿三丁目駅 徒歩4分,公式に記載なし,,https://247-sports.jp/workout/gym/kantou/tokyo/shinjukuhigashiguchi.html,2026-12-25,公式の駅（新宿三丁目駅4分）は一致。当サイトの 新宿駅9分 は公式に記載なし,
 /gyms/247workout/shinjyukuhigashi,新宿東口店,営業時間,7:00~24:00,7:00-24:00,一致,,https://247-sports.jp/workout/gym/kantou/tokyo/shinjukuhigashiguchi.html,2026-12-25,公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）,
 /gyms/247workout/shinjyukuhigashi,新宿東口店,定休日,（記載なし）,,公式に記載なし,,https://247-sports.jp/workout/gym/kantou/tokyo/shinjukuhigashiguchi.html,2026-12-25,,
 /gyms/247workout/shinjyukuhigashi,新宿東口店,料金プラン,"【マンツーマン】フリープランゴールド：71,632円・8回・50分","フリープラン 月8回 71,632円（税込・税抜65,120円・1回50分）",一致,,https://247-sports.jp/workout/course/,2026-12-25,,
@@ -1216,7 +1216,7 @@ JR新宿駅から徒歩9分
 /gyms/247workout/ueno,上野店,アクセス,"上野広小路駅から徒歩2分
 湯島駅から徒歩6分
 京成上野駅から徒歩8分
-上野駅から徒歩10分",上野広小路駅徒歩2分,不一致,アクセスを「上野広小路駅徒歩2分」に直す,https://247-sports.jp/workout/gym/kantou/tokyo/ueno.html,2026-12-25,公式と違う：湯島駅6分・上野駅8分・上野駅10分,
+上野駅から徒歩10分",上野広小路駅徒歩2分,公式に記載なし,,https://247-sports.jp/workout/gym/kantou/tokyo/ueno.html,2026-12-25,公式の駅（上野広小路駅2分）は一致。当サイトの 湯島駅6分・上野駅8分・上野駅10分 は公式に記載なし,
 /gyms/247workout/ueno,上野店,営業時間,7:00~24:00,7:00-24:00,一致,,https://247-sports.jp/workout/gym/kantou/tokyo/ueno.html,2026-12-25,公式は「対応時間」の表記（料金欄の比較表に「※3 トレーナーの勤務時間によって変動する場合があります」）,
 /gyms/247workout/ueno,上野店,定休日,（記載なし）,,公式に記載なし,,https://247-sports.jp/workout/gym/kantou/tokyo/ueno.html,2026-12-25,,
 /gyms/247workout/ueno,上野店,料金プラン,"【マンツーマン】フリープランゴールド：71,632円・8回・50分","フリープラン 月8回 71,632円（税込・税抜65,120円・1回50分）",一致,,https://247-sports.jp/workout/course/,2026-12-25,,

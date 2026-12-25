@@ -1,0 +1,657 @@
+{
+ "brand": "rexer",
+ "checked": "2026-12-25",
+ "list_url": "https://personal.rexer-group.com/store/",
+ "common": {},
+ "stores": {
+  "/gyms/rexer/106": {
+   "src": "https://personal.rexer-group.com/store/tenroku",
+   "price_src": "https://personal.rexer-group.com/store/tenroku",
+   "trial_src": "https://personal.rexer-group.com/store/tenroku",
+   "name": "天六店",
+   "address": "大阪府大阪市北区天神橋７丁目２−１３ サンキョウ天六ビル2階・3階",
+   "hours": "10：00～22：00(最終受付21：00)",
+   "closed": "年中無休",
+   "hours_memo": "営業時間の次の行に「※年末年始休暇を除く」",
+   "access": "Osaka Metro堺筋線 天神橋筋六丁目駅 徒歩1分",
+   "access_memo": "ページ冒頭の表示は「天神橋筋六丁目駅から徒歩1分」",
+   "plans": [
+    {
+     "label": "月額コース 月額料金 9,900円（税込）＋都度料金 1回あたり5,500円（税込）・トレーニング約55分",
+     "count": null,
+     "minutes": 55,
+     "price": 9900,
+     "memo": "月額料金（税抜9,000円・税込9,900円）とは別に1回ごとの都度料金（税抜5,000円・税込5,500円）。「※都度料金は店舗により異なります。」"
+    },
+    {
+     "label": "回数券コース 8回券 76,560円（税込・税抜69,600円・1回あたり8,700円）・トレーニング約55分",
+     "count": 8,
+     "minutes": 55,
+     "price": 76560
+    },
+    {
+     "label": "回数券コース 16回券 142,560円（税込・税抜129,600円・1回あたり8,100円）・トレーニング約55分",
+     "count": 16,
+     "minutes": 55,
+     "price": 142560
+    },
+    {
+     "label": "回数券コース 24回券 208,560円（税込・税抜189,600円・1回あたり7,900円）・トレーニング約55分",
+     "count": 24,
+     "minutes": 55,
+     "price": 208560
+    },
+    {
+     "label": "回数券コース 32回券 274,560円（税込・税抜249,600円・1回あたり7,800円）・トレーニング約55分",
+     "count": 32,
+     "minutes": 55,
+     "price": 274560
+    },
+    {
+     "label": "回数券コース 40回券 338,800円（税込・税抜308,000円・1回あたり7,700円）・トレーニング約55分",
+     "count": 40,
+     "minutes": 55,
+     "price": 338800
+    },
+    {
+     "label": "食事管理コース 16回（２ヶ月） 256,080円（税込・税抜232,800円）・トレーニング約55分",
+     "count": 16,
+     "minutes": 55,
+     "price": 256080
+    },
+    {
+     "label": "食事管理コース 24回（３ヶ月） 359,920円（税込・税抜327,200円）・トレーニング約55分",
+     "count": 24,
+     "minutes": 55,
+     "price": 359920
+    },
+    {
+     "label": "食事管理コース 32回（４ヶ月） 447,920円（税込・税抜407,200円）・トレーニング約55分",
+     "count": 32,
+     "minutes": 55,
+     "price": 447920
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。Winterキャンペーン（先着10名様限定）：体験当日のご入会で無料",
+    "prices": [
+     33000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験料 3,960円（税込）。Winterキャンペーン（先着10名様限定）：当日入会で0円",
+    "prices": [
+     3960,
+     0
+    ],
+    "src": "https://personal.rexer-group.com/store/tenroku",
+    "memo": "同じページに「無料体験のご予約は、LINE・予約フォーム・お電話にて承っております。」とも書かれている"
+   },
+   "campaign": {
+    "text": "Winterキャンペーン（先着10名様限定）：入会金 33,000円→体験当日のご入会で無料、体験料 3,960円→当日入会で0円",
+    "src": "https://personal.rexer-group.com/store/tenroku",
+    "until": null
+   },
+   "payment": {
+    "text": "クレジットカードおよび電子マネーでのお支払いが可能です。（店舗ページのよくある質問）",
+    "kinds": [
+     "クレジットカード",
+     "電子マネー"
+    ],
+    "src": "https://personal.rexer-group.com/store/tenroku"
+   },
+   "rental": {
+    "text": "ウェア、タオル 貸し出し（コース・料金のサービス内容）／「ウェア・タオルの無料レンタルなど、追加費用を抑えたサービスも充実しています。」",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://personal.rexer-group.com/store/tenroku"
+   }
+  },
+  "/gyms/rexer/akasaka": {
+   "src": "https://personal.rexer-group.com/store/akasaka",
+   "price_src": "https://personal.rexer-group.com/store/akasaka",
+   "trial_src": "https://personal.rexer-group.com/store/akasaka",
+   "name": "赤坂店",
+   "address": "東京都港区赤坂3丁目10-5 赤坂クインビル B1F",
+   "hours": "10：00～22：00(最終受付21：00)",
+   "closed": "年中無休",
+   "hours_memo": "営業時間の次の行に「※年末年始休暇を除く」",
+   "access": "銀座線・丸の内線 赤坂見附駅から徒歩2分、千代田線 赤坂駅から徒歩5分",
+   "access_memo": "ページ冒頭の表示は「赤坂駅から徒歩5分／赤坂見附駅から徒歩2分」",
+   "plans": [
+    {
+     "label": "月額コース 月額料金 9,900円（税込）＋都度料金 1回あたり5,500円（税込）・トレーニング約55分",
+     "count": null,
+     "minutes": 55,
+     "price": 9900,
+     "memo": "月額料金（税抜9,000円・税込9,900円）とは別に1回ごとの都度料金（税抜5,000円・税込5,500円）。「※都度料金は店舗により異なります。」"
+    },
+    {
+     "label": "回数券コース 8回券 76,560円（税込・税抜69,600円・1回あたり8,700円）・トレーニング約55分",
+     "count": 8,
+     "minutes": 55,
+     "price": 76560
+    },
+    {
+     "label": "回数券コース 16回券 142,560円（税込・税抜129,600円・1回あたり8,100円）・トレーニング約55分",
+     "count": 16,
+     "minutes": 55,
+     "price": 142560
+    },
+    {
+     "label": "回数券コース 24回券 208,560円（税込・税抜189,600円・1回あたり7,900円）・トレーニング約55分",
+     "count": 24,
+     "minutes": 55,
+     "price": 208560
+    },
+    {
+     "label": "回数券コース 32回券 274,560円（税込・税抜249,600円・1回あたり7,800円）・トレーニング約55分",
+     "count": 32,
+     "minutes": 55,
+     "price": 274560
+    },
+    {
+     "label": "回数券コース 40回券 338,800円（税込・税抜308,000円・1回あたり7,700円）・トレーニング約55分",
+     "count": 40,
+     "minutes": 55,
+     "price": 338800
+    },
+    {
+     "label": "食事管理コース 16回（２ヶ月） 256,080円（税込・税抜232,800円）・トレーニング約55分",
+     "count": 16,
+     "minutes": 55,
+     "price": 256080
+    },
+    {
+     "label": "食事管理コース 24回（３ヶ月） 359,920円（税込・税抜327,200円）・トレーニング約55分",
+     "count": 24,
+     "minutes": 55,
+     "price": 359920
+    },
+    {
+     "label": "食事管理コース 32回（４ヶ月） 447,920円（税込・税抜407,200円）・トレーニング約55分",
+     "count": 32,
+     "minutes": 55,
+     "price": 447920
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。Winterキャンペーン（先着10名様限定）：0円",
+    "prices": [
+     33000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験料 3,960円（税込）。Winterキャンペーン（先着10名様限定）：当日入会で0円",
+    "prices": [
+     3960,
+     0
+    ],
+    "src": "https://personal.rexer-group.com/store/akasaka",
+    "memo": "同じページに「無料体験のご予約は、LINE・予約フォーム・お電話にて承っております。」とも書かれている"
+   },
+   "campaign": {
+    "text": "Winterキャンペーン（先着10名様限定）：入会金 33,000円→0円、体験料 3,960円→当日入会で0円",
+    "src": "https://personal.rexer-group.com/store/akasaka",
+    "until": null
+   },
+   "payment": {
+    "text": "現金、お振込、クレジットカード・電子マネー、QRコード決済でのお支払いが可能です。（店舗ページのよくある質問）",
+    "kinds": [
+     "現金",
+     "銀行振込",
+     "クレジットカード",
+     "電子マネー",
+     "QRコード決済"
+    ],
+    "src": "https://personal.rexer-group.com/store/akasaka"
+   },
+   "rental": {
+    "text": "ウェア、タオル 貸し出し（コース・料金のサービス内容）／「ウェア・タオルの無料レンタルなど、追加費用を抑えたサービスも充実しています。」",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://personal.rexer-group.com/store/akasaka"
+   }
+  },
+  "/gyms/rexer/ashiya": {
+   "src": "https://personal.rexer-group.com/store/ashiya-kurakuen",
+   "price_src": "https://personal.rexer-group.com/store/ashiya-kurakuen",
+   "trial_src": "https://personal.rexer-group.com/store/ashiya-kurakuen",
+   "name": "芦屋・苦楽園店",
+   "address": "兵庫県西宮市南越木岩町11-6 エクセルビル102号",
+   "hours": "9：00～22：00(最終受付21：00)",
+   "closed": "年中無休",
+   "hours_memo": "営業時間の次の行に「※年末年始休暇を除く」",
+   "access": "阪急電鉄甲陽線 苦楽園口駅 徒歩2分",
+   "access_memo": "ページ冒頭の表示は「苦楽園口駅から徒歩2分」",
+   "plans": [
+    {
+     "label": "月額コース 月額料金 9,900円（税込）＋都度料金 1回あたり5,500円（税込）・トレーニング約55分",
+     "count": null,
+     "minutes": 55,
+     "price": 9900,
+     "memo": "月額料金（税抜9,000円・税込9,900円）とは別に1回ごとの都度料金（税抜5,000円・税込5,500円）。「※都度料金は店舗により異なります。」"
+    },
+    {
+     "label": "回数券コース 8回券 76,560円（税込・税抜69,600円・1回あたり8,700円）・トレーニング約55分",
+     "count": 8,
+     "minutes": 55,
+     "price": 76560
+    },
+    {
+     "label": "回数券コース 16回券 142,560円（税込・税抜129,600円・1回あたり8,100円）・トレーニング約55分",
+     "count": 16,
+     "minutes": 55,
+     "price": 142560
+    },
+    {
+     "label": "回数券コース 24回券 208,560円（税込・税抜189,600円・1回あたり7,900円）・トレーニング約55分",
+     "count": 24,
+     "minutes": 55,
+     "price": 208560
+    },
+    {
+     "label": "回数券コース 32回券 274,560円（税込・税抜249,600円・1回あたり7,800円）・トレーニング約55分",
+     "count": 32,
+     "minutes": 55,
+     "price": 274560
+    },
+    {
+     "label": "回数券コース 40回券 338,800円（税込・税抜308,000円・1回あたり7,700円）・トレーニング約55分",
+     "count": 40,
+     "minutes": 55,
+     "price": 338800
+    },
+    {
+     "label": "食事管理コース 16回（２ヶ月） 256,080円（税込・税抜232,800円）・トレーニング約55分",
+     "count": 16,
+     "minutes": 55,
+     "price": 256080
+    },
+    {
+     "label": "食事管理コース 24回（３ヶ月） 359,920円（税込・税抜327,200円）・トレーニング約55分",
+     "count": 24,
+     "minutes": 55,
+     "price": 359920
+    },
+    {
+     "label": "食事管理コース 32回（４ヶ月） 447,920円（税込・税抜407,200円）・トレーニング約55分",
+     "count": 32,
+     "minutes": 55,
+     "price": 447920
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。Winterキャンペーン（先着5名様限定）：16,500円",
+    "prices": [
+     33000,
+     16500
+    ]
+   },
+   "trial": {
+    "text": "体験料 8,800円（税込）。Winterキャンペーン（先着5名様限定）：0円",
+    "prices": [
+     8800,
+     0
+    ],
+    "src": "https://personal.rexer-group.com/store/ashiya-kurakuen",
+    "memo": "同じページに「無料体験のご予約は、LINE・予約フォーム・お電話にて承っております。」とも書かれている"
+   },
+   "campaign": {
+    "text": "Winterキャンペーン（先着5名様限定）：入会金 33,000円→16,500円、体験料 8,800円→0円",
+    "src": "https://personal.rexer-group.com/store/ashiya-kurakuen",
+    "until": null
+   },
+   "payment": {
+    "text": "クレジットカードおよび電子マネーでのお支払いが可能です。（店舗ページのよくある質問）",
+    "kinds": [
+     "クレジットカード",
+     "電子マネー"
+    ],
+    "src": "https://personal.rexer-group.com/store/ashiya-kurakuen"
+   },
+   "rental": {
+    "text": "ウェア、タオル 貸し出し（コース・料金のサービス内容）／「ウェア・タオルの無料レンタルなど、追加費用を抑えたサービスも充実しています。」",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://personal.rexer-group.com/store/ashiya-kurakuen"
+   }
+  },
+  "/gyms/rexer/gotanda": {
+   "src": "https://personal.rexer-group.com/store/gotanda",
+   "price_src": "https://personal.rexer-group.com/store/gotanda",
+   "trial_src": "https://personal.rexer-group.com/store/gotanda",
+   "name": "五反田店",
+   "address": "東京都品川区東五反田１丁目１４−１１ 須賀ビル B1F",
+   "hours": "10：00～22：00(最終受付21：00)",
+   "closed": "年中無休",
+   "hours_memo": "営業時間の次の行に「※年末年始休暇を除く」",
+   "access": "JR山手線、都営浅草線、東急池上線 五反田駅 徒歩1分",
+   "access_memo": "ページ冒頭の表示は「五反田駅から徒歩1分」",
+   "plans": [
+    {
+     "label": "月額コース 月額料金 9,900円（税込）＋都度料金 1回あたり5,500円（税込）・トレーニング約55分",
+     "count": null,
+     "minutes": 55,
+     "price": 9900,
+     "memo": "月額料金（税抜9,000円・税込9,900円）とは別に1回ごとの都度料金（税抜5,000円・税込5,500円）。「※都度料金は店舗により異なります。」"
+    },
+    {
+     "label": "回数券コース 8回券 76,560円（税込・税抜69,600円・1回あたり8,700円）・トレーニング約55分",
+     "count": 8,
+     "minutes": 55,
+     "price": 76560
+    },
+    {
+     "label": "回数券コース 16回券 142,560円（税込・税抜129,600円・1回あたり8,100円）・トレーニング約55分",
+     "count": 16,
+     "minutes": 55,
+     "price": 142560
+    },
+    {
+     "label": "回数券コース 24回券 208,560円（税込・税抜189,600円・1回あたり7,900円）・トレーニング約55分",
+     "count": 24,
+     "minutes": 55,
+     "price": 208560
+    },
+    {
+     "label": "回数券コース 32回券 274,560円（税込・税抜249,600円・1回あたり7,800円）・トレーニング約55分",
+     "count": 32,
+     "minutes": 55,
+     "price": 274560
+    },
+    {
+     "label": "回数券コース 40回券 338,800円（税込・税抜308,000円・1回あたり7,700円）・トレーニング約55分",
+     "count": 40,
+     "minutes": 55,
+     "price": 338800
+    },
+    {
+     "label": "食事管理コース 16回（２ヶ月） 256,080円（税込・税抜232,800円）・トレーニング約55分",
+     "count": 16,
+     "minutes": 55,
+     "price": 256080
+    },
+    {
+     "label": "食事管理コース 24回（２ヶ月） 359,920円（税込・税抜327,200円）・トレーニング約55分",
+     "count": 24,
+     "minutes": 55,
+     "price": 359920
+    },
+    {
+     "label": "食事管理コース 32回（２ヶ月） 447,920円（税込・税抜407,200円）・トレーニング約55分",
+     "count": 32,
+     "minutes": 55,
+     "price": 447920
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。Winterキャンペーン（先着10名様限定）：0円",
+    "prices": [
+     33000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験料 3,960円（税込）。Winterキャンペーン（先着10名様限定）：当日入会で0円",
+    "prices": [
+     3960,
+     0
+    ],
+    "src": "https://personal.rexer-group.com/store/gotanda",
+    "memo": "同じページに「無料体験のご予約は、LINE・予約フォーム・お電話にて承っております。」とも書かれている"
+   },
+   "campaign": {
+    "text": "Winterキャンペーン（先着10名様限定）：入会金 33,000円→0円、体験料 3,960円→当日入会で0円",
+    "src": "https://personal.rexer-group.com/store/gotanda",
+    "until": null
+   },
+   "payment": {
+    "text": "現金、お振込、クレジットカード・電子マネー、QRコード決済でのお支払いが可能です。（店舗ページのよくある質問）",
+    "kinds": [
+     "現金",
+     "銀行振込",
+     "クレジットカード",
+     "電子マネー",
+     "QRコード決済"
+    ],
+    "src": "https://personal.rexer-group.com/store/gotanda"
+   },
+   "rental": {
+    "text": "ウェア、タオル 貸し出し（コース・料金のサービス内容）／「ウェア・タオルの無料レンタルなど、追加費用を抑えたサービスも充実しています。」",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://personal.rexer-group.com/store/gotanda"
+   }
+  },
+  "/gyms/rexer/honmachi": {
+   "status": "closed",
+   "src": "https://personal.rexer-group.com/store/honmachi",
+   "evidence": "公式の店舗一覧（/store/）：レクサーパーソナルジム赤坂店・レクサーパーソナルジム五反田店・レクサーパーソナルジム梅田中津店・レクサーパーソナルジム天六店・苦楽園店・レクサーパーソナルジム西宮店",
+   "memo": "店舗ページ https://personal.rexer-group.com/store/honmachi は 404。公式の店舗一覧（6店）に本町店は無い"
+  },
+  "/gyms/rexer/nishimiya": {
+   "src": "https://personal.rexer-group.com/store/nishinomiya",
+   "price_src": "https://personal.rexer-group.com/store/nishinomiya",
+   "trial_src": "https://personal.rexer-group.com/store/nishinomiya",
+   "name": "西宮店",
+   "address": "兵庫県西宮市大畑町6−10 テクノ21ビル2F・3F",
+   "hours": "9：00～22：00(最終受付21：00)",
+   "closed": "年中無休",
+   "hours_memo": "営業時間の次の行に「※年末年始休暇を除く」",
+   "access": "阪急神戸本線 西宮北口駅 徒歩12分",
+   "access_memo": "ページ冒頭の表示は「西宮北口駅から徒歩12分」",
+   "plans": [
+    {
+     "label": "月額コース 月額料金 9,900円（税込）＋都度料金 1回あたり5,500円（税込）・トレーニング約55分",
+     "count": null,
+     "minutes": 55,
+     "price": 9900,
+     "memo": "月額料金（税抜9,000円・税込9,900円）とは別に1回ごとの都度料金（税抜5,000円・税込5,500円）。「※都度料金は店舗により異なります。」"
+    },
+    {
+     "label": "回数券コース 8回券 64,240円（税込・税抜58,400円・1回あたり7,300円）・トレーニング約55分",
+     "count": 8,
+     "minutes": 55,
+     "price": 64240
+    },
+    {
+     "label": "回数券コース 16回券 123,200円（税込・税抜112,000円・1回あたり7,000円）・トレーニング約55分",
+     "count": 16,
+     "minutes": 55,
+     "price": 123200
+    },
+    {
+     "label": "回数券コース 24回券 179,520円（税込・税抜163,200円・1回あたり6,800円）・トレーニング約55分",
+     "count": 24,
+     "minutes": 55,
+     "price": 179520
+    },
+    {
+     "label": "回数券コース 32回券 228,800円（税込・税抜208,000円・1回あたり6,500円）・トレーニング約55分",
+     "count": 32,
+     "minutes": 55,
+     "price": 228800
+    },
+    {
+     "label": "回数券コース 40回券 272,800円（税込・税抜248,000円・1回あたり6,200円）・トレーニング約55分",
+     "count": 40,
+     "minutes": 55,
+     "price": 272800
+    },
+    {
+     "label": "食事管理コース 16回（２ヶ月） 256,080円（税込・税抜232,800円）・トレーニング約55分",
+     "count": 16,
+     "minutes": 55,
+     "price": 256080
+    },
+    {
+     "label": "食事管理コース 24回（３ヶ月） 359,920円（税込・税抜327,200円）・トレーニング約55分",
+     "count": 24,
+     "minutes": 55,
+     "price": 359920
+    },
+    {
+     "label": "食事管理コース 32回（４ヶ月） 447,920円（税込・税抜407,200円）・トレーニング約55分",
+     "count": 32,
+     "minutes": 55,
+     "price": 447920
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。Winterキャンペーン（先着5名様限定）：0円",
+    "prices": [
+     33000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験料 8,800円（税込）。Winterキャンペーン（先着5名様限定）：0円",
+    "prices": [
+     8800,
+     0
+    ],
+    "src": "https://personal.rexer-group.com/store/nishinomiya",
+    "memo": "同じページに「無料体験のご予約は、LINE・予約フォーム・お電話にて承っております。」とも書かれている"
+   },
+   "campaign": {
+    "text": "Winterキャンペーン（先着5名様限定）：入会金 33,000円→0円、体験料 8,800円→0円",
+    "src": "https://personal.rexer-group.com/store/nishinomiya",
+    "until": null
+   },
+   "payment": {
+    "text": "クレジットカードおよび電子マネーでのお支払いが可能です。（店舗ページのよくある質問）",
+    "kinds": [
+     "クレジットカード",
+     "電子マネー"
+    ],
+    "src": "https://personal.rexer-group.com/store/nishinomiya"
+   },
+   "rental": {
+    "text": "ウェア、タオル 貸し出し（コース・料金のサービス内容）／「ウェア・タオルの無料レンタルなど、追加費用を抑えたサービスも充実しています。」",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://personal.rexer-group.com/store/nishinomiya"
+   }
+  },
+  "/gyms/rexer/umeda": {
+   "src": "https://personal.rexer-group.com/store/umenaka",
+   "price_src": "https://personal.rexer-group.com/store/umenaka",
+   "trial_src": "https://personal.rexer-group.com/store/umenaka",
+   "name": "梅田中津店",
+   "address": "大阪府大阪市北区中津１丁目２−２０",
+   "hours": "10：00～22：00(最終受付21：00)",
+   "closed": "年中無休",
+   "hours_memo": "営業時間の次の行に「※年末年始休暇を除く」",
+   "access": "Osaka Metro御堂筋線 中津駅 徒歩1分／阪急神戸本線 大阪梅田駅 徒歩6分、JR大阪駅 徒歩10分",
+   "access_memo": "ページ冒頭の表示は「中津駅から徒歩1分／梅田駅から徒歩6分」",
+   "plans": [
+    {
+     "label": "月額コース 月額料金 9,900円（税込）＋都度料金 1回あたり5,060円（税込）・トレーニング約55分",
+     "count": null,
+     "minutes": 55,
+     "price": 9900,
+     "memo": "月額料金（税抜9,000円・税込9,900円）とは別に1回ごとの都度料金（税抜4,600円・税込5,060円）。「※都度料金は店舗により異なります。」"
+    },
+    {
+     "label": "回数券コース 8回券 76,560円（税込・税抜69,600円・1回あたり8,700円）・トレーニング約55分",
+     "count": 8,
+     "minutes": 55,
+     "price": 76560
+    },
+    {
+     "label": "回数券コース 16回券 142,560円（税込・税抜129,600円・1回あたり8,100円）・トレーニング約55分",
+     "count": 16,
+     "minutes": 55,
+     "price": 142560
+    },
+    {
+     "label": "回数券コース 24回券 208,560円（税込・税抜189,600円・1回あたり7,900円）・トレーニング約55分",
+     "count": 24,
+     "minutes": 55,
+     "price": 208560
+    },
+    {
+     "label": "回数券コース 32回券 274,560円（税込・税抜249,600円・1回あたり7,800円）・トレーニング約55分",
+     "count": 32,
+     "minutes": 55,
+     "price": 274560
+    },
+    {
+     "label": "回数券コース 40回券 338,800円（税込・税抜308,000円・1回あたり7,700円）・トレーニング約55分",
+     "count": 40,
+     "minutes": 55,
+     "price": 338800
+    },
+    {
+     "label": "食事管理コース 16回（２ヶ月） 256,080円（税込・税抜232,800円）・トレーニング約55分",
+     "count": 16,
+     "minutes": 55,
+     "price": 256080
+    },
+    {
+     "label": "食事管理コース 24回（３ヶ月） 359,920円（税込・税抜327,200円）・トレーニング約55分",
+     "count": 24,
+     "minutes": 55,
+     "price": 359920
+    },
+    {
+     "label": "食事管理コース 32回（４ヶ月） 447,920円（税込・税抜407,200円）・トレーニング約55分",
+     "count": 32,
+     "minutes": 55,
+     "price": 447920
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込）。Winterキャンペーン（先着10名様限定）：0円",
+    "prices": [
+     33000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験料 3,960円（税込）。Winterキャンペーン（先着10名様限定）：当日入会で0円",
+    "prices": [
+     3960,
+     0
+    ],
+    "src": "https://personal.rexer-group.com/store/umenaka",
+    "memo": "同じページに「無料体験のご予約は、LINE・予約フォーム・お電話にて承っております。」とも書かれている"
+   },
+   "campaign": {
+    "text": "Winterキャンペーン（先着10名様限定）：入会金 33,000円→0円、体験料 3,960円→当日入会で0円",
+    "src": "https://personal.rexer-group.com/store/umenaka",
+    "until": null
+   },
+   "payment": {
+    "text": "お振込、クレジットカードおよび電子マネーでのお支払いが可能です。（店舗ページのよくある質問）",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード",
+     "電子マネー"
+    ],
+    "src": "https://personal.rexer-group.com/store/umenaka"
+   },
+   "rental": {
+    "text": "ウェア、タオル 貸し出し（コース・料金のサービス内容）／「ウェア・タオルの無料レンタルなど、追加費用を抑えたサービスも充実しています。」",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://personal.rexer-group.com/store/umenaka"
+   }
+  }
+ }
+}

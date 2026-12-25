@@ -129,7 +129,7 @@ def store(u):
         if k_ not in tab: q["memo"] = "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
         if k_ in diff:
             q["memo"] = f"⚠公式の中で食い違う：料金表は{tab[k_]:,}円、よくある質問は{faq[k_]:,}円"
-            hold.append(f"ペアの金額が公式の中で食い違う（{k_}：料金表{tab[k_]:,}円・よくある質問{faq[k_]:,}円）")
+            o.setdefault("_ask", []).append(k_); o["plans_ask_memo"] = (o.get("plans_ask_memo", "") + f"　{k_}：料金表{tab[k_]:,}円・よくある質問{faq[k_]:,}円").strip()  # 料金だけの食い違い → 店舗にご確認ください（tomomi-2 1585972849712046132）
         plans.append(q)
     o["plans"] = plans
     # --- 入会金 ---
@@ -168,7 +168,7 @@ def store(u):
     cards = [x for x in pay if x.startswith("クレジットカード（")] + ([pc.group(1)] if pc and "クレジットカード（" in pc.group(1) else [])
     if cards and "ディスカバー" in cards[0] and "Diners" not in cards[0]:
         o["payment"]["memo"] = "⚠カード名が公式の中で食い違う：店舗ページ「" + cards[0] + "」、/price「" + PCARDS + "」"
-        hold.append("カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）")
+        o["_cardconf"] = True  # カード名だけの食い違い → カード名を載せない（tomomi-2 1585972849712046132）
     # --- レンタル ---
     if "ウェア、シューズレンタル、タオルが無料！" in s:
         o["rental"] = {"text": "ウェア、シューズレンタル、タオルが無料（全店舗共通：ウェア・シューズ レンタル 無料）", "items": {"ウェア": "無料", "シューズ": "無料", "タオル": "無料"}, "src": u}
@@ -178,6 +178,8 @@ def store(u):
         if "トレーニングは手ぶらでOK ウェア・タオル シューズ アメニティ" in s: it["タオル"] = "あり"; tx += "。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）"
         o["rental"] = {"text": tx, "items": it, "src": u}
     else: o["rental"] = None
+    if o.get("_ask"): o["plans_ask_re"] = "|".join(o.pop("_ask"))
+    if o.get("payment"): o["payment"]["no_cards"] = "クレジットカード・コンビニ払い"  # tomomi-2：かたぎり塾は全店この表記にそろえる
     if hold: o["hold"] = "／".join(hold)
     o.update(memo)
     return o

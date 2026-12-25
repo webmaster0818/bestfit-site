@@ -1,0 +1,36 @@
+{
+ "brand": "goodlife",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/goodlife/asakusa": "https://goodlifegym.jp/asakusa/",
+  "/gyms/goodlife/ebisu": "https://goodlifegym.jp/store/ebisu/",
+  "/gyms/goodlife/gotanno": "https://goodlifegym.jp/gotanno/",
+  "/gyms/goodlife/hachoubori": "https://goodlifegym.jp/hatchobori/",
+  "/gyms/goodlife/higashinihonbashi": "https://goodlifegym.jp/higashinihonbashi/",
+  "/gyms/goodlife/hiratsuka": "https://goodlifegym.jp/hiratsuka_akashicho/",
+  "/gyms/goodlife/iriya": "https://goodlifegym.jp/taitoiriya/",
+  "/gyms/goodlife/kohoku": "https://goodlifegym.jp/adachikouhoku/",
+  "/gyms/goodlife/kouzu": "https://goodlifegym.jp/kozu/",
+  "/gyms/goodlife/minamisenju": "https://goodlifegym.jp/minamisenju/",
+  "/gyms/goodlife/nakano": "https://goodlifegym.jp/nakanoarai/",
+  "/gyms/goodlife/nippori": "https://goodlifegym.jp/nippori/",
+  "/gyms/goodlife/nishiaraidaishi": "https://goodlifegym.jp/nishiarai/",
+  "/gyms/goodlife/nishiazabu": "https://goodlifegym.jp/nishiazabu/",
+  "/gyms/goodlife/nishiogikubo": "https://goodlifegym.jp/nishiogikubo/",
+  "/gyms/goodlife/nogata": "https://goodlifegym.jp/nogata/",
+  "/gyms/goodlife/odawara": "https://goodlifegym.jp/odawarahigashi/",
+  "/gyms/goodlife/rokucho": "https://goodlifegym.jp/rokucho/",
+  "/gyms/goodlife/shinokachimachi": "https://goodlifegym.jp/shinokachimachi/",
+  "/gyms/goodlife/suruga": "https://goodlifegym.jp/shizuoka_surugaku/",
+  "/gyms/goodlife/togoshi": "https://goodlifegym.jp/togoshikouen/",
+  "/gyms/goodlife/yoyogi": "https://goodlifegym.jp/yoyogi/"
+ },
+ "extra": [
+  "https://goodlifegym.jp/",
+  "https://goodlifegym.jp/store/",
+  "https://goodlifegym.jp/price/",
+  "https://goodlifegym.jp/tos/"
+ ],
+ "list_url": "https://goodlifegym.jp/store/",
+ "note": "店舗ページの対応は住所（番地）と店名で確認。robots.txt は /wp-admin/ のみ Disallow（2026-12-25 確認）"
+}

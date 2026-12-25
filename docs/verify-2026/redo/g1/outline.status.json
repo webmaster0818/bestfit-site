@@ -1,0 +1,58 @@
+{
+ "/gyms/outline/chiba": {
+  "分類": "公開候補",
+  "要点": "不一致1件の修正案あり"
+ },
+ "/gyms/outline/ebisu": {
+  "分類": "公開候補",
+  "要点": "不一致2件の修正案あり"
+ },
+ "/gyms/outline/fujisawa": {
+  "分類": "閉店・移転の疑い",
+  "要点": "店舗ページ https://www.outline-gym.com/gym/fujisawa は存在しない（HTTP 404/410）。公式の店舗一覧（/gym）とフッターの店舗一覧に無い"
+ },
+ "/gyms/outline/funabashi": {
+  "分類": "公開候補",
+  "要点": "不一致3件の修正案あり"
+ },
+ "/gyms/outline/ikebukuro": {
+  "分類": "公開候補",
+  "要点": "不一致3件の修正案あり"
+ },
+ "/gyms/outline/kamata": {
+  "分類": "公開候補",
+  "要点": "不一致3件の修正案あり"
+ },
+ "/gyms/outline/kinshicho": {
+  "分類": "閉店・移転の疑い",
+  "要点": "店舗ページ https://www.outline-gym.com/gym/kinshicho は存在しない（HTTP 404/410）。公式の店舗一覧（/gym）とフッターの店舗一覧に無い"
+ },
+ "/gyms/outline/kitasenju": {
+  "分類": "公開候補",
+  "要点": "不一致2件の修正案あり"
+ },
+ "/gyms/outline/nanba": {
+  "分類": "閉店・移転の疑い",
+  "要点": "店舗ページ https://www.outline-gym.com/gym/nanba は存在しない（HTTP 404/410）。公式の店舗一覧（/gym）とフッターの店舗一覧に無い"
+ },
+ "/gyms/outline/nerima": {
+  "分類": "公開候補",
+  "要点": "不一致2件の修正案あり"
+ },
+ "/gyms/outline/shinjuku": {
+  "分類": "公開候補",
+  "要点": "不一致3件の修正案あり"
+ },
+ "/gyms/outline/totuka": {
+  "分類": "閉店・移転の疑い",
+  "要点": "店舗ページ https://www.outline-gym.com/gym/totuka は存在しない（HTTP 404/410）。公式の店舗一覧（/gym）とフッターの店舗一覧に無い"
+ },
+ "/gyms/outline/utsunomiya": {
+  "分類": "公開候補",
+  "要点": "不一致1件の修正案あり"
+ },
+ "/gyms/outline/yokohama": {
+  "分類": "公開候補",
+  "要点": "不一致2件の修正案あり"
+ }
+}

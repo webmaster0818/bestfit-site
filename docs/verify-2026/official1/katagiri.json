@@ -75,7 +75,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/abiko ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/abiko ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェア、シューズレンタル、タオルが無料（全店舗共通：ウェア・シューズ レンタル 無料）",
@@ -156,8 +157,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/asakusabashi ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
     "items": {
@@ -165,8 +168,7 @@
      "シューズ": "無料"
     },
     "src": "https://katagirijuku.jp/gyms/asakusabashi"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/awaji": {
    "src": "https://katagirijuku.jp/gyms/awaji",
@@ -239,7 +241,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/awaji ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/awaji ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
@@ -321,7 +324,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/edogawabashi ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/edogawabashi ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
@@ -402,8 +406,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/fudomae ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -412,8 +418,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/fudomae"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/fujigaoka": {
    "src": "https://katagirijuku.jp/gyms/fujigaoka",
@@ -486,7 +491,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/fujigaoka ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/fujigaoka ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
@@ -566,8 +572,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/fuse ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
     "items": {
@@ -575,8 +583,7 @@
      "シューズ": "無料"
     },
     "src": "https://katagirijuku.jp/gyms/fuse"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/gakudai": {
    "src": "https://katagirijuku.jp/gyms/gakugeidaigaku-woman",
@@ -649,7 +656,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/gakugeidaigaku-woman ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/gakugeidaigaku-woman ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
@@ -732,7 +740,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/hamadayama ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/hamadayama ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
@@ -814,7 +823,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/higashijujo ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/higashijujo ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
@@ -894,8 +904,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/higashi-koenji ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -904,8 +916,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/higashi-koenji"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/higashimikuni": {
    "src": "https://katagirijuku.jp/gyms/higashimikuni",
@@ -978,7 +989,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/higashimikuni ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/higashimikuni ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
@@ -1054,7 +1066,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/higobashi ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/higobashi ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
@@ -1137,7 +1150,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/ibaraki ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/ibaraki ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
@@ -1218,8 +1232,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/ikebukuro ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -1228,8 +1244,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/ikebukuro"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/imaike": {
    "src": "https://katagirijuku.jp/gyms/imaike",
@@ -1300,8 +1315,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/imaike ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -1310,8 +1327,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/imaike"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/inage": {
    "src": "https://katagirijuku.jp/gyms/inage",
@@ -1365,8 +1381,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/inage ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
     "items": {
@@ -1374,8 +1392,7 @@
      "シューズ": "無料"
     },
     "src": "https://katagirijuku.jp/gyms/inage"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/itabashi": {
    "src": "https://katagirijuku.jp/gyms/itabashi",
@@ -1460,8 +1477,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/itabashi ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -1470,8 +1489,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/itabashi"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/jujo": {
    "src": "https://katagirijuku.jp/gyms/jujo",
@@ -1542,8 +1560,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/jujo ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -1552,8 +1572,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/jujo"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/kanamachi": {
    "src": "https://katagirijuku.jp/gyms/kanamachi",
@@ -1624,8 +1643,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/kanamachi ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -1634,8 +1655,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/kanamachi"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/kannai": {
    "src": "https://katagirijuku.jp/gyms/kannai",
@@ -1706,8 +1726,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/kannai ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -1716,8 +1738,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/kannai"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/kayabacho": {
    "src": "https://katagirijuku.jp/gyms/kayabacho",
@@ -1788,8 +1809,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/kayabacho ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -1798,8 +1821,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/kayabacho"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/kiba": {
    "src": "https://katagirijuku.jp/gyms/kiba",
@@ -1870,8 +1892,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/kiba ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -1880,8 +1904,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/kiba"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/kichijoji": {
    "src": "https://katagirijuku.jp/gyms/kichijoji",
@@ -1952,8 +1975,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/kichijoji ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
     "items": {
@@ -1961,8 +1986,7 @@
      "シューズ": "無料"
     },
     "src": "https://katagirijuku.jp/gyms/kichijoji"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/kitakoshigaya": {
    "src": "https://katagirijuku.jp/gyms/kita-koshigaya",
@@ -2033,8 +2057,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/kita-koshigaya ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -2043,8 +2069,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/kita-koshigaya"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/kitasenju": {
    "src": "https://katagirijuku.jp/gyms/kita-senju",
@@ -2129,8 +2154,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/kita-senju ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -2139,8 +2166,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/kita-senju"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/koiwa": {
    "src": "https://katagirijuku.jp/gyms/koiwa-women",
@@ -2211,8 +2237,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/koiwa-women ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -2221,8 +2249,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/koiwa-women"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/meidaimae": {
    "src": "https://katagirijuku.jp/gyms/meidaimae",
@@ -2295,7 +2322,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/meidaimae ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/meidaimae ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
@@ -2378,7 +2406,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/minowa ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/minowa ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
@@ -2458,8 +2487,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/musashikosugi ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -2468,8 +2499,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/musashikosugi"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/musashikoyama": {
    "src": "https://katagirijuku.jp/gyms/musashikoyama",
@@ -2540,8 +2570,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/musashikoyama ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -2550,8 +2582,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/musashikoyama"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/nakameguro": {
    "src": "https://katagirijuku.jp/gyms/nakameguro",
@@ -2624,7 +2655,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/nakameguro ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/nakameguro ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
@@ -2714,7 +2746,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/nippori ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/nippori ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
@@ -2795,8 +2828,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/ogikubo ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -2805,8 +2840,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/ogikubo"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/ogikuboannex": {
    "src": "https://katagirijuku.jp/gyms/ogikubo-annex",
@@ -2879,7 +2913,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/ogikubo-annex ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/ogikubo-annex ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
@@ -2960,8 +2995,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/oji ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -2970,8 +3007,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/oji"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/oshima": {
    "src": "https://katagirijuku.jp/gyms/ojima",
@@ -3041,7 +3077,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/ojima ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/ojima ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
@@ -3122,8 +3159,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/sakuragawa ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -3132,8 +3171,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/sakuragawa"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/shimoochiai": {
    "src": "https://katagirijuku.jp/gyms/shimo-ochiai",
@@ -3203,7 +3241,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/shimo-ochiai ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/shimo-ochiai ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
@@ -3283,7 +3322,8 @@
      "コンビニ払い",
      "現金"
     ],
-    "src": "https://katagirijuku.jp/gyms/sugamo ／ https://katagirijuku.jp/price"
+    "src": "https://katagirijuku.jp/gyms/sugamo ／ https://katagirijuku.jp/price",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
@@ -3364,8 +3404,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/sumiyoshi ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -3374,8 +3416,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/sumiyoshi"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/toritsudaigaku": {
    "src": "https://katagirijuku.jp/gyms/toritsu-daigaku",
@@ -3453,8 +3494,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/toritsu-daigaku ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -3463,8 +3506,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/toritsu-daigaku"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/toyotashi": {
    "src": "https://katagirijuku.jp/gyms/toyotashi",
@@ -3518,8 +3560,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/toyotashi ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）",
     "items": {
@@ -3527,8 +3571,7 @@
      "シューズ": "無料"
     },
     "src": "https://katagirijuku.jp/gyms/toyotashi"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/tsurumai": {
    "src": "https://katagirijuku.jp/gyms/tsurumai",
@@ -3599,8 +3642,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/tsurumai ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -3609,8 +3654,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/tsurumai"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   },
   "/gyms/katagiri/yamato": {
    "src": "https://katagirijuku.jp/gyms/yamato",
@@ -3681,8 +3725,10 @@
      "現金"
     ],
     "src": "https://katagirijuku.jp/gyms/yamato ／ https://katagirijuku.jp/price",
-    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」",
+    "no_cards": "クレジットカード・コンビニ払い"
    },
+   "_cardconf": true,
    "rental": {
     "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
     "items": {
@@ -3691,8 +3737,7 @@
      "タオル": "あり"
     },
     "src": "https://katagirijuku.jp/gyms/yamato"
-   },
-   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+   }
   }
  }
 }

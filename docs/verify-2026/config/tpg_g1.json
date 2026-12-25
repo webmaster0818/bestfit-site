@@ -1,0 +1,34 @@
+{
+ "brand": "tpg",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/tpg/akiba": "https://the-personal-gym.com/studio/akihabara/",
+  "/gyms/tpg/azabujuban": "https://the-personal-gym.com/studio/azabujuban/",
+  "/gyms/tpg/gotanda": "https://the-personal-gym.com/studio/gotanda/",
+  "/gyms/tpg/hachiouji": "https://the-personal-gym.com/studio/hachioji/",
+  "/gyms/tpg/itabashi": "https://the-personal-gym.com/studio/itabashi/",
+  "/gyms/tpg/kanazawa": "https://the-personal-gym.com/studio/kanazawa/",
+  "/gyms/tpg/kichijozi": "https://the-personal-gym.com/studio/kichijoji/",
+  "/gyms/tpg/kinsicho": "https://the-personal-gym.com/studio/kinshicho/",
+  "/gyms/tpg/kokubunji": "https://the-personal-gym.com/studio/kokubunji/",
+  "/gyms/tpg/mitaka": "https://the-personal-gym.com/studio/mitaka/",
+  "/gyms/tpg/motoyawata": "https://the-personal-gym.com/studio/motoyawata/",
+  "/gyms/tpg/nippori": "https://the-personal-gym.com/studio/nippori/",
+  "/gyms/tpg/omiya": "https://the-personal-gym.com/studio/omiya/",
+  "/gyms/tpg/roppongi": "https://the-personal-gym.com/studio/roppongi/",
+  "/gyms/tpg/shinjuku": "https://the-personal-gym.com/studio/shinjukugyoen/",
+  "/gyms/tpg/takasaki": "https://the-personal-gym.com/studio/takasaki/",
+  "/gyms/tpg/toyosu": "https://the-personal-gym.com/studio/toyosu/",
+  "/gyms/tpg/utsunomiya": "https://the-personal-gym.com/studio/utsunomiya/",
+  "/gyms/tpg/yokohama": "https://the-personal-gym.com/studio/yokohama/"
+ },
+ "extra": [
+  "https://the-personal-gym.com/",
+  "https://the-personal-gym.com/studio/",
+  "https://the-personal-gym.com/price/",
+  "https://the-personal-gym.com/studio/azabujuban-annex/",
+  "https://the-personal-gym.com/studio/nishisugamo-itabashi-annex/"
+ ],
+ "list_url": "https://the-personal-gym.com/studio/",
+ "note": "robots.txt は /wp2/wp-admin/ のみ Disallow（2026-12-25 確認）。料金ページのコース別の表はコース名のボタンを押すと開く欄のため、ブラウザで描画してボタンを押した後の画面の文字を pages/the-personal-gym_com_price_.txt に保存（g1_tpg/tools/click_render.js）"
+}

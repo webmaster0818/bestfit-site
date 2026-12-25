@@ -1,0 +1,3 @@
+﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
+/gyms/runway/akasaka,赤坂店,店舗の特定,東京都港区赤坂8-9-5 アプリーレ赤坂404,,照合できない,,https://fsrunway.com/robots.txt,,robots.txt に「User-agent: GPTBot」「Disallow: /」（2026-12-25確認）。AIエージェントの取得を断っているため公式ページを取得していない,
+/gyms/runway/ebisu,恵比寿店,店舗の特定,東京都渋谷区恵比寿2-6-15 SatVernaEBISU D,,照合できない,,https://fsrunway.com/robots.txt,,robots.txt に「User-agent: GPTBot」「Disallow: /」（2026-12-25確認）。AIエージェントの取得を断っているため公式ページを取得していない,

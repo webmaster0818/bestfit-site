@@ -46,7 +46,7 @@ element,/gyms/element/urawa,浦和店,公開候補,8,7,0,1,営業時間・定休
 element,/gyms/element/verus,VERUS宇都宮店,公開候補,7,8,0,1,定休日・支払い方法・料金プラン,不一致8件の修正案あり
 element,/gyms/element/yokohama,横浜店,公開候補,8,6,1,1,定休日・支払い方法・料金プラン,不一致6件の修正案あり
 element,/gyms/element/yoyogi,代々木店,公開候補,9,6,0,1,定休日・支払い方法・料金プラン,不一致6件の修正案あり
-undeux,/gyms/undeux/akasaka,赤坂スタジオ,公開候補,12,2,1,0,アクセス・支払い方法,不一致2件の修正案あり
+undeux,/gyms/undeux/akasaka,赤坂スタジオ,公開候補,12,1,2,0,支払い方法,不一致1件の修正案あり
 undeux,/gyms/undeux/ashiya,芦屋スタジオ,公開候補,13,1,1,0,支払い方法,不一致1件の修正案あり
 undeux,/gyms/undeux/azabujuban,麻布十番スタジオ,公開候補,13,1,1,0,支払い方法,不一致1件の修正案あり
 undeux,/gyms/undeux/chiba,千葉スタジオ,公開候補,12,2,1,0,レンタル・支払い方法,不一致2件の修正案あり

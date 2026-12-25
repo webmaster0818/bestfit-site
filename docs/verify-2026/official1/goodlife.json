@@ -1,0 +1,1908 @@
+{
+ "brand": "goodlife",
+ "checked": "2026-12-25",
+ "list_url": "https://goodlifegym.jp/store/",
+ "common": {},
+ "stores": {
+  "/gyms/goodlife/asakusa": {
+   "src": "https://goodlifegym.jp/asakusa/",
+   "price_src": "https://goodlifegym.jp/asakusa/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "浅草店",
+   "hours": "平日 9:00～22:00 / 土日祝 10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都台東区浅草６丁目４７−５ 永井ビル １階",
+   "access": "浅草駅　徒歩12分 / 浅草・浅草橋・馬喰町 各駅よりバス / 今戸バス停 徒歩2分 / 上野駅よりバス 浅草五丁目バス停 徒歩4分 / 錦糸町・押上 各駅よりバス 二天門バス停 徒歩6分",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/asakusa/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/asakusa/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/asakusa/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/ebisu": {
+   "src": "https://goodlifegym.jp/store/ebisu/",
+   "price_src": "https://goodlifegym.jp/store/ebisu/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "prime恵比寿広尾店",
+   "hours": "平日9:00～22:00 / 土日祝9:00～18:00",
+   "closed": "不定休",
+   "address": "東京都渋谷区恵比寿２丁目６−２６ クロスサードビル TQ恵比寿 B１階",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回（月4～5回分） セミパーソナル 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg　prime 店の店舗ページの「５つのコース」の画像だけ（料金ページの文字の表には通い放題prime の記載なし）　通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回（月4～5回分） マンツーマン 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg　prime 店の店舗ページの「５つのコース」の画像だけ（料金ページの文字の表には通い放題prime の記載なし）　通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題prime セミパーソナル 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg　prime 店の店舗ページの「５つのコース」の画像だけ（料金ページの文字の表には通い放題prime の記載なし）　通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題prime マンツーマン 44,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 44800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg　prime 店の店舗ページの「５つのコース」の画像だけ（料金ページの文字の表には通い放題prime の記載なし）　通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題prime 59,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 59800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg　prime 店の店舗ページの「５つのコース」の画像だけ（料金ページの文字の表には通い放題prime の記載なし）。画像に項目名の文字は無く、両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/store/ebisu/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/store/ebisu/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/store/ebisu/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/gotanno": {
+   "src": "https://goodlifegym.jp/gotanno/",
+   "price_src": "https://goodlifegym.jp/gotanno/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "五反野店",
+   "hours": "平日9:00～22:00 / 土祝10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都足立区弘道2-13-1",
+   "access": "五反野駅徒歩7分",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/gotanno/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/gotanno/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/gotanno/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/hachoubori": {
+   "src": "https://goodlifegym.jp/hatchobori/",
+   "price_src": "https://goodlifegym.jp/hatchobori/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "八丁堀店",
+   "hours": "平日 9:00～22:00 / 土日祝 10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都中央区八丁堀３丁目１１−８ 美和ビル ６０１",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/hatchobori/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/hatchobori/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/hatchobori/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/higashinihonbashi": {
+   "src": "https://goodlifegym.jp/higashinihonbashi/",
+   "price_src": "https://goodlifegym.jp/higashinihonbashi/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "東日本橋店",
+   "hours": "平日 9:00～22:00 / 土日祝 10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都中央区日本橋小伝馬町１４−１０ 宮本ビル ３階",
+   "access": "小伝馬町駅　徒歩2分 / 馬喰町駅　徒歩２分 / 馬喰横山駅　徒歩３分 / 東日本橋駅　徒歩5分 / 浅草橋駅　徒歩7分 / 秋葉原駅　徒歩９分",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/higashinihonbashi/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/higashinihonbashi/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/higashinihonbashi/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/hiratsuka": {
+   "src": "https://goodlifegym.jp/hiratsuka_akashicho/",
+   "price_src": "https://goodlifegym.jp/hiratsuka_akashicho/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "平塚明石町店",
+   "hours": "平日9:00～22:00 / 土日祝9:00～19:30",
+   "closed": "木曜",
+   "address": "神奈川県平塚市明石町２４−３３ 藤和シティコープ湘南平塚201-B",
+   "access": "JR平塚駅西口4分 / 北口5分",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/hiratsuka_akashicho/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/hiratsuka_akashicho/"
+   },
+   "campaign": {
+    "text": "限定人数に達した時点で終了!お早めにお申し込みください。初回体験料¥3,300がなんと無料!!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/hiratsuka_akashicho/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/iriya": {
+   "src": "https://goodlifegym.jp/taitoiriya/",
+   "price_src": "https://goodlifegym.jp/taitoiriya/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "台東入谷店",
+   "hours": "平日 9:00～22:00 / 土日祝 10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都台東区竜泉１丁目２５−１",
+   "access": "入谷駅　徒歩4分 / 三ノ輪駅　徒歩9分",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/taitoiriya/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/taitoiriya/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/taitoiriya/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/kohoku": {
+   "src": "https://goodlifegym.jp/adachikouhoku/",
+   "price_src": "https://goodlifegym.jp/adachikouhoku/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "足立江北店",
+   "hours": "平日9:00～22:00 / 土祝10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都足立区椿2-10-11",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/adachikouhoku/"
+   },
+   "rental": null,
+   "rental_memo": "店舗ページの設備・サービスにレンタルの記載なし（更衣室・トイレあり、無料マイシューズ保管）。料金ページの初回体験の流れには「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」（全店共通の文か、この店にも当てはまるかは書いていない）",
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/adachikouhoku/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/kouzu": {
+   "src": "https://goodlifegym.jp/kozu/",
+   "price_src": "https://goodlifegym.jp/kozu/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "小田原国府津店",
+   "hours": "平日9:00～22:00 / 土日祝9:00～19:30",
+   "closed": "月曜",
+   "address": "神奈川県小田原市国府津２丁目５−２ 1F BLEND WORK",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/kozu/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/kozu/"
+   },
+   "campaign": {
+    "text": "限定人数に達した時点で終了!お早めにお申し込みください。初回体験料¥3,300がなんと無料!!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/kozu/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/minamisenju": {
+   "src": "https://goodlifegym.jp/minamisenju/",
+   "price_src": "https://goodlifegym.jp/minamisenju/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "南千住駅前店",
+   "hours": "平日9:00～22:00 / 土日祝9:00～17:00",
+   "closed": "不定休",
+   "address": "東京都荒川区南千住７丁目１−１ ブランズタワー南千住 地下１階",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/minamisenju/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/minamisenju/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/minamisenju/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/nakano": {
+   "src": "https://goodlifegym.jp/nakanoarai/",
+   "price_src": "https://goodlifegym.jp/nakanoarai/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "中野店",
+   "hours": "平日9:00～22:00 / 土日祝10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都中野区新井１丁目３４−１６ アネックス新井 ２０１",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/nakanoarai/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/nakanoarai/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/nakanoarai/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/nippori": {
+   "src": "https://goodlifegym.jp/nippori/",
+   "price_src": "https://goodlifegym.jp/nippori/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "日暮里店",
+   "hours": "平日09:00～22:00 / 土日祝09:00～18:00",
+   "closed": "不定休",
+   "address": "東京都荒川区東日暮里５丁目３２−７ リーフハイツ日暮里 １０４",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/nippori/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/nippori/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/nippori/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/nishiaraidaishi": {
+   "src": "https://goodlifegym.jp/nishiarai/",
+   "price_src": "https://goodlifegym.jp/nishiarai/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "西新井大師店",
+   "hours": "平日9:00～22:00 / 土祝10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都足立区西新井6-23-24 1階",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/nishiarai/"
+   },
+   "rental": null,
+   "rental_memo": "店舗ページの設備・サービスにレンタルの記載なし（更衣室・トイレあり、無料マイシューズ保管）。料金ページの初回体験の流れには「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」（全店共通の文か、この店にも当てはまるかは書いていない）",
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/nishiarai/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/nishiazabu": {
+   "src": "https://goodlifegym.jp/nishiazabu/",
+   "price_src": "https://goodlifegym.jp/nishiazabu/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "prime西麻布店",
+   "hours": "平日10:00～22:00 / 土10:00～18:00 / 日祝10:00～20:00",
+   "closed": "月曜",
+   "address": "東京都港区西麻布2丁目15番7号 東一ビル 302号室",
+   "access": "六本木駅2番出口より徒歩11分 / 乃木坂駅5番出口より徒歩8分 / 表参道駅A4出口より徒歩12分",
+   "facility": "トイレ兼更衣室あり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回（月4～5回分） セミパーソナル 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg　prime 店の店舗ページの「５つのコース」の画像だけ（料金ページの文字の表には通い放題prime の記載なし）　通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回（月4～5回分） マンツーマン 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg　prime 店の店舗ページの「５つのコース」の画像だけ（料金ページの文字の表には通い放題prime の記載なし）　通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題prime セミパーソナル 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg　prime 店の店舗ページの「５つのコース」の画像だけ（料金ページの文字の表には通い放題prime の記載なし）　通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題prime マンツーマン 44,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 44800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg　prime 店の店舗ページの「５つのコース」の画像だけ（料金ページの文字の表には通い放題prime の記載なし）　通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題prime 59,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 59800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2024/01/481a4d023ff8a7617471a26b80e23925-1024x407.jpg　prime 店の店舗ページの「５つのコース」の画像だけ（料金ページの文字の表には通い放題prime の記載なし）。画像に項目名の文字は無く、両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/nishiazabu/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：トイレ兼更衣室あり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/nishiazabu/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/nishiazabu/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/nishiogikubo": {
+   "src": "https://goodlifegym.jp/nishiogikubo/",
+   "price_src": "https://goodlifegym.jp/nishiogikubo/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "西荻窪善福寺店",
+   "hours": "平日9:00～22:00 / 土日祝10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都杉並区善福寺１丁目１−１４ 荻窪コーポ １階",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/nishiogikubo/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/nishiogikubo/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/nishiogikubo/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/nogata": {
+   "src": "https://goodlifegym.jp/nogata/",
+   "price_src": "https://goodlifegym.jp/nogata/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "中野野方店",
+   "hours": "平日9:00～22:00 / 土日祝10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都中野区大和町２丁目２−１４ ラ・フェリーチェ中野 １０２",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "address_memo": "当サイトの住所（東京都中野区野方2-23-5 ルース中野B1階）は公式の店舗ページ・店舗一覧・トップのどこにも無い（移転の可能性。公式の店舗ページは別の住所）",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/nogata/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/nogata/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/nogata/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/odawara": {
+   "src": "https://goodlifegym.jp/odawarahigashi/",
+   "price_src": "https://goodlifegym.jp/odawarahigashi/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "小田原駅東口店",
+   "hours": "平日9:00～22:00 / 土日祝10:00～18:00",
+   "closed": "木曜",
+   "address": "神奈川県小田原市栄町２丁目１１−５ カクヨー栄町ビル 2F",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/odawarahigashi/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/odawarahigashi/"
+   },
+   "campaign": {
+    "text": "限定人数に達した時点で終了!お早めにお申し込みください。初回体験料¥3,300がなんと無料!!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/odawarahigashi/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/rokucho": {
+   "src": "https://goodlifegym.jp/rokucho/",
+   "price_src": "https://goodlifegym.jp/rokucho/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "六町店",
+   "hours": "平日9:00～22:00 / 土祝10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都足立区保塚町2-20",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、外履き可能",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/rokucho/"
+   },
+   "rental": null,
+   "rental_memo": "店舗ページの設備・サービスにレンタルの記載なし（更衣室・トイレあり、無料マイシューズ保管、外履き可能）。料金ページの初回体験の流れには「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」（全店共通の文か、この店にも当てはまるかは書いていない）",
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/rokucho/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/shinokachimachi": {
+   "src": "https://goodlifegym.jp/shinokachimachi/",
+   "price_src": "https://goodlifegym.jp/shinokachimachi/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "新御徒町店",
+   "hours": "平日 9:00～22:00 / 土日祝 10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都台東区東上野１丁目２−１３ カーニープレイス新御徒町 ２０２",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/shinokachimachi/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/shinokachimachi/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/shinokachimachi/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/suruga": {
+   "src": "https://goodlifegym.jp/shizuoka_surugaku/",
+   "price_src": "https://goodlifegym.jp/shizuoka_surugaku/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "静岡駿河店",
+   "hours": "平日9:00～22:00 / 土祝9:00～20:00",
+   "closed": "日曜",
+   "address": "静岡県静岡市駿河区新川1-11-28 MAビル2階",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/shizuoka_surugaku/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/shizuoka_surugaku/"
+   },
+   "campaign": {
+    "text": "限定人数に達した時点で終了!お早めにお申し込みください。初回体験料¥3,300がなんと無料!!入会金¥33,000が¥22,000OFF初月会費が¥10,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/shizuoka_surugaku/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/togoshi": {
+   "src": "https://goodlifegym.jp/togoshikouen/",
+   "price_src": "https://goodlifegym.jp/togoshikouen/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "戸越公園店",
+   "hours": "平日 10:00～22:00 / 土日祝 10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都品川区戸越５丁目１８−６ セレニティ戸越 201号室",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/togoshikouen/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/togoshikouen/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/togoshikouen/",
+    "until": null
+   }
+  },
+  "/gyms/goodlife/yoyogi": {
+   "src": "https://goodlifegym.jp/yoyogi/",
+   "price_src": "https://goodlifegym.jp/yoyogi/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "代々木店",
+   "hours": "平日 9:00～22:00 / 土日祝 10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都渋谷区代々木３丁目４６−１６ 小野木ビル ６０７",
+   "access": "代々木駅 徒歩7分／南新宿駅・参宮橋駅 徒歩4分／初台駅 徒歩12分",
+   "facility": "更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/yoyogi/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料マイシューズ保管、無料レンタルシューズ。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/yoyogi/"
+   },
+   "campaign": {
+    "text": "体験当日ご入会で初期費用がお得に!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/yoyogi/",
+    "until": null
+   }
+  }
+ }
+}

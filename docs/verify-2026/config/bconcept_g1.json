@@ -1,0 +1,34 @@
+{
+ "brand": "bconcept",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/bconcept/dojima": "https://b-concept.tokyo/clublist/umeda/",
+  "/gyms/bconcept/ebisu": "https://b-concept.tokyo/clublist/ebisu/",
+  "/gyms/bconcept/hakata": "https://b-concept.tokyo/clublist/hakata/",
+  "/gyms/bconcept/ichikawa": "https://b-concept.tokyo/clublist/ichikawa/",
+  "/gyms/bconcept/ichinomiya": "https://b-concept.tokyo/clublist/ichinomiya/",
+  "/gyms/bconcept/ikebukuro": "https://b-concept.tokyo/clublist/ikebukuro/",
+  "/gyms/bconcept/kanayama": "https://b-concept.tokyo/clublist/kanayama/",
+  "/gyms/bconcept/kichijoji": "https://b-concept.tokyo/clublist/kichijoji/",
+  "/gyms/bconcept/kinshicho": "https://b-concept.tokyo/clublist/kinshicho/",
+  "/gyms/bconcept/kokura": "https://b-concept.tokyo/clublist/kokura/",
+  "/gyms/bconcept/meieki": "https://b-concept.tokyo/clublist/nagoya/",
+  "/gyms/bconcept/nerima": "https://b-concept.tokyo/clublist/nerima/",
+  "/gyms/bconcept/omiya": "https://b-concept.tokyo/clublist/omiya/",
+  "/gyms/bconcept/sapporo": "https://b-concept.tokyo/clublist/sapporo-odori/",
+  "/gyms/bconcept/shinjyuku": "https://b-concept.tokyo/clublist/shinjyuku/",
+  "/gyms/bconcept/tachikawa": "https://b-concept.tokyo/clublist/tachikawa/",
+  "/gyms/bconcept/teine": "https://b-concept.tokyo/clublist/teine/",
+  "/gyms/bconcept/tenjin": "https://b-concept.tokyo/clublist/tenjin/"
+ },
+ "extra": [
+  "https://b-concept.tokyo/",
+  "https://b-concept.tokyo/clublist/",
+  "https://b-concept.tokyo/clublist/page/2/",
+  "https://b-concept.tokyo/course/",
+  "https://b-concept.tokyo/faq/",
+  "https://b-concept.tokyo/flow/"
+ ],
+ "list_url": "https://b-concept.tokyo/clublist/",
+ "note": "robots.txt は /wp/wp-admin/ 等のみ Disallow（2026-12-25 確認）。当サイトの dojima（北新地・堂島店）は公式の /clublist/umeda/、meieki（名古屋駅店）は /clublist/nagoya/"
+}

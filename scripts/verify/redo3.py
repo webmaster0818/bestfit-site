@@ -43,11 +43,15 @@ LINE = r"^.*(線|ライン|鉄道|電鉄|メトロ|地下鉄|各線|軌道|モ�
 CO = r"^(JR|東急|京王|小田急|西武|東武|京成|京急|阪急|阪神|近鉄|南海|名鉄|大阪メトロ|東京メトロ|都営|市営|地下鉄|ゆいレール|OsakaMetro)"
 def apar(x):
     """駅名と徒歩分数の組（区切りごとに、駅名と最初の「徒歩N分」を対にする）"""
-    x = nf(x or "").replace("「", "").replace("」", "")
+    x = nf(x or "").replace("「", "").replace("」", "").replace("『", "").replace("』", "")
     x = re.sub(r"\n(?=駅)", "", x)  # 「大分\n駅」のような駅名の途中の改行
-    x = re.sub(r"最寄り?駅\s*[:：]?", "", x); x = re.sub(r"[（(][^）)]*[）)]", "", x)
-    out = []
+    x = re.sub(r"最寄り?駅\s*[:：]?", "", x)
+    _car = [(re.sub(LINE, "", a) or a, int(b)) for a, b in re.findall(r"([^\s、,/・（()）「」]+?)駅[^／/\n]{0,15}?車で\s*約?\s*(\d+)\s*分", x)]  # 車の分数は「駅名＋車」で別に持つ
+    x = re.sub(r"[（(][^）)]*[）)]", "", x)
+    out = [(a[-8:] + "(車)", b) for a, b in _car]; _last = ""
     for seg in re.split(r"[／/\n|]+|\s{2,}|(?<=分)\s*[、，,。・]", x):
+        if re.search(r"車で|車|タクシー|ほど歩く|秒ほど", seg) and not re.search(r"徒歩", seg): continue  # 車の分数・道順の文は徒歩分数として読まない（tpg 金沢・miyazakigym 横浜）
+        if "駅" not in seg and _last and re.match(r"^\s*(地下鉄|JR|メトロ)?\s*[A-Za-z]?\d+[a-z]?番?出口", seg): seg = _last + "駅 " + seg  # 「■五反田駅 徒歩2分／地下鉄A2出口徒歩1分」の出口は直前の駅
         if seg.strip().startswith("※") or ("駅" not in seg and "駅" in x and not re.search(r"徒歩\s*約?\s*\d+\s*分", seg)): continue  # 「銀座1丁目」徒歩1分（駅の字なし）も読む
         m = re.search(r"徒歩\s*約?\s*(\d+)\s*分", seg) or re.search(r"(?<![\d番])(\d+)\s*分", seg)
         if not m:
@@ -60,13 +64,13 @@ def apar(x):
             st = re.sub(r"(から|より)$", "", st)
             st = re.sub(LINE, "", st) or st; st = re.sub(CO, "", st) or st
             st = st.replace("ケ", "ヶ").replace("ノ", "の").strip()
-            if st and not re.fullmatch(r"[\d番出口改札東西南北口]+", st): out.append((st[-8:], int(m.group(1))))
+            if st and not re.fullmatch(r"[\d番出口改札東西南北口]+", st): out.append((st[-8:], int(m.group(1)))); _last = st
     return out
 def times(s):
     s = nf(s).replace("：", ":")
     s = re.sub(r"(\d{1,2})時(\d{2})分", r"\1:\2", s)
     s = re.sub(r"(\d{1,2})時(?![\d間])", r"\1:00", s)  # 「朝7時～夜23時」
-    s = re.sub(r"[（(]?\s*(最終)?(受付|入館|チェックイン|最終)[^0-9（）()]{0,6}\d{1,2}:\d{2}\s*(まで)?\s*[）)]?", "", s)  # 最終受付の時刻は営業時間に含めない
+    s = re.sub(r"[（(]?\s*(最終)?(受付|入館|チェックイン|最終|L\.?\s?O\.?|ラストオーダー)[^0-9（）()]{0,6}\d{1,2}:\d{2}\s*(まで)?\s*[）)]?", "", s)  # 最終受付の時刻は営業時間に含めない
     return sorted({("24:00" if (h, mm) in (("0", "00"), ("00", "00")) else f"{int(h)}:{mm}") for h, mm in re.findall(r"(\d{1,2}):(\d{2})", s)})  # 閉店の 0:00 は 24:00 と同じ
 def concise(t):
     """店舗ページに載せる値は事実だけに短く（tomomi-2 1585959540984258611）：宣伝文・参照ページ名・感嘆符を外す"""
@@ -177,11 +181,12 @@ def run(brand):
             tu = {t.upper() for t in re.findall(TOK, nf(v["name"]), re.I)}; to = {t.upper() for t in re.findall(TOK, nf(o["name"]), re.I)}
             if tu != to: add(p, "店舗名", v["name"], o["name"], "不一致", f"店名を「{o['name']}」に直す" if o.get("name_mismatch") else name_fix(v["name"], o["name"]), src, "店名の " + "・".join(sorted(tu ^ to)) + " の有無が公式と違う" + ("　" + o["name_memo"] if o.get("name_memo") else ""))
             else:
-                def core(x): return re.sub(r"[\s・/／()（）\-－ー]|店$|店舗$", "", re.sub(r"店(?=[\s（(]|$)", "", nf(x))).lower()
+                def core(x): return re.sub(r"[\s・/／()（）\-－ー]|店$|店舗$", "", re.sub(r"店(?=[\s（(]|$)", "", nf(x).replace("通り", "通"))).lower()
                 cu_, co_ = core(v["name"]), core(o["name"])
                 _set = lambda x: set(re.split(r"[・/／]", re.sub(r"店$", "", nf(x).strip())))
                 _part = len(_set(o["name"])) > 1 and _set(v["name"]) < _set(o["name"])  # 「田町店」と「田町・三田店」は一致にしない
-                if o.get("name_mismatch") or _part or not (cu_ == co_ or _set(v["name"]) == _set(o["name"]) or (cu_ and co_ and (cu_ in co_ or co_ in cu_))):
+                _part = _part or (len(_set(v["name"])) > 1 and _set(o["name"]) < _set(v["name"]))  # 当サイトの方が詳しい「恵比寿・広尾店」と公式「恵比寿店」も一致にしない
+                if o.get("name_mismatch") or _part or not (cu_ == co_ or _set(v["name"]) == _set(o["name"]) or (cu_ and co_ and (cu_ in co_ or cu_.endswith(co_)))):  # 前にブランド名が付くだけの違いは一致（「博多筑紫口」と「博多」は一致にしない）
                     add(p, "店舗名", v["name"], o["name"], "不一致", f"店名を「{o['name']}」に直す" if o.get("name_mismatch") else name_fix(v["name"], o["name"]), src, ("店名が公式と違う　" + o.get("name_memo", "")).strip())
                 else: add(p, "店舗名", v["name"], o["name"], "一致", "", src, o.get("name_memo", ""))
         # 市区町村の分類（一覧ページでの載る場所）
@@ -194,6 +199,7 @@ def run(brand):
         # 住所
         oa = o.get("address", "")
         if not oa: add(p, "住所", v.get("address", ""), "", "公式に記載なし", "", src); need.append("住所") if o.get("address") is None else None
+        elif not (v.get("address") or "").strip(): add(p, "住所", "（記載なし）", oa, "当サイト未掲載", f"足す：{oa}", src)
         else:
             ka, ko = akey(v.get("address", "")), akey(oa)
             same = ka[0] == ko[0] and (ka[1] == ko[1] or ka[1].startswith(ko[1] + "-") or ko[1].startswith(ka[1] + "-"))
@@ -222,21 +228,28 @@ def run(brand):
             elif not pu: add(p, "アクセス", our, oc, "当サイト未掲載" if not re.search(r"徒歩|駅", our) else "不一致", f"アクセスを「{oc}」に直す", src)
             else:
                 def stn(x): return x.replace("なんば", "難波").replace("が", "ヶ").replace("ガ", "ヶ").replace("大阪難波", "難波")
-                def hit(s, m): return any((stn(s) in stn(a) or stn(a) in stn(s)) and b == m for a, b in po)
+                def same(a, b):  # 「市川真間」と「市川」は別の駅。「大宮東口」「六本木2番出口」は大宮・六本木
+                    _x = lambda z: re.sub(r"(東|西|南|北|中央|[A-Za-z]?\d*[a-z]?番?)*(出口|口|改札)$", "", stn(z)) or stn(z)
+                    a, b = _x(a), _x(b)
+                    if a == b or a.endswith(b) or b.endswith(a): return True
+                    K = r"(?![\u4e00-\u9fff々ヶ])"  # 後ろに漢字が続かない（「市川」と「市川真間」は別）
+                    return (len(b) >= 2 and re.search(re.escape(b) + K, a) is not None) or (len(a) >= 2 and re.search(re.escape(a) + K, b) is not None)
+                def hit(s, m): return any(same(s, a) and b == m for a, b in po)
                 miss = [f"{s}駅{m}分" for s, m in pu if not hit(s, m)]
-                nomin = [x for x in miss if not any(stn(a) in stn(x) or stn(x.split("駅")[0]) in stn(a) for a, b in po) and stn(x.split("駅")[0]) in stn(nf(oc))]
+                nomin = [x for x in miss if not any(same(a, x.split("駅")[0]) for a, b in po) and re.search(re.escape(stn(x.split("駅")[0])) + r"(?!(?!駅)[\u4e00-\u9fff々ヶ])", stn(nf(oc)))]
                 if miss and len(nomin) == len(miss):
                     add(p, "アクセス", our, oc, "一致", "", src, "公式は駅名のみで分の記載なし：" + "・".join(nomin)); miss = None
                 if miss:
-                    extra = [x for x in miss if not any(stn(a) in stn(x.split("駅")[0]) or stn(x.split("駅")[0]) in stn(a) for a, b in po) and stn(x.split("駅")[0]) not in stn(nf(oc))]
-                    allo = all(any((stn(s2) in stn(a) or stn(a) in stn(s2)) and b == m2 for s2, m2 in pu) for a, b in po)
+                    extra = [x for x in miss if not any(same(a, x.split("駅")[0]) for a, b in po) and not re.search(re.escape(stn(x.split("駅")[0])) + r"(?!(?!駅)[\u4e00-\u9fff々ヶ])", stn(nf(oc)))]
+                    allo = all(any(same(s2, a) and b == m2 for s2, m2 in pu) for a, b in po)
                     if extra and len(extra) == len(miss) and allo:  # 公式は代表の駅だけ。当サイトの別の駅は「公式に記載なし」（247workout 報告）
-                        add(p, "アクセス", our, oc, "公式に記載なし", "", src, "公式の駅（" + "・".join(f"{a}駅{b}分" for a, b in po) + "）は一致。当サイトの " + "・".join(extra) + " は公式に記載なし"); miss = None
+                        add(p, "アクセス", our, oc, "公式に記載なし", "", src, (("公式の駅（" + "・".join(f"{a}駅{b}分" for a, b in po) + "）は一致。") if po else "公式に駅からの徒歩分数の記載なし。") + "当サイトの " + "・".join(extra) + " は公式に記載なし"); miss = None
                 if miss is not None: add(p, "アクセス", our, oc, "一致" if not miss else "不一致", "" if not miss else f"アクセスを「{oc}」に直す", src, (("公式と違う：" + "・".join(miss)) if miss else "") + ("　" + o["access_memo"] if o.get("access_memo") else ""))
         # 営業時間・定休日（tomomi-2 1585949039445155912：営業時間と定休日を分けて判定。公式に無い定休日は載せない）
         oh = o.get("hours", ""); ocl = o.get("closed")
         ours_h = v.get("openingHours", "") or ""
         if not oh: add(p, "営業時間", ours_h.replace("\n", " / "), "", "公式に記載なし", "", src)
+        elif not ours_h.strip(): add(p, "営業時間", "（記載なし）", oh, "当サイト未掲載", f"足す：{short_where(oh)}", src)
         else:
             okh = times(oh) == times(ours_h)
             add(p, "営業時間", ours_h.replace("\n", " / "), oh, "一致" if okh else "不一致", "" if okh else f"営業時間を「{oh}」に直す", src, o.get("hours_memo", "") if okh else "違い：時刻")
@@ -257,6 +270,7 @@ def run(brand):
             if _both: okc = False
             add(p, "定休日", ucl, ocl, "一致" if okc else "不一致", "" if okc else f"定休日を「{ocl}」に直す", src, "当サイトの欄に「年中無休」と「不定休」が両方ある" if _both else "")
         # 料金
+        _cp = []
         plans = o.get("plans", C.get("plans")); psrc = o.get("price_src", C.get("price_src", src))
         _ps = lambda qs: "／".join(dict.fromkeys([psrc] + [q["src"] for q in qs if q.get("src")]))  # プランごとの出典ページも併記（tomomi-2 1585966832647413781）
         if plans:
@@ -275,8 +289,21 @@ def run(brand):
         elif plans is None: add(p, "料金プラン", "", "", "公式に記載なし", "", psrc, C.get("plans_memo", "")); 
         else:
             used = set()
+            _ask = o.get("plans_ask_re", C.get("plans_ask_re")); _askc = o.get("plans_ask_count", C.get("plans_ask_count")); _askl = o.get("plans_ask_label", C.get("plans_ask_label")) or (_ask or "").replace("|", "・")
+            _cnt = lambda x: int(x) if x is not None and str(x).isdigit() else None
+            _isask = lambda name, c: bool((_ask and re.search(_ask, name)) or (_askc is not None and c == _askc))
+            _omit = o.get("minutes_omit_re", C.get("minutes_omit_re"))
+            if _ask or _askc is not None:  # 公式の中で料金だけが食い違う欄 → 「料金は店舗にご確認ください」＋店舗ページへの案内（tomomi-2 1585972849712046132）
+                _am = o.get("plans_ask_memo", C.get("plans_ask_memo", "公式の中で料金が食い違う"))
+                plans = [q for q in plans if not _isask(q["label"], q.get("count"))]
+                _ao = [pl for pl in v.get("pricePlans") or [] if _isask(pl["name"], _cnt(pl.get("sessionCount")))]
+                add(p, "料金プラン（店舗にご確認ください）", "／".join(f'{pl["name"]}：' + (f'{pl["price"]:,}円' if pl.get("price") is not None else "金額の記載なし") for pl in _ao) or "（記載なし）", "料金は店舗にご確認ください（公式の中で料金が食い違う）", "不一致" if _ao else "修正案",
+                    f"「{_askl}」の欄を「料金は店舗にご確認ください」と公式の店舗ページ（{src}）への案内にする" + ("。当サイトのこの欄の金額は外す" if _ao else ""), src, _am)
             for pl in v.get("pricePlans") or []:
                 cnt = pl.get("sessionCount"); cnt = int(cnt) if cnt is not None and str(cnt).isdigit() else None; mn = pl.get("minutes")
+                if (_ask or _askc is not None) and _isask(pl["name"], cnt): continue
+                if _omit and mn and re.search(_omit, pl["name"]):
+                    add(p, "料金プラン（1回の分数）", f'{pl["name"]}：{mn}分', "1回の分数は公式の中で食い違う", "不一致", "1回の分数は書かない（金額と回数だけ載せる）", psrc, o.get("minutes_omit_memo", C.get("minutes_omit_memo", ""))); mn = None
                 ours_s = f'{pl["name"]}：' + (f'{pl["price"]:,}円' if pl.get("price") is not None else "金額の記載なし") + (f"・{cnt}回" if cnt else "") + (f"・{mn}分" if mn else "")
                 cand = [] if pl.get("price") is None else [i for i, q in enumerate(plans) if q["price"] == pl["price"] or (q.get("range") and q["range"][0] <= pl["price"] <= q["range"][1])]
                 cand = [i for i in cand if not plans[i].get("name_re") or re.search(plans[i]["name_re"], pl["name"])]
@@ -289,6 +316,8 @@ def run(brand):
                     add(p, "料金プラン", ours_s, q["label"], "不一致", f"回数・時間を公式どおり（{q['label']}）に直す", _ps([q]), "金額は一致・回数か時間が違う")
                 elif (kn := [q for q in plans if (k := re.sub(r"(コース|プラン|\s).*$", "", re.sub(r"^(定額プラン|定額|回数券|ダイエットプラン|スタンダードプラン) ", "", q["label"]))) and len(k) >= 2 and k in pl["name"] and q.get("count") is not None and cnt is not None and q.get("count") == cnt and (q.get("minutes") is None or mn is None or q.get("minutes") == mn)]):  # 回数（と時間）も同じときだけ「金額違い」（tomomi-2 1585959540984258611）
                     add(p, "料金プラン", ours_s, kn[0]["label"], "不一致", f"金額を公式どおり（{kn[0]['label']}）に直す", _ps([kn[0]]), "同じコース名で金額が違う")
+                elif pl.get("price") is not None and (_cq := [q for q in _cp if q.get("price") == pl["price"]]):  # 当サイトの金額が公式の条件つき（キャンペーン）価格
+                    add(p, "料金プラン", ours_s, _cq[0]["label"], "不一致", "条件つき（キャンペーン）の金額。料金表には通常価格を載せ、この金額はキャンペーン欄に条件と一緒に書く", _ps([_cq[0]]), "当サイトの金額は公式の条件つき価格と同じ")
                 elif o.get("plans_unlisted", C.get("plans_unlisted")):
                     add(p, "料金プラン", ours_s, "", "公式に記載なし", "", psrc, o.get("plans_unlisted", C.get("plans_unlisted")))
                 else:
@@ -300,9 +329,11 @@ def run(brand):
                 full = [q["label"] for q in plans if not q.get("exclude")]
                 add(p, "料金表（載せ直し案）", "", "／".join(full), "修正案", "店舗ページの料金表を公式の表に合わせて丸ごと載せ直す：" + "／".join(full) + (("。料金表に添える：" + o.get("plans_note", C.get("plans_note"))) if o.get("plans_note", C.get("plans_note")) else ""), _ps([q for q in plans if not q.get("exclude")]), "ストレッチのみ・法人向け・物販・オプションは除外" + ("。" + C.get("plans_unlisted") if C.get("plans_unlisted") else "") + ("。" + _img if _img else ""))
         # 入会金
-        fee = o.get("fee", C.get("fee"))
+        fee = o.get("fee", C.get("fee")); _askf = o.get("ask_fields", C.get("ask_fields")) or {}
         uf = sorted({pl.get("membershipFee") for pl in v.get("pricePlans") or [] if pl.get("membershipFee") is not None})
-        if fee is None: add(p, "入会金", "・".join(f"{x:,}円" for x in uf) or "（記載なし）", "", "公式に記載なし", "", psrc)
+        if "入会金" in _askf:  # 公式の中で料金だけが食い違う → 「店舗にご確認ください」（tomomi-2 1585972849712046132）
+            add(p, "入会金", "・".join(f"{x:,}円" for x in uf) or "（記載なし）", "料金は店舗にご確認ください（公式の中で金額が食い違う）", "不一致" if uf else "修正案", f"入会金の欄を「店舗にご確認ください」と公式の店舗ページ（{src}）への案内にする" + ("。当サイトの金額は外す" if uf else ""), src, _askf["入会金"])
+        elif fee is None: add(p, "入会金", "・".join(f"{x:,}円" for x in uf) or "（記載なし）", "", "公式に記載なし", "", psrc)
         else:
             fp = set(fee.get("prices", []))
             if not uf: add(p, "入会金", "（記載なし）", fee["text"], "当サイト未掲載", f"足す：{short_text(fee['text'])}", psrc, fee.get("memo", ""))
@@ -315,7 +346,9 @@ def run(brand):
         # 体験
         tr = o.get("trial", C.get("trial"))
         ut = v.get("trialPlan1Price"); ut = int(ut) if ut is not None and str(ut).isdigit() else None
-        if tr is None: add(p, "体験", f"{ut:,}円" if ut is not None else "（記載なし）", "", "公式に記載なし", "", C.get("trial_src", psrc))
+        if "体験" in (o.get("ask_fields", C.get("ask_fields")) or {}):
+            add(p, "体験", f"{ut:,}円" if ut is not None else "（記載なし）", "体験料金は店舗にご確認ください（公式の中で金額が食い違う）", "不一致" if ut is not None else "修正案", f"体験料金の欄を「店舗にご確認ください」と公式の店舗ページ（{src}）への案内にする" + ("。当サイトの金額は外す" if ut is not None else ""), src, (o.get("ask_fields") or C.get("ask_fields"))["体験"])
+        elif tr is None: add(p, "体験", f"{ut:,}円" if ut is not None else "（記載なし）", "", "公式に記載なし", "", C.get("trial_src", psrc))
         elif ut is None: add(p, "体験", "（記載なし）", tr["text"], "当サイト未掲載", f"足す：{short_text(tr['text'])}", tr.get("src", psrc))
         elif ut == 0 and counsel_only(tr["text"]):  # 公式は無料カウンセリングだけ → 「体験 0円」は無料でトレーニングできるように読める（tomomi-2 1585970217631227985）
             add(p, "体験", "0円", tr["text"], "不一致", "体験の欄を「無料カウンセリング」に直す（公式は無料カウンセリングのみ。「体験 0円」だと無料でトレーニングできるように読める）", tr.get("src", psrc), tr.get("memo", ""))
@@ -332,7 +365,11 @@ def run(brand):
             else: add(p, "支払い方法", "（記載なし）", "", "公式に記載なし", "", C.get("payment_src", psrc))
         else:
             po_, pu_ = set(pay["kinds"]), pay_norm(un)
-            if not un: add(p, "支払い方法", "（記載なし）", pay["text"], "当サイト未掲載", f"足す：{short_pay(pay['text'], pay.get('kinds'))}", pay.get("src", psrc))
+            if pay.get("no_cards"):  # 公式の中でカード名だけが食い違う → カード名を載せない（tomomi-2 1585972849712046132）
+                _nc = pay["no_cards"]; _hasc = [n for n in un if nf(n) in CARDS or nf(n).lower() in ("visa", "mastercard", "jcb", "amex", "diners", "american express", "diners club")]
+                _ok = bool(un) and not _hasc and pu_ == pay_norm(_nc.split("・"))
+                add(p, "支払い方法", "・".join(un) or "（記載なし）", pay["text"], "一致" if _ok else ("当サイト未掲載" if not un else "不一致"), "" if _ok else f"支払い方法を「{_nc}」に直す（カード名は載せない：公式の中でカード名が食い違う）", pay.get("src", psrc), pay.get("memo", ""))
+            elif not un: add(p, "支払い方法", "（記載なし）", pay["text"], "当サイト未掲載", f"足す：{short_pay(pay['text'], pay.get('kinds'))}", pay.get("src", psrc))
             else:
                 extra = pu_ - po_
                 _bn = [n for n in un if nf(n) in CARDS or nf(n).lower() in ("visa", "mastercard", "jcb", "amex", "diners")]

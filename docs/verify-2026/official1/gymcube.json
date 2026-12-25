@@ -1,0 +1,239 @@
+{
+ "brand": "gymcube",
+ "checked": "2026-12-25",
+ "list_url": "https://gym-cube.com/gym",
+ "common": {},
+ "stores": {
+  "/gyms/gymcube/gotanda": {
+   "src": "https://gym-cube.com/gym",
+   "price_src": "https://gym-cube.com/price",
+   "trial_src": "https://gym-cube.com/price",
+   "name": "五反田店",
+   "address": "東京都品川区東五反田5-28-11",
+   "access": "五反田駅東口より徒歩2分",
+   "hours": "10:00 – 22:00（最終受付21:00）",
+   "closed": null,
+   "address_memo": "公式の住所は番地まで（建物名・部屋番号の記載なし）",
+   "hours_memo": "公式の中で営業時間が食い違う：店舗情報（/gym）は「10:00 – 22:00（最終受付21:00）」、特定商取引法表記（/tokutei）の営業時間は「9:00～21:00」。どちらが正しいかは決めていない",
+   "hold": "公式の中で営業時間が食い違う（店舗情報 10:00 – 22:00（最終受付21:00）／特商法 9:00～21:00）",
+   "plans": [
+    {
+     "label": "月額2回 60分 17,600円（税込）（1回あたり8,800円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 17600,
+     "memo": "画像から書き写し：https://gym-cube.com/wp-content/themes/gym-cube/img/price/202606/price.webp"
+    },
+    {
+     "label": "月額4回 60分 30,800円（税込）（1回あたり7,700円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 30800,
+     "memo": "画像から書き写し：https://gym-cube.com/wp-content/themes/gym-cube/img/price/202606/price.webp"
+    },
+    {
+     "label": "月額8回 60分 52,800円（税込）（1回あたり6,600円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 52800,
+     "memo": "画像から書き写し：https://gym-cube.com/wp-content/themes/gym-cube/img/price/202606/price.webp"
+    },
+    {
+     "label": "月額12回 60分 66,000円（税込）（1回あたり5,500円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 66000,
+     "memo": "画像から書き写し：https://gym-cube.com/wp-content/themes/gym-cube/img/price/202606/price.webp"
+    }
+   ],
+   "plans_memo": "月額プランの金額・回数・60分は料金ページの画像だけ。本文は「1セッションの時間は45分になります。60分、90分コースもご案内可能です。」",
+   "fee": {
+    "text": "入会金 22,000円→0円（当日入会されたお客様に適用）",
+    "prices": [
+     22000,
+     0
+    ],
+    "memo": "キャンペーンの記載は「2026年7月31日まで 当日入会されたお客様に適用させて頂きます。」（確認日時点で期限切れの表示のまま）"
+   },
+   "trial": {
+    "text": "体験レッスン+カウンセリング(60分) 5,500円→0円（当日入会されたお客様に適用）",
+    "prices": [
+     5500,
+     0
+    ],
+    "src": "https://gym-cube.com/price",
+    "memo": "キャンペーンの記載は「2026年7月31日まで 当日入会されたお客様に適用させて頂きます。」（確認日時点で期限切れの表示のまま）"
+   },
+   "payment": {
+    "text": "クレジットカード（VISA/MasterCard/JCB/AmericanExpress/）銀行振込でのお支払いが可能です。（特定商取引法表記）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込"
+    ],
+    "src": "https://gym-cube.com/tokutei"
+   },
+   "rental": {
+    "text": "ウェア、タオル、お水は無料貸し出ししているので、毎回手ぶらでOK（店舗情報）",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://gym-cube.com/gym"
+   }
+  },
+  "/gyms/gymcube/omotesando": {
+   "src": "https://gym-cube.com/gym",
+   "price_src": "https://gym-cube.com/price",
+   "trial_src": "https://gym-cube.com/price",
+   "name": "表参道店",
+   "address": "東京都港区南青山5-4-44",
+   "access": "表参道駅B3出口より徒歩4分",
+   "hours": "10:00 – 22:00（最終受付21:00）",
+   "closed": null,
+   "address_memo": "公式の住所は番地まで（建物名・部屋番号の記載なし）",
+   "hours_memo": "公式の中で営業時間が食い違う：店舗情報（/gym）は「10:00 – 22:00（最終受付21:00）」、特定商取引法表記（/tokutei）の営業時間は「9:00～21:00」。どちらが正しいかは決めていない",
+   "hold": "公式の中で営業時間が食い違う（店舗情報 10:00 – 22:00（最終受付21:00）／特商法 9:00～21:00）",
+   "plans": [
+    {
+     "label": "月額2回 60分 17,600円（税込）（1回あたり8,800円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 17600,
+     "memo": "画像から書き写し：https://gym-cube.com/wp-content/themes/gym-cube/img/price/202606/price.webp"
+    },
+    {
+     "label": "月額4回 60分 30,800円（税込）（1回あたり7,700円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 30800,
+     "memo": "画像から書き写し：https://gym-cube.com/wp-content/themes/gym-cube/img/price/202606/price.webp"
+    },
+    {
+     "label": "月額8回 60分 52,800円（税込）（1回あたり6,600円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 52800,
+     "memo": "画像から書き写し：https://gym-cube.com/wp-content/themes/gym-cube/img/price/202606/price.webp"
+    },
+    {
+     "label": "月額12回 60分 66,000円（税込）（1回あたり5,500円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 66000,
+     "memo": "画像から書き写し：https://gym-cube.com/wp-content/themes/gym-cube/img/price/202606/price.webp"
+    }
+   ],
+   "plans_memo": "月額プランの金額・回数・60分は料金ページの画像だけ。本文は「1セッションの時間は45分になります。60分、90分コースもご案内可能です。」",
+   "fee": {
+    "text": "入会金 22,000円→0円（当日入会されたお客様に適用）",
+    "prices": [
+     22000,
+     0
+    ],
+    "memo": "キャンペーンの記載は「2026年7月31日まで 当日入会されたお客様に適用させて頂きます。」（確認日時点で期限切れの表示のまま）"
+   },
+   "trial": {
+    "text": "体験レッスン+カウンセリング(60分) 5,500円→0円（当日入会されたお客様に適用）",
+    "prices": [
+     5500,
+     0
+    ],
+    "src": "https://gym-cube.com/price",
+    "memo": "キャンペーンの記載は「2026年7月31日まで 当日入会されたお客様に適用させて頂きます。」（確認日時点で期限切れの表示のまま）"
+   },
+   "payment": {
+    "text": "クレジットカード（VISA/MasterCard/JCB/AmericanExpress/）銀行振込でのお支払いが可能です。（特定商取引法表記）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込"
+    ],
+    "src": "https://gym-cube.com/tokutei"
+   },
+   "rental": {
+    "text": "ウェア、タオル、お水は無料貸し出ししているので、毎回手ぶらでOK（店舗情報）",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://gym-cube.com/gym"
+   }
+  },
+  "/gyms/gymcube/roppongi": {
+   "src": "https://gym-cube.com/gym",
+   "price_src": "https://gym-cube.com/price",
+   "trial_src": "https://gym-cube.com/price",
+   "name": "六本木店",
+   "address": "東京都港区六本木7-18-5",
+   "access": "六本木駅2番出口より徒歩2分",
+   "hours": "10:00 – 22:00（最終受付21:00）",
+   "closed": null,
+   "address_memo": "公式の住所は番地まで（建物名・部屋番号の記載なし）",
+   "hours_memo": "公式の中で営業時間が食い違う：店舗情報（/gym）は「10:00 – 22:00（最終受付21:00）」、特定商取引法表記（/tokutei）の営業時間は「9:00～21:00」。どちらが正しいかは決めていない",
+   "hold": "公式の中で営業時間が食い違う（店舗情報 10:00 – 22:00（最終受付21:00）／特商法 9:00～21:00）",
+   "plans": [
+    {
+     "label": "月額2回 60分 17,600円（税込）（1回あたり8,800円）",
+     "count": 2,
+     "minutes": 60,
+     "price": 17600,
+     "memo": "画像から書き写し：https://gym-cube.com/wp-content/themes/gym-cube/img/price/202606/price.webp"
+    },
+    {
+     "label": "月額4回 60分 30,800円（税込）（1回あたり7,700円）",
+     "count": 4,
+     "minutes": 60,
+     "price": 30800,
+     "memo": "画像から書き写し：https://gym-cube.com/wp-content/themes/gym-cube/img/price/202606/price.webp"
+    },
+    {
+     "label": "月額8回 60分 52,800円（税込）（1回あたり6,600円）",
+     "count": 8,
+     "minutes": 60,
+     "price": 52800,
+     "memo": "画像から書き写し：https://gym-cube.com/wp-content/themes/gym-cube/img/price/202606/price.webp"
+    },
+    {
+     "label": "月額12回 60分 66,000円（税込）（1回あたり5,500円）",
+     "count": 12,
+     "minutes": 60,
+     "price": 66000,
+     "memo": "画像から書き写し：https://gym-cube.com/wp-content/themes/gym-cube/img/price/202606/price.webp"
+    }
+   ],
+   "plans_memo": "月額プランの金額・回数・60分は料金ページの画像だけ。本文は「1セッションの時間は45分になります。60分、90分コースもご案内可能です。」",
+   "fee": {
+    "text": "入会金 22,000円→0円（当日入会されたお客様に適用）",
+    "prices": [
+     22000,
+     0
+    ],
+    "memo": "キャンペーンの記載は「2026年7月31日まで 当日入会されたお客様に適用させて頂きます。」（確認日時点で期限切れの表示のまま）"
+   },
+   "trial": {
+    "text": "体験レッスン+カウンセリング(60分) 5,500円→0円（当日入会されたお客様に適用）",
+    "prices": [
+     5500,
+     0
+    ],
+    "src": "https://gym-cube.com/price",
+    "memo": "キャンペーンの記載は「2026年7月31日まで 当日入会されたお客様に適用させて頂きます。」（確認日時点で期限切れの表示のまま）"
+   },
+   "payment": {
+    "text": "クレジットカード（VISA/MasterCard/JCB/AmericanExpress/）銀行振込でのお支払いが可能です。（特定商取引法表記）",
+    "kinds": [
+     "クレジットカード",
+     "銀行振込"
+    ],
+    "src": "https://gym-cube.com/tokutei"
+   },
+   "rental": {
+    "text": "ウェア、タオル、お水は無料貸し出ししているので、毎回手ぶらでOK（店舗情報）",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://gym-cube.com/gym"
+   }
+  }
+ }
+}

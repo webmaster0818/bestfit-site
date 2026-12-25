@@ -150,7 +150,10 @@
     "src": "https://aspirest.com/access/kyoto/shijo-karasuma/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/akihabara": {
    "src": "https://aspirest.com/access/tokyo/akihabara/",
@@ -298,7 +301,10 @@
     "src": "https://aspirest.com/access/tokyo/akihabara/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/chiba": {
    "src": "https://aspirest.com/access/chiba/chiba-2/",
@@ -446,7 +452,10 @@
     "src": "https://aspirest.com/access/chiba/chiba-2/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/ebisu": {
    "src": "https://aspirest.com/access/tokyo/ebisu_higashiguchi/",
@@ -594,7 +603,10 @@
     "src": "https://aspirest.com/access/tokyo/ebisu_higashiguchi/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/ebisunishi": {
    "src": "https://aspirest.com/access/tokyo/ebisu_nishiguchi/",
@@ -742,7 +754,10 @@
     "src": "https://aspirest.com/access/tokyo/ebisu_nishiguchi/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/ekoda": {
    "src": "https://aspirest.com/access/tokyo/nerima-ekoda/",
@@ -890,7 +905,10 @@
     "src": "https://aspirest.com/access/tokyo/nerima-ekoda/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/fujisawa": {
    "src": "https://aspirest.com/access/kanagawa/fujisawa/",
@@ -1038,7 +1056,10 @@
     "src": "https://aspirest.com/access/kanagawa/fujisawa/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/funabashi": {
    "src": "https://aspirest.com/access/chiba/funabashi/",
@@ -1186,7 +1207,10 @@
     "src": "https://aspirest.com/access/chiba/funabashi/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/gotanda": {
    "src": "https://aspirest.com/access/tokyo/gotanda/",
@@ -1334,7 +1358,10 @@
     "src": "https://aspirest.com/access/tokyo/gotanda/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/hakata": {
    "src": "https://aspirest.com/access/fukuoka/hakata/",
@@ -1482,7 +1509,10 @@
     "src": "https://aspirest.com/access/fukuoka/hakata/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/ikebukuro": {
    "src": "https://aspirest.com/access/tokyo/ikebukuro/",
@@ -1630,7 +1660,10 @@
     "src": "https://aspirest.com/access/tokyo/ikebukuro/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/jiyugaoka": {
    "src": "https://aspirest.com/access/tokyo/jiyugaoka/",
@@ -1778,8 +1811,11 @@
     "src": "https://aspirest.com/access/tokyo/jiyugaoka/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）",
-   "address_memo": "店舗ページの住所は「東京都世田谷区奥沢6丁目21-12 ベルヴェディア自由が丘201号室」で当サイトの「東京都世田谷区奥沢2丁目37-9 高見ビル4階」と番地が違う。公式の店舗ページ59件（/access/ の全店）に当サイトの住所は見当たらない"
+   "address_memo": "店舗ページの住所は「東京都世田谷区奥沢6丁目21-12 ベルヴェディア自由が丘201号室」で当サイトの「東京都世田谷区奥沢2丁目37-9 高見ビル4階」と番地が違う。公式の店舗ページ59件（/access/ の全店）に当サイトの住所は見当たらない",
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/kagurazaka": {
    "src": "https://aspirest.com/access/tokyo/kagurazaka/",
@@ -1927,7 +1963,10 @@
     "src": "https://aspirest.com/access/tokyo/kagurazaka/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/kanayama": {
    "src": "https://aspirest.com/access/aichi/nagoya-kanayama/",
@@ -2075,7 +2114,10 @@
     "src": "https://aspirest.com/access/aichi/nagoya-kanayama/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/kannai": {
    "status": "closed",
@@ -2229,7 +2271,10 @@
     "src": "https://aspirest.com/access/chiba/kashiwa/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/kawaguchi": {
    "src": "https://aspirest.com/access/saitama/kawaguchi/",
@@ -2377,7 +2422,10 @@
     "src": "https://aspirest.com/access/saitama/kawaguchi/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/kawasaki": {
    "src": "https://aspirest.com/access/kanagawa/kawasaki/",
@@ -2525,7 +2573,10 @@
     "src": "https://aspirest.com/access/kanagawa/kawasaki/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/kichijoji": {
    "src": "https://aspirest.com/access/tokyo/kichijoji/",
@@ -2673,7 +2724,10 @@
     "src": "https://aspirest.com/access/tokyo/kichijoji/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/kinshicho": {
    "src": "https://aspirest.com/access/tokyo/kinshicho/",
@@ -2821,7 +2875,10 @@
     "src": "https://aspirest.com/access/tokyo/kinshicho/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/kitasenju": {
    "src": "https://aspirest.com/access/tokyo/kitasenju/",
@@ -2969,7 +3026,10 @@
     "src": "https://aspirest.com/access/tokyo/kitasenju/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/machida": {
    "src": "https://aspirest.com/access/tokyo/machida/",
@@ -3117,7 +3177,10 @@
     "src": "https://aspirest.com/access/tokyo/machida/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/maruyama": {
    "src": "https://aspirest.com/access/hokkaido/maruyama/",
@@ -3265,7 +3328,10 @@
     "src": "https://aspirest.com/access/hokkaido/maruyama/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/monnaka": {
    "src": "https://aspirest.com/access/tokyo/monzen-nakacho/",
@@ -3413,7 +3479,10 @@
     "src": "https://aspirest.com/access/tokyo/monzen-nakacho/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/nagoyasakae": {
    "src": "https://aspirest.com/access/aichi/nagoya_sakae/",
@@ -3561,7 +3630,10 @@
     "src": "https://aspirest.com/access/aichi/nagoya_sakae/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/nakameguro": {
    "src": "https://aspirest.com/access/tokyo/nakameguro/",
@@ -3709,7 +3781,10 @@
     "src": "https://aspirest.com/access/tokyo/nakameguro/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/nakano": {
    "src": "https://aspirest.com/access/tokyo/nakano/",
@@ -3857,7 +3932,10 @@
     "src": "https://aspirest.com/access/tokyo/nakano/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/nanba": {
    "src": "https://aspirest.com/access/osaka/namba/",
@@ -4005,7 +4083,10 @@
     "src": "https://aspirest.com/access/osaka/namba/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/nigatahonchou": {
    "src": "https://aspirest.com/access/niigata/niigata-honcho/",
@@ -4153,7 +4234,10 @@
     "src": "https://aspirest.com/access/niigata/niigata-honcho/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/nikotama": {
    "src": "https://aspirest.com/access/tokyo/futakotamagawa/",
@@ -4301,7 +4385,10 @@
     "src": "https://aspirest.com/access/tokyo/futakotamagawa/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/nishisinjuku": {
    "src": "https://aspirest.com/access/tokyo/nishishinjuku_nanachome/",
@@ -4449,7 +4536,10 @@
     "src": "https://aspirest.com/access/tokyo/nishishinjuku_nanachome/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/omiya": {
    "src": "https://aspirest.com/access/saitama/omiya/",
@@ -4597,7 +4687,10 @@
     "src": "https://aspirest.com/access/saitama/omiya/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/omori": {
    "src": "https://aspirest.com/access/tokyo/omori/",
@@ -4745,7 +4838,10 @@
     "src": "https://aspirest.com/access/tokyo/omori/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/roppongi": {
    "status": "closed",
@@ -4899,7 +4995,10 @@
     "src": "https://aspirest.com/access/hokkaido/sapporo/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/shibuya": {
    "src": "https://aspirest.com/access/tokyo/shibuya/",
@@ -5047,7 +5146,10 @@
     "src": "https://aspirest.com/access/tokyo/shibuya/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/shinbashi": {
    "src": "https://aspirest.com/access/tokyo/ginza/",
@@ -5195,7 +5297,10 @@
     "src": "https://aspirest.com/access/tokyo/ginza/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/shinjyukugyoen": {
    "src": "https://aspirest.com/access/tokyo/shinjukusanchome_gyoen/",
@@ -5343,7 +5448,10 @@
     "src": "https://aspirest.com/access/tokyo/shinjukusanchome_gyoen/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/shinsaibashi": {
    "src": "https://aspirest.com/access/osaka/shinsaibashi/",
@@ -5491,7 +5599,10 @@
     "src": "https://aspirest.com/access/osaka/shinsaibashi/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/tachikawa": {
    "src": "https://aspirest.com/access/tokyo/tachikawa/",
@@ -5639,8 +5750,11 @@
     "src": "https://aspirest.com/access/tokyo/tachikawa/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）",
-   "address_memo": "店舗ページの住所は「東京都立川市高松町3丁目17-2i-CAP building 5F」で当サイトの「東京都立川市柴崎町2-2-23 松村ビル3階」と番地が違う。公式の店舗ページ59件（/access/ の全店）に当サイトの住所は見当たらない"
+   "address_memo": "店舗ページの住所は「東京都立川市高松町3丁目17-2i-CAP building 5F」で当サイトの「東京都立川市柴崎町2-2-23 松村ビル3階」と番地が違う。公式の店舗ページ59件（/access/ の全店）に当サイトの住所は見当たらない",
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/tenjin": {
    "src": "https://aspirest.com/access/fukuoka/fukuoka/",
@@ -5788,7 +5902,10 @@
     "src": "https://aspirest.com/access/fukuoka/fukuoka/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/ueno": {
    "status": "closed",
@@ -5942,7 +6059,10 @@
     "src": "https://aspirest.com/access/saitama/urawa/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/urayasu": {
    "src": "https://aspirest.com/access/chiba/urayasu/",
@@ -6090,7 +6210,10 @@
     "src": "https://aspirest.com/access/chiba/urayasu/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/yokohama": {
    "src": "https://aspirest.com/access/kanagawa/yokohama/",
@@ -6238,7 +6361,10 @@
     "src": "https://aspirest.com/access/kanagawa/yokohama/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   },
   "/gyms/aspi/yoyogi": {
    "src": "https://aspirest.com/access/tokyo/shinjuku_yoyogi/",
@@ -6386,7 +6512,10 @@
     "src": "https://aspirest.com/access/tokyo/shinjuku_yoyogi/ ／ https://aspirest.com/course/ ／ https://aspirest.com/plan/"
    },
    "plans_memo": "マンスリーの金額が公式の中で食い違う：店舗ページ・/course_monthly は 月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は 月2回7,600円・月4回15,200円・月8回28,000円（どちらが正しいかは決めていない）　シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、同じページの料金表と /plan は「1回50分 / 全7回」（店舗ページは回数のみ。分数は入れていない）",
-   "hold": "公式の中で料金の値が食い違う（マンスリーの金額が公式の中で食い違う／シェイプアップの1回の時間が公式の中で食い違う）"
+   "plans_ask_re": "マンスリー",
+   "plans_ask_memo": "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円",
+   "minutes_omit_re": "シェイプアップ|パーフェクト",
+   "minutes_omit_memo": "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
   }
  }
 }

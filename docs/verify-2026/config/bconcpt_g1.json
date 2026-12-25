@@ -1,0 +1,17 @@
+{
+ "brand": "bconcpt",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/bconcpt/ningyocho": "https://b-concept.tokyo/clublist/ningyocho/"
+ },
+ "extra": [
+  "https://b-concept.tokyo/",
+  "https://b-concept.tokyo/clublist/",
+  "https://b-concept.tokyo/clublist/page/2/",
+  "https://b-concept.tokyo/course/",
+  "https://b-concept.tokyo/faq/",
+  "https://b-concept.tokyo/flow/"
+ ],
+ "list_url": "https://b-concept.tokyo/clublist/",
+ "note": "bconcept（ビーコンセプト）と同じ公式サイト。slug の綴り違いで別ブランドとして登録されている。当サイトに /gyms/bconcept/ningyocho は無い（二重登録ではない）"
+}

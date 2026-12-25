@@ -114,6 +114,14 @@ for p, u in sorted(CFG["stores"].items()):
     if o["name"].replace("店", "") not in names: o["name_memo"] = "店舗一覧（/access/）に同じ店名が無い"
     out["stores"][p] = o
 
+# tomomi-2 1585972849712046132：料金だけの食い違い → マンスリーは欄ごと「店舗にご確認ください」、シェイプアップは金額と回数だけ（分数は書かない）→ 公開候補
+for _o in out["stores"].values():
+    if _o.get("hold", "").startswith("公式の中で料金の値が食い違う"):
+        _o.pop("hold")
+        _o["plans_ask_re"] = "マンスリー"
+        _o["plans_ask_memo"] = "マンスリーの金額が公式の中で食い違う：店舗ページと /course_monthly は月2回8,840円・月4回17,680円・月8回32,960円、料金一覧 /plan は7,600円・15,200円・28,000円"
+        _o["minutes_omit_re"] = "シェイプアップ|パーフェクト"
+        _o["minutes_omit_memo"] = "シェイプアップの1回の時間が公式の中で食い違う：/course の上段は「全7回(60分)」、料金表と /plan は「1回50分」"
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official1/aspi.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("CONF:", CONF)
 for p, o in out["stores"].items():

@@ -1,0 +1,61 @@
+{
+ "brand": "lastyle",
+ "checked": "2026-12-25",
+ "list_url": "https://www.last-style.com/",
+ "common": {},
+ "stores": {
+  "/gyms/lastyle/ikebukuro": {
+   "src": "https://www.last-style.com/ikebukuro/",
+   "price_src": "https://www.last-style.com/ikebukuro/",
+   "trial_src": "https://www.last-style.com/ikebukuro/",
+   "name": "池袋東口本店",
+   "address": "東京都豊島区東池袋1-23-13 第一岡村ビル　2階・地下１階",
+   "access": "JR 池袋駅 徒歩6分／東京メトロ 有楽町線 池袋駅 徒歩6分／東京メトロ 有楽町線 東池袋駅 徒歩6分",
+   "hours": "平日 9:00～22:30／最終受付 21:00／土日祝日 10:00～20:30／最終受付 19:00",
+   "closed": null,
+   "hours_memo": "※研修会や機材メンテナンス等により休館となる場合があります",
+   "plans": [
+    {
+     "label": "スタンダード16回コース 1回60分 1回単価12,000円（13,200円）（16回の総額の記載なし）",
+     "count": 16,
+     "minutes": 60,
+     "price": null,
+     "memo": "画像から書き写し：https://www.last-style.com/ikebukuro/assets/img/course-img.png"
+    }
+   ],
+   "plans_memo": "料金表は画像だけ。総額の記載が無く、1回単価12,000円（13,200円）のみ。キャッシュバック適用条件の欄に「購入額の最低金額 133,100円」「8回コース」「16回コース」の記載あり（8回コースの金額は記載なし）",
+   "fee": {
+    "text": "入会金 25,000円（27,500円）（料金表の画像。括弧内に税込の文字なし）",
+    "prices": [
+     27500
+    ],
+    "memo": "画像から書き写し：https://www.last-style.com/ikebukuro/assets/img/course-img.png　括弧内の27,500円を税込として入れた（画像に「税込」の文字は無い）"
+   },
+   "trial": {
+    "text": "無料カウンセリング＋体験トレーニング(60分) 通常8,800円(税込)→0円(税込)",
+    "prices": [
+     8800,
+     0
+    ],
+    "src": "https://www.last-style.com/ikebukuro/"
+   },
+   "payment": {
+    "text": "銀行振込、クレジットカード決済が可能でございます。（よくある質問）",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://www.last-style.com/ikebukuro/"
+   },
+   "rental": {
+    "text": "トレーニングウェアやシューズ、靴下、タオルは全て無料でレンタルできる",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://www.last-style.com/ikebukuro/"
+   }
+  }
+ }
+}

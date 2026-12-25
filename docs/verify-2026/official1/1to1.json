@@ -1,0 +1,189 @@
+{
+ "brand": "1to1",
+ "checked": "2026-12-25",
+ "list_url": "https://azure-collaboration.co.jp/studios",
+ "common": {},
+ "stores": {
+  "/gyms/1to1/ebisu": {
+   "src": "https://azure-collaboration.co.jp/studios/ebisu",
+   "price_src": "https://azure-collaboration.co.jp/price",
+   "trial_src": "https://azure-collaboration.co.jp/price",
+   "name": "恵比寿店",
+   "hours": "7時00分～23時00分",
+   "address": "東京都渋谷区恵比寿4-7",
+   "access": "JR恵比寿駅東口より徒歩2分／東京メトロ日比谷線 恵比寿駅より徒歩5分",
+   "access_memo": "店舗ページに同じ店舗情報が2回あり、1回目のアクセスは「JJR恵比寿駅東口より徒歩2分／東京メトロ日比谷線 恵比寿駅より徒歩5分」（2回目の表記を採った）",
+   "closed": null,
+   "plans": [
+    {
+     "label": "ダイエットコース 2ヶ月で179,685円（税込）・60分セッション×16回コース（当日の入会で2セッションサービス・※キャンペーン適用で全18回の場合の金額）・LINEでの食事指導付き",
+     "count": 16,
+     "minutes": 60,
+     "price": 179685,
+     "memo": "料金ページに「※キャンペーン適用で全18回の場合の金額となります。」"
+    },
+    {
+     "label": "単発/都度払いコース 40分コース 6,600円（税込）（トレーニング30分・お着替え10分）",
+     "count": 1,
+     "minutes": 30,
+     "price": 6600
+    },
+    {
+     "label": "単発/都度払いコース 60分コース 9,900円（税込）（トレーニング50分・お着替え10分）",
+     "count": 1,
+     "minutes": 50,
+     "price": 9900
+    },
+    {
+     "label": "単発/都度払いコース 80分コース 13,200円（税込）（トレーニング50分・ストレッチ&整体20分・お着替え10分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金はずっと無料！（料金ページ・ダイエットコース）",
+    "prices": [
+     0
+    ]
+   },
+   "trial": {
+    "text": "初めて来るお客様はカウンセリングと20分の体験レッスンを無料（体験レッスン 通常価格 5,500円（税込）→0円。ウェア・シューズレンタル無料）",
+    "prices": [
+     5500,
+     0
+    ],
+    "src": "https://azure-collaboration.co.jp/price"
+   },
+   "payment": null,
+   "rental": {
+    "text": "ソックス・シューズ・タオルは一式無料レンタル（よくある質問。ウエア上下は最初にご持参いただいたものをお預かり）。体験はウェア・シューズレンタル無料（料金ページ）",
+    "items": {
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://azure-collaboration.co.jp/faq"
+   }
+  },
+  "/gyms/1to1/ikebukuro": {
+   "src": "https://azure-collaboration.co.jp/studios/ikebukuro",
+   "price_src": "https://azure-collaboration.co.jp/price",
+   "trial_src": "https://azure-collaboration.co.jp/price",
+   "name": "池袋店",
+   "hours": "7時00分～23時00分",
+   "address": "東京都豊島区池袋2-51-16 双葉ビル702",
+   "access": "JR山手線 埼京線 宇都宮線 湘南新宿ライン池袋駅 北口から徒歩4分",
+   "closed": null,
+   "plans": [
+    {
+     "label": "ダイエットコース 2ヶ月で179,685円（税込）・60分セッション×16回コース（当日の入会で2セッションサービス・※キャンペーン適用で全18回の場合の金額）・LINEでの食事指導付き",
+     "count": 16,
+     "minutes": 60,
+     "price": 179685,
+     "memo": "料金ページに「※キャンペーン適用で全18回の場合の金額となります。」"
+    },
+    {
+     "label": "単発/都度払いコース 40分コース 6,600円（税込）（トレーニング30分・お着替え10分）",
+     "count": 1,
+     "minutes": 30,
+     "price": 6600
+    },
+    {
+     "label": "単発/都度払いコース 60分コース 9,900円（税込）（トレーニング50分・お着替え10分）",
+     "count": 1,
+     "minutes": 50,
+     "price": 9900
+    },
+    {
+     "label": "単発/都度払いコース 80分コース 13,200円（税込）（トレーニング50分・ストレッチ&整体20分・お着替え10分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金はずっと無料！（料金ページ・ダイエットコース）",
+    "prices": [
+     0
+    ]
+   },
+   "trial": {
+    "text": "初めて来るお客様はカウンセリングと20分の体験レッスンを無料（体験レッスン 通常価格 5,500円（税込）→0円。ウェア・シューズレンタル無料）",
+    "prices": [
+     5500,
+     0
+    ],
+    "src": "https://azure-collaboration.co.jp/price"
+   },
+   "payment": null,
+   "rental": {
+    "text": "ソックス・シューズ・タオルは一式無料レンタル（よくある質問。ウエア上下は最初にご持参いただいたものをお預かり）。体験はウェア・シューズレンタル無料（料金ページ）",
+    "items": {
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://azure-collaboration.co.jp/faq"
+   }
+  },
+  "/gyms/1to1/kokura": {
+   "src": "https://azure-collaboration.co.jp/studios/kokura",
+   "price_src": "https://azure-collaboration.co.jp/price",
+   "trial_src": "https://azure-collaboration.co.jp/price",
+   "name": "小倉店",
+   "hours": "7時00分～23時00分",
+   "address": "福岡県北九州市小倉北区京町１丁目5番7号 小林ビル402 Bフロア",
+   "access": "JR日豊本線西小倉駅から徒歩8分／JR鹿児島本線小倉駅から徒歩4分",
+   "closed": null,
+   "plans": [
+    {
+     "label": "ダイエットコース 2ヶ月で179,685円（税込）・60分セッション×16回コース（当日の入会で2セッションサービス・※キャンペーン適用で全18回の場合の金額）・LINEでの食事指導付き",
+     "count": 16,
+     "minutes": 60,
+     "price": 179685,
+     "memo": "料金ページに「※キャンペーン適用で全18回の場合の金額となります。」"
+    },
+    {
+     "label": "単発/都度払いコース 40分コース 6,600円（税込）（トレーニング30分・お着替え10分）",
+     "count": 1,
+     "minutes": 30,
+     "price": 6600
+    },
+    {
+     "label": "単発/都度払いコース 60分コース 9,900円（税込）（トレーニング50分・お着替え10分）",
+     "count": 1,
+     "minutes": 50,
+     "price": 9900
+    },
+    {
+     "label": "単発/都度払いコース 80分コース 13,200円（税込）（トレーニング50分・ストレッチ&整体20分・お着替え10分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金はずっと無料！（料金ページ・ダイエットコース）",
+    "prices": [
+     0
+    ]
+   },
+   "trial": {
+    "text": "初めて来るお客様はカウンセリングと20分の体験レッスンを無料（体験レッスン 通常価格 5,500円（税込）→0円。ウェア・シューズレンタル無料）",
+    "prices": [
+     5500,
+     0
+    ],
+    "src": "https://azure-collaboration.co.jp/price"
+   },
+   "payment": null,
+   "rental": {
+    "text": "ソックス・シューズ・タオルは一式無料レンタル（よくある質問。ウエア上下は最初にご持参いただいたものをお預かり）。体験はウェア・シューズレンタル無料（料金ページ）",
+    "items": {
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://azure-collaboration.co.jp/faq"
+   }
+  }
+ }
+}

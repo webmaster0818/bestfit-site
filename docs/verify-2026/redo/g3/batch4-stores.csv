@@ -34,7 +34,7 @@ bodyleap,/gyms/bodyleap/okazaki,岡崎店,確認できない,0,0,0,0,,公式サ�
 bravo,/gyms/bravo/hamamatsucho,浜松町店,確認できない,0,0,0,0,,公式サイト studio-bravo.jp（STUDIO BRAVO。検索結果では浜松町店＝芝1-9-6 マツラビル2F）は curl で接続エラー（HTTP/2 PROTOCOL_ERROR・HTTP/1.1でも応答なし）。値は転記していない（2026-12-25）
 breaks,/gyms/breaks/nakameguro,中目黒店,公開候補,9,2,1,1,レンタル・支払い方法,不一致2件の修正案あり
 calore,/gyms/calore/toyonaka,豊中店,公開候補,6,9,0,2,入会金・定休日・支払い方法・料金プラン,不一致9件の修正案あり
-caras,/gyms/caras/nishinomiya,西宮・夙川店,公開候補,9,6,0,9,アクセス・レンタル・営業時間・支払い方法・料金プラン,不一致6件の修正案あり
+caras,/gyms/caras/nishinomiya,西宮・夙川店,公開候補,8,7,0,9,アクセス・レンタル・営業時間・店舗名・支払い方法・料金プラン,不一致7件の修正案あり
 carat,/gyms/carat/tsukuba,つくば本店,公開候補,9,4,1,1,アクセス・体験・入会金・支払い方法,不一致4件の修正案あり
 chf,/gyms/chf/naha,那覇店,確認できない,0,0,0,0,,公式サイト cocohackgym.com（検索結果で COCO HACK FITNESS の公式とされるURL）の robots.txt が「User-agent: * / Disallow: /」のため取得しない（2026-12-25）。なお第三者サイトでは住所が国場686-1と真地171エコパレスイラハ205で食い違う
 ciabody,/gyms/ciabody/gihu,岐阜店,確認できない,0,0,0,0,,比較サイトに載る公式URL cia-body.com が DNS で解決できない（NXDOMAIN・2026-12-25）。ほかに公式サイトを特定できず。閉店か移転かは判断できない
@@ -75,7 +75,7 @@ mp,/gyms/mp/mfukushima,南福島店,確認できない,0,0,0,0,,公式サイト�
 peachgym,/gyms/peachgym/akihabara,秋葉原・神田店,公開候補,15,2,0,2,アクセス・入会金,不一致2件の修正案あり
 peachgym,/gyms/peachgym/azabujuban,麻布十番店,閉店・移転の疑い,0,1,0,0,店舗の状態,公式の店舗一覧（/stores/）に麻布十番店が無い（2026-12-25確認）。旧店舗ページ https://peach-gym.com/stores/azabujuban/ は https://the-personal-gym.com/studio/azabujuban-annex/ へ301転送され、転送先は別ブランド「THE PERSONAL GYM 麻布十番店ANNEX」（住所は当サイトと同じ 港区麻布十番3-2-7 リゾーム麻布十番201）。peach-gym.com/azabu-juban-gym/ は周辺ジムの紹介記事
 plume,/gyms/plume/kawasaki,川崎店,公開候補,5,7,0,2,体験・営業時間・定休日・支払い方法・料金プラン,不一致7件の修正案あり
-plume,/gyms/plume/mizo,溝の口店,公開候補,4,8,0,2,アクセス・体験・営業時間・定休日・支払い方法・料金プラン,不一致8件の修正案あり
+plume,/gyms/plume/mizo,溝の口店,公開候補,5,7,0,2,体験・営業時間・定休日・支払い方法・料金プラン,不一致7件の修正案あり
 rdcgym,/gyms/rdcgym/kanda,神田小川町店,確認できない,0,0,0,0,,公式サイトを特定できない（推測で埋めない）。Web検索（「RDC GYM」目黒・神田小川町・OUTDOOR PLAZA・低酸素）で公式サイトが見つからない（地域情報サイト・紹介記事のみ）。候補ドメイン（rdc-gym.com 等）も該当なし
 rdcgym,/gyms/rdcgym/meguro,目黒店,確認できない,0,0,0,0,,公式サイトを特定できない（推測で埋めない）。Web検索（「RDC GYM」目黒・神田小川町・OUTDOOR PLAZA・低酸素）で公式サイトが見つからない（地域情報サイト・紹介記事のみ）。候補ドメイン（rdc-gym.com 等）も該当なし
 riot,/gyms/riot/ichihara,市原店,公開候補,7,6,2,2,入会金・定休日・支払い方法・料金プラン,不一致6件の修正案あり

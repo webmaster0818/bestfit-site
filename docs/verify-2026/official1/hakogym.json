@@ -1,0 +1,44 @@
+{
+ "brand": "hakogym",
+ "checked": "2026-12-25",
+ "list_url": "https://hacogym.jp/locations",
+ "common": {},
+ "stores": {
+  "/gyms/hakogym/nakasu": {
+   "src": "https://hacogym.jp/fukuoka/nakasu",
+   "price_src": "https://hacogym.jp/fukuoka/nakasu",
+   "trial_src": "https://hacogym.jp/fukuoka/nakasu",
+   "name": "中洲店",
+   "address": "福岡県福岡市博多区中洲5-1-1 三春堂ビル3F・4F",
+   "access": "市営地下鉄空港線・ 中洲川端駅より徒歩１分 ※３番出口/ 西鉄バス・ 東中洲バス停より徒歩１分 ※博多方面行バス停/ 西鉄・ 天神駅より徒歩14分 / JR/新幹線・ 博多駅より徒歩18分",
+   "hours": "24時間営業",
+   "closed": null,
+   "hours_memo": "店舗概要「24時間営業の完全個室ジム」・本文「24時間365日」。定休日の欄はなし。※1日1時間までのご利用が可能",
+   "plans": [
+    {
+     "label": "オプション：パーソナルトレーニング １時間につき2,980円（税込3,270円）×回数（月会費3,800円（税込4,180円）とは別）",
+     "count": 1,
+     "minutes": 60,
+     "price": 3270,
+     "memo": "同じページに「1回2980円／トレーナー付き」（税の表記なし）とも書かれている"
+    }
+   ],
+   "plans_memo": "ハコジムは24時間の個室ジム。パーソナルトレーニングは月会費3,800円（税込4,180円）の会員向けオプション",
+   "fee": {
+    "text": "入会金 6,000円（税込6,600円）",
+    "prices": [
+     6600
+    ]
+   },
+   "trial": {
+    "text": "パーソナルトレーニング1回体験 税込500円（入会無しに1回）",
+    "prices": [
+     500
+    ],
+    "src": "https://hacogym.jp/fukuoka/nakasu"
+   },
+   "payment": null,
+   "rental": null
+  }
+ }
+}

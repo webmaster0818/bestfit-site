@@ -1,0 +1,15 @@
+{
+ "brand": "goodlifegym",
+ "kubun": "①広告リンクあり",
+ "stores": {
+  "/gyms/goodlifegym/narimasu": "https://goodlifegym.jp/narimasu/"
+ },
+ "extra": [
+  "https://goodlifegym.jp/",
+  "https://goodlifegym.jp/store/",
+  "https://goodlifegym.jp/price/",
+  "https://goodlifegym.jp/tos/"
+ ],
+ "list_url": "https://goodlifegym.jp/store/",
+ "note": "goodlife（GOODLIFE GYM）と同じ公式サイト。slug の綴り違いで別ブランドとして登録されている。当サイトに /gyms/goodlife/narimasu は無い（二重登録ではない）"
+}

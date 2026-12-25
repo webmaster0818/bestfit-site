@@ -71,13 +71,18 @@ def store(u):
     note = L[j + 1:L.index("アクセス")]
     if note: o["address_memo"] = "店舗ページの住所の下に「" + "".join(note) + "」"
     a = L.index("アクセス"); tl = L.index("TEL", a)
-    o["access"] = "／".join(L[a + 1:tl])
+    acc = []
+    for l in L[a + 1:tl]:  # 「■市ヶ谷駅」「徒歩3分」のように駅名と分数が別の行のときは1つにまとめる（文字は変えない）
+        if acc and acc[-1].endswith("駅") and "駅" not in l and re.search(r"徒歩", l): acc[-1] += " " + l
+        else: acc.append(l)
+    o["access"] = "／".join(acc)
     o["hours"] = L[L.index("営業時間") + 1]; o["hours_memo"] = "特定商取引法に基づく表記：「" + HM + "」"
     o["closed"] = L[L.index("定休日") + 1] if "定休日" in L else None
     # 食い違いの確認：ページタイトルの「駅徒歩N分」
     mt = re.search(r"（(\S+?)駅徒歩(\d+)分）", L[0])
     if mt:
-        got = [mm for st, mm in re.findall(r"(\S*?)駅[^／]*?徒歩\s*(\d+)\s*分", unicodedata.normalize("NFKC", o["access"])) if mt.group(1) in st]
+        segs = re.split(r"[／。、]", unicodedata.normalize("NFKC", o["access"]))
+        got = [g for sg in segs if mt.group(1) + "駅" in sg for g in re.findall(r"徒歩\s*(\d+)\s*分", sg)]
         if mt.group(2) not in got:
             o["access_memo"] = f"ページのタイトルは「{mt.group(1)}駅徒歩{mt.group(2)}分」。店舗情報のアクセス欄には{mt.group(1)}駅の徒歩分数の記載" + ("が " + "・".join(got) + "分" if got else "なし")
     o["plans"] = plans; o["fee"] = FEE; o["trial"] = dict(TRIAL, src=u); o["payment"] = PAY; o["rental"] = None

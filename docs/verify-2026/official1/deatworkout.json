@@ -1,0 +1,48 @@
+{
+ "brand": "deatworkout",
+ "checked": "2026-12-25",
+ "list_url": "https://deatworkout.com/",
+ "common": {},
+ "stores": {
+  "/gyms/deatworkout/umeda": {
+   "src": "https://deatworkout.com/access/",
+   "price_src": "https://deatworkout.com/menu/",
+   "trial_src": "https://deatworkout.com/menu/",
+   "name": "梅田店",
+   "name_memo": "SHOP INFO の店名は「ディートワークアウト パーソナルトレーニングジム 梅田店【女性専用】」",
+   "address": "大阪府大阪市北区堂山町15-4 梅田シティビラアクトⅢ 302号",
+   "access": "梅田駅 徒歩8分／中崎町駅 徒歩5分",
+   "hours": "11:00〜21:00（完全予約制）",
+   "closed": "不定休",
+   "access_memo": "SHOP INFO の見出しは「梅田駅から徒歩8分・中崎町駅から徒歩5分」",
+   "plans": [],
+   "plans_unlisted": "公式のメニュー /menu/ はカウンセリングと体験メニューのみ。短期プラン・長期プランの説明はあるがコース料金の記載なし",
+   "fee": null,
+   "trial": {
+    "text": "パーソナルトレーニング体験 1回60分 ¥6,000→¥2,980（税込）／期間限定 3回トライアル体験 1回60分 ¥36,000→¥9,980（税込）／ご新規 30分カウンセリング 無料",
+    "prices": [
+     6000,
+     2980
+    ],
+    "src": "https://deatworkout.com/menu/"
+   },
+   "payment": {
+    "text": "現金・クレジット払い(一括･分割)がお選びいただけます。(VISA、JCB、Master Card、American Express など)（よくある質問）",
+    "kinds": [
+     "現金",
+     "クレジットカード",
+     "分割・ローン"
+    ],
+    "src": "https://deatworkout.com/faq/"
+   },
+   "rental": {
+    "text": "ウェアは無料レンタル。トレーニングウエアやタオル、シャワールーム、パウダールームなどは無料でご用意（店舗情報）",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://deatworkout.com/access/"
+   }
+  }
+ }
+}

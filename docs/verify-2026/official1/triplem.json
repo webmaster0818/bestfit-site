@@ -1,0 +1,18 @@
+{
+ "brand": "triplem",
+ "checked": "2026-12-25",
+ "list_url": "",
+ "common": {},
+ "stores": {
+  "/gyms/triplem/omotesando": {
+   "status": "nostore",
+   "src": "",
+   "memo": "公式サイトを特定できない（2026-12-25 検索。結果は比較サイト・口コミサイトのみ）"
+  },
+  "/gyms/triplem/roppongi": {
+   "status": "nostore",
+   "src": "",
+   "memo": "公式サイトを特定できない（2026-12-25 検索。結果は比較サイト・口コミサイトのみ）"
+  }
+ }
+}

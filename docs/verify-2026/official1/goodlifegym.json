@@ -1,0 +1,96 @@
+{
+ "brand": "goodlifegym",
+ "checked": "2026-12-25",
+ "list_url": "https://goodlifegym.jp/store/",
+ "common": {},
+ "stores": {
+  "/gyms/goodlifegym/narimasu": {
+   "src": "https://goodlifegym.jp/narimasu/",
+   "price_src": "https://goodlifegym.jp/narimasu/",
+   "trial_src": "https://goodlifegym.jp/price/",
+   "name": "成増店",
+   "hours": "平日10:00～22:00 / 土日祝10:00～18:00",
+   "closed": "不定休",
+   "address": "東京都板橋区赤塚３丁目１５−６ 内田ビル 2階",
+   "access": "",
+   "facility": "更衣室・トイレあり、無料レンタルシューズ、無料ウォーターサーバー",
+   "address_memo": "当サイトの住所（東京都板橋区成増1-18-10 コーポ・ウチダ2階）は公式の店舗ページ・店舗一覧・トップのどこにも無い（移転の可能性。公式の店舗ページは別の住所）",
+   "plans": [
+    {
+     "label": "週1回コース（月4～5回分） セミパーソナルトレーニング 14,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 14800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング 24,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 24800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース セミパーソナルトレーニング 19,800円（税込・月額）",
+     "count": null,
+     "minutes": 40,
+     "price": 19800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題コース マンツーマンパーソナルトレーニング 34,800円（税込・月額）",
+     "count": null,
+     "minutes": 50,
+     "price": 34800,
+     "src": "https://goodlifegym.jp/price/",
+     "memo": "通い放題は公式の表に「人数限定」の表示（定員の意味。料金の条件ではないため label には入れない）。1回の時間はよくある質問「マンツーマンパーソナル50分。セミパーソナル40分。」"
+    },
+    {
+     "label": "通い放題 49,800円（税込・月額。セミパーソナル・マンツーマンの両列にまたがる表示）",
+     "count": null,
+     "minutes": null,
+     "price": 49800,
+     "src": "https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg",
+     "memo": "画像から書き写し：https://goodlifegym.jp/wp-content/uploads/2023/12/b787b0cfec470f3af69770e9b048d4a1-1024x339.jpg　料金ページの文字の表には無い（店舗ページの「５つのコース」の画像だけ）。画像に項目名の文字は無く、セミパーソナル・マンツーマン両方の列の下に1つの金額として表示"
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円（税込み）。事務手数料 5,500円（税込み）",
+    "prices": [
+     33000
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "trial": {
+    "text": "体験料 3,300円（税込み）",
+    "prices": [
+     3300
+    ],
+    "src": "https://goodlifegym.jp/price/"
+   },
+   "payment": {
+    "text": "毎月のお支払い方法：銀行振込またはクレジットカード(VISA/master/AMEX/JCB/Diners/Discover)",
+    "kinds": [
+     "銀行振込",
+     "クレジットカード"
+    ],
+    "src": "https://goodlifegym.jp/narimasu/"
+   },
+   "rental": {
+    "text": "店舗ページの設備・サービス：更衣室・トイレあり、無料レンタルシューズ、無料ウォーターサーバー。料金ページ（初回体験の流れ）：「ウェアやシューズは無料レンタルをご用意しておりますので、手ぶらでもOKです。」",
+    "items": {
+     "シューズ": "無料"
+    },
+    "src": "https://goodlifegym.jp/narimasu/"
+   },
+   "campaign": {
+    "text": "限定人数に達した時点で終了!お早めにお申し込みください。初回体験料¥3,300がなんと無料!!入会金¥33,000が¥22,000OFF※現在、お申込を多数いただいており、入会数制限する可能性があります。お早めに体験日確定をしていただくことをおすすめしております。",
+    "src": "https://goodlifegym.jp/narimasu/",
+    "until": null
+   }
+  }
+ }
+}
