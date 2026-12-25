@@ -1,0 +1,21 @@
+{
+ "brand": "studiou",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/studiou/chofuannex": "https://p-studio-u.com/facility/",
+  "/gyms/studiou/shinyurigaoka": "https://p-studio-u.com/locations/",
+  "/gyms/studiou/musashishinjou": "https://p-studio-u.com/locations/",
+  "/gyms/studiou/sengawa": "https://p-studio-u.com/locations/",
+  "/gyms/studiou/fuchu": "",
+  "/gyms/studiou/chofu": "https://p-studio-u.com/facility/",
+  "/gyms/studiou/mejiro": "https://p-studio-u.com/locations/"
+ },
+ "extra": [
+  "https://p-studio-u.com/price/"
+ ],
+ "list_url": "https://p-studio-u.com/",
+ "note": "robots.txt にAIエージェント・店舗ページの不許可なし（2026-12-25確認）",
+ "memo": {
+  "nostore": "公式サイトの店舗一覧（/locations/）に該当店舗が無い（2026-12-25確認）"
+ }
+}

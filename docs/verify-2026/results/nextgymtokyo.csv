@@ -1,0 +1,44 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/nextgymtokyo/komagome,駒込店,③その他,店舗名,駒込店,駒込店,一致,https://www.next-gym.com/,2026-12-25,
+/gyms/nextgymtokyo/komagome,駒込店,③その他,住所,東京都豊島区駒込1丁目43-9 駒込TSビル602,豊島区駒込1-43-9,一致,https://www.next-gym.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/nextgymtokyo/komagome,駒込店,③その他,アクセス,駒込駅（山手線、南北線）から徒歩1分,,公式に記載なし,https://www.next-gym.com/,2026-12-25,本文に同じ駅・分数が見つからない：駒込駅1分
+/gyms/nextgymtokyo/komagome,駒込店,③その他,営業時間,"年中無休:8:00~22:30
+最終受付:21:30","年中無休:8:00~22:30
+最終受付:21:30",一致,https://www.next-gym.com/,2026-12-25,
+/gyms/nextgymtokyo/komagome,駒込店,③その他,料金プラン,"産後ダイエットコース：132,000円","132,000円",一致,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextgymtokyo/komagome,駒込店,③その他,料金プラン,"ブライダルダイエットコース：202,400円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/komagome,駒込店,③その他,料金プラン,"ダイエットモニター50分コース：76,934円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/komagome,駒込店,③その他,料金プラン,"ダイエットモニター70分コース：111,698円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/komagome,駒込店,③その他,料金プラン,"延長4回コース：30,800円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/komagome,駒込店,③その他,料金プラン,"延長8回コース：58,520円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/komagome,駒込店,③その他,入会金,"22,000円","22,000円",一致,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,
+/gyms/nextgymtokyo/meguro,目黒店,③その他,店舗名,目黒店,目黒店,一致,https://www.next-gym.com/,2026-12-25,
+/gyms/nextgymtokyo/meguro,目黒店,③その他,住所,東京都品川区上大崎2-13-29 ルミエール上大崎1201,品川区上大崎2-13-29,一致,https://www.next-gym.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/nextgymtokyo/meguro,目黒店,③その他,アクセス,"目黒駅（JR山手線、東急目黒線、東京メトロ南北線、都営地下鉄三田線）から徒歩2分
+白金台駅（都営三田線、東京メトロ南北線）から徒歩7分","目黒駅（JR山手線、東急目黒線、東京メトロ南北線、都営地下鉄三田線）から徒歩2分
+白金台駅（都営三田線、東京メトロ南北線）から徒歩7分",一致,https://www.next-gym.com/,2026-12-25,
+/gyms/nextgymtokyo/meguro,目黒店,③その他,営業時間,"年中無休:8:00~22:30
+最終受付:21:30","年中無休:8:00~22:30
+最終受付:21:30",一致,https://www.next-gym.com/,2026-12-25,
+/gyms/nextgymtokyo/meguro,目黒店,③その他,料金プラン,"産後ダイエットコース：132,000円","132,000円",一致,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextgymtokyo/meguro,目黒店,③その他,料金プラン,"ブライダルダイエットコース：202,400円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/meguro,目黒店,③その他,料金プラン,"ダイエットモニター50分コース：76,934円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/meguro,目黒店,③その他,料金プラン,"ダイエットモニター70分コース：111,698円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/meguro,目黒店,③その他,料金プラン,"延長4回コース：30,800円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/meguro,目黒店,③その他,料金プラン,"延長8回コース：58,520円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/meguro,目黒店,③その他,入会金,"22,000円","22,000円",一致,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,
+/gyms/nextgymtokyo/yoyogi,代々木・新宿店,③その他,店舗名,代々木・新宿店,代々木・新宿店,一致,https://www.next-gym.com/,2026-12-25,
+/gyms/nextgymtokyo/yoyogi,代々木・新宿店,③その他,住所,東京都渋谷区代々木1-55-14セントヒルズ代々木406,渋谷区代々木1-55-14,一致,https://www.next-gym.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/nextgymtokyo/yoyogi,代々木・新宿店,③その他,アクセス,"JR線代々木駅北口徒歩1分
+小田急線南新宿駅徒歩5分
+JR線新宿駅新南口徒歩5分",,公式に記載なし,https://www.next-gym.com/,2026-12-25,本文に同じ駅・分数が見つからない：南新宿駅5分
+/gyms/nextgymtokyo/yoyogi,代々木・新宿店,③その他,営業時間,"年中無休:8:00~22:30
+最終受付:21:30","年中無休:8:00~22:30
+最終受付:21:30",一致,https://www.next-gym.com/,2026-12-25,
+/gyms/nextgymtokyo/yoyogi,代々木・新宿店,③その他,料金プラン,"産後ダイエットコース：132,000円","132,000円",一致,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/nextgymtokyo/yoyogi,代々木・新宿店,③その他,料金プラン,"ブライダルダイエットコース：202,400円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/yoyogi,代々木・新宿店,③その他,料金プラン,"ダイエットモニター50分コース：76,934円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/yoyogi,代々木・新宿店,③その他,料金プラン,"ダイエットモニター70分コース：111,698円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/yoyogi,代々木・新宿店,③その他,料金プラン,"延長4回コース：30,800円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/yoyogi,代々木・新宿店,③その他,料金プラン,"延長8回コース：58,520円",,公式に記載なし,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/nextgymtokyo/yoyogi,代々木・新宿店,③その他,入会金,"22,000円","22,000円",一致,https://www.next-gym.com/ ／ https://www.next-gym.com/course/,2026-12-25,

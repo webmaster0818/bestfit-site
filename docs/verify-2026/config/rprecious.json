@@ -1,0 +1,19 @@
+{
+ "brand": "rprecious",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/rprecious/honten": "https://rprecious.com/",
+  "/gyms/rprecious/takasaki": "",
+  "/gyms/rprecious/kumagaya": "https://rprecious.com/kumagaya/",
+  "/gyms/rprecious/urawa": "https://rprecious.com/",
+  "/gyms/rprecious/kawaguchi": "",
+  "/gyms/rprecious/omiya": "https://rprecious.com/",
+  "/gyms/rprecious/kawagoe": "https://rprecious.com/kawagoe/"
+ },
+ "extra": [],
+ "list_url": "https://rprecious.com/",
+ "note": "robots.txt にAIエージェント・店舗ページの不許可なし（2026-12-25確認）",
+ "memo": {
+  "nostore": "公式サイト（トップ・各店ページ）に該当店舗の記載が無い（2026-12-25確認。公式の店舗は本店・春日部・川越・熊谷・前橋・所沢・宇都宮）"
+ }
+}

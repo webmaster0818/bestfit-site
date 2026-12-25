@@ -1,0 +1,46 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/rprecious/honten,氷川参道本店,③その他,店舗名,氷川参道本店,氷川参道本店,一致,https://rprecious.com/,2026-12-25,
+/gyms/rprecious/honten,氷川参道本店,③その他,住所,埼玉県さいたま市大宮区浅間町2-45-1 大宮TKビルB1F,,公式に記載なし,https://rprecious.com/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/rprecious/honten,氷川参道本店,③その他,アクセス,大宮駅（京浜東北線）から徒歩9分,大宮駅（京浜東北線）から徒歩9分,一致,https://rprecious.com/,2026-12-25,
+/gyms/rprecious/honten,氷川参道本店,③その他,営業時間,年中無休:8:00-23:00 定休日なし,,公式に記載なし,https://rprecious.com/,2026-12-25,本文に見つからない時刻：8:00
+/gyms/rprecious/honten,氷川参道本店,③その他,料金プラン,"ダイエットコース：174,240円","174,240円",一致,https://rprecious.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rprecious/honten,氷川参道本店,③その他,料金プラン,"ボディメイクコース：251,240円","251,240円",一致,https://rprecious.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rprecious/honten,氷川参道本店,③その他,入会金,"39,800円",,公式に記載なし,https://rprecious.com/,2026-12-25,
+/gyms/rprecious/honten,氷川参道本店,③その他,体験,"5,500円","5,500円",一致,https://rprecious.com/,2026-12-25,
+/gyms/rprecious/kawagoe,川越クレアモール店,③その他,店舗名,川越クレアモール店,川越クレアモール店,一致,https://rprecious.com/kawagoe/,2026-12-25,
+/gyms/rprecious/kawagoe,川越クレアモール店,③その他,住所,埼玉県川越市新富町2-2-5 マルフジビル3F,川越市新富町2-2-5,一致,https://rprecious.com/kawagoe/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/rprecious/kawagoe,川越クレアモール店,③その他,アクセス,"本川越駅から徒歩3分
+川越駅から徒歩8分","本川越駅から徒歩3分
+川越駅から徒歩8分",一致,https://rprecious.com/kawagoe/,2026-12-25,
+/gyms/rprecious/kawagoe,川越クレアモール店,③その他,営業時間,年中無休:8:00-23:00 定休日なし,,公式に記載なし,https://rprecious.com/kawagoe/,2026-12-25,本文に見つからない時刻：8:00
+/gyms/rprecious/kawagoe,川越クレアモール店,③その他,料金プラン,"ダイエットコース：174,240円","174,240円",一致,https://rprecious.com/kawagoe/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rprecious/kawagoe,川越クレアモール店,③その他,料金プラン,"ボディメイクコース：251,240円","251,240円",一致,https://rprecious.com/kawagoe/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rprecious/kawagoe,川越クレアモール店,③その他,入会金,"39,800円",,公式に記載なし,https://rprecious.com/kawagoe/,2026-12-25,
+/gyms/rprecious/kawagoe,川越クレアモール店,③その他,体験,"5,500円","5,500円",一致,https://rprecious.com/kawagoe/,2026-12-25,
+/gyms/rprecious/kawaguchi,川口店,③その他,店舗の特定,埼玉県川口市飯塚1丁目1-8プリムローズ101,,照合できない,https://rprecious.com/,,公式サイト（トップ・各店ページ）に該当店舗の記載が無い（2026-12-25確認。公式の店舗は本店・春日部・川越・熊谷・前橋・所沢・宇都宮）
+/gyms/rprecious/kumagaya,熊谷店,③その他,店舗名,熊谷店,熊谷店,一致,https://rprecious.com/kumagaya/,2026-12-25,
+/gyms/rprecious/kumagaya,熊谷店,③その他,住所,埼玉県熊谷市筑波3丁目157-2オレゴントレイルビル3F,熊谷市筑波3-157-2,一致,https://rprecious.com/kumagaya/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/rprecious/kumagaya,熊谷店,③その他,アクセス,熊谷駅から徒歩2分,,公式に記載なし,https://rprecious.com/kumagaya/,2026-12-25,本文に同じ駅・分数が見つからない：熊谷駅2分
+/gyms/rprecious/kumagaya,熊谷店,③その他,営業時間,9:00~23:00,9:00~23:00,一致,https://rprecious.com/kumagaya/,2026-12-25,
+/gyms/rprecious/kumagaya,熊谷店,③その他,料金プラン,"ダイエットコース：174,240円","174,240円",一致,https://rprecious.com/kumagaya/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rprecious/kumagaya,熊谷店,③その他,料金プラン,"ボディメイクコース：251,240円","251,240円",一致,https://rprecious.com/kumagaya/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rprecious/kumagaya,熊谷店,③その他,入会金,"39,800円",,公式に記載なし,https://rprecious.com/kumagaya/,2026-12-25,
+/gyms/rprecious/kumagaya,熊谷店,③その他,体験,"5,500円","5,500円",一致,https://rprecious.com/kumagaya/,2026-12-25,
+/gyms/rprecious/omiya,大宮西口店,③その他,店舗名,大宮西口店,大宮西口店,一致,https://rprecious.com/,2026-12-25,
+/gyms/rprecious/omiya,大宮西口店,③その他,住所,埼玉県さいたま市中央区上落合8-3-26 プルメリア大宮2F,さいたま市中央区上落合8-3-26,一致,https://rprecious.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/rprecious/omiya,大宮西口店,③その他,アクセス,大宮駅（京浜東北線）から徒歩8分,大宮駅（京浜東北線）から徒歩8分,一致,https://rprecious.com/,2026-12-25,
+/gyms/rprecious/omiya,大宮西口店,③その他,営業時間,年中無休:8:00-23:00 定休日なし,,公式に記載なし,https://rprecious.com/,2026-12-25,本文に見つからない時刻：8:00
+/gyms/rprecious/omiya,大宮西口店,③その他,料金プラン,"ダイエットコース：174,240円","174,240円",一致,https://rprecious.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rprecious/omiya,大宮西口店,③その他,料金プラン,"ボディメイクコース：251,240円","251,240円",一致,https://rprecious.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rprecious/omiya,大宮西口店,③その他,入会金,"39,800円",,公式に記載なし,https://rprecious.com/,2026-12-25,
+/gyms/rprecious/omiya,大宮西口店,③その他,体験,"5,500円","5,500円",一致,https://rprecious.com/,2026-12-25,
+/gyms/rprecious/takasaki,高崎店,③その他,店舗の特定,群馬県高崎市八島町110-6 TO-MOREビル808,,照合できない,https://rprecious.com/,,公式サイト（トップ・各店ページ）に該当店舗の記載が無い（2026-12-25確認。公式の店舗は本店・春日部・川越・熊谷・前橋・所沢・宇都宮）
+/gyms/rprecious/urawa,浦和店,③その他,店舗名,浦和店,浦和店,一致,https://rprecious.com/,2026-12-25,
+/gyms/rprecious/urawa,浦和店,③その他,住所,埼玉県さいたま市浦和区仲町1-15-7リベリエ浦和仲町401,さいたま市浦和区仲町1-15-7,一致,https://rprecious.com/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/rprecious/urawa,浦和店,③その他,アクセス,"浦和駅 徒歩4分
+北浦和駅 徒歩19分",,公式に記載なし,https://rprecious.com/,2026-12-25,本文に同じ駅・分数が見つからない：浦和駅4分・北浦和駅19分
+/gyms/rprecious/urawa,浦和店,③その他,営業時間,年中無休:8:00-23:00 定休日なし,,公式に記載なし,https://rprecious.com/,2026-12-25,本文に見つからない時刻：8:00
+/gyms/rprecious/urawa,浦和店,③その他,料金プラン,"ダイエットコース：174,240円","174,240円",一致,https://rprecious.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rprecious/urawa,浦和店,③その他,料金プラン,"ボディメイクコース：251,240円","251,240円",一致,https://rprecious.com/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rprecious/urawa,浦和店,③その他,入会金,"39,800円",,公式に記載なし,https://rprecious.com/,2026-12-25,
+/gyms/rprecious/urawa,浦和店,③その他,体験,"5,500円","5,500円",一致,https://rprecious.com/,2026-12-25,

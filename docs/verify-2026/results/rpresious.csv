@@ -1,0 +1,9 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/rpresious/kasukabe,春日部店,③その他,店舗名,春日部店,春日部店,一致,https://rprecious.com/kasukabe/,2026-12-25,
+/gyms/rpresious/kasukabe,春日部店,③その他,住所,埼玉県春日部市粕壁1-7-6 Gran Cordon 501,春日部市粕壁1-7-6,一致,https://rprecious.com/kasukabe/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/rpresious/kasukabe,春日部店,③その他,アクセス,春日部駅東口から徒歩1分,春日部駅東口から徒歩1分,一致,https://rprecious.com/kasukabe/,2026-12-25,
+/gyms/rpresious/kasukabe,春日部店,③その他,営業時間,年中無休:8:00-23:00 定休日なし,,公式に記載なし,https://rprecious.com/kasukabe/,2026-12-25,本文に見つからない時刻：8:00
+/gyms/rpresious/kasukabe,春日部店,③その他,料金プラン,"ダイエットコース：174,240円","174,240円",一致,https://rprecious.com/kasukabe/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rpresious/kasukabe,春日部店,③その他,料金プラン,"ボディメイクコース：251,240円","251,240円",一致,https://rprecious.com/kasukabe/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rpresious/kasukabe,春日部店,③その他,入会金,"39,800円",,公式に記載なし,https://rprecious.com/kasukabe/,2026-12-25,
+/gyms/rpresious/kasukabe,春日部店,③その他,体験,"5,500円","5,500円",一致,https://rprecious.com/kasukabe/,2026-12-25,

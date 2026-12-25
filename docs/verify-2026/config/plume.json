@@ -1,0 +1,13 @@
+{
+ "brand": "plume",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/plume/kawasaki": "https://plumegym.com/gym/kawasaki/",
+  "/gyms/plume/mizo": "https://plumegym.com/gym/mizonokuchi/"
+ },
+ "extra": [
+  "https://plumegym.com/price/"
+ ],
+ "list_url": "https://plumegym.com/",
+ "note": "robots.txt にAIエージェント・店舗ページの不許可なし（2026-12-25確認）"
+}

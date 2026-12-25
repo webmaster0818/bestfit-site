@@ -1,0 +1,15 @@
+{
+ "brand": "chicken",
+ "kubun": "③その他",
+ "note": "公式 chicken-gym.jp はサイト概要1ページのみ。robots.txt 不許可なし（2026-12-25確認）",
+ "stores": {
+  "/gyms/chicken/ikebukuro": "https://chicken-gym.jp/",
+  "/gyms/chicken/machida": "",
+  "/gyms/chicken/okayama": "",
+  "/gyms/chicken/shinsaibashi": ""
+ },
+ "extra": [],
+ "memo": {
+  "nostore": "公式サイトの店舗一覧は池袋店のみ（2026-12-25確認）"
+ }
+}

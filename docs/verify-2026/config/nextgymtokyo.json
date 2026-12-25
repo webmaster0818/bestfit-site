@@ -1,0 +1,14 @@
+{
+ "brand": "nextgymtokyo",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/nextgymtokyo/meguro": "https://www.next-gym.com/",
+  "/gyms/nextgymtokyo/komagome": "https://www.next-gym.com/",
+  "/gyms/nextgymtokyo/yoyogi": "https://www.next-gym.com/"
+ },
+ "extra": [
+  "https://www.next-gym.com/course/"
+ ],
+ "list_url": "https://www.next-gym.com/",
+ "note": "robots.txt にAIエージェント・店舗ページの不許可なし（2026-12-25確認）"
+}
