@@ -1,0 +1,38 @@
+{
+ "hakata": {
+  "url": "https://rita-style.co.jp/gym/fukuoka/hakata/",
+  "name": "博多店",
+  "address": "福岡県福岡市博多区博多駅前1丁目22-8 Modern Aspiration The Hakata Ekimae 801号室",
+  "tel": "092-292-0508",
+  "hours": "10：00～22：00（土日・祝日も営業）",
+  "closed": "年末年始のみ",
+  "access": "博多口より徒歩5分"
+ },
+ "ogura": {
+  "url": "https://rita-style.co.jp/gym/fukuoka/kokura/",
+  "name": "小倉魚町店",
+  "address": "福岡県 北九州市小倉北区魚町2丁目1−7 ACT松永ビル",
+  "tel": "093-482-4388",
+  "hours": "10：00～22：00（土日・祝日も営業）",
+  "closed": "年末年始のみ",
+  "access": "JR小倉駅（小倉城口）より徒歩5分・平和通駅より3分"
+ },
+ "tenjin": {
+  "url": "https://rita-style.co.jp/gym/fukuoka/tenjin/",
+  "name": "天神大名店",
+  "address": "福岡県 福岡市中央区大名１丁目１２−４９ barbizon102 4F",
+  "tel": "092-753-8336",
+  "hours": "10:00 - 22:00（土日・祝日も営業）",
+  "closed": "年末年始のみ",
+  "access": "西鉄天神駅から徒歩5分"
+ },
+ "kumakami": {
+  "url": "https://rita-style.co.jp/gym/kumamoto/kamitori/",
+  "name": "熊本上通店",
+  "address": "熊本県 熊本市中央区上通町７−６ マツモトレコードビル ３階",
+  "tel": "096-288-5941",
+  "hours": "10：00～22：00（土日・祝日も営業）",
+  "closed": "年末年始のみ",
+  "access": "熊本市電　通町筋駅から徒歩3分"
+ }
+}
