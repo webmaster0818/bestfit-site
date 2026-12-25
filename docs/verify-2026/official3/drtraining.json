@@ -2178,13 +2178,13 @@
    }
   },
   "/gyms/drtraining/umeda": {
-   "src": "https://drtraining.jp/location/umeda/",
-   "price_src": "https://drtraining.jp/location/umeda/#price",
-   "name": "梅田店",
+   "src": "https://drtraining.jp/location/umeda-annex/",
+   "price_src": "https://drtraining.jp/location/umeda-annex/#price",
+   "name": "梅田ANNEX店",
    "hours": "9:00-22:00",
    "closed": null,
-   "address": "大阪府大阪市北区茶屋町4-2 エスプライム茶屋町１F S１",
-   "access": "大阪メトロ御堂筋線「梅田駅」から徒歩3分／阪急電車「大阪梅田駅」茶屋町口から徒歩1分／JR「大阪駅」御堂筋線北口から徒歩3分",
+   "address": "大阪市北区中崎1丁目6-17 松一ビル3階",
+   "access": "中崎町駅 徒歩1分／梅田駅 徒歩10分",
    "plans": [
     {
      "label": "ライフメイクプラン（定額） 4回 45分 35,980円（税込）",

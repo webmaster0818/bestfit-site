@@ -1,0 +1,707 @@
+{
+ "brand": "exeed",
+ "list_url": "https://exeed-yoyogi.jp/dokkyoudaigakumae/",
+ "common": {},
+ "stores": {
+  "/gyms/exeed/akabane": {
+   "src": "https://exeed-yoyogi.jp/studiopage/akabane/",
+   "price_src": "https://exeed-yoyogi.jp/studiopage/akabane/",
+   "name": "赤羽店",
+   "hours": "平日8:00〜23:00／土・日9:00〜20:00",
+   "address": "北区赤羽 2-4-9 東拓ビルB1",
+   "access": "JR赤羽駅 徒歩3分",
+   "fee": {
+    "text": "入会金 0円",
+    "prices": [
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 5,500円（税込）※当日入会により0円",
+    "prices": [
+     5500,
+     0
+    ],
+    "fix": "通常5,500円を主にし、「当日入会で0円」を添える"
+   },
+   "payment": {
+    "text": "原則クレジットカード（お持ちでない場合は現金）",
+    "kinds": [
+     "クレジットカード",
+     "現金",
+     "分割・ローン"
+    ],
+    "partial": true,
+    "memo": "クレジットカードの分割（一括〜24回）可"
+   },
+   "rental": {
+    "text": "レンタルウェアあり（金額の記載なし）",
+    "items": {
+     "ウェア": "あり"
+    }
+   },
+   "plans": [
+    {
+     "label": "都度払い 8,800円（50分）",
+     "count": 1,
+     "minutes": 50,
+     "price": 8800
+    },
+    {
+     "label": "回数券 4回券 32,800円（50分）",
+     "count": 4,
+     "minutes": 50,
+     "price": 32800
+    },
+    {
+     "label": "回数券 8回券 64,800円（50分）",
+     "count": 8,
+     "minutes": 50,
+     "price": 64800
+    },
+    {
+     "label": "回数券 12回券 96,000円（50分）",
+     "count": 12,
+     "minutes": 50,
+     "price": 96000
+    },
+    {
+     "label": "回数券 16回券 126,400円（50分）",
+     "count": 16,
+     "minutes": 50,
+     "price": 126400
+    },
+    {
+     "label": "回数券 20回券 156,000円（50分）",
+     "count": 20,
+     "minutes": 50,
+     "price": 156000
+    },
+    {
+     "label": "ダイエットプラン 2ヶ月コース（50分×16回・食事サポート付）145,000円",
+     "count": 16,
+     "minutes": 50,
+     "price": 145000
+    }
+   ]
+  },
+  "/gyms/exeed/hibarigaoka": {
+   "src": "https://exeed-yoyogi.jp/studiopage/hibarigaoka/",
+   "price_src": "https://exeed-yoyogi.jp/studiopage/hibarigaoka/",
+   "name": "ひばりヶ丘店",
+   "hours": "平日8:00〜23:00／土・日9:00〜20:00",
+   "address": "東京都西東京市ひばりヶ丘1-3-10 第３内山ビル 2F",
+   "access": "西武池袋線 ひばりヶ丘駅 徒歩4分",
+   "fee": {
+    "text": "入会金 0円",
+    "prices": [
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 5,500円（税込）※当日入会により0円",
+    "prices": [
+     5500,
+     0
+    ],
+    "fix": "通常5,500円を主にし、「当日入会で0円」を添える"
+   },
+   "payment": {
+    "text": "原則クレジットカード（お持ちでない場合は現金）",
+    "kinds": [
+     "クレジットカード",
+     "現金",
+     "分割・ローン"
+    ],
+    "partial": true,
+    "memo": "クレジットカードの分割（一括〜24回）可"
+   },
+   "rental": {
+    "text": "レンタルウェアあり（金額の記載なし）",
+    "items": {
+     "ウェア": "あり"
+    }
+   },
+   "plans": [
+    {
+     "label": "都度払い 8,800円（50分）",
+     "count": 1,
+     "minutes": 50,
+     "price": 8800
+    },
+    {
+     "label": "定額 25分ショートコース（平日限定）月2回 9,800円",
+     "count": 2,
+     "minutes": 25,
+     "price": 9800
+    },
+    {
+     "label": "定額 25分ショートコース（平日限定）月3回 13,500円",
+     "count": 3,
+     "minutes": 25,
+     "price": 13500
+    },
+    {
+     "label": "定額 25分ショートコース（平日限定）月4回 16,500円",
+     "count": 4,
+     "minutes": 25,
+     "price": 16500
+    },
+    {
+     "label": "定額 50分コース 月2回 16,500円（最低3ヶ月）",
+     "count": 2,
+     "minutes": 50,
+     "price": 16500
+    },
+    {
+     "label": "定額 50分コース 月3回 24,300円（最低3ヶ月）",
+     "count": 3,
+     "minutes": 50,
+     "price": 24300
+    },
+    {
+     "label": "定額 50分コース 月4回 32,000円（最低3ヶ月）",
+     "count": 4,
+     "minutes": 50,
+     "price": 32000
+    },
+    {
+     "label": "回数券 4回券 32,800円（50分）",
+     "count": 4,
+     "minutes": 50,
+     "price": 32800
+    },
+    {
+     "label": "回数券 8回券 64,800円（50分）",
+     "count": 8,
+     "minutes": 50,
+     "price": 64800
+    },
+    {
+     "label": "回数券 12回券 96,000円（50分）",
+     "count": 12,
+     "minutes": 50,
+     "price": 96000
+    },
+    {
+     "label": "回数券 16回券 126,400円（50分）",
+     "count": 16,
+     "minutes": 50,
+     "price": 126400
+    },
+    {
+     "label": "回数券 20回券 156,000円（50分）",
+     "count": 20,
+     "minutes": 50,
+     "price": 156000
+    },
+    {
+     "label": "ダイエットプラン 2ヶ月コース（50分×16回・食事サポート付）145,000円",
+     "count": 16,
+     "minutes": 50,
+     "price": 145000
+    }
+   ]
+  },
+  "/gyms/exeed/kasukabe": {
+   "src": "https://exeed-yoyogi.jp/studiopage/kasukabe/",
+   "price_src": "https://exeed-yoyogi.jp/studiopage/kasukabe/",
+   "name": "春日部店",
+   "hours": "平日8:00〜23:00／土・日8:00〜20:00",
+   "address": "埼玉県春日部市中央1-2-6 春日部M6ビル 505号室",
+   "access": "東武スカイツリーライン 春日部駅 徒歩2分／アーバンパークライン春日部駅 徒歩2分",
+   "fee": {
+    "text": "入会金 0円",
+    "prices": [
+     0
+    ]
+   },
+   "trial": {
+    "text": "初回体験トレーニング 無料",
+    "prices": [
+     0
+    ]
+   },
+   "payment": {
+    "text": "現金・クレジットカード・PayPay・銀行口座振替。最大24回の分割払い可",
+    "kinds": [
+     "現金",
+     "クレジットカード",
+     "PayPay",
+     "口座振替",
+     "分割・ローン"
+    ]
+   },
+   "rental": {
+    "text": "ウェア無料レンタル（タオルは設備情報に記載・料金の記載なし）",
+    "items": {
+     "ウェア": "無料"
+    }
+   },
+   "plans": [
+    {
+     "label": "定額プラン 月2回 16,500円",
+     "count": 2,
+     "price": 16500
+    },
+    {
+     "label": "定額プラン 月3回 24,500円",
+     "count": 3,
+     "price": 24500
+    },
+    {
+     "label": "定額プラン 月4回 32,000円",
+     "count": 4,
+     "price": 32000
+    },
+    {
+     "label": "回数券 5回 43,000円（有効期限なし）",
+     "count": 5,
+     "price": 43000
+    },
+    {
+     "label": "回数券 10回 84,000円（有効期限なし）",
+     "count": 10,
+     "price": 84000
+    },
+    {
+     "label": "回数券 20回 165,000円（有効期限なし）",
+     "count": 20,
+     "price": 165000
+    },
+    {
+     "label": "ダイエットプラン 16回（食事サポート2ヶ月間）165,000円",
+     "count": 16,
+     "price": 165000
+    },
+    {
+     "label": "ダイエットプラン 24回（食事サポート3ヶ月間）242,000円",
+     "count": 24,
+     "price": 242000
+    }
+   ]
+  },
+  "/gyms/exeed/nishiarai": {
+   "src": "https://exeed-yoyogi.jp/studiopage/nishiarai/",
+   "price_src": "https://exeed-yoyogi.jp/studiopage/nishiarai/",
+   "name": "西新井店",
+   "hours": "平日8:00〜23:00／土・日8:00〜20:00",
+   "address": "東京都足立区梅島3-33-18 パークハイツ高山201号室",
+   "access": "東武スカイツリーライン 東武大師線 西新井駅 東口徒歩2分",
+   "fee": {
+    "text": "入会金 0円",
+    "prices": [
+     0
+    ]
+   },
+   "trial": {
+    "text": "初回体験トレーニング 無料",
+    "prices": [
+     0
+    ]
+   },
+   "payment": {
+    "text": "現金・クレジットカード・PayPay・銀行口座振替。最大24回の分割払い可",
+    "kinds": [
+     "現金",
+     "クレジットカード",
+     "PayPay",
+     "口座振替",
+     "分割・ローン"
+    ]
+   },
+   "rental": {
+    "text": "ウェア無料レンタル（タオルは設備情報に記載・料金の記載なし）",
+    "items": {
+     "ウェア": "無料"
+    }
+   },
+   "plans": [
+    {
+     "label": "定額プラン 月2回 16,500円",
+     "count": 2,
+     "price": 16500
+    },
+    {
+     "label": "定額プラン 月3回 24,500円",
+     "count": 3,
+     "price": 24500
+    },
+    {
+     "label": "定額プラン 月4回 32,000円",
+     "count": 4,
+     "price": 32000
+    },
+    {
+     "label": "回数券 5回 43,000円（有効期限なし）",
+     "count": 5,
+     "price": 43000
+    },
+    {
+     "label": "回数券 10回 84,000円（有効期限なし）",
+     "count": 10,
+     "price": 84000
+    },
+    {
+     "label": "回数券 20回 165,000円（有効期限なし）",
+     "count": 20,
+     "price": 165000
+    },
+    {
+     "label": "ダイエットプラン 16回（食事サポート2ヶ月間）165,000円",
+     "count": 16,
+     "price": 165000
+    },
+    {
+     "label": "ダイエットプラン 24回（食事サポート3ヶ月間）242,000円",
+     "count": 24,
+     "price": 242000
+    }
+   ]
+  },
+  "/gyms/exeed/oizumigakuen": {
+   "src": "https://exeed-yoyogi.jp/studiopage/ooizumigakuen/",
+   "price_src": "https://exeed-yoyogi.jp/studiopage/ooizumigakuen/",
+   "name": "大泉学園店",
+   "hours": "平日8:00〜23:00／土・日9:00〜20:00",
+   "address": "東京都練馬区東大泉4-1-6 S.SビルII 3階",
+   "access": "西武池袋線 大泉学園駅 徒歩2分",
+   "fee": {
+    "text": "入会金 0円",
+    "prices": [
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 5,500円（税込）※当日入会により0円",
+    "prices": [
+     5500,
+     0
+    ],
+    "fix": "通常5,500円を主にし、「当日入会で0円」を添える"
+   },
+   "payment": {
+    "text": "原則クレジットカード（お持ちでない場合は現金）",
+    "kinds": [
+     "クレジットカード",
+     "現金",
+     "分割・ローン"
+    ],
+    "partial": true,
+    "memo": "クレジットカードの分割（一括〜24回）可"
+   },
+   "rental": {
+    "text": "レンタルウェアあり（金額の記載なし）",
+    "items": {
+     "ウェア": "あり"
+    }
+   },
+   "plans": [
+    {
+     "label": "都度払い 8,800円（50分）",
+     "count": 1,
+     "minutes": 50,
+     "price": 8800
+    },
+    {
+     "label": "定額 25分ショートコース（平日限定）月2回 9,800円",
+     "count": 2,
+     "minutes": 25,
+     "price": 9800
+    },
+    {
+     "label": "定額 25分ショートコース（平日限定）月3回 13,500円",
+     "count": 3,
+     "minutes": 25,
+     "price": 13500
+    },
+    {
+     "label": "定額 25分ショートコース（平日限定）月4回 16,500円",
+     "count": 4,
+     "minutes": 25,
+     "price": 16500
+    },
+    {
+     "label": "定額 50分コース 月2回 16,500円（最低3ヶ月）",
+     "count": 2,
+     "minutes": 50,
+     "price": 16500
+    },
+    {
+     "label": "定額 50分コース 月3回 24,300円（最低3ヶ月）",
+     "count": 3,
+     "minutes": 50,
+     "price": 24300
+    },
+    {
+     "label": "定額 50分コース 月4回 32,000円（最低3ヶ月）",
+     "count": 4,
+     "minutes": 50,
+     "price": 32000
+    },
+    {
+     "label": "回数券 8回券 64,800円（50分）",
+     "count": 8,
+     "minutes": 50,
+     "price": 64800
+    },
+    {
+     "label": "回数券 12回券 96,000円（50分）",
+     "count": 12,
+     "minutes": 50,
+     "price": 96000
+    },
+    {
+     "label": "回数券 16回券 126,400円（50分）",
+     "count": 16,
+     "minutes": 50,
+     "price": 126400
+    },
+    {
+     "label": "ダイエットプラン 2ヶ月コース（50分×16回・食事サポート付）145,000円",
+     "count": 16,
+     "minutes": 50,
+     "price": 145000
+    }
+   ]
+  },
+  "/gyms/exeed/shinkoshigaya": {
+   "src": "https://exeed-yoyogi.jp/studiopage/shinkoshigaya/",
+   "price_src": "https://exeed-yoyogi.jp/studiopage/shinkoshigaya/",
+   "name": "南越谷店",
+   "hours": "平日8:00〜23:00／土・日8:00〜20:00",
+   "address": "埼玉県越谷市南越谷4-11-4 セントエルモ新越谷401号室",
+   "access": "東武スカイツリーライン新越谷駅 徒歩1分／JR武蔵野線南越谷駅 徒歩1分",
+   "fee": {
+    "text": "入会金 0円",
+    "prices": [
+     0
+    ]
+   },
+   "trial": {
+    "text": "初回体験トレーニング 無料",
+    "prices": [
+     0
+    ]
+   },
+   "payment": {
+    "text": "現金・クレジットカード・PayPay・銀行口座振替。最大24回の分割払い可",
+    "kinds": [
+     "現金",
+     "クレジットカード",
+     "PayPay",
+     "口座振替",
+     "分割・ローン"
+    ]
+   },
+   "rental": {
+    "text": "ウェア無料レンタル（タオルは設備情報に記載・料金の記載なし）",
+    "items": {
+     "ウェア": "無料"
+    }
+   },
+   "plans": [
+    {
+     "label": "定額プラン 月2回 16,500円",
+     "count": 2,
+     "price": 16500
+    },
+    {
+     "label": "定額プラン 月3回 24,500円",
+     "count": 3,
+     "price": 24500
+    },
+    {
+     "label": "定額プラン 月4回 32,000円",
+     "count": 4,
+     "price": 32000
+    },
+    {
+     "label": "回数券 5回 43,000円（有効期限なし）",
+     "count": 5,
+     "price": 43000
+    },
+    {
+     "label": "回数券 10回 84,000円（有効期限なし）",
+     "count": 10,
+     "price": 84000
+    },
+    {
+     "label": "回数券 20回 165,000円（有効期限なし）",
+     "count": 20,
+     "price": 165000
+    },
+    {
+     "label": "ダイエットプラン 16回（食事サポート2ヶ月間）165,000円",
+     "count": 16,
+     "price": 165000
+    },
+    {
+     "label": "ダイエットプラン 24回（食事サポート3ヶ月間）242,000円",
+     "count": 24,
+     "price": 242000
+    }
+   ]
+  },
+  "/gyms/exeed/soka": {
+   "src": "https://exeed-yoyogi.jp/studiopage/souka/",
+   "price_src": "https://exeed-yoyogi.jp/studiopage/souka/",
+   "name": "草加店",
+   "hours": "平日8:00〜23:00／土・日8:00〜20:00",
+   "address": "埼玉県草加市高砂2-18-51-2 KYビルⅢ 1階",
+   "access": "草加駅 徒歩2分",
+   "fee": {
+    "text": "入会金 0円",
+    "prices": [
+     0
+    ]
+   },
+   "trial": {
+    "text": "初回体験トレーニング 無料",
+    "prices": [
+     0
+    ]
+   },
+   "payment": {
+    "text": "現金・クレジットカード・PayPay・銀行口座振替。最大24回の分割払い可",
+    "kinds": [
+     "現金",
+     "クレジットカード",
+     "PayPay",
+     "口座振替",
+     "分割・ローン"
+    ]
+   },
+   "rental": {
+    "text": "ウェア無料レンタル（タオルは設備情報に記載・料金の記載なし）",
+    "items": {
+     "ウェア": "無料"
+    }
+   },
+   "plans": [
+    {
+     "label": "定額プラン 月2回 16,500円",
+     "count": 2,
+     "price": 16500
+    },
+    {
+     "label": "定額プラン 月3回 24,500円",
+     "count": 3,
+     "price": 24500
+    },
+    {
+     "label": "定額プラン 月4回 32,000円",
+     "count": 4,
+     "price": 32000
+    },
+    {
+     "label": "回数券 5回 43,000円（有効期限なし）",
+     "count": 5,
+     "price": 43000
+    },
+    {
+     "label": "回数券 10回 84,000円（有効期限なし）",
+     "count": 10,
+     "price": 84000
+    },
+    {
+     "label": "回数券 20回 165,000円（有効期限なし）",
+     "count": 20,
+     "price": 165000
+    },
+    {
+     "label": "ダイエットプラン 16回（食事サポート2ヶ月間）165,000円",
+     "count": 16,
+     "price": 165000
+    },
+    {
+     "label": "ダイエットプラン 24回（食事サポート3ヶ月間）242,000円",
+     "count": 24,
+     "price": 242000
+    }
+   ]
+  },
+  "/gyms/exeed/yoyogi": {
+   "src": "https://exeed-yoyogi.jp/studiopage/yoyogi/",
+   "price_src": "https://exeed-yoyogi.jp/studiopage/yoyogi/",
+   "name": "新宿・代々木店",
+   "hours": "平日8:00〜23:00／土・日9:00〜20:00",
+   "address": "東京都渋谷区代々木2-26-2 第2桑野ビル3-C",
+   "access": "JR代々木駅 徒歩4分／JR新宿駅新南口 徒歩5分／小田急線 南新宿駅徒歩2分",
+   "fee": {
+    "text": "入会金 0円",
+    "prices": [
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 5,500円（税込）※当日入会により0円",
+    "prices": [
+     5500,
+     0
+    ],
+    "fix": "通常5,500円を主にし、「当日入会で0円」を添える"
+   },
+   "payment": {
+    "text": "原則クレジットカード（お持ちでない場合は現金）",
+    "kinds": [
+     "クレジットカード",
+     "現金",
+     "分割・ローン"
+    ],
+    "partial": true,
+    "memo": "クレジットカードの分割（一括〜24回）可"
+   },
+   "rental": {
+    "text": "レンタルウェアあり（金額の記載なし）",
+    "items": {
+     "ウェア": "あり"
+    }
+   },
+   "plans": [
+    {
+     "label": "都度払い 8,800円（50分）",
+     "count": 1,
+     "minutes": 50,
+     "price": 8800
+    },
+    {
+     "label": "回数券 4回券 32,800円（50分）",
+     "count": 4,
+     "minutes": 50,
+     "price": 32800
+    },
+    {
+     "label": "回数券 8回券 64,800円（50分）",
+     "count": 8,
+     "minutes": 50,
+     "price": 64800
+    },
+    {
+     "label": "回数券 12回券 96,000円（50分）",
+     "count": 12,
+     "minutes": 50,
+     "price": 96000
+    },
+    {
+     "label": "回数券 16回券 126,400円（50分）",
+     "count": 16,
+     "minutes": 50,
+     "price": 126400
+    },
+    {
+     "label": "回数券 20回券 156,000円（50分）",
+     "count": 20,
+     "minutes": 50,
+     "price": 156000
+    },
+    {
+     "label": "ダイエットプラン 2ヶ月コース（50分×16回・食事サポート付）145,000円",
+     "count": 16,
+     "minutes": 50,
+     "price": 145000
+    }
+   ]
+  }
+ }
+}

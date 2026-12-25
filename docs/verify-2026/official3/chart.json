@@ -1,0 +1,238 @@
+{
+ "brand": "chart",
+ "list_url": "https://chart-happiness.com/",
+ "common": {
+  "trial": null,
+  "payment": {
+   "text": "現金払い・クレジットカード決済（Visa/Mastercard/Amex/JCB/Diners Club/Discover）",
+   "kinds": [
+    "現金",
+    "クレジットカード"
+   ]
+  },
+  "rental": {
+   "text": "ウェア・シューズ・タオルは全て無料でレンタル可能",
+   "items": {
+    "ウェア": "無料",
+    "シューズ": "無料",
+    "タオル": "無料"
+   }
+  }
+ },
+ "stores": {
+  "/gyms/chart/higashinagasaki": {
+   "src": "https://chart-happiness.com/higashinagasaki/",
+   "price_src": "https://chart-happiness.com/higashinagasaki/",
+   "trial_src": "https://chart-happiness.com/higashinagasaki/",
+   "name": "東長崎店",
+   "address": "東京都豊島区南長崎５丁目２９−１２ ユートリー５５",
+   "hours": "平日10:00-22:00／土日9:00-21:00",
+   "closed": "なし",
+   "access": "西武池袋線 東長崎駅徒歩２分／都営大江戸線 落合南長崎駅徒歩９分",
+   "plans": [
+    {
+     "label": "整体×トレーニング 月4回 月額 35,200円（税込・1回 8,800円）",
+     "count": 4,
+     "price": 35200
+    },
+    {
+     "label": "整体×トレーニング 月8回 月額 63,800円（税込・1回 7,975円）",
+     "count": 8,
+     "price": 63800
+    },
+    {
+     "label": "ペア割り（2人で入会・永年10%OFF） 月4回 月額 31,680円（税込・1回 7,920円）",
+     "count": 4,
+     "price": 31680,
+     "hide": true
+    },
+    {
+     "label": "ペア割り（2人で入会・永年10%OFF） 月8回 月額 57,420円（税込・1回 7,177円）",
+     "count": 8,
+     "price": 57420,
+     "hide": true
+    }
+   ],
+   "fee": {
+    "text": "入会金 44,000円（税込・税別40,000円）",
+    "prices": [
+     44000
+    ]
+   }
+  },
+  "/gyms/chart/mejiro": {
+   "src": "https://chart-happiness.com/mejiro/",
+   "price_src": "https://chart-happiness.com/mejiro/",
+   "trial_src": "https://chart-happiness.com/mejiro/",
+   "name": "目白店",
+   "address": "東京都豊島区目白4-19-20 C・MFII マンション1階",
+   "hours": "平日9:00-20:00／土日8:00-20:00",
+   "closed": "なし",
+   "access": "JR山手線 目白駅徒歩9分／西武池袋線 椎名町駅徒歩11分／JR山手線 池袋駅西口徒歩12分",
+   "plans": [
+    {
+     "label": "整体×トレーニング 月4回 月額 33,000円（税込・1回 8,250円）",
+     "count": 4,
+     "price": 33000
+    },
+    {
+     "label": "整体×トレーニング 月8回 月額 61,600円（税込・1回 7,700円）",
+     "count": 8,
+     "price": 61600
+    },
+    {
+     "label": "ペア割り（2人で入会・永年10%OFF） 月4回 月額 29,700円（税込・1回 7,425円）",
+     "count": 4,
+     "price": 29700,
+     "hide": true
+    },
+    {
+     "label": "ペア割り（2人で入会・永年10%OFF） 月8回 月額 55,440円（税込・1回 6,930円）",
+     "count": 8,
+     "price": 55440,
+     "hide": true
+    }
+   ],
+   "fee": {
+    "text": "入会金 44,000円（税込・税別40,000円）",
+    "prices": [
+     44000
+    ]
+   }
+  },
+  "/gyms/chart/nakaitabashi": {
+   "src": "https://chart-happiness.com/nakaitabashi/",
+   "price_src": "https://chart-happiness.com/nakaitabashi/",
+   "trial_src": "https://chart-happiness.com/nakaitabashi/",
+   "status": "nostore",
+   "memo": "店舗ページのアクセス欄を読めない"
+  },
+  "/gyms/chart/nishiochiai": {
+   "src": "https://chart-happiness.com/nishiochiai/",
+   "price_src": "https://chart-happiness.com/nishiochiai/",
+   "trial_src": "https://chart-happiness.com/nishiochiai/",
+   "status": "nostore",
+   "memo": "店舗ページのアクセス欄を読めない"
+  },
+  "/gyms/chart/omotesamdo": {
+   "src": "https://chart-happiness.com/omotesando/",
+   "price_src": "https://chart-happiness.com/omotesando/",
+   "trial_src": "https://chart-happiness.com/omotesando/",
+   "name": "表参道/外苑前店",
+   "address": "東京都港区南青山２丁目２７−２２ 青山安田ビル 7階",
+   "hours": "平日8:00-20:00  土日8:00-19:00",
+   "closed": "無し",
+   "access": "外苑前駅徒歩3分／表参道駅徒歩8分／青山一丁目駅徒歩10分",
+   "plans": [
+    {
+     "label": "整体×トレーニング 月4回 月額 38,280円（税込・1回 9,570円）",
+     "count": 4,
+     "price": 38280
+    },
+    {
+     "label": "整体×トレーニング 月8回 月額 68,640円（税込・1回 8,580円）",
+     "count": 8,
+     "price": 68640
+    },
+    {
+     "label": "ペア割り（2人で入会・永年10%OFF） 月4回 月額 34,452円（税込・1回 8,613円）",
+     "count": 4,
+     "price": 34452,
+     "hide": true
+    },
+    {
+     "label": "ペア割り（2人で入会・永年10%OFF） 月8回 月額 61,776円（税込・1回 7,722円）",
+     "count": 8,
+     "price": 61776,
+     "hide": true
+    }
+   ],
+   "fee": {
+    "text": "入会金 44,000円（税込・税別40,000円）",
+    "prices": [
+     44000
+    ]
+   }
+  },
+  "/gyms/chart/ooyama": {
+   "src": "https://chart-happiness.com/oyama/",
+   "price_src": "https://chart-happiness.com/oyama/",
+   "trial_src": "https://chart-happiness.com/oyama/",
+   "name": "大山千川店",
+   "address": "東京都板橋区大谷口上町３６−２ ジョイビル 1階",
+   "hours": "平日8:00〜21:00 土日8:00-21:00",
+   "closed": "木曜日",
+   "access": "東武東上線 大山駅徒歩10分／東京メトロ有楽町線 千川駅徒歩20分",
+   "plans": [
+    {
+     "label": "整体×トレーニング 月4回 月額 33,000円（税込・1回 8,250円）",
+     "count": 4,
+     "price": 33000
+    },
+    {
+     "label": "整体×トレーニング 月8回 月額 61,600円（税込・1回 7,700円）",
+     "count": 8,
+     "price": 61600
+    },
+    {
+     "label": "ペア割り（2人で入会・永年10%OFF） 月4回 月額 29,700円（税込・1回 7,425円）",
+     "count": 4,
+     "price": 29700,
+     "hide": true
+    },
+    {
+     "label": "ペア割り（2人で入会・永年10%OFF） 月8回 月額 55,440円（税込・1回 6,930円）",
+     "count": 8,
+     "price": 55440,
+     "hide": true
+    }
+   ],
+   "fee": {
+    "text": "入会金 44,000円（税込・税別40,000円）",
+    "prices": [
+     44000
+    ]
+   }
+  },
+  "/gyms/chart/senkawa": {
+   "src": "https://chart-happiness.com/senkawa/",
+   "price_src": "https://chart-happiness.com/senkawa/",
+   "trial_src": "https://chart-happiness.com/senkawa/",
+   "name": "千川店",
+   "address": "東京都豊島区要町３丁目２８番１３号モリセイ本館１階",
+   "hours": "平日8:00-21:00／土日祝 8:00-20:00",
+   "closed": "なし",
+   "access": "東京メトロ 有楽町線 副都心線 千川駅徒歩1分",
+   "plans": [
+    {
+     "label": "整体×トレーニング 月4回 月額 33,000円（税込・1回 8,250円）",
+     "count": 4,
+     "price": 33000
+    },
+    {
+     "label": "整体×トレーニング 月8回 月額 61,600円（税込・1回 7,700円）",
+     "count": 8,
+     "price": 61600
+    },
+    {
+     "label": "ペア割り（2人で入会・永年10%OFF） 月4回 月額 29,700円（税込・1回 7,425円）",
+     "count": 4,
+     "price": 29700,
+     "hide": true
+    },
+    {
+     "label": "ペア割り（2人で入会・永年10%OFF） 月8回 月額 55,440円（税込・1回 6,930円）",
+     "count": 8,
+     "price": 55440,
+     "hide": true
+    }
+   ],
+   "fee": {
+    "text": "入会金 44,000円（税込・税別40,000円）",
+    "prices": [
+     44000
+    ]
+   }
+  }
+ }
+}

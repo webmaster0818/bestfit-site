@@ -56,6 +56,7 @@ def apar(x):
     return out
 def times(s):
     s = nf(s).replace("：", ":")
+    s = re.sub(r"(\d{1,2})時(\d{2})分", r"\1:\2", s)
     return sorted({f"{int(h)}:{mm}" for h, mm in re.findall(r"(\d{1,2}):(\d{2})", s)})
 DOW = "月火水木金土日祝"
 def closed_days(s):
@@ -83,11 +84,16 @@ def pay_norm(names):
         else: s.add(n)
     return s
 
+ASR = {}
+_af = os.path.join(OUT, "addr_search.csv")
+if os.path.exists(_af):
+    for _r in csv.DictReader(open(_af, encoding="utf-8-sig")): ASR[_r["店舗URL"]] = _r["メモ"]
+
 def run(brand):
     O = json.load(open(os.path.join(OFF, brand + ".json"), encoding="utf-8")); C = O.get("common", {})
     rows = []; cat = {}
     def add(p, item, ours, off, judge, fix, src, memo=""):
-        assert judge in ("一致", "不一致", "公式に記載なし", "当サイト未掲載", "照合できない"), judge
+        assert judge in ("一致", "不一致", "公式に記載なし", "当サイト未掲載", "照合できない", "修正案"), judge
         rows.append([p, S[p]["name"], item, ours, off, judge, fix, src, D if judge != "照合できない" else "", memo])
     for p in sorted(O["stores"]):
         o = O["stores"][p]; v = S[p]; src = o.get("src", "")
@@ -100,7 +106,11 @@ def run(brand):
             cat[p] = ("閉店・移転の疑い", o.get("memo", "")); continue
         need = []  # 未転記の主要項目
         # 店舗名
-        if o.get("name"): add(p, "店舗名", v["name"], o["name"], "一致", "", src, o.get("name_memo", ""))
+        if o.get("name"):
+            TOK = r"ANNEX|アネックス|PREMIUM|プレミアム|PRIVATE|プライベート|LITE|ライト|本店|2nd|II|Ⅱ|新館|別館|EAST|WEST|NORTH|SOUTH"
+            tu = {t.upper() for t in re.findall(TOK, nf(v["name"]), re.I)}; to = {t.upper() for t in re.findall(TOK, nf(o["name"]), re.I)}
+            if tu != to: add(p, "店舗名", v["name"], o["name"], "不一致", f"店名を「{o['name']}」に直す", src, "店名の " + "・".join(sorted(tu ^ to)) + " の有無が公式と違う" + ("　" + o["name_memo"] if o.get("name_memo") else ""))
+            else: add(p, "店舗名", v["name"], o["name"], "一致", "", src, o.get("name_memo", ""))
         # 住所
         oa = o.get("address", "")
         if not oa: add(p, "住所", v.get("address", ""), "", "公式に記載なし", "", src); need.append("住所") if o.get("address") is None else None
@@ -109,7 +119,7 @@ def run(brand):
             same = ka[0] == ko[0] and (ka[1] == ko[1] or ka[1].startswith(ko[1] + "-") or ko[1].startswith(ka[1] + "-"))
             if o.get("address_same"): same = True
             if not same:
-                add(p, "住所", v.get("address", ""), oa, "不一致", f"住所を「{oa}」に直す", src, "番地が違う（移転の可能性）")
+                add(p, "住所", v.get("address", ""), oa, "不一致", o.get("address_fix") or ("住所は直さない。当サイトの住所が公式の別ページにも出ているため、比べる店舗ページの取り違えか公式内の食い違いを確認する" if ASR.get(p, "").startswith("当サイトの住所") else f"住所を「{oa}」に直す"), src, o.get("address_memo") or ASR.get(p) or "番地が違う（公式の他店舗との照合は未実施）")
             else:
                 def bn(x): return re.sub(r"(\d)f", r"\1", re.sub(r"[()（）]", "", re.sub(r"〒?\d{3}-\d{4}", "", norm(x))))
                 bo = bn(akey_strip(oa)); bu = bn(akey_strip(v.get("address", "")))
@@ -128,7 +138,7 @@ def run(brand):
                 def stn(x): return x.replace("なんば", "難波").replace("が", "ヶ").replace("ガ", "ヶ").replace("大阪難波", "難波")
                 def hit(s, m): return any((stn(s) in stn(a) or stn(a) in stn(s)) and b == m for a, b in po)
                 miss = [f"{s}駅{m}分" for s, m in pu if not hit(s, m)]
-                add(p, "アクセス", our, oc, "一致" if not miss else "不一致", "" if not miss else f"アクセスを「{oc}」に直す", src, ("公式と違う：" + "・".join(miss)) if miss else "")
+                add(p, "アクセス", our, oc, "一致" if not miss else "不一致", "" if not miss else f"アクセスを「{oc}」に直す", src, (("公式と違う：" + "・".join(miss)) if miss else "") + ("　" + o["access_memo"] if o.get("access_memo") else ""))
         # 営業時間・定休日
         oh = o.get("hours", ""); ocl = o.get("closed")
         ours_h = v.get("openingHours", "") or ""
@@ -160,12 +170,17 @@ def run(brand):
                 elif cand:
                     q = plans[cand[0]]; used.add(cand[0])
                     add(p, "料金プラン", ours_s, q["label"], "不一致", f"回数・時間を公式どおり（{q['label']}）に直す", psrc, "金額は一致・回数か時間が違う")
+                elif (kn := [q for q in plans if (k := re.sub(r"(コース|プラン|\s).*$", "", re.sub(r"^(定額プラン|定額|回数券|ダイエットプラン|スタンダードプラン) ", "", q["label"]))) and len(k) >= 2 and k in pl["name"]]):
+                    add(p, "料金プラン", ours_s, kn[0]["label"], "不一致", f"金額を公式どおり（{kn[0]['label']}）に直す", psrc, "同じコース名で金額が違う")
                 elif o.get("plans_unlisted", C.get("plans_unlisted")):
                     add(p, "料金プラン", ours_s, "", "公式に記載なし", "", psrc, o.get("plans_unlisted", C.get("plans_unlisted")))
                 else:
                     add(p, "料金プラン", ours_s, "公式に同じ金額のプランなし", "不一致", "公式の料金表に差し替える：" + "／".join(q["label"] for q in plans), psrc)
-            rest = [q for i, q in enumerate(plans) if i not in used and not q.get("hide")]
-            if rest: add(p, "料金プラン（当サイト未掲載）", "", "／".join(q["label"] for q in rest), "当サイト未掲載", "", psrc, "掲載するかは判断事項")
+            rest = [q for i, q in enumerate(plans) if i not in used and not q.get("hide") and not q.get("exclude")]
+            if rest: add(p, "料金プラン（当サイト未掲載）", "", "／".join(q["label"] for q in rest), "当サイト未掲載", "", psrc, "")
+            if rest or any(r[0] == p and r[2] == "料金プラン" and r[5] == "不一致" for r in rows):
+                full = [q["label"] for q in plans if not q.get("exclude")]
+                add(p, "料金表（載せ直し案）", "", "／".join(full), "修正案", "店舗ページの料金表を公式の表に合わせて丸ごと載せ直す：" + "／".join(full), psrc, "ストレッチのみ・法人向け・物販・オプションは除外" + ("。" + C.get("plans_unlisted") if C.get("plans_unlisted") else ""))
         # 入会金
         fee = o.get("fee", C.get("fee"))
         uf = sorted({pl.get("membershipFee") for pl in v.get("pricePlans") or [] if pl.get("membershipFee") is not None})
@@ -186,20 +201,22 @@ def run(brand):
             add(p, "体験", f"{ut:,}円", tr["text"], "一致" if ok else "不一致", tr.get("fix", "") if ok else f"体験料金を公式どおり（{tr['text']}）に直す", tr.get("src", psrc), tr.get("memo", ""))
         # 支払い方法
         pay = o.get("payment", C.get("payment")); un = pay_names(v)
-        if pay is None: add(p, "支払い方法", "・".join(un) or "（記載なし）", "", "公式に記載なし", "", C.get("payment_src", psrc))
+        if pay is None:
+            if un: add(p, "支払い方法", "・".join(un), "", "不一致", "空欄にする（公式に支払い方法の記載なし）", C.get("payment_src", psrc), "公式に記載のない支払い方法は載せない")
+            else: add(p, "支払い方法", "（記載なし）", "", "公式に記載なし", "", C.get("payment_src", psrc))
         else:
             po_, pu_ = set(pay["kinds"]), pay_norm(un)
             if not un: add(p, "支払い方法", "（記載なし）", pay["text"], "当サイト未掲載", f"足す：{pay['text']}", pay.get("src", psrc))
             else:
-                extra = set() if pay.get("partial") else pu_ - po_
-                add(p, "支払い方法", "・".join(un), pay["text"], "一致" if not extra else "不一致", "" if not extra else f"支払い方法を公式どおり（{pay['text']}）に直す", pay.get("src", psrc), ("公式に無い：" + "・".join(sorted(extra))) if extra else ("公式にはほかに " + "・".join(sorted(po_ - pu_)) if po_ - pu_ else "") + (("。公式に記載のない手段：" + "・".join(sorted(pu_ - po_))) if pay.get("partial") and pu_ - po_ else ""))
+                extra = pu_ - po_
+                add(p, "支払い方法", "・".join(un), pay["text"], "一致" if not extra else "不一致", "" if not extra else f"支払い方法を公式どおり（{pay['text']}）に直す", pay.get("src", psrc), ("公式に無い：" + "・".join(sorted(extra))) if extra else ("公式にはほかに " + "・".join(sorted(po_ - pu_)) if po_ - pu_ else "") )
         # レンタル
         rn = o.get("rental", C.get("rental"))
         ur = {RENTAL.get(x["itemId"], x["itemId"]): RTYPE.get(x["type"], x["type"]) for x in v.get("rentalItems") or []}
         us = "・".join(f"{k}:{t}" for k, t in ur.items()) or "（記載なし）"
         if rn is None: add(p, "レンタル", us, "", "公式に記載なし", "", C.get("rental_src", psrc))
         else:
-            bad = [k for k, t in rn["items"].items() if k in ur and ur[k] != t and not (t in ("無料", "有料") and ur[k] == "レンタルあり")]
+            bad = [k for k, t in rn["items"].items() if k in ur and ur[k] != t and not (t in ("無料", "有料") and ur[k] == "レンタルあり") and not (t == "あり" and ur[k] in ("無料", "有料", "レンタルあり"))]
             if not ur: add(p, "レンタル", us, rn["text"], "当サイト未掲載", "", rn.get("src", psrc))
             else: add(p, "レンタル", us, rn["text"], "一致" if not bad else "不一致", "" if not bad else "レンタルを公式どおり（" + "・".join(f"{k}:{rn['items'][k]}" for k in bad) + "）に直す", rn.get("src", psrc))
         # キャンペーン

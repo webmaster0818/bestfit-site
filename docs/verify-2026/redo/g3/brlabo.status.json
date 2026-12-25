@@ -1,0 +1,34 @@
+{
+ "/gyms/brlabo/asakadai": {
+  "分類": "確認できない",
+  "要点": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+ },
+ "/gyms/brlabo/higashikawaguchi": {
+  "分類": "確認できない",
+  "要点": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+ },
+ "/gyms/brlabo/kawaguchi": {
+  "分類": "確認できない",
+  "要点": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+ },
+ "/gyms/brlabo/kawaguchinishi": {
+  "分類": "確認できない",
+  "要点": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+ },
+ "/gyms/brlabo/kitaurawa": {
+  "分類": "確認できない",
+  "要点": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+ },
+ "/gyms/brlabo/minamikoshigaya": {
+  "分類": "確認できない",
+  "要点": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+ },
+ "/gyms/brlabo/minamiurawa": {
+  "分類": "確認できない",
+  "要点": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+ },
+ "/gyms/brlabo/soka": {
+  "分類": "確認できない",
+  "要点": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "brand": "bodydesigngym",
+ "list_url": "https://bodydesigngym.com/",
+ "common": {
+  "price_src": "https://bodydesigngym.com/price/",
+  "plans": [
+   {
+    "label": "画像モニター（初回限定） 22,000円（税込）",
+    "count": null,
+    "minutes": null,
+    "price": 22000
+   },
+   {
+    "label": "学生応援（初回限定） 22,000円（税込）",
+    "count": null,
+    "minutes": null,
+    "price": 22000
+   },
+   {
+    "label": "クイックコース 50分×10回 88,000円（税込）",
+    "count": 10,
+    "minutes": 50,
+    "price": 88000
+   },
+   {
+    "label": "クイックコース 50分×20回 165,000円（税込）",
+    "count": 20,
+    "minutes": 50,
+    "price": 165000
+   },
+   {
+    "label": "クイックコース 50分×30回 231,000円（税込）",
+    "count": 30,
+    "minutes": 50,
+    "price": 231000
+   },
+   {
+    "label": "スタンダードプラン トライヤル8 75分×8回（入会金33,000円） 92,400円（税込）",
+    "count": 8,
+    "minutes": 75,
+    "price": 92400
+   },
+   {
+    "label": "スタンダード16 75分×16回 184,800円（税込）",
+    "count": 16,
+    "minutes": 75,
+    "price": 184800
+   },
+   {
+    "label": "スタンダード24 75分×24回 277,200円（税込）",
+    "count": 24,
+    "minutes": 75,
+    "price": 277200
+   },
+   {
+    "label": "シニアプラン 50分×16回 135,520円（税込）",
+    "count": 16,
+    "minutes": 50,
+    "price": 135520
+   },
+   {
+    "label": "ペアプラン 75分×16回（お一人様） 116,600円（税込）",
+    "count": 16,
+    "minutes": 75,
+    "price": 116600
+   }
+  ],
+  "fee": {
+   "text": "入会金：トライヤル8は33,000円（税込）、ほかのコースは0円。「全コースにて入会金キャンペーン適応中」",
+   "prices": [
+    33000,
+    0
+   ],
+   "src": "https://bodydesigngym.com/price/"
+  },
+  "trial": null,
+  "trial_src": "https://bodydesigngym.com/price/",
+  "payment": {
+   "text": "振込・クレジットカード・分割払い可",
+   "kinds": [
+    "銀行振込",
+    "クレジットカード",
+    "分割・ローン"
+   ],
+   "src": "https://bodydesigngym.com/price/"
+  },
+  "campaign": {
+   "text": "入会金・体験0円キャンペーン（公式LINEでクーポン発行）。通常の体験料金は公式に記載なし",
+   "src": "https://bodydesigngym.com/price/"
+  }
+ },
+ "stores": {
+  "/gyms/bodydesigngym/chigasaki": {
+   "src": "https://bodydesigngym.com/gym/chigasaki/",
+   "name": "茅ヶ崎店",
+   "address": "神奈川県茅ヶ崎市十間坂１丁目３−３６ エンパイア茅ヶ崎 102号室",
+   "access": "茅ヶ崎駅徒歩5分",
+   "hours": "9:00〜23:00",
+   "closed": "なし",
+   "rental": {
+    "text": "店舗ページの設備タグに「レンタルウェア」（料金の記載なし）",
+    "items": {
+     "ウェア": "あり"
+    }
+   }
+  },
+  "/gyms/bodydesigngym/chuorinkan": {
+   "src": "https://bodydesigngym.com/gym/chuo-rinkan/",
+   "name": "中央林間店",
+   "address": "神奈川県 大和市中央林間４丁目１７−６ レイクウッドＢ 1F",
+   "access": "中央林間駅徒歩2分",
+   "hours": "9:00〜23:00",
+   "closed": "なし",
+   "rental": {
+    "text": "店舗ページの設備タグに「レンタルウェア」（料金の記載なし）",
+    "items": {
+     "ウェア": "あり"
+    }
+   }
+  },
+  "/gyms/bodydesigngym/ebina": {
+   "src": "https://bodydesigngym.com/gym/ebina/",
+   "name": "海老名店",
+   "address": "神奈川県海老名市中央2丁目9番50号 レンブラントフィット24 海老名内",
+   "access": "小田急線、相鉄線 海老名駅より徒歩約８分",
+   "hours": "9:00〜23:00",
+   "closed": "なし",
+   "rental": {
+    "text": "店舗ページの設備タグに「レンタルウェア」（料金の記載なし）",
+    "items": {
+     "ウェア": "あり"
+    }
+   }
+  },
+  "/gyms/bodydesigngym/futamatagawa": {
+   "src": "https://bodydesigngym.com/gym/futamatagawa/",
+   "name": "二俣川店",
+   "address": "神奈川県 横浜市旭区本村町108−7 北井ビル 202号室",
+   "access": "二俣川駅徒歩6分",
+   "hours": "9:00〜23:00",
+   "closed": "なし",
+   "rental": {
+    "text": "店舗ページの設備タグに「レンタルウェア」（料金の記載なし）",
+    "items": {
+     "ウェア": "あり"
+    }
+   }
+  },
+  "/gyms/bodydesigngym/minamimachida": {
+   "src": "https://bodydesigngym.com/gym/minamimachida/",
+   "name": "南町田店",
+   "address": "東京都町田市鶴間８丁目６−８ エクレール南町田 1F 3rd FITT 隣接店舗",
+   "access": "グランベリーパーク駅徒歩6分",
+   "hours": "9:00〜23:00",
+   "closed": "なし",
+   "rental": {
+    "text": "店舗ページの設備タグに「レンタルウェア」（料金の記載なし）",
+    "items": {
+     "ウェア": "あり"
+    }
+   }
+  },
+  "/gyms/bodydesigngym/shonandai": {
+   "src": "https://bodydesigngym.com/gym/shonandai/",
+   "name": "湘南台店",
+   "address": "神奈川県藤沢市湘南台２丁目１−１",
+   "access": "湘南台駅徒歩6分",
+   "hours": "9:00〜23:00",
+   "closed": "なし",
+   "rental": {
+    "text": "店舗ページの設備タグに「レンタルウェア」（料金の記載なし）",
+    "items": {
+     "ウェア": "あり"
+    }
+   }
+  },
+  "/gyms/bodydesigngym/yamato": {
+   "src": "https://bodydesigngym.com/gym/yamato/",
+   "name": "大和店",
+   "address": "神奈川県大和市中央３丁目８−２６ グランディ－ル103/ 606",
+   "access": "大和駅徒歩5分",
+   "hours": "9:00〜23:00",
+   "closed": "なし",
+   "rental": {
+    "text": "店舗ページの設備タグに「レンタルウェア」（料金の記載なし）",
+    "items": {
+     "ウェア": "あり"
+    }
+   }
+  }
+ }
+}

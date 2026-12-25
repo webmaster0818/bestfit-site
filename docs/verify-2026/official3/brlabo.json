@@ -1,0 +1,47 @@
+{
+ "brand": "brlabo",
+ "list_url": "https://br-lb.com/",
+ "common": {},
+ "stores": {
+  "/gyms/brlabo/asakadai": {
+   "status": "refused",
+   "src": "https://br-lb.com/robots.txt",
+   "memo": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+  },
+  "/gyms/brlabo/higashikawaguchi": {
+   "status": "refused",
+   "src": "https://br-lb.com/robots.txt",
+   "memo": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+  },
+  "/gyms/brlabo/kawaguchi": {
+   "status": "refused",
+   "src": "https://br-lb.com/robots.txt",
+   "memo": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+  },
+  "/gyms/brlabo/kawaguchinishi": {
+   "status": "refused",
+   "src": "https://br-lb.com/robots.txt",
+   "memo": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+  },
+  "/gyms/brlabo/kitaurawa": {
+   "status": "refused",
+   "src": "https://br-lb.com/robots.txt",
+   "memo": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+  },
+  "/gyms/brlabo/minamikoshigaya": {
+   "status": "refused",
+   "src": "https://br-lb.com/robots.txt",
+   "memo": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+  },
+  "/gyms/brlabo/minamiurawa": {
+   "status": "refused",
+   "src": "https://br-lb.com/robots.txt",
+   "memo": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+  },
+  "/gyms/brlabo/soka": {
+   "status": "refused",
+   "src": "https://br-lb.com/robots.txt",
+   "memo": "公式サイトの robots.txt が ClaudeBot・anthropic-ai・Claude-Web を Disallow: / としているため取得しない（2026-12-25確認）。施主・店舗への確認が必要"
+  }
+ }
+}
