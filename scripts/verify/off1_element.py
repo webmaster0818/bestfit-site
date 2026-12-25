@@ -166,6 +166,7 @@ for p, u in sorted(CFG["stores"].items()):
     if slug == "toyosu":
         o["name_memo"] = "店舗ページの紹介文は「パーソナルマシンピラティススタジオ」（店名はパーソナルジム ELEMENT 豊洲店）"
     if slug == "jiyugaoka":
+        o["address_resolved"] = True  # tomomi-2 1585970217631227985：都内一覧も店舗ページも奥沢6-19-19。経堂1-21-22 は経堂店 → 公開候補
         o["address_memo"] = (o.get("address_memo", "") + "　当サイトの住所「経堂1-21-22 ショップ経堂301」は公式の経堂店の住所（トップ一覧・東京都内一覧・経堂店のページ）。公式の自由が丘店は店舗ページ・トップ一覧とも奥沢6-19-19（東京都内一覧は「奥沢6丁目19-19 キャッスル自由が丘」）").strip()
     if slug == "kagurazaka":
         o["access_memo"] = (o.get("access_memo", "") + "　店舗紹介文は「東京メトロ東西線 神楽坂駅、南北線 飯田橋駅から徒歩5分」（神楽坂駅の分数が5分かは文からは決められないため入れていない）").strip()

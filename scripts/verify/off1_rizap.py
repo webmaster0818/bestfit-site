@@ -123,6 +123,12 @@ if k in out["stores"] and "移転" in out["stores"][k].get("address_memo", ""):
     yk = [o2 for o2 in OFF.values() if "金港町7-15" in nf(o2["address"])]
     if yk: out["stores"][k]["address_memo"] += f"　移転先の金港町7-15 TKビル4F・5F は公式の{yk[0]['name']}（{yk[0]['src']}）の住所"
     out["stores"][k]["hold"] = "公式の中で住所が食い違う（住所欄は川崎区砂子2-6-2、備考は2026/9/24から横浜市神奈川区金港町7-15へ移転・現店舗は9/23営業終了）"
+# tomomi-2 1585970217631227985：川崎は「現店舗は9/23で営業終了」。移転先は横浜東口店と同じ場所（別ページあり）→ 閉店・移転（公式で確認）、川崎のページは公開しない
+_k = out["stores"].get("/gyms/rizap/kawasaki")
+if _k:
+    _k.pop("hold", None)
+    _k.update({"status": "closed", "closed_confirmed": True, "evidence": "公式の店舗ページ備考：現店舗は2026/9/23で営業終了・9/24から横浜市神奈川区金港町7-15へ移転（横浜東口店と同じ場所）",
+               "memo": "閉店・移転（公式で確認）。移転先は横浜東口店と同じ場所で、横浜東口店のページが別にあるため川崎のページは公開しない"})
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official1/rizap.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(len(OFF), "studios;", len(out["stores"]), "matched;", len(unmatched), "unmatched")
 for u in unmatched: print("CLOSED?", u)

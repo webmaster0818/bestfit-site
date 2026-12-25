@@ -60,6 +60,9 @@ def short_pay(text, kinds=None):
     ks = [ALIAS.get(k, k) for k in (kinds or [])] or pay_kinds(text)
     ks = [k for k in ORDER if k in ks] + [k for k in dict.fromkeys(ks) if k not in ORDER]
     if not ks: return ""
+    _t = unicodedata.normalize("NFKC", text or "")
+    if re.search(r"J\s*-?\s*デビット", _t) and re.search(r"クレジットデビット[^。]*?(使用いただけません|使えません|不可|ご利用いただけません)", _t):
+        ks = ["デビットカード（J-Debit のみ）" if k == "デビットカード" else k for k in ks]  # tomomi-2 1585970217631227985
     cond = pay_conditions(text)
     if "分割払い" not in ks: cond = [c for c in cond if not c.startswith("分割は最大")]
     return "・".join(ks) + (f"（{'／'.join(cond)}）" if cond else "")

@@ -105,6 +105,10 @@ def stale_campaign(cp, today):
     for mm in re.findall(r"(?<!\d)(\d{1,2})月(?:限定|末まで|中|のキャンペーン|キャンペーン)", t):
         if int(mm) < M and int(mm) >= M - 6 and not re.search(str(Y + 1), t): return f"{mm}月のキャンペーン（時期が過ぎている）"
     return ""
+def counsel_only(t):
+    t = nf(t)
+    t = re.sub(r"体験トレーニングの(有無の)?記載なし", "", t)
+    return "カウンセリング" in t and not re.search(r"体験|トレーニング|ストレッチ|整体|レッスン|セッション|お試し|トライアル", t)
 DOW = "月火水木金土日祝"
 def closed_days(s):
     s = nf(s)
@@ -264,7 +268,11 @@ def run(brand):
         # 受付状況など、公開時に載せる公式のお知らせ
         if o.get("notice"):
             add(p, "受付状況（公開時に載せる）", "", o["notice"]["text"], "当サイト未掲載", "載せる：" + short_text(o["notice"]["text"]) + f"（{D}確認）", o["notice"].get("src", src), "利用者に大事な情報")
-        if plans is None: add(p, "料金プラン", "", "", "公式に記載なし", "", psrc, C.get("plans_memo", "")); 
+        if o.get("plans_ask"):
+            _ours = "／".join(f'{pl["name"]}：' + (f'{pl["price"]:,}円' if pl.get("price") is not None else "金額の記載なし") for pl in v.get("pricePlans") or [])
+            add(p, "料金プラン", _ours or "（記載なし）", "料金は店舗にご確認ください（公式で料金が食い違う）", "不一致" if _ours else "公式に記載なし",
+                f"料金欄を空にし、「料金は店舗にご確認ください」と公式の店舗ページ（{src}）への案内を入れる" + ("。当サイトの金額は外す" if _ours else ""), src, o["plans_ask"])
+        elif plans is None: add(p, "料金プラン", "", "", "公式に記載なし", "", psrc, C.get("plans_memo", "")); 
         else:
             used = set()
             for pl in v.get("pricePlans") or []:
@@ -309,6 +317,8 @@ def run(brand):
         ut = v.get("trialPlan1Price"); ut = int(ut) if ut is not None and str(ut).isdigit() else None
         if tr is None: add(p, "体験", f"{ut:,}円" if ut is not None else "（記載なし）", "", "公式に記載なし", "", C.get("trial_src", psrc))
         elif ut is None: add(p, "体験", "（記載なし）", tr["text"], "当サイト未掲載", f"足す：{short_text(tr['text'])}", tr.get("src", psrc))
+        elif ut == 0 and counsel_only(tr["text"]):  # 公式は無料カウンセリングだけ → 「体験 0円」は無料でトレーニングできるように読める（tomomi-2 1585970217631227985）
+            add(p, "体験", "0円", tr["text"], "不一致", "体験の欄を「無料カウンセリング」に直す（公式は無料カウンセリングのみ。「体験 0円」だと無料でトレーニングできるように読める）", tr.get("src", psrc), tr.get("memo", ""))
         else:
             tp = tr.get("prices", [tr.get("price")]); ok = ut in tp
             if ok and ut != tp[0]:
@@ -338,9 +348,9 @@ def run(brand):
         us = "・".join(f"{k}:{t}" for k, t in ur.items()) or "（記載なし）"
         if rn is None: add(p, "レンタル", us, "", "公式に記載なし", "", C.get("rental_src", psrc))
         else:
-            bad = [k for k, t in rn["items"].items() if k in ur and ur[k] != t and not (t in ("無料", "有料") and ur[k] == "レンタルあり") and not (t == "あり" and ur[k] in ("無料", "有料", "レンタルあり"))]
+            bad = [k for k, t in rn["items"].items() if t == "店舗に要確認" and ur and ur.get(k) != t] + [k for k, t in rn["items"].items() if t != "店舗に要確認" and k in ur and ur[k] != t and not (t in ("無料", "有料") and ur[k] == "レンタルあり") and not (t == "あり" and ur[k] in ("無料", "有料", "レンタルあり"))]
             if not ur: add(p, "レンタル", us, rn["text"], "当サイト未掲載", "", rn.get("src", psrc))
-            else: add(p, "レンタル", us, rn["text"], "一致" if not bad else "不一致", "" if not bad else "レンタルを公式どおり（" + "・".join(f"{k}:{rn['items'][k]}" for k in bad) + "）に直す。条件：" + short_text(rn["text"]), rn.get("src", psrc))
+            else: add(p, "レンタル", us, rn["text"], "一致" if not bad else "不一致", "" if not bad else (rn.get("fix") or "レンタルを公式どおり（" + "・".join(f"{k}:{rn['items'][k]}" for k in bad) + "）に直す。条件：" + short_text(rn["text"])), rn.get("src", psrc))
         # キャンペーン
         cp = o.get("campaign", C.get("campaign"))
         _st = stale_campaign(cp, D) if cp else ""

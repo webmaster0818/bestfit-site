@@ -114,7 +114,12 @@ for p in list(out["stores"]):
 for _k in ("hakodate", "maruyama", "oodouri", "sapporo", "sapporoekimae", "toyohira"):
     _o = out["stores"].get(f"/gyms/beyond/{_k}")
     if _o and _o.get("status", "ok") == "ok":
-        _o["hold"] = "料金が公式の中で食い違う：料金ページは「北海道の店舗のみ一部料金形態が異なります」（リンク先 /price/price-sapporo/ は 404）、店舗ページは全国共通の料金表"
+        _o["plans_ask"] = "料金が公式の中で食い違う：料金ページは「北海道の店舗のみ一部料金形態が異なります」（リンク先 /price/price-sapporo/ は 404）、店舗ページは全国共通の料金表。料金欄は空にし店舗ページへ案内（tomomi-2 1585970217631227985）"
+# シューズ：料金ページ「靴の貸し出しは行なっておりません」と店舗ページ「レンタルシューズあり」が食い違う → 店舗に要確認にそろえる（tomomi-2 1585970217631227985）
+for _o in [out["common"]] + list(out["stores"].values()):
+    if _o.get("rental"):
+        _o["rental"]["items"]["シューズ"] = "店舗に要確認"
+        _o["rental"]["fix"] = "レンタルを「ウェア:無料・タオル:無料・シューズ:店舗に要確認」にそろえる（シューズは公式の料金ページと店舗ページで食い違う）"
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official1/beyond.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 from collections import Counter
 print(len(out["stores"]), Counter(v.get("status", "ok") for v in out["stores"].values()))

@@ -9,7 +9,7 @@ element,/gyms/element/futakotamagawa,二子玉川店,公開候補,8,7,0,1,アク
 element,/gyms/element/hongo,本郷三丁目店,公開候補,9,6,0,1,定休日・支払い方法・料金プラン,不一致6件の修正案あり
 element,/gyms/element/ikejiriohashi,池尻大橋店,公開候補,8,7,0,1,アクセス・定休日・支払い方法・料金プラン,不一致7件の修正案あり
 element,/gyms/element/itabashi,板橋店,要確認（公開しない）,8,7,0,1,アクセス・定休日・支払い方法・料金プラン,公式の中で住所が食い違う（店舗ページと一覧）
-element,/gyms/element/jiyugaoka,自由が丘店,要確認（公開しない）,6,8,1,1,住所・営業時間・定休日・支払い方法・料金プラン,公式の中で住所が食い違う（当サイトの住所（経堂1-21-22）が公式の別ページ（top.html・element-gym_com_.html・el）
+element,/gyms/element/jiyugaoka,自由が丘店,公開候補,6,9,0,1,アクセス・住所・営業時間・定休日・支払い方法・料金プラン,不一致9件の修正案あり
 element,/gyms/element/kagurazaka,神楽坂・飯田橋店,公開候補,8,6,1,1,定休日・支払い方法・料金プラン,不一致6件の修正案あり
 element,/gyms/element/kamata,蒲田店,公開候補,9,6,0,1,定休日・支払い方法・料金プラン,不一致6件の修正案あり
 element,/gyms/element/kashiwa,柏店,公開候補,7,8,0,1,アクセス・営業時間・定休日・支払い方法・料金プラン,不一致8件の修正案あり
