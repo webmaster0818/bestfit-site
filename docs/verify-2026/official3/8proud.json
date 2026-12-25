@@ -1,0 +1,73 @@
+{
+ "brand": "8proud",
+ "list_url": "https://8proud.jp/",
+ "common": {
+  "price_src": "https://8proud.jp/qa/",
+  "plans": [
+   {
+    "label": "期間限定コース 60日コース(8回) ¥120.000（税別・1回60分）",
+    "count": 8,
+    "minutes": 60,
+    "price": null
+   },
+   {
+    "label": "期間限定コース 90日コース (12回)¥180.000（税別・1回60分）",
+    "count": 12,
+    "minutes": 60,
+    "price": null
+   },
+   {
+    "label": "30分トレーニング 60日コース（8回） ￥60,000（税別）",
+    "count": 8,
+    "minutes": 30,
+    "price": null
+   },
+   {
+    "label": "30分トレーニング 90日コース（12回） ￥90,000（税別）",
+    "count": 12,
+    "minutes": 30,
+    "price": null
+   },
+   {
+    "label": "ダイエットコース -1kg ¥30,000／-3kg ¥90,000／-5kg ¥150,000／-10kg ¥280,000（税別）",
+    "count": null,
+    "minutes": null,
+    "price": null
+   }
+  ],
+  "plans_memo": "料金は全て税別表記（税込額の記載なし）。90分・120分コース（トレーニング＆ハンド半身コース10回券）・整体・English x Training は除外",
+  "fee": {
+   "text": "入会金 ¥50,000（税込み）",
+   "prices": [
+    50000
+   ]
+  },
+  "trial": null,
+  "trial_src": "https://8proud.jp/",
+  "trial_memo": "「無料カウンセリング」「体験トレーニングはこちらから（京橋店）」のみで体験料金の記載なし",
+  "payment": {
+   "text": "各種カード決済ご利用可能です",
+   "kinds": [
+    "クレジットカード"
+   ],
+   "src": "https://8proud.jp/qa/"
+  },
+  "rental": {
+   "text": "トレーニングウェア・シューズ・タオル・ドリンクをお持ち下さい（レンタルの記載なし）",
+   "items": {},
+   "src": "https://8proud.jp/qa/"
+  }
+ },
+ "stores": {
+  "/gyms/8proud/shinsaibashi": {
+   "src": "https://8proud.jp/",
+   "name": "心斎橋店",
+   "address": "大阪市中央区東心斎橋1丁目8-11 アルグラッド　ザ・タワー心斎橋806号",
+   "access": "長堀橋駅　7番出口／心斎橋駅　5番または6番出口",
+   "access_memo": "公式は「大阪市営地下鉄 長堀橋駅　7番出口／心斎橋駅　5番または6番出口」で徒歩分数の記載なし",
+   "hours": "",
+   "closed": null,
+   "hours_memo": "営業時間の記載なし（予約の電話受付「am.10:00~pm.8:00」のみ）"
+  }
+ }
+}

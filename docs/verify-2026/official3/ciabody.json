@@ -1,0 +1,12 @@
+{
+ "brand": "ciabody",
+ "list_url": "https://cia-body.com/",
+ "common": {},
+ "stores": {
+  "/gyms/ciabody/gihu": {
+   "status": "nostore",
+   "src": "https://cia-body.com/",
+   "memo": "比較サイトに載る公式URL cia-body.com が DNS で解決できない（NXDOMAIN・2026-12-25）。ほかに公式サイトを特定できず。閉店か移転かは判断できない"
+  }
+ }
+}

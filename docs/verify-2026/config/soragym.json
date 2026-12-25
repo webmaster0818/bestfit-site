@@ -3,10 +3,10 @@
  "kubun": "③その他",
  "stores": {
   "/gyms/soragym/todoroki": "https://soragym.com/todoroki/",
-  "/gyms/soragym/chitosekarasuyama": ""
+  "/gyms/soragym/chitosekarasuyama": "https://soragym.com/"
  },
  "extra": [],
  "list_url": "https://soragym.com/nishiazabu/",
- "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式トップの内部リンクから自動割当（スラッグ／番地／店名）",
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式トップの内部リンクから自動割当（スラッグ／番地／店名）。2026-12-25：千歳烏山店は等々力店ページのACCESS欄「SORAGYM 千歳烏山店」リンク（https://soragym.com/）",
  "skip_unmatched": true
 }

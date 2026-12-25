@@ -1,0 +1,16 @@
+{
+ "brand": "caras",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/caras/nishinomiya": "https://caras.co.jp/studio"
+ },
+ "extra": [
+  "https://caras.co.jp/",
+  "https://caras.co.jp/ordermadetraining",
+  "https://caras.co.jp/personaltraining",
+  "https://caras.co.jp/faq"
+ ],
+ "list_url": "https://caras.co.jp/studio",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。公式サイトは店名・住所の一致で特定（検索で特定）"
+}

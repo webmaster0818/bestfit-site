@@ -3,14 +3,19 @@
  "kubun": "③その他",
  "stores": {
   "/gyms/improve/minamirinkan": "https://improve-minamirinkan.com/20261224-2/",
-  "/gyms/improve/yokohama": "https://improve-minamirinkan.com/"
+  "/gyms/improve/yokohama": "https://hibiqa.com/location-hodogaya/"
  },
  "extra": [
-  "https://improve-minamirinkan.com/menu/"
+  "https://improve-minamirinkan.com/menu/",
+  "https://improve-minamirinkan.com/",
+  "https://hibiqa.com/",
+  "https://hibiqa.com/location-nakayama/",
+  "https://hibiqa.com/menu/",
+  "https://hibiqa.com/faq/"
  ],
  "list_url": "https://improve-minamirinkan.com/",
  "skip_unmatched": true,
- "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし。2026-12-25：南林間店は HIBIQA南林間店に名称変更（同じドメイン）。保土ヶ谷店は hibiqa.com/location-hodogaya/（南林間店サイトのフッターからリンク）。hibiqa.com の robots.txt は全許可",
  "store_memo": {
   "/gyms/improve/yokohama": "。公式サイトの調査メモ：南林間店 page (now branded HIBIQA南林間店, improve named) has 南林間1/加瀬ビル and 保土ヶ谷 mention"
  },

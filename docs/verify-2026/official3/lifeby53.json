@@ -1,0 +1,42 @@
+{
+ "brand": "lifeby53",
+ "list_url": "https://lifeby53.com/access/",
+ "common": {
+  "price_src": "https://lifeby53.com/price/",
+  "plans": [],
+  "plans_unlisted": "公式の料金表（/price/）は画像のみで画面の文字に金額の記載なし。トップの比較表に「月額11440円～」とだけある（回数・時間の記載なし）",
+  "fee": null,
+  "trial": {
+   "text": "初回体験 2000円（体験日当日に入会した方は無料）",
+   "prices": [
+    2000,
+    0
+   ],
+   "src": "https://lifeby53.com/trial/"
+  },
+  "trial_src": "https://lifeby53.com/trial/",
+  "payment": null,
+  "rental": null,
+  "rental_memo": "公式にウェア・シューズ・タオルのレンタルの記載なし（料金表ページに「シューズ等のお荷物お預かり」「ウォーターサーバー利用」が料金内とあるのみ）",
+  "hours_memo": "公式に営業時間の記載なし。/trial/ の「【町田森野店】月～土：10:00～22:00／日：10:00～17:00【原町田店】日：10:00～17:00」は初回体験の申込み時間帯（「※現在、原町田店は日曜日のみ初回体験を受け付けております」）"
+ },
+ "stores": {
+  "/gyms/lifeby53/machida": {
+   "src": "https://lifeby53.com/access/",
+   "name": "原町田店",
+   "address": "東京都町田市原町田2-8-1 町田KKビルB1",
+   "hours": null,
+   "closed": null,
+   "access": "JR町田駅から徒歩5分"
+  },
+  "/gyms/lifeby53/nozuta": {
+   "src": "https://lifeby53.com/access/",
+   "name": "町田森野店",
+   "address": "東京都町田市森野5−21−1シブヤツインビル1F-C",
+   "hours": null,
+   "closed": null,
+   "access": "",
+   "access_memo": "公式は「※無料駐車場あり」のみ（駅からの距離の記載なし）"
+  }
+ }
+}

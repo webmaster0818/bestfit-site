@@ -1,0 +1,40 @@
+{
+ "brand": "bellpha",
+ "list_url": "https://bellpha.com/about/",
+ "common": {
+  "price_src": "https://bellpha.com/price/",
+  "plans": [],
+  "plans_unlisted": "公式の料金表にコース料金の記載なし（お客様ごとの完全オリジナルプログラム。内容・値段はカウンセリングの結果で変わる）",
+  "fee": {
+   "text": "会員登録費（年会費、更新費はかかりません）30,000円（税込）",
+   "prices": [
+    30000
+   ]
+  },
+  "trial": {
+   "text": "お試しトレーニング（カウンセリング有り・１回限り）10,000円（税込）。カウンセリングは初回無料",
+   "prices": [
+    10000
+   ],
+   "src": "https://bellpha.com/price/"
+  },
+  "trial_src": "https://bellpha.com/price/",
+  "payment": null,
+  "payment_src": "https://bellpha.com/price/",
+  "rental": null
+ },
+ "stores": {
+  "/gyms/bellpha/shinjuku": {
+   "src": "https://bellpha.com/about/",
+   "name": null,
+   "name_memo": "公式は1スタジオのみで店名（薬王寺町店）の表記なし。屋号は「BELLPHA（ベルファ）」",
+   "address": "東京都新宿区市谷薬王寺町78 KY薬王寺ビルB1",
+   "access": "",
+   "access_memo": "公式は「牛込柳町駅の東南口を出て…歩くこと３〜５分」「市ヶ谷駅や曙橋駅、バスの薬王寺町駅からのアクセスもよく」の文章のみ（駅ごとの徒歩分数の記載なし）",
+   "hours": "",
+   "closed": null,
+   "hours_memo": "営業時間・定休日の記載なし",
+   "address_memo": "ページ題名は「出張・オンライントレーニングジムBELLPHA」、カウンセリングは「お客様ご指定の場所」。スタジオ住所は掲載されているが、お知らせの最新は2021/10/26"
+  }
+ }
+}

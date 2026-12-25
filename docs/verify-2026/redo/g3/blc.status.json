@@ -1,0 +1,6 @@
+{
+ "/gyms/blc/nogizaka": {
+  "分類": "確認できない",
+  "要点": "公式サイト blc-personalgym.jp（ClassPass掲載の公式URL・住所 赤坂9-6-30 乃木坂プレース401）は fetch_pages.sh（curl, UA Mozilla/5.0）で HTTP 403。robots.txt も403で読めない。値は転記していない（2026-12-25）"
+ }
+}

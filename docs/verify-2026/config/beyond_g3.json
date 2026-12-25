@@ -1,0 +1,14 @@
+{
+ "brand": "beyond_g3",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/beyond/kakegawa": "https://beyond-gym.com/gym/gym-kakegawa/"
+ },
+ "extra": [
+  "https://beyond-gym.com/price/",
+  "https://beyond-gym.com/gym/"
+ ],
+ "list_url": "https://beyond-gym.com/gym/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。公式サイトは店名・住所の一致で特定。区分③の掛川店のみ（①②の beyond 店舗は対象外。redo3.py は official3 の stores のパスで店舗を引く）"
+}

@@ -1,0 +1,70 @@
+{
+ "brand": "3beauty",
+ "list_url": "https://3beauty-gym.com/studio/",
+ "common": {
+  "price_src": "https://3beauty-gym.com/plan/",
+  "plans": [
+   {
+    "label": "月8回 合計68,200円（税込・1回約60分・1回あたり税込8,525円）",
+    "count": 8,
+    "minutes": 60,
+    "price": 68200
+   },
+   {
+    "label": "月6回 合計52,800円（税込・1回約60分・1回あたり税込8,800円）",
+    "count": 6,
+    "minutes": 60,
+    "price": 52800
+   },
+   {
+    "label": "月4回 合計36,300円（税込・1回約60分・1回あたり税込9,075円）",
+    "count": 4,
+    "minutes": 60,
+    "price": 36300
+   }
+  ],
+  "fee": {
+   "text": "入会金 通常30,000円（税込額の記載なし）。無料体験当日のご入会・当HPからのご予約限定で15,000円（税込16,500円）（12/31まで）",
+   "prices": [
+    16500
+   ],
+   "memo": "通常30,000円は税込か税別かの記載なし（料金は税別表記＋税込併記のため税別と思われるが税込額は書かれていない）。16,500円は条件付き"
+  },
+  "trial": {
+   "text": "無料体験トレーニング",
+   "prices": [
+    0
+   ],
+   "src": "https://3beauty-gym.com/plan/"
+  },
+  "trial_src": "https://3beauty-gym.com/plan/",
+  "payment": null,
+  "payment_src": "https://3beauty-gym.com/plan/",
+  "payment_memo": "「ご利用可能決済」は画像（plan_img005.png）のみで文字の記載なし",
+  "rental": {
+   "text": "シューズ無料。ウェアとタオルはレンタルのオプションを付けることが可能（料金の記載なし）",
+   "items": {
+    "シューズ": "無料",
+    "ウェア": "あり",
+    "タオル": "あり"
+   },
+   "src": "https://3beauty-gym.com/faq/"
+  },
+  "campaign": {
+   "text": "入会金15,000円OFF（無料体験当日のご入会、当HPからのご予約限定）",
+   "src": "https://3beauty-gym.com/plan/",
+   "until": "12/31"
+  }
+ },
+ "stores": {
+  "/gyms/3beauty/ueno": {
+   "src": "https://3beauty-gym.com/studio/",
+   "name": "上野稲荷町店",
+   "address": "東京都台東区東上野6丁目1-6 北富ビル3階",
+   "access": "稲荷町駅から徒歩1分／上野駅から徒歩9分／田原町駅から徒歩9分",
+   "hours": "（月）定休日 （火）10:00〜21:00 （水）10:00～21:00 （木）定休日 （金）10:00～21:00 （土）10:00〜20:00 （日）10:00〜20:00",
+   "closed": "（月）定休日・（木）定休日",
+   "name_memo": "公式の表記は「パーソナルジム3BEAUTY上野稲荷町店」"
+  }
+ }
+}

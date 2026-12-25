@@ -1,0 +1,13 @@
+{
+ "brand": "daction",
+ "list_url": "https://d-action.co/",
+ "common": {},
+ "stores": {
+  "/gyms/daction/omotesando": {
+   "status": "closed",
+   "src": "https://d-action.co/access/",
+   "evidence": "公式 d-action.co の表題「d'action | 表参道駅徒歩4分 整体サロン」。同住所（神宮前5-3-16 カサデルレイF号室）は整体サロンとして案内",
+   "memo": "公式サイトは整体サロンのみで、トップ・メニューにパーソナルジム／パーソナルトレーニングの記載なし。以前のジム案内ページ d-action.co/studio/ は404（2026-12-25確認）。ジムの閉鎖・業態変更の疑い"
+  }
+ }
+}

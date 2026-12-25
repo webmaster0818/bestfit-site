@@ -1,0 +1,6 @@
+{
+ "/gyms/chf/naha": {
+  "分類": "確認できない",
+  "要点": "公式サイト cocohackgym.com（検索結果で COCO HACK FITNESS の公式とされるURL）の robots.txt が「User-agent: * / Disallow: /」のため取得しない（2026-12-25）。なお第三者サイトでは住所が国場686-1と真地171エコパレスイラハ205で食い違う"
+ }
+}

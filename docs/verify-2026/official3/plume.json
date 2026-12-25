@@ -1,0 +1,104 @@
+{
+ "brand": "plume",
+ "list_url": "https://plumegym.com/",
+ "common": {
+  "price_src": "https://plumegym.com/price/",
+  "plans": [
+   {
+    "label": "短期集中コース ライト 16回（1回60分・食事指導つき）通常194,720円",
+    "count": 16,
+    "minutes": 60,
+    "price": 194720,
+    "campaign_price": 176000
+   },
+   {
+    "label": "短期集中コース スタンダード 24回（1回60分・食事指導つき）通常297,080円",
+    "count": 24,
+    "minutes": 60,
+    "price": 297080,
+    "campaign_price": 252000
+   },
+   {
+    "label": "短期集中コース プレミアム 32回（1回60分・食事指導つき）通常399,440円",
+    "count": 32,
+    "minutes": 60,
+    "price": 399440,
+    "campaign_price": 319800
+   },
+   {
+    "label": "月額コース 月2回（1回60分）通常22,000円／月",
+    "count": 2,
+    "minutes": 60,
+    "price": 22000,
+    "campaign_price": 17600
+   },
+   {
+    "label": "月額コース 月4回（1回60分）通常41,800円／月",
+    "count": 4,
+    "minutes": 60,
+    "price": 41800,
+    "campaign_price": 35200
+   },
+   {
+    "label": "月額コース 月8回（1回60分）通常75,900円／月",
+    "count": 8,
+    "minutes": 60,
+    "price": 75900,
+    "campaign_price": 66000
+   }
+  ],
+  "fee": {
+   "text": "入会金 通常33,000円。体験の日にご入会の方は期間限定で16,500円",
+   "prices": [
+    33000,
+    16500
+   ]
+  },
+  "trial": {
+   "text": "体験・カウンセリング 通常7,700円→0円（期間限定）",
+   "prices": [
+    7700,
+    0
+   ],
+   "src": "https://plumegym.com/price/"
+  },
+  "payment": {
+   "text": "銀行振込・クレジットカード。短期集中コースは24回払いまでの分割払いができます",
+   "kinds": [
+    "銀行振込",
+    "クレジットカード",
+    "分割・ローン"
+   ]
+  },
+  "rental": {
+   "text": "ウェアの貸し出し 無料・お水 無料・シューズのお預かり（タオルの記載なし）",
+   "items": {
+    "ウェア": "無料"
+   }
+  },
+  "campaign": {
+   "text": "6周年記念キャンペーン（短期集中コース ライト176,000円・スタンダード252,000円・プレミアム319,800円、月額コース 月2回17,600円・月4回35,200円・月8回66,000円）／体験0円・体験の日の入会で入会金16,500円（期間限定）",
+   "src": "https://plumegym.com/price/",
+   "until": null
+  }
+ },
+ "stores": {
+  "/gyms/plume/kawasaki": {
+   "src": "https://plumegym.com/gym/kawasaki/",
+   "name": "パーソナルジムPLUME 川崎店",
+   "address": "神奈川県川崎市幸区中幸町4-35-3 グレイス秀1階",
+   "access": "JR「川崎駅」西口 徒歩5分／JR南武線「尻手駅」徒歩10分／京急本線「京急川崎駅」徒歩12分",
+   "hours": "7:00〜23:00（最後のトレーニングは22:00開始・完全予約制）",
+   "closed": "不定休"
+  },
+  "/gyms/plume/mizo": {
+   "src": "https://plumegym.com/gym/mizonokuchi/",
+   "name": "パーソナルジムPLUME 溝の口店",
+   "address": "神奈川県川崎市高津区溝口2-6-31 suite溝の口 702（7階）",
+   "access": "東急田園都市線・大井町線「溝の口駅」徒歩1分／JR南武線「武蔵溝ノ口駅」徒歩2分",
+   "hours": "7:00〜23:00（最後のトレーニングは22:00開始・完全予約制）",
+   "closed": "不定休",
+   "address_memo": "公式は「suite溝の口 702（7階）」（店舗ページに「7階の702号室です」とも）。当サイトは suite溝の口802"
+  }
+ }
+}

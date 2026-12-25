@@ -1,0 +1,11 @@
+{
+ "brand": "alivegym",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/alivegym/sannomiya": "https://alive-gym.com/"
+ },
+ "extra": [],
+ "list_url": "https://alive-gym.com/",
+ "skip_unmatched": true,
+ "note": "候補 alive-gym.com（ALIVE GYM 24H）は住所が神戸市中央区磯上通5-1-20 IPSX NORTH 201で当サイトの御幸通6-1-31と違い、同一店か確認できない（2026-12-25）。robots.txt に不許可なし。status nostore"
+}

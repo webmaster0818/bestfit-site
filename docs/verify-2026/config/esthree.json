@@ -1,0 +1,16 @@
+{
+ "brand": "esthree",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/esthree/hokkaido": "",
+  "/gyms/esthree/shinjyuku": "",
+  "/gyms/esthree/kinshicho": ""
+ },
+ "extra": [],
+ "list_url": "",
+ "skip_unmatched": false,
+ "note": "2026-12-25 公式サイトを探索したが特定できず。旧公式とみられる esthree.jp は無関係の整体紹介サイト（seitai-osusume-select.com）へ転送され、esthree.com はドメイン駐車ページ（/lander）。Web検索でも名前と住所が当サイトと一致する公式サイトを特定できない（比較サイトの掲載のみ。2026-12-25）。推測で埋めない",
+ "memo": {
+  "nostore": "旧公式とみられる esthree.jp は無関係の整体紹介サイト（seitai-osusume-select.com）へ転送され、esthree.com はドメイン駐車ページ（/lander）。Web検索でも名前と住所が当サイトと一致する公式サイトを特定できない（比較サイトの掲載のみ。2026-12-25）。推測で埋めない"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "brand": "leading",
+ "list_url": "https://leading-tbc.com/location/",
+ "common": {
+  "price_src": "https://leading-tbc.com/menu/",
+  "plans": [
+   {
+    "label": "通常プラン おすすめプラン 月4回（1回60分）合計29,091円（税込32,000円）",
+    "count": 4,
+    "minutes": 60,
+    "price": 32000
+   },
+   {
+    "label": "通常プラン しっかりプラン 月8回（1回60分）合計53,636円（税込59,000円）",
+    "count": 8,
+    "minutes": 60,
+    "price": 59000
+   },
+   {
+    "label": "通常プラン お手軽プラン 月4回（1回45分）合計24,545円（税込27,000円）",
+    "count": 4,
+    "minutes": 45,
+    "price": 27000
+   },
+   {
+    "label": "通常プラン 標準プラン 月8回（1回45分）合計40,727円（税込44,800円）",
+    "count": 8,
+    "minutes": 45,
+    "price": 44800
+   },
+   {
+    "label": "ペアプラン 標準プラン 月4回（1回60分）合計43,636円（税込48,000円）・2人分",
+    "count": 4,
+    "minutes": 60,
+    "price": 48000
+   },
+   {
+    "label": "ペアプラン しっかりプラン 月8回（1回60分）合計80,455円（税込88,500円）・2人分",
+    "count": 8,
+    "minutes": 60,
+    "price": 88500
+   },
+   {
+    "label": "ペアプラン お手軽プラン 月4回（1回45分）合計36,818円（税込40,500円）・2人分",
+    "count": 4,
+    "minutes": 45,
+    "price": 40500
+   },
+   {
+    "label": "ペアプラン おすすめプラン 月8回（1回45分）合計61,091円（税込67,200円）・2人分",
+    "count": 8,
+    "minutes": 45,
+    "price": 67200,
+    "memo": "公式の1人あたり表示は「4,200円(税込3,818円)」と税抜・税込が逆転して見える（合計は61,091円(税込67,200円)）"
+   }
+  ],
+  "fee": {
+   "text": "入会金 10,000円（税込11,000円）。初回無料体験当日のご入会で入会金・事務手数料が無料",
+   "prices": [
+    11000,
+    0
+   ]
+  },
+  "trial": {
+   "text": "初回無料体験（カウンセリング・身体の検査・体験トレーニング約40分）",
+   "prices": [
+    0
+   ],
+   "src": "https://leading-tbc.com/location/oizumigakuen/"
+  },
+  "trial_src": "https://leading-tbc.com/location/oizumigakuen/",
+  "payment": null,
+  "payment_src": "https://leading-tbc.com/menu/",
+  "rental": {
+   "text": "店舗ページの設備欄に「レンタルウェア」「レンタルシューズ」（料金の記載なし）",
+   "items": {
+    "ウェア": "あり",
+    "シューズ": "あり"
+   }
+  }
+ },
+ "stores": {
+  "/gyms/leading/nerima": {
+   "status": "closed",
+   "src": "https://leading-tbc.com/location/",
+   "evidence": "公式の店舗一覧：大泉学園店・石神井公園店",
+   "memo": "公式の店舗一覧（/location/・全ページ共通のメニュー・フッター）は大泉学園店・石神井公園店の2店のみ。当サイトの練馬店（練馬1-20-3 Nビル301）は公式の保存ページのどこにも無い（閉店の告知も見当たらない。2026-12-25確認）"
+  },
+  "/gyms/leading/oizumigakuen": {
+   "src": "https://leading-tbc.com/location/oizumigakuen/",
+   "name": "大泉学園店",
+   "address": "東京都練馬区東大泉2-7-4",
+   "hours": "月) 10:00 - 20:00／火) 定休日／水) 10:00 - 20:00／木) 10:00 - 20:00／金) 10:00 - 20:00／土) 9:00 - 19:00／日) 9:00 - 19:00",
+   "closed": "火曜日",
+   "access": "西武池袋線・大泉学園駅北口から徒歩9分／西武池袋線・石神井公園駅北口から徒歩17分",
+   "rental": {
+    "text": "店舗ページの設備欄に「レンタルウェア」「レンタルシューズ」（料金の記載なし）",
+    "items": {
+     "ウェア": "あり",
+     "シューズ": "あり"
+    },
+    "src": "https://leading-tbc.com/location/oizumigakuen/"
+   },
+   "name_memo": "公式の店名は「大泉学園店」（「本店」の表記なし）"
+  },
+  "/gyms/leading/shakuzii": {
+   "src": "https://leading-tbc.com/location/shakujiikouen/",
+   "name": "石神井公園店",
+   "address": "東京都練馬区石神井町2-15-8 町田ビル202",
+   "hours": "月) 9:00 - 18:00／火) 定休日／水) 9:00 - 18:00／木) 9:00 - 18:00／金) 9:00 - 18:00／土) 9:00 - 18:00／日) 9:00 - 18:00",
+   "closed": "火曜日",
+   "access": "西武池袋線・石神井公園駅北口から徒歩1分／西武池袋線・練馬高野台駅から徒歩14分",
+   "rental": {
+    "text": "店舗ページの設備欄に「レンタルウェア」「レンタルシューズ」（料金の記載なし）",
+    "items": {
+     "ウェア": "あり",
+     "シューズ": "あり"
+    },
+    "src": "https://leading-tbc.com/location/shakujiikouen/"
+   }
+  }
+ }
+}

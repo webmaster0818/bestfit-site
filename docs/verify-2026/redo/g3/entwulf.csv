@@ -1,0 +1,2 @@
+﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
+/gyms/entwulf/ebisu,恵比寿店,店舗の特定,東京都渋谷区東3-9-3 グランデュオ恵比寿Ⅳ601,,照合できない,,https://entwurf.jp/,,公式サイト entwurf.jp／entwurf-body-design.jp（検索で特定・GranDuo恵比寿Ⅳ601）はどちらも curl で HTTP 403。値は転記していない（2026-12-25）,

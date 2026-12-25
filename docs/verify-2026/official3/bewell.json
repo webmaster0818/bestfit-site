@@ -1,0 +1,12 @@
+{
+ "brand": "bewell",
+ "list_url": "https://www.bewell-personal.com/",
+ "common": {},
+ "stores": {
+  "/gyms/bewell/fukuoka": {
+   "status": "nostore",
+   "src": "https://www.bewell-personal.com/",
+   "memo": "公式サイト（bewell-personal.com → www.bewell-personal.com）が curl に HTTP 403「Checking Your Request」（ボット確認画面）を返し、トップ・robots.txt とも読めない（2026-12-25）"
+  }
+ }
+}

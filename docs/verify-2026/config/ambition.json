@@ -1,0 +1,16 @@
+{
+ "brand": "ambition",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/ambition/kagurazaka": "",
+  "/gyms/ambition/akasaka": "",
+  "/gyms/ambition/roppongi": ""
+ },
+ "extra": [],
+ "list_url": "",
+ "skip_unmatched": false,
+ "note": "2026-12-25 公式サイトを探索したが特定できず。ブランド名＋店舗名・住所（赤坂2-16-7 カイザー赤坂／天神町63-1 ヴェラハイツ神楽坂／六本木5-16-50 六本木デュープレックスM's）でWeb検索し、紹介記事の公式リンク（https://ambition-akasaka.studio.site/）とドメイン候補を確認したが、studio.site は HTTP 404（Studio の Page not found）で、ほかに名前と住所が当サイトと一致する公式サイトを特定できない（2026-12-25）。推測で埋めない",
+ "memo": {
+  "nostore": "ブランド名＋店舗名・住所（赤坂2-16-7 カイザー赤坂／天神町63-1 ヴェラハイツ神楽坂／六本木5-16-50 六本木デュープレックスM's）でWeb検索し、紹介記事の公式リンク（https://ambition-akasaka.studio.site/）とドメイン候補を確認したが、studio.site は HTTP 404（Studio の Page not found）で、ほかに名前と住所が当サイトと一致する公式サイトを特定できない（2026-12-25）。推測で埋めない"
+ }
+}

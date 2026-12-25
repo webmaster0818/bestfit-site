@@ -1,0 +1,142 @@
+{
+ "brand": "waple",
+ "list_url": "https://waple.jp/",
+ "common": {},
+ "stores": {
+  "/gyms/waple/totsuka": {
+   "src": "https://waple.jp/totsuka.php",
+   "name": "WAPLE 戸塚店",
+   "address": "神奈川県横浜市戸塚区上倉田町507-3 吉倉橋ビル2-1",
+   "access": "JR東海道線　戸塚駅 徒歩2分／JR横須賀線 戸塚駅 徒歩2分",
+   "hours": "9:00-23:00",
+   "closed": "なし",
+   "price_src": "https://waple.jp/totsuka.php",
+   "plans": [
+    {
+     "label": "月4回コース 合計 税込¥39,160（50分）",
+     "count": 4,
+     "minutes": 50,
+     "price": 39160
+    },
+    {
+     "label": "月8回コース 合計 税込¥73,920（50分）",
+     "count": 8,
+     "minutes": 50,
+     "price": 73920
+    },
+    {
+     "label": "月12回コース 合計 税込¥99,000（50分）",
+     "count": 12,
+     "minutes": 50,
+     "price": 99000
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円→0円（キャンペーン期間中！！）",
+    "prices": [
+     33000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 5,500円→0円（キャンペーン期間中！！）",
+    "prices": [
+     5500,
+     0
+    ],
+    "src": "https://waple.jp/totsuka.php"
+   },
+   "payment": {
+    "text": "クレジットカード払い（VISA/Master/American Express/JCB/Diners Club）、電子マネー（QUICPay/iD/交通系ICカード）、銀行振込が可能です。※体験トレーニングのお支払いのみ、上記に加えて現金でのお支払いも承ります。。クレジットカードを用いた分割払い可",
+    "kinds": [
+     "クレジットカード",
+     "電子マネー",
+     "交通系IC",
+     "銀行振込",
+     "分割・ローン"
+    ]
+   },
+   "rental": {
+    "text": "上下ウェア・シューズ・ミニタオル・ミネラルウォーターを無料で提供",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    }
+   },
+   "campaign": {
+    "text": "キャンペーン期間中のご入会で月8回コース永久割引（合計 税込¥69,520）／入会金33,000円→0円／体験トレーニング5,500円→0円（※キャンペーン内容は店舗により異なる場合がございます）",
+    "src": "https://waple.jp/totsuka.php",
+    "until": null
+   },
+   "address_memo": "公式は「吉倉橋ビル2-1」（当サイトは吉倉橋ビル201）"
+  },
+  "/gyms/waple/nakano": {
+   "src": "https://waple.jp/nakano.php",
+   "name": "WAPLE 中野店",
+   "address": "東京都中野区中野5丁目24−20 ニュー中野マンション303",
+   "access": "東京メトロ東西線／JR 中央・総武線「中野駅」北口徒歩9分",
+   "hours": "9:00-23:00",
+   "closed": "なし",
+   "price_src": "https://waple.jp/nakano.php",
+   "plans": [
+    {
+     "label": "月4回コース 合計 税込¥39,160（50分）",
+     "count": 4,
+     "minutes": 50,
+     "price": 39160
+    },
+    {
+     "label": "月8回コース 合計 税込¥73,920（50分）",
+     "count": 8,
+     "minutes": 50,
+     "price": 73920
+    },
+    {
+     "label": "月12回コース 合計 税込¥99,000（50分）",
+     "count": 12,
+     "minutes": 50,
+     "price": 99000
+    }
+   ],
+   "fee": {
+    "text": "入会金 33,000円→0円（キャンペーン期間中！！）",
+    "prices": [
+     33000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 5,500円→0円（キャンペーン期間中！！）",
+    "prices": [
+     5500,
+     0
+    ],
+    "src": "https://waple.jp/nakano.php"
+   },
+   "payment": {
+    "text": "クレジットカード払い（VISA/Master/American Express/JCB/Diners Club）、電子マネー（QUICPay/iD/交通系ICカード）、銀行振込が可能です。※体験トレーニングのお支払いのみ、上記に加えて現金でのお支払いも承ります。。クレジットカードを用いた分割払い可",
+    "kinds": [
+     "クレジットカード",
+     "電子マネー",
+     "交通系IC",
+     "銀行振込",
+     "分割・ローン"
+    ]
+   },
+   "rental": {
+    "text": "上下ウェア・シューズ・ミニタオル・ミネラルウォーターを無料で提供",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    }
+   },
+   "campaign": {
+    "text": "キャンペーン期間中のご入会で月8回コース永久割引（合計 税込¥69,520）／入会金33,000円→0円／体験トレーニング5,500円→0円（※キャンペーン内容は店舗により異なる場合がございます）",
+    "src": "https://waple.jp/nakano.php",
+    "until": null
+   }
+  }
+ }
+}

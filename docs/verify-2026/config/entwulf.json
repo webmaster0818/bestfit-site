@@ -1,0 +1,11 @@
+{
+ "brand": "entwulf",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/entwulf/ebisu": "https://entwurf.jp/"
+ },
+ "extra": [],
+ "list_url": "https://entwurf.jp/",
+ "skip_unmatched": true,
+ "note": "公式サイトは検索で特定（2026-12-25）。公式サイト entwurf.jp／entwurf-body-design.jp（検索で特定・GranDuo恵比寿Ⅳ601）はどちらも curl で HTTP 403。値は転記していない（2026-12-25）"
+}

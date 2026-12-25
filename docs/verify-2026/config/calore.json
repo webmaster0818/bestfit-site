@@ -1,0 +1,15 @@
+{
+ "brand": "calore",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/calore/toyonaka": "https://calore-gym.com/"
+ },
+ "extra": [
+  "https://calore-gym.com/access/",
+  "https://calore-gym.com/price/",
+  "https://calore-gym.com/%e3%82%88%e3%81%8f%e3%81%82%e3%82%8b%e8%b3%aa%e5%95%8f/"
+ ],
+ "list_url": "https://calore-gym.com/access/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。公式サイトは店名・住所の一致で特定"
+}

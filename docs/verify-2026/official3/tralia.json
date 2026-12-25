@@ -1,0 +1,171 @@
+{
+ "brand": "tralia",
+ "list_url": "https://tralia-gym.com/",
+ "common": {
+  "price_src": "https://tralia-gym.com/system/",
+  "plans": [
+   {
+    "label": "月額プラン 月2回 Base（40分）16,280円",
+    "count": 2,
+    "minutes": 40,
+    "price": 16280
+   },
+   {
+    "label": "月額プラン 月2回 Shape（60分）24,000円",
+    "count": 2,
+    "minutes": 60,
+    "price": 24000
+   },
+   {
+    "label": "月額プラン 月4回 Base（40分）28,800円",
+    "count": 4,
+    "minutes": 40,
+    "price": 28800
+   },
+   {
+    "label": "月額プラン 月4回 Shape（60分）38,400円",
+    "count": 4,
+    "minutes": 60,
+    "price": 38400
+   },
+   {
+    "label": "月額プラン 月8回 Base（40分）48,200円",
+    "count": 8,
+    "minutes": 40,
+    "price": 48200
+   },
+   {
+    "label": "月額プラン 月8回 Shape（60分）62,400円",
+    "count": 8,
+    "minutes": 60,
+    "price": 62400
+   },
+   {
+    "label": "回数券プラン 8回 Base（40分）64,000円",
+    "count": 8,
+    "minutes": 40,
+    "price": 64000
+   },
+   {
+    "label": "回数券プラン 8回 Shape（60分）96,800円",
+    "count": 8,
+    "minutes": 60,
+    "price": 96800
+   },
+   {
+    "label": "回数券プラン 16回 Base（40分）115,200円",
+    "count": 16,
+    "minutes": 40,
+    "price": 115200
+   },
+   {
+    "label": "回数券プラン 16回 Shape（60分）176,000円",
+    "count": 16,
+    "minutes": 60,
+    "price": 176000
+   },
+   {
+    "label": "回数券プラン 24回 Base（40分）140,000円",
+    "count": 24,
+    "minutes": 40,
+    "price": 140000
+   },
+   {
+    "label": "回数券プラン 24回 Shape（60分）230,400円",
+    "count": 24,
+    "minutes": 60,
+    "price": 230400
+   },
+   {
+    "label": "スペシャルプラン 48回 ダイエットコース（40分）307,200円",
+    "count": 48,
+    "minutes": 40,
+    "price": 307200
+   },
+   {
+    "label": "スペシャルプラン 48回 ボディメイクコース（60分）464,640円",
+    "count": 48,
+    "minutes": 60,
+    "price": 464640
+   },
+   {
+    "label": "スペシャルプラン 96回 ダイエットコース（40分）552,960円",
+    "count": 96,
+    "minutes": 40,
+    "price": 552960
+   },
+   {
+    "label": "スペシャルプラン 96回 ボディメイクコース（60分）884,800円",
+    "count": 96,
+    "minutes": 60,
+    "price": 884800
+   },
+   {
+    "label": "スペシャルプラン 144回 ダイエットコース（40分）672,000円",
+    "count": 144,
+    "minutes": 40,
+    "price": 672000
+   },
+   {
+    "label": "スペシャルプラン 144回 ボディメイクコース（60分）1,105,920円",
+    "count": 144,
+    "minutes": 60,
+    "price": 1105920
+   }
+  ],
+  "plans_memo": "公式の料金表にはシングル／ペアの2種類がある。ペア（例：月2回 Base 13,024円）は除外",
+  "fee": {
+   "text": "入会金：33,000円 ⇨ 16,500円（限定キャンペーン：ご入会で入会金16,500円割引）",
+   "prices": [
+    33000,
+    16500
+   ]
+  },
+  "trial": {
+   "text": "初回体験トレーニング・カウンセリング無料（限定キャンペーン）",
+   "prices": [
+    0
+   ],
+   "src": "https://tralia-gym.com/system/"
+  },
+  "payment": {
+   "text": "クレジットカード各種・キャッシュレス決済・現金支払",
+   "kinds": [
+    "クレジットカード",
+    "キャッシュレス決済",
+    "現金"
+   ]
+  },
+  "rental": {
+   "text": "レンタルウェア・レンタルシューズ完備・レンタルタオル（店舗ページ）。オプション「手ぶらセット」1,250円⇨1,100円/回（料金ページ）",
+   "items": {
+    "ウェア": "あり",
+    "シューズ": "あり",
+    "タオル": "あり"
+   }
+  },
+  "campaign": {
+   "text": "限定キャンペーン：ご入会で入会金16,500円割引＆初回体験トレーニング・カウンセリング無料",
+   "src": "https://tralia-gym.com/system/",
+   "until": null
+  }
+ },
+ "stores": {
+  "/gyms/tralia/suitengu": {
+   "src": "https://tralia-gym.com/access/suitengu/",
+   "name": "パーソナルジム トラリア 人形町水天宮前店",
+   "address": "東京都中央区日本橋蛎殻町２丁目１２−８ 栗原ビル 3階",
+   "access": "水天宮前駅から徒歩3分／人形町駅から徒歩6分／浜町駅から徒歩8分",
+   "hours": "7時00分～0時00分",
+   "closed": "年中無休(※不定休有)"
+  },
+  "/gyms/tralia/kikukawa": {
+   "src": "https://tralia-gym.com/access/kikukawa/",
+   "name": "パーソナルジム トラリア 菊川店",
+   "address": "東京都墨田区菊川３丁目８−５ M’s菊川駅前BLDG 3階",
+   "access": "菊川駅から徒歩1分",
+   "hours": "7時00分～0時00分",
+   "closed": "年中無休(※不定休有)"
+  }
+ }
+}

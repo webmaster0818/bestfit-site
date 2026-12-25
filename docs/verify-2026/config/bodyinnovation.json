@@ -1,0 +1,14 @@
+{
+ "brand": "bodyinnovation",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/bodyinnovation/kannai": "https://body-i.com/"
+ },
+ "extra": [
+  "https://body-i.com/course-price/",
+  "https://body-i.com/contact"
+ ],
+ "list_url": "https://body-i.com/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。公式サイトは店名・住所の一致で特定（検索で特定）"
+}

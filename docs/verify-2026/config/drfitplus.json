@@ -5,7 +5,9 @@
   "/gyms/drfitplus/kakogawa": "https://drfit-plus.com/"
  },
  "extra": [
-  "https://drfit-plus.com/price/"
+  "https://drfit-plus.com/price/",
+  "https://drfit-plus.com/access/",
+  "https://drfit-plus.com/question/"
  ],
  "list_url": "https://drfit-plus.com/",
  "skip_unmatched": true,

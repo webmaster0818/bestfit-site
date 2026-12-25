@@ -1,0 +1,75 @@
+{
+ "brand": "bodyimage",
+ "list_url": "https://body-image.jp/",
+ "common": {
+  "price_src": "https://body-image.jp/course/",
+  "plans": [
+   {
+    "label": "2ヶ月集中プログラム 16回 136,000円（1回60分＝トレーニング45分＋お着替え15分・税込）",
+    "count": 16,
+    "minutes": 60,
+    "price": 136000
+   },
+   {
+    "label": "3ヶ月集中プログラム 24回 199,200円（1回60分＝トレーニング45分＋お着替え15分・税込）",
+    "count": 24,
+    "minutes": 60,
+    "price": 199200
+   },
+   {
+    "label": "4ヶ月集中プログラム 32回 259,200円（1回60分＝トレーニング45分＋お着替え15分・税込）",
+    "count": 32,
+    "minutes": 60,
+    "price": 259200
+   },
+   {
+    "label": "週1回コース 38,000円／月（月4回・1回60分・税込）",
+    "count": 4,
+    "minutes": 60,
+    "price": 38000
+   },
+   {
+    "label": "2週に1回コース 20,000円／月（月2回・1回60分・税込）",
+    "count": 2,
+    "minutes": 60,
+    "price": 20000
+   }
+  ],
+  "fee": {
+   "text": "入会金22,000円（体験から1週間以内のご入会で無料）",
+   "prices": [
+    22000,
+    0
+   ]
+  },
+  "trial": {
+   "text": "体験トレーニング＋カウンセリング5,500円（税込・約90分。体験後1週間以内のご入会で後日全額返金）",
+   "prices": [
+    5500,
+    0
+   ],
+   "src": "https://body-image.jp/"
+  },
+  "payment": null,
+  "payment_src": "https://body-image.jp/course/",
+  "rental": {
+   "text": "ウエア上下レンタル無料・タオル無料（シューズの記載なし）",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "無料"
+   },
+   "src": "https://body-image.jp/gym/"
+  }
+ },
+ "stores": {
+  "/gyms/bodyimage/meguro": {
+   "src": "https://body-image.jp/gym/",
+   "name_memo": "公式は1店舗のみで店名は「BODY IMAGE（ボディイメージ）」（支店名なし）。店名の照合はしない",
+   "address": "東京都目黒区下目黒2-16-11 EN下目黒 101",
+   "access": "不動前駅 徒歩7分／目黒駅 徒歩10分",
+   "hours": "9:00〜22:00",
+   "closed": "月曜日",
+   "address_memo": "番地2-16-11は一致。建物名は公式「EN下目黒 101」、当サイト「Meguro Point101」"
+  }
+ }
+}

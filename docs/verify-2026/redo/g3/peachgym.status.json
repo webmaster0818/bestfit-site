@@ -1,0 +1,10 @@
+{
+ "/gyms/peachgym/akihabara": {
+  "分類": "公開候補",
+  "要点": "不一致2件の修正案あり"
+ },
+ "/gyms/peachgym/azabujuban": {
+  "分類": "閉店・移転の疑い",
+  "要点": "公式の店舗一覧（/stores/）に麻布十番店が無い（2026-12-25確認）。旧店舗ページ https://peach-gym.com/stores/azabujuban/ は https://the-personal-gym.com/studio/azabujuban-annex/ へ301転送され、転送先は別ブランド「THE PERSONAL GYM 麻布十番店ANNEX」（住所は当サイトと同じ 港区麻布十番3-2-7 リゾーム麻布十番201）。peach-gym.com/azabu-juban-gym/ は周辺ジムの紹介記事"
+ }
+}

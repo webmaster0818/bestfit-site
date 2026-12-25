@@ -1,0 +1,45 @@
+{
+ "brand": "carat",
+ "list_url": "https://personalgymcarat.com/",
+ "common": {
+  "price_src": "https://personalgymcarat.com/price/",
+  "plans": [],
+  "plans_unlisted": "公式の料金表は画像（uploads/2024/11/price_shokuji2411・price_tuujou2411・plan_keizoku2411）のみで画面の文字に無い。画像の値：食事管理込み 月4回×2ヶ月119,000円・月8回×2ヶ月199,000円／通常 月4回×2ヶ月99,000円・月8回×2ヶ月179,000円／継続 8回80,000円・16回152,000円・24回216,000円・32回272,000円（税込）",
+  "fee": {
+   "text": "入会金50,000円（体験当日入会は入会金無料）",
+   "prices": [
+    50000,
+    0
+   ],
+   "fix": "50,000円を主にし、「体験当日入会で無料」を添える"
+  },
+  "trial": {
+   "text": "カウンセリング＆体験トレーニング3,000円（税込・当日入会で無料）",
+   "prices": [
+    3000,
+    0
+   ],
+   "src": "https://personalgymcarat.com/price/"
+  },
+  "payment": {
+   "text": "最大24回のクレジットカードでの分割払いに対応しており、ミニマムで月々4,130円〜ご入会いただけます。（よくある質問）",
+   "kinds": [
+    "クレジットカード",
+    "分割・ローン"
+   ],
+   "src": "https://personalgymcarat.com/"
+  },
+  "rental": null
+ },
+ "stores": {
+  "/gyms/carat/tsukuba": {
+   "src": "https://personalgymcarat.com/%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9/",
+   "name_memo": "公式は1店舗のみで店名は「パーソナルジムCarat」（支店名なし）。店名の照合はしない",
+   "address": "茨城県つくば市竹園 2-8-12 伊東ビル 12 202",
+   "access": "つくば駅から徒歩15分",
+   "access_memo": "トップの「こだわり」の記載（アクセスページは「つくば駅から徒歩圏内」）",
+   "hours": "9:00~23:00",
+   "closed": "年中無休"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "brand": "bodyleap",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/bodyleap/okazaki": "https://www.body-leap.com/"
+ },
+ "extra": [],
+ "list_url": "https://www.body-leap.com/",
+ "skip_unmatched": true,
+ "note": "公式サイトは検索で特定（2026-12-25）。公式サイト body-leap.com（検索で特定・岡崎市緑丘2丁目8-6の Body Leap）は curl で HTTP 403（Cloudflare等のボット確認画面「Checking Your Request」）。値は転記していない（2026-12-25）"
+}

@@ -6,7 +6,8 @@
   "/gyms/tryve/yamagata": "https://tryve.co.jp/"
  },
  "extra": [
-  "https://tryve.co.jp/course_price5/"
+  "https://tryve.co.jp/course_price5/",
+  "https://tryve.co.jp/free_counseling/"
  ],
  "list_url": "https://tryve.co.jp/",
  "note": "robots.txt にAIエージェント・店舗ページの不許可なし（2026-12-25確認）"

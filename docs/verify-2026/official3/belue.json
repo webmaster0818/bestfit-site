@@ -1,0 +1,46 @@
+{
+ "brand": "belue",
+ "list_url": "https://belue.co.jp/",
+ "common": {
+  "price_src": "https://belue.co.jp/",
+  "plans": [],
+  "plans_unlisted": "公式に料金プランの金額の記載なし",
+  "fee": null,
+  "trial": {
+   "text": "無料体験（よくあるご質問の文中「無料体験にご来店いただいた際にも」）",
+   "prices": [
+    0
+   ],
+   "src": "https://belue.co.jp/"
+  },
+  "trial_src": "https://belue.co.jp/",
+  "payment": {
+   "text": "クレジットカード・振込・現金でお支払い可能です。分割にした際も分割手数料はいただいておりません",
+   "kinds": [
+    "クレジットカード",
+    "銀行振込",
+    "現金",
+    "分割・ローン"
+   ],
+   "src": "https://belue.co.jp/"
+  },
+  "rental": {
+   "text": "手ぶらでOK：ウェア・水など、アメニティすべて無料",
+   "items": {
+    "ウェア": "無料"
+   },
+   "src": "https://belue.co.jp/"
+  }
+ },
+ "stores": {
+  "/gyms/belue/ikebukuro": {
+   "src": "https://belue.co.jp/",
+   "name": null,
+   "name_memo": "公式は「店舗は池袋1店舗のみ」で店名の表記なし",
+   "address": "東京都豊島区南池袋1-25-9 今井ビル 4F",
+   "access": "池袋駅東口から徒歩2分以内",
+   "hours": "9:00～22:00",
+   "closed": "年中無休（年末年始は休業）"
+  }
+ }
+}

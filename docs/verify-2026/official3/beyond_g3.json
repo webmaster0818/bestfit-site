@@ -1,0 +1,96 @@
+{
+ "brand": "beyond_g3",
+ "list_url": "https://beyond-gym.com/gym/",
+ "common": {},
+ "stores": {
+  "/gyms/beyond/kakegawa": {
+   "src": "https://beyond-gym.com/gym/gym-kakegawa/",
+   "price_src": "https://beyond-gym.com/gym/gym-kakegawa/",
+   "trial_src": "https://beyond-gym.com/gym/gym-kakegawa/",
+   "name": "掛川店",
+   "address": "静岡県掛川市駅前1-3 駅前第一ビル 1F",
+   "access": "東海道本線掛川駅北口徒歩2分",
+   "hours": "10:00〜22:00",
+   "closed": "年中無休",
+   "plans": [
+    {
+     "label": "回数券 STANDARD 10 10回 102,300円（税込・1回50分）",
+     "count": 10,
+     "minutes": 50,
+     "price": 102300
+    },
+    {
+     "label": "回数券 ACHIEVE 20 20回 187,000円（税込・1回50分）",
+     "count": 20,
+     "minutes": 50,
+     "price": 187000
+    },
+    {
+     "label": "回数券 BEYOND 30 30回 264,000円（税込・1回50分）",
+     "count": 30,
+     "minutes": 50,
+     "price": 264000
+    },
+    {
+     "label": "ライフプランニング16（16回/2ヶ月・食事管理付き）290,400円（税込・1回50分）",
+     "count": 16,
+     "minutes": 50,
+     "price": 290400
+    },
+    {
+     "label": "ライフプランニング24（24回/3ヶ月・食事管理付き）435,600円（税込・1回50分）",
+     "count": 24,
+     "minutes": 50,
+     "price": 435600
+    },
+    {
+     "label": "マンスリー2（月2回）17,600円（税込・コース終了後の継続プラン）",
+     "count": 2,
+     "minutes": 50,
+     "price": 17600
+    },
+    {
+     "label": "マンスリー4（月4回）35,200円（税込・コース終了後の継続プラン）",
+     "count": 4,
+     "minutes": 50,
+     "price": 35200
+    },
+    {
+     "label": "マンスリー8（月8回）69,300円（税込・コース終了後の継続プラン）",
+     "count": 8,
+     "minutes": 50,
+     "price": 69300
+    }
+   ],
+   "fee": {
+    "text": "入会金0円",
+    "prices": [
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング0円（50分・初回限定）",
+    "prices": [
+     0
+    ],
+    "src": "https://beyond-gym.com/gym/gym-kakegawa/"
+   },
+   "payment": {
+    "text": "ライフプランニングコース・回数券はクレジットカードの分割払い（最大26回）に対応",
+    "kinds": [
+     "クレジットカード",
+     "分割・ローン"
+    ]
+   },
+   "rental": {
+    "text": "レンタルウェア・タオル0円。レンタルシューズあり（店舗に問い合わせ）",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料",
+     "シューズ": "あり"
+    }
+   },
+   "hours_memo": "公式の定休日は「年中無休」"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
+/gyms/peachgym/akihabara,秋葉原・神田店,店舗名,秋葉原・神田店,ピーチジム秋葉原・神田店,一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,
+/gyms/peachgym/akihabara,秋葉原・神田店,住所,東京都千代田区神田須田町1丁目18-31 Bekka須田町 702,東京都千代田区神田須田町1-18-31 Bekka須田町702,一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,番地まで一致,
+/gyms/peachgym/akihabara,秋葉原・神田店,アクセス,"神田駅から徒歩1分
+岩本町駅から徒歩4分
+小川町駅から徒歩4分
+秋葉原駅から徒歩6分",東京メトロ銀座線 神田駅 6番出口から徒歩約1分／JR線 神田駅から徒歩5分／東京メトロ日比谷線 秋葉原駅 徒歩5分／JR線 秋葉原駅 徒歩5分,不一致,アクセスを「東京メトロ銀座線 神田駅 6番出口から徒歩約1分／JR線 神田駅から徒歩5分／東京メトロ日比谷線 秋葉原駅 徒歩5分／JR線 秋葉原駅 徒歩5分」に直す,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,公式と違う：岩本町駅4分・小川町駅4分・秋葉原駅6分,
+/gyms/peachgym/akihabara,秋葉原・神田店,営業時間,8:00〜22:00 / 定休日：月曜日,08:00 – 22:00,一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,
+/gyms/peachgym/akihabara,秋葉原・神田店,定休日,定休日:月曜日,月曜日,一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,
+/gyms/peachgym/akihabara,秋葉原・神田店,料金プラン,"月額プラン(2回)：27,500円・2回・55分","月額プラン 2回コース(月2のペース) 27,500円（税込）",一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,
+/gyms/peachgym/akihabara,秋葉原・神田店,料金プラン,"月額プラン(4回)：55,000円・4回・55分","月額プラン 4回コース(週1のペース) 55,000円（税込）",一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,
+/gyms/peachgym/akihabara,秋葉原・神田店,料金プラン,"月額プラン(8回)：88,000円・8回・55分","月額プラン 8回コース(週2のペース) 88,000円（税込）",一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,
+/gyms/peachgym/akihabara,秋葉原・神田店,料金プラン,"回数券(8回)：105,600円・8回・55分","回数券コース 8回 105,600円（税込）",一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,
+/gyms/peachgym/akihabara,秋葉原・神田店,料金プラン,"回数券(16回)：176,000円・16回・55分","回数券コース 16回 176,000円（税込）",一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,
+/gyms/peachgym/akihabara,秋葉原・神田店,料金プラン,"回数券(24回)：237,600円・24回・55分","回数券コース 24回 237,600円（税込）",一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,
+/gyms/peachgym/akihabara,秋葉原・神田店,料金プラン,"回数券(32回)：288,000円・32回・55分","回数券コース 32回 288,000円（税込）",一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,
+/gyms/peachgym/akihabara,秋葉原・神田店,料金プラン,"回数券(40回)：328,000円・40回・55分","回数券コース 40回 328,000円（税込）",一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,
+/gyms/peachgym/akihabara,秋葉原・神田店,料金プラン（当サイト未掲載）,,"食事指導コース 16回/2ヶ月 272,580円（税込）／食事指導コース 24回/3ヶ月 396,660円（税込）／食事指導コース 36回/3ヶ月 558,690円（税込）／食事指導コース 48回/6ヶ月 705,540円（税込）／食事指導コース 72回/6ヶ月 999,240円（税込）",当サイト未掲載,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,
+/gyms/peachgym/akihabara,秋葉原・神田店,料金表（載せ直し案）,,"月額プラン 2回コース(月2のペース) 27,500円（税込）／月額プラン 4回コース(週1のペース) 55,000円（税込）／月額プラン 8回コース(週2のペース) 88,000円（税込）／回数券コース 8回 105,600円（税込）／回数券コース 16回 176,000円（税込）／回数券コース 24回 237,600円（税込）／回数券コース 32回 288,000円（税込）／回数券コース 40回 328,000円（税込）／食事指導コース 16回/2ヶ月 272,580円（税込）／食事指導コース 24回/3ヶ月 396,660円（税込）／食事指導コース 36回/3ヶ月 558,690円（税込）／食事指導コース 48回/6ヶ月 705,540円（税込）／食事指導コース 72回/6ヶ月 999,240円（税込）",修正案,"店舗ページの料金表を公式の表に合わせて丸ごと載せ直す：月額プラン 2回コース(月2のペース) 27,500円（税込）／月額プラン 4回コース(週1のペース) 55,000円（税込）／月額プラン 8回コース(週2のペース) 88,000円（税込）／回数券コース 8回 105,600円（税込）／回数券コース 16回 176,000円（税込）／回数券コース 24回 237,600円（税込）／回数券コース 32回 288,000円（税込）／回数券コース 40回 328,000円（税込）／食事指導コース 16回/2ヶ月 272,580円（税込）／食事指導コース 24回/3ヶ月 396,660円（税込）／食事指導コース 36回/3ヶ月 558,690円（税込）／食事指導コース 48回/6ヶ月 705,540円（税込）／食事指導コース 72回/6ヶ月 999,240円（税込）",https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,ストレッチのみ・法人向け・物販・オプションは除外,
+/gyms/peachgym/akihabara,秋葉原・神田店,入会金,0円,"入会金 ¥30,000（税込:￥33,000）→今だけ限定¥0（体験プラン後に即入会で無料）",不一致,"通常の33,000円を主にし、条件付きの金額は添え書きにする",https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,"当サイトの値は条件付きの金額（通常は33,000円）",
+/gyms/peachgym/akihabara,秋葉原・神田店,体験,"5,500円","体験レッスン（1回のみ）1回(55分) ¥5,000（税込:¥5,500）",一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,
+/gyms/peachgym/akihabara,秋葉原・神田店,支払い方法,VISA・JCB・American Express・Diners Club,現金、クレカ（VISA、American Express、JCB、Master cards、Diners club）、振込、割賦決済,一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,公式にはほかに 分割・ローン・現金・銀行振込,
+/gyms/peachgym/akihabara,秋葉原・神田店,レンタル,ウェア:無料・シューズ:無料・タオル:無料,トレーニングに必要なアイテムは全て無料レンタル（半袖ウェア・レギンス・インナーブラ・靴下・トレーニングシューズ・レンタルタオル）,一致,,https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,
+/gyms/peachgym/akihabara,秋葉原・神田店,キャンペーン,,"入会金 今だけ限定 ¥30,000（税込:￥33,000）→¥0",当サイト未掲載,"通常価格を主にし、「入会金 今だけ限定 ¥30,000（税込:￥33,000）→¥0（2026-12-25確認・期限の記載なし）」を添える。期限を過ぎていたら載せない",https://peach-gym.com/stores/akihabara-kanda/,2026-12-25,,期限の記載なし
+/gyms/peachgym/azabujuban,麻布十番店,店舗の状態,東京都港区麻布十番3丁目2-7 リゾーム麻布十番 201,公式の店舗一覧：ピーチジム秋葉原・神田店,不一致,,https://peach-gym.com/stores/,2026-12-25,公式の店舗一覧（/stores/）に麻布十番店が無い（2026-12-25確認）。旧店舗ページ https://peach-gym.com/stores/azabujuban/ は https://the-personal-gym.com/studio/azabujuban-annex/ へ301転送され、転送先は別ブランド「THE PERSONAL GYM 麻布十番店ANNEX」（住所は当サイトと同じ 港区麻布十番3-2-7 リゾーム麻布十番201）。peach-gym.com/azabu-juban-gym/ は周辺ジムの紹介記事,

@@ -1,0 +1,76 @@
+{
+ "brand": "asmake",
+ "list_url": "https://asmake.jp/",
+ "common": {
+  "price_src": "https://asmake.jp/menu/",
+  "plans": [
+   {
+    "label": "3か月・全12回 150,000円（税込）（週1回40分・入会金・事務手数料0円）",
+    "count": 12,
+    "minutes": 40,
+    "price": 150000
+   },
+   {
+    "label": "月2回 月額24,000円（税込か税別かの表記なし）",
+    "count": 2,
+    "minutes": null,
+    "price": 24000,
+    "memo": "税込・税別の表記なし"
+   },
+   {
+    "label": "月3回 月額35,250円（税込か税別かの表記なし）",
+    "count": 3,
+    "minutes": null,
+    "price": 35250,
+    "memo": "税込・税別の表記なし"
+   }
+  ],
+  "fee": {
+   "text": "入会金・事務手数料：0円",
+   "prices": [
+    0
+   ]
+  },
+  "trial": {
+   "text": "初回体験 通常10,500円（2026年12月31日まで初回限定・先着5名様は体験トレーニング0円）",
+   "prices": [
+    10500,
+    0
+   ],
+   "src": "https://asmake.jp/flow/"
+  },
+  "trial_src": "https://asmake.jp/flow/",
+  "payment": {
+   "text": "クレジットカード、銀行振込。",
+   "kinds": [
+    "クレジットカード",
+    "銀行振込"
+   ],
+   "src": "https://asmake.jp/law/"
+  },
+  "payment_src": "https://asmake.jp/law/",
+  "rental": {
+   "text": "お着替えを忘れても貸しウェアをご用意（数が少ないので、なるべく持参）。シューズ不要（裸足または靴下推奨）。タオルもなるべく持参",
+   "items": {
+    "ウェア": "あり"
+   },
+   "src": "https://asmake.jp/qanda/"
+  },
+  "campaign": {
+   "text": "12月体験キャンペーン：初回限定・先着5名様 体験トレーニング0円（通常10,500円）",
+   "src": "https://asmake.jp/",
+   "until": "2026年12月31日"
+  }
+ },
+ "stores": {
+  "/gyms/asmake/tachikawa": {
+   "src": "https://asmake.jp/",
+   "name": null,
+   "address": "東京都立川市柴崎町3-14-21 マル井ビル立川203",
+   "access": "JR青梅線/中央線/南武線〈立川駅〉より徒歩７分／多摩モノレール〈立川南駅〉より徒歩５分",
+   "hours": "平日：9時～21時／土曜・日曜・祝日：9時～18時",
+   "closed": "年末年始など",
+   "name_memo": "公式は1店舗のみで店名（立川店）の表記なし。屋号は「立川のパーソナルジムASmake」"
+  }
+ }
+}

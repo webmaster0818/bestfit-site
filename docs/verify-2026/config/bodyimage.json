@@ -5,7 +5,8 @@
   "/gyms/bodyimage/meguro": "https://body-image.jp/gym/"
  },
  "extra": [
-  "https://body-image.jp/course/"
+  "https://body-image.jp/course/",
+  "https://body-image.jp/"
  ],
  "list_url": "https://body-image.jp/",
  "skip_unmatched": true,

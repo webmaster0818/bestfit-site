@@ -1,0 +1,23 @@
+﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
+/gyms/soragym/chitosekarasuyama,千歳烏山店,店舗名,千歳烏山店,SORAGYM 千歳烏山店,一致,,https://soragym.com/,2026-12-25,,
+/gyms/soragym/chitosekarasuyama,千歳烏山店,住所,東京都世田谷区南烏山３丁目９-９  グランドストーリー烏山 5F,,公式に記載なし,,https://soragym.com/,2026-12-25,,
+/gyms/soragym/chitosekarasuyama,千歳烏山店,アクセス,"千歳烏山駅（京王線）から徒歩8分
+芦花公園（京王線）から徒歩4分",,公式に記載なし,,https://soragym.com/,2026-12-25,,
+/gyms/soragym/chitosekarasuyama,千歳烏山店,営業時間,9:00~21:00 不定休,,公式に記載なし,,https://soragym.com/,2026-12-25,,
+/gyms/soragym/chitosekarasuyama,千歳烏山店,定休日,不定休,,不一致,定休日の記載を外す（公式に記載なし）,https://soragym.com/,2026-12-25,公式に定休日の記載が無いため載せない,
+/gyms/soragym/chitosekarasuyama,千歳烏山店,料金プラン,"2か月コース：176,000円・16回・60分","トータルビューティーボディメイクコース（60分）2ヶ月/16回 ¥176,000（税込）",一致,,https://soragym.com/,2026-12-25,,
+/gyms/soragym/chitosekarasuyama,千歳烏山店,入会金,"55,000円","入会金 ¥55,000（税込）",一致,,https://soragym.com/,2026-12-25,,
+/gyms/soragym/chitosekarasuyama,千歳烏山店,体験,"5,000円",,公式に記載なし,,https://soragym.com/,2026-12-25,,
+/gyms/soragym/chitosekarasuyama,千歳烏山店,支払い方法,（記載なし）,,公式に記載なし,,https://soragym.com/,2026-12-25,,
+/gyms/soragym/chitosekarasuyama,千歳烏山店,レンタル,ウェア:無料・シューズ:レンタル不可・タオル:レンタル不可,ウェア・タオル・お水も無料（シューズの記載なし）,不一致,レンタルを公式どおり（タオル:無料）に直す,https://soragym.com/,2026-12-25,,
+/gyms/soragym/todoroki,等々力店,店舗名,等々力店,SORAGYM 等々力店,一致,,https://soragym.com/todoroki/,2026-12-25,,
+/gyms/soragym/todoroki,等々力店,住所,東京都世田谷区等々力2-2-8-4  spread302,,公式に記載なし,,https://soragym.com/todoroki/,2026-12-25,,
+/gyms/soragym/todoroki,等々力店,アクセス,"等々力駅（東急大井町線）から徒歩２分
+尾山台駅（東急大井町線）から徒歩４分",,公式に記載なし,,https://soragym.com/todoroki/,2026-12-25,,
+/gyms/soragym/todoroki,等々力店,営業時間,9:00~21:00 不定休,,公式に記載なし,,https://soragym.com/todoroki/,2026-12-25,,
+/gyms/soragym/todoroki,等々力店,定休日,不定休,,不一致,定休日の記載を外す（公式に記載なし）,https://soragym.com/todoroki/,2026-12-25,公式に定休日の記載が無いため載せない,
+/gyms/soragym/todoroki,等々力店,料金プラン,"2か月コース：176,000円・16回・60分","トータルビューティーボディメイクコース（60分）2ヶ月/16回 ¥176,000（税込）",一致,,https://soragym.com/todoroki/,2026-12-25,,
+/gyms/soragym/todoroki,等々力店,入会金,"55,000円","入会金 ¥55,000（税込）",一致,,https://soragym.com/todoroki/,2026-12-25,,
+/gyms/soragym/todoroki,等々力店,体験,"5,000円",,公式に記載なし,,https://soragym.com/todoroki/,2026-12-25,,
+/gyms/soragym/todoroki,等々力店,支払い方法,（記載なし）,,公式に記載なし,,https://soragym.com/todoroki/,2026-12-25,,
+/gyms/soragym/todoroki,等々力店,レンタル,ウェア:無料・シューズ:レンタル不可・タオル:レンタル不可,ウェア・タオル・お水も無料（シューズの記載なし）,不一致,レンタルを公式どおり（タオル:無料）に直す,https://soragym.com/todoroki/,2026-12-25,,

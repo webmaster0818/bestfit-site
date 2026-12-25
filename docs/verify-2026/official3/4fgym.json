@@ -1,0 +1,85 @@
+{
+ "brand": "4fgym",
+ "list_url": "https://4fgym.com/access/",
+ "common": {
+  "price_src": "https://4fgym.com/plan/",
+  "plans": [
+   {
+    "label": "QUICK DIET TRIAL 4 1ヶ月・4回・1レッスン30分 26,620円（税込）",
+    "count": 4,
+    "minutes": 30,
+    "price": 26620
+   },
+   {
+    "label": "QUICK DIET TRIAL 8 1ヶ月・8回・1レッスン30分 51,040円（税込）",
+    "count": 8,
+    "minutes": 30,
+    "price": 51040
+   },
+   {
+    "label": "LIGHT PLAN 2ヶ月・16回・1レッスン60分 202,400円（税込）",
+    "count": 16,
+    "minutes": 60,
+    "price": 202400
+   },
+   {
+    "label": "STANDARD PLAN 3ヶ月・24回・1レッスン60分 274,560円（税込）",
+    "count": 24,
+    "minutes": 60,
+    "price": 274560
+   },
+   {
+    "label": "PREMIUM PLAN 4ヶ月・32回・1レッスン60分 348,480円（税込）",
+    "count": 32,
+    "minutes": 60,
+    "price": 348480
+   },
+   {
+    "label": "COMPLETE PLAN 4〜5ヶ月・64回・1レッスン60分 627,200円（税込）",
+    "count": 64,
+    "minutes": 60,
+    "price": 627200
+   },
+   {
+    "label": "MONTHLY PLAN 4 1ヶ月・4回・1レッスン60分 42,500円（税込）",
+    "count": 4,
+    "minutes": 60,
+    "price": 42500,
+    "memo": "継続プラン（通常のコースを終了された方のみが対象）"
+   },
+   {
+    "label": "MONTHLY PLAN 8 1ヶ月・8回・1レッスン60分 79,600円（税込）",
+    "count": 8,
+    "minutes": 60,
+    "price": 79600,
+    "memo": "継続プラン（通常のコースを終了された方のみが対象）"
+   }
+  ],
+  "plans_memo": "トップの料金紹介は「月額コース 24,200円〜」「ダイエット・ボディメイクコース 184,000円〜」で、料金ページ（26,620円〜・202,400円〜）と違う。料金ページを採用",
+  "fee": null,
+  "trial": null,
+  "trial_memo": "体験トレーニングの記載なし（「無料カウンセリング」のみ）",
+  "trial_src": "https://4fgym.com/",
+  "payment": null,
+  "payment_src": "https://4fgym.com/plan/",
+  "rental": {
+   "text": "トレーニングに必要なものは、すべて無料でレンタル可能（料金ページ：レンタルウェア・タオル）",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "無料"
+   },
+   "src": "https://4fgym.com/faq/"
+  }
+ },
+ "stores": {
+  "/gyms/4fgym/yoga": {
+   "src": "https://4fgym.com/access/",
+   "name": null,
+   "address": "東京都世田谷区用賀4丁目1-5 東京コーポレーション第10ビル 4階",
+   "access": "「用賀駅」徒歩2分／「桜新町駅」徒歩13分",
+   "hours": "7:00〜21:00",
+   "closed": "年末年始",
+   "name_memo": "公式は1店舗のみで店名（用賀店等）の表記なし。屋号は「4Fのパーソナルジム」"
+  }
+ }
+}

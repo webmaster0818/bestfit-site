@@ -1,0 +1,2 @@
+﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
+/gyms/bodyleap/okazaki,岡崎店,店舗の特定,愛知県岡崎市緑丘2丁目8-6,,照合できない,,https://www.body-leap.com/,,公式サイト body-leap.com（検索で特定・岡崎市緑丘2丁目8-6の Body Leap）は curl で HTTP 403（Cloudflare等のボット確認画面「Checking Your Request」）。値は転記していない（2026-12-25）,

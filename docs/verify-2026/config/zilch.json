@@ -1,0 +1,19 @@
+{
+ "brand": "zilch",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/zilch/ebina": "https://zilch-ebina.com/store/ebina/",
+  "/gyms/zilch/chuourinkan": "https://zilch-ebina.com/store/chuuorinkan/",
+  "/gyms/zilch/ueno": "https://zilch-ebina.com/store/ueno/"
+ },
+ "extra": [
+  "https://zilch-ebina.com/",
+  "https://zilch-ebina.com/store/",
+  "https://zilch-ebina.com/price/",
+  "https://zilch-ebina.com/faq/",
+  "https://zilch-ebina.com/law"
+ ],
+ "list_url": "https://zilch-ebina.com/store/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。公式サイトはWeb検索・ドメイン確認で特定し、掲載住所と一致を確認"
+}

@@ -1,0 +1,2 @@
+﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
+/gyms/chf/naha,那覇店,店舗の特定,沖縄県那覇市国場686-1,,照合できない,,https://cocohackgym.com/,,公式サイト cocohackgym.com（検索結果で COCO HACK FITNESS の公式とされるURL）の robots.txt が「User-agent: * / Disallow: /」のため取得しない（2026-12-25）。なお第三者サイトでは住所が国場686-1と真地171エコパレスイラハ205で食い違う,

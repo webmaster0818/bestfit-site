@@ -1,0 +1,12 @@
+{
+ "brand": "bravo",
+ "list_url": "https://www.studio-bravo.jp/",
+ "common": {},
+ "stores": {
+  "/gyms/bravo/hamamatsucho": {
+   "status": "nostore",
+   "src": "https://www.studio-bravo.jp/",
+   "memo": "公式サイト studio-bravo.jp（STUDIO BRAVO。検索結果では浜松町店＝芝1-9-6 マツラビル2F）は curl で接続エラー（HTTP/2 PROTOCOL_ERROR・HTTP/1.1でも応答なし）。値は転記していない（2026-12-25）"
+  }
+ }
+}

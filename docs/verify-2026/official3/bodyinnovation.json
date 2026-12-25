@@ -1,0 +1,92 @@
+{
+ "brand": "bodyinnovation",
+ "list_url": "https://body-i.com/",
+ "common": {
+  "price_src": "https://body-i.com/course-price/",
+  "plans": [
+   {
+    "label": "パーソナルトレーニング&骨格矯正 月6回コース（60分） 2ヶ月コース 全12回 118,800円（税込）",
+    "count": 12,
+    "minutes": 60,
+    "price": 118800
+   },
+   {
+    "label": "パーソナルトレーニング&骨格矯正 月6回コース（60分） 3ヶ月コース 全18回 158,400円（税込）",
+    "count": 18,
+    "minutes": 60,
+    "price": 158400
+   },
+   {
+    "label": "パーソナルトレーニング&骨格矯正 月6回コース（60分） 4ヶ月コース 全24回 184,800円（税込）",
+    "count": 24,
+    "minutes": 60,
+    "price": 184800
+   },
+   {
+    "label": "パーソナルトレーニング&骨格矯正 月2回コース（60分） 2ヶ月コース 全4回 19,800円（税込）",
+    "count": 4,
+    "minutes": 60,
+    "price": 19800
+   },
+   {
+    "label": "パーソナルトレーニング&骨格矯正 月2回コース（60分） 3ヶ月コース 全6回 35,200円（税込）",
+    "count": 6,
+    "minutes": 60,
+    "price": 35200
+   },
+   {
+    "label": "パーソナルトレーニング&骨格矯正 月2回コース（60分） 4ヶ月コース 全8回 46,200円（税込）",
+    "count": 8,
+    "minutes": 60,
+    "price": 46200
+   }
+  ],
+  "fee": {
+   "text": "入会金22,000円（入会キャンペーン中は0円）",
+   "prices": [
+    22000,
+    0
+   ],
+   "fix": "22,000円を主にし、「入会キャンペーン中0円」を添える"
+  },
+  "trial": {
+   "text": "60分の無料体験",
+   "prices": [
+    0
+   ],
+   "src": "https://body-i.com/"
+  },
+  "payment": {
+   "text": "クレジットカード（Visa・Mastercard・JCB・American Express）",
+   "kinds": [
+    "クレジットカード"
+   ],
+   "src": "https://body-i.com/course-price/"
+  },
+  "rental": {
+   "text": "ウェア・シューズ・タオルは無料（靴下なども貸出無料）",
+   "items": {
+    "ウェア": "無料",
+    "シューズ": "無料",
+    "タオル": "無料"
+   },
+   "src": "https://body-i.com/"
+  },
+  "campaign": {
+   "text": "入会キャンペーン（期間限定）：入会金22,000円→0円、月額（月2回・60分）15,400円。キャンペーン終了後は通常コースの料金",
+   "src": "https://body-i.com/",
+   "until": null
+  }
+ },
+ "stores": {
+  "/gyms/bodyinnovation/kannai": {
+   "src": "https://body-i.com/",
+   "name": "関内店",
+   "name_memo": "公式の表記は「Body Innovation（ボディイノベーション）関内」「Body Innovation 関内店」",
+   "address": "神奈川県横浜市中区長者町5-50 FKビル 502",
+   "access": "横浜市営地下鉄 伊勢佐木長者町駅 6A出口 徒歩1分 ／ JR関内駅 徒歩5分 ／ 横浜市営地下鉄 阪東橋駅 徒歩5分",
+   "hours": "10:00〜22:00",
+   "closed": "水曜休み"
+  }
+ }
+}

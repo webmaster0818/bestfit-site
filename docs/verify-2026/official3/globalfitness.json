@@ -1,0 +1,140 @@
+{
+ "brand": "globalfitness",
+ "list_url": "https://globalfitness.co.jp/tokyo/ginza/",
+ "common": {
+  "price_src": "https://globalfitness.co.jp/counseling/",
+  "plans": [
+   {
+    "label": "Quick 12回コース/月（40分/回）72,310円（税込）",
+    "count": 12,
+    "minutes": 40,
+    "price": 72310
+   },
+   {
+    "label": "Muscle 12回コース/月（60分/回）98,736円（税込）",
+    "count": 12,
+    "minutes": 60,
+    "price": 98736
+   },
+   {
+    "label": "Special 12回コース/月（80分/回）123,420円（税込）",
+    "count": 12,
+    "minutes": 80,
+    "price": 123420
+   },
+   {
+    "label": "Quick 8回コース/月（40分/回）51,691円（税込）",
+    "count": 8,
+    "minutes": 40,
+    "price": 51691
+   },
+   {
+    "label": "Muscle 8回コース/月（60分/回）69,696円（税込）",
+    "count": 8,
+    "minutes": 60,
+    "price": 69696
+   },
+   {
+    "label": "Special 8回コース/月（80分/回）87,120円（税込）",
+    "count": 8,
+    "minutes": 80,
+    "price": 87120
+   },
+   {
+    "label": "Quick 4回コース/月（40分/回）27,355円（税込）",
+    "count": 4,
+    "minutes": 40,
+    "price": 27355
+   },
+   {
+    "label": "Muscle 4回コース/月（60分/回）36,784円（税込）",
+    "count": 4,
+    "minutes": 60,
+    "price": 36784
+   },
+   {
+    "label": "Special 4回コース/月（80分/回）45,980円（税込）",
+    "count": 4,
+    "minutes": 80,
+    "price": 45980
+   },
+   {
+    "label": "Quick 2回コース/月（40分/回）14,520円（税込）",
+    "count": 2,
+    "minutes": 40,
+    "price": 14520
+   },
+   {
+    "label": "Muscle 2回コース/月（60分/回）19,360円（税込）",
+    "count": 2,
+    "minutes": 60,
+    "price": 19360
+   },
+   {
+    "label": "Special 2回コース/月（80分/回）24,200円（税込）",
+    "count": 2,
+    "minutes": 80,
+    "price": 24200
+   }
+  ],
+  "fee": {
+   "text": "入会金¥50,000（税込¥55,000）。毎月5名様迄入会金30,000円OFFキャンペーン実施中（料金ページ）。トップの料金欄は「入会金30,000円 ※体験当日入会で無料」",
+   "prices": [
+    55000,
+    25000,
+    0
+   ],
+   "memo": "公式の中で表記が2つある（料金ページ：税込55,000円・30,000円OFF／トップ：30,000円・体験当日入会で無料）"
+  },
+  "trial": {
+   "text": "体験レッスン5,000円（税込）。入会時に5,000円キャッシュバック（実質無料）",
+   "prices": [
+    5000,
+    0
+   ],
+   "src": "https://globalfitness.co.jp/tokyo/ginza/"
+  },
+  "trial_src": "https://globalfitness.co.jp/tokyo/ginza/",
+  "payment": {
+   "text": "現金・銀行振込・クレジットカード。一括／分割払い対応",
+   "kinds": [
+    "現金",
+    "銀行振込",
+    "クレジットカード",
+    "分割・ローン"
+   ]
+  },
+  "payment_src": "https://globalfitness.co.jp/counseling/",
+  "rental": {
+   "text": "レンタルウェア、バスタオル、ハンドタオル、シャワールーム、アメニティは料金に含まれる（シューズの記載なし）",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "無料"
+   }
+  },
+  "campaign": {
+   "text": "毎月5名様迄入会金30,000円OFF／銀座店限定 体験5,000円を入会時に全額キャッシュバック（創業5周年キャンペーン）",
+   "src": "https://globalfitness.co.jp/tokyo/ginza/",
+   "until": null
+  }
+ },
+ "stores": {
+  "/gyms/globalfitness/ginza": {
+   "src": "https://globalfitness.co.jp/tokyo/ginza/",
+   "name": "グローバルフィットネス銀座店",
+   "address": "東京都中央区銀座3-11-19",
+   "access": "銀座駅／銀座1丁目駅／有楽町駅",
+   "hours": "10:00〜23:00（年中無休）",
+   "closed": "年中無休",
+   "access_memo": "公式の最寄駅欄は駅名のみ（徒歩分数の記載なし）",
+   "address_memo": "公式の銀座店ページの住所は銀座3-11-19。当サイトの銀座1-15-13 VORT銀座RESIDENCE 303 は公式サイト（店舗案内・会社概要・料金ページ）に見当たらない。会社概要の略歴に「2020年 銀座2号店を中央区銀座に2店舗目オープン」とあるが住所の記載なし",
+   "hours_memo": "会社概要の営業時間は「7：00～24：00（最終セッション22：30～）」。銀座店ページは10:00〜23:00（年中無休）"
+  },
+  "/gyms/globalfitness/shibuya": {
+   "status": "closed",
+   "src": "https://globalfitness.co.jp/tokyo/ginza/",
+   "evidence": "公式の店舗案内：グローバルフィットネス銀座店（メニューの店舗案内・フッターとも銀座店のみ）",
+   "memo": "公式サイトの店舗案内に渋谷店が無い（2026-12-25確認）。松濤1-28-6 VORT渋谷松濤RESIDENCE 201 は会社概要の所在地・個人情報の問い合わせ先として載るのみで、店舗としての案内（営業時間・アクセス）は無い。サイトのタイトルには「銀座・渋谷松濤のプライベートジム」とある。閉店の告知は保存したページに無い"
+  }
+ }
+}

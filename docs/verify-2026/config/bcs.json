@@ -5,7 +5,8 @@
   "/gyms/bcs/hakata": "https://bcs-gym.com/"
  },
  "extra": [
-  "https://bcs-gym.com/system/"
+  "https://bcs-gym.com/system/",
+  "https://bcs-gym.com/qa/"
  ],
  "list_url": "https://bcs-gym.com/",
  "skip_unmatched": true,

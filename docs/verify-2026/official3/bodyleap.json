@@ -1,0 +1,12 @@
+{
+ "brand": "bodyleap",
+ "list_url": "https://www.body-leap.com/",
+ "common": {},
+ "stores": {
+  "/gyms/bodyleap/okazaki": {
+   "status": "nostore",
+   "src": "https://www.body-leap.com/",
+   "memo": "公式サイト body-leap.com（検索で特定・岡崎市緑丘2丁目8-6の Body Leap）は curl で HTTP 403（Cloudflare等のボット確認画面「Checking Your Request」）。値は転記していない（2026-12-25）"
+  }
+ }
+}

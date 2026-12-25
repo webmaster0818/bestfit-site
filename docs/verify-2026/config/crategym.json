@@ -1,0 +1,14 @@
+{
+ "brand": "crategym",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/crategym/hakata": "https://millgym.jp/"
+ },
+ "extra": [
+  "https://millgym.jp/course",
+  "https://millgym.jp/concept"
+ ],
+ "list_url": "https://millgym.jp/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。公式サイトは店名・住所の一致で特定"
+}

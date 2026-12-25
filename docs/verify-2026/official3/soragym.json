@@ -1,0 +1,75 @@
+{
+ "brand": "soragym",
+ "list_url": "https://soragym.com/",
+ "common": {},
+ "stores": {
+  "/gyms/soragym/todoroki": {
+   "src": "https://soragym.com/todoroki/",
+   "name": "SORAGYM 等々力店",
+   "address": null,
+   "access": "",
+   "hours": null,
+   "closed": null,
+   "address_memo": "公式ページの画面の文字に住所の記載なし（ACCESS欄は店名と Google マップの埋め込みのみ）",
+   "price_src": "https://soragym.com/todoroki/",
+   "plans": [
+    {
+     "label": "トータルビューティーボディメイクコース（60分）2ヶ月/16回 ¥176,000（税込）",
+     "count": 16,
+     "minutes": 60,
+     "price": 176000
+    }
+   ],
+   "fee": {
+    "text": "入会金 ¥55,000（税込）",
+    "prices": [
+     55000
+    ]
+   },
+   "trial": null,
+   "trial_memo": "公式に体験料金の記載なし（お問い合わせフォームに「カウンセリング希望日時」の欄のみ）",
+   "payment": null,
+   "rental": {
+    "text": "ウェア・タオル・お水も無料（シューズの記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料"
+    }
+   }
+  },
+  "/gyms/soragym/chitosekarasuyama": {
+   "src": "https://soragym.com/",
+   "name": "SORAGYM 千歳烏山店",
+   "address": null,
+   "access": "",
+   "hours": null,
+   "closed": null,
+   "address_memo": "公式ページの画面の文字に住所の記載なし（ACCESS欄は店名と Google マップの埋め込みのみ）",
+   "price_src": "https://soragym.com/",
+   "plans": [
+    {
+     "label": "トータルビューティーボディメイクコース（60分）2ヶ月/16回 ¥176,000（税込）",
+     "count": 16,
+     "minutes": 60,
+     "price": 176000
+    }
+   ],
+   "fee": {
+    "text": "入会金 ¥55,000（税込）",
+    "prices": [
+     55000
+    ]
+   },
+   "trial": null,
+   "trial_memo": "公式に体験料金の記載なし（お問い合わせフォームに「カウンセリング希望日時」の欄のみ）",
+   "payment": null,
+   "rental": {
+    "text": "ウェア・タオル・お水も無料（シューズの記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "タオル": "無料"
+    }
+   }
+  }
+ }
+}

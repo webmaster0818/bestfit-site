@@ -1,0 +1,67 @@
+{
+ "brand": "aokijyuku",
+ "list_url": "https://aokijyuku.net/access",
+ "common": {
+  "price_src": "https://aokijyuku.net/program",
+  "plans": [
+   {
+    "label": "50分コース 4回券 33,000円（税込・期間無期限）",
+    "count": 4,
+    "minutes": 50,
+    "price": 33000
+   },
+   {
+    "label": "50分コース 8回券 59,400円（税込・期間無期限）",
+    "count": 8,
+    "minutes": 50,
+    "price": 59400
+   },
+   {
+    "label": "50分コース 16回券 106,900円（税込・期間無期限）",
+    "count": 16,
+    "minutes": 50,
+    "price": 106900
+   },
+   {
+    "label": "30分コース 4回券 16,500円（税込・期間無期限）",
+    "count": 4,
+    "minutes": 30,
+    "price": 16500
+   },
+   {
+    "label": "30分コース 8回券 31,000円（税込・期間無期限）",
+    "count": 8,
+    "minutes": 30,
+    "price": 31000
+   },
+   {
+    "label": "30分コース 16回券 59,500円（税込・期間無期限）",
+    "count": 16,
+    "minutes": 30,
+    "price": 59500
+   }
+  ],
+  "fee": {
+   "text": "入会金5,500円(税込)",
+   "prices": [
+    5500
+   ]
+  },
+  "trial": null,
+  "trial_src": "https://aokijyuku.net/program",
+  "trial_memo": "体験トレーニングの記載なし（無料カウンセリングのみ）",
+  "payment": null,
+  "payment_src": "https://aokijyuku.net/program",
+  "rental": null
+ },
+ "stores": {
+  "/gyms/aokijyuku/nagoya": {
+   "src": "https://aokijyuku.net/access",
+   "name": "AOKI JYUKU名古屋店",
+   "address": "愛知県名古屋市中村区中村町8丁目15番地 ファミーユA棟",
+   "access": "地下鉄東山線「中村公園駅」徒歩4分",
+   "hours": "8:00〜22:00",
+   "closed": "日曜日、お盆、正月"
+  }
+ }
+}

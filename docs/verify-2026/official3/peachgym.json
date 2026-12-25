@@ -1,0 +1,138 @@
+{
+ "brand": "peachgym",
+ "list_url": "https://peach-gym.com/stores/",
+ "common": {},
+ "stores": {
+  "/gyms/peachgym/akihabara": {
+   "src": "https://peach-gym.com/stores/akihabara-kanda/",
+   "name": "ピーチジム秋葉原・神田店",
+   "address": "東京都千代田区神田須田町1-18-31 Bekka須田町702",
+   "access": "東京メトロ銀座線 神田駅 6番出口から徒歩約1分／JR線 神田駅から徒歩5分／東京メトロ日比谷線 秋葉原駅 徒歩5分／JR線 秋葉原駅 徒歩5分",
+   "hours": "08:00 – 22:00",
+   "closed": "月曜日",
+   "price_src": "https://peach-gym.com/stores/akihabara-kanda/",
+   "plans": [
+    {
+     "label": "月額プラン 2回コース(月2のペース) 27,500円（税込）",
+     "count": 2,
+     "minutes": null,
+     "price": 27500
+    },
+    {
+     "label": "月額プラン 4回コース(週1のペース) 55,000円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 55000
+    },
+    {
+     "label": "月額プラン 8回コース(週2のペース) 88,000円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 88000
+    },
+    {
+     "label": "回数券コース 8回 105,600円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 105600
+    },
+    {
+     "label": "回数券コース 16回 176,000円（税込）",
+     "count": 16,
+     "minutes": null,
+     "price": 176000
+    },
+    {
+     "label": "回数券コース 24回 237,600円（税込）",
+     "count": 24,
+     "minutes": null,
+     "price": 237600
+    },
+    {
+     "label": "回数券コース 32回 288,000円（税込）",
+     "count": 32,
+     "minutes": null,
+     "price": 288000
+    },
+    {
+     "label": "回数券コース 40回 328,000円（税込）",
+     "count": 40,
+     "minutes": null,
+     "price": 328000
+    },
+    {
+     "label": "食事指導コース 16回/2ヶ月 272,580円（税込）",
+     "count": 16,
+     "minutes": null,
+     "price": 272580
+    },
+    {
+     "label": "食事指導コース 24回/3ヶ月 396,660円（税込）",
+     "count": 24,
+     "minutes": null,
+     "price": 396660
+    },
+    {
+     "label": "食事指導コース 36回/3ヶ月 558,690円（税込）",
+     "count": 36,
+     "minutes": null,
+     "price": 558690
+    },
+    {
+     "label": "食事指導コース 48回/6ヶ月 705,540円（税込）",
+     "count": 48,
+     "minutes": null,
+     "price": 705540
+    },
+    {
+     "label": "食事指導コース 72回/6ヶ月 999,240円（税込）",
+     "count": 72,
+     "minutes": null,
+     "price": 999240
+    }
+   ],
+   "fee": {
+    "text": "入会金 ¥30,000（税込:￥33,000）→今だけ限定¥0（体験プラン後に即入会で無料）",
+    "prices": [
+     33000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験レッスン（1回のみ）1回(55分) ¥5,000（税込:¥5,500）",
+    "prices": [
+     5500
+    ],
+    "src": "https://peach-gym.com/stores/akihabara-kanda/"
+   },
+   "payment": {
+    "text": "現金、クレカ（VISA、American Express、JCB、Master cards、Diners club）、振込、割賦決済",
+    "kinds": [
+     "現金",
+     "クレジットカード",
+     "銀行振込",
+     "分割・ローン"
+    ]
+   },
+   "rental": {
+    "text": "トレーニングに必要なアイテムは全て無料レンタル（半袖ウェア・レギンス・インナーブラ・靴下・トレーニングシューズ・レンタルタオル）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    }
+   },
+   "campaign": {
+    "text": "入会金 今だけ限定 ¥30,000（税込:￥33,000）→¥0",
+    "src": "https://peach-gym.com/stores/akihabara-kanda/",
+    "until": null
+   }
+  },
+  "/gyms/peachgym/azabujuban": {
+   "status": "closed",
+   "src": "https://peach-gym.com/stores/",
+   "evidence": "公式の店舗一覧：ピーチジム秋葉原・神田店",
+   "memo": "公式の店舗一覧（/stores/）に麻布十番店が無い（2026-12-25確認）。旧店舗ページ https://peach-gym.com/stores/azabujuban/ は https://the-personal-gym.com/studio/azabujuban-annex/ へ301転送され、転送先は別ブランド「THE PERSONAL GYM 麻布十番店ANNEX」（住所は当サイトと同じ 港区麻布十番3-2-7 リゾーム麻布十番201）。peach-gym.com/azabu-juban-gym/ は周辺ジムの紹介記事"
+  }
+ }
+}

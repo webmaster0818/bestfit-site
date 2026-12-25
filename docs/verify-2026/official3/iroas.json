@@ -1,0 +1,53 @@
+{
+ "brand": "iroas",
+ "list_url": "https://iroas-gym.com/shop/",
+ "common": {
+  "price_src": "https://iroas-gym.com/price/",
+  "plans": [],
+  "plans_unlisted": "公式の料金ページ（/price/）・店舗ページの料金プランは画像（cp_menu.jpg）のみで、画面の文字に金額の記載なし",
+  "fee": null,
+  "trial": {
+   "text": "無料体験（公式の申込案内「無料体験お申込み」）",
+   "prices": [
+    0
+   ],
+   "src": "https://iroas-gym.com/price/"
+  },
+  "payment": {
+   "text": "【1】クレジット／お振込の２つの中から一括もしくは分割で承っております。※分割払いについては当社の決済端末にて対応可能です。【2】店頭でのお支払いの場合は、VISA・JCB・AMEX・Master・Diners・DISCOVER・デビットカードがご利用いただけます。一括もしくは分割で承っております。【3】お振込の場合は、初回セッションまでに当社指定の口座にお振込をお願いしております。",
+   "kinds": [
+    "クレジットカード",
+    "銀行振込",
+    "デビットカード",
+    "分割・ローン"
+   ]
+  },
+  "rental": {
+   "text": "ウェア、シューズ、靴下、お飲み物はすべて無料でご提供（店舗ページのよくある質問）",
+   "items": {
+    "ウェア": "無料",
+    "シューズ": "無料"
+   }
+  }
+ },
+ "stores": {
+  "/gyms/iroas/ayase": {
+   "src": "https://iroas-gym.com/shop/ayase/",
+   "name": "イロアススタジオ綾瀬店",
+   "address": "東京都足立区綾瀬3-21-13 クラウド綾瀬502",
+   "hours": "平日9:30〜21:00 / 土日9:30〜19:30",
+   "closed": "月曜日",
+   "access": "JR常磐線・東京メトロ千代田線 綾瀬駅から徒歩2分",
+   "payment_store_text": "VISA・JCB・AMEX・Master・Diners・DISCOVER・デビットカード"
+  },
+  "/gyms/iroas/morishita": {
+   "src": "https://iroas-gym.com/shop/morishita-kiyosumishirakawa/",
+   "name": "イロアススタジオ森下・清澄白河店",
+   "address": "東京都江東区森下1-5-10 篠宮ビル 602号室",
+   "hours": "平日9:30〜22:30 / 土日9:00〜20:00",
+   "closed": "月曜日",
+   "access": "大江戸線・新宿線　森下駅から徒歩2分／大江戸線・半蔵門線　清澄白河駅から徒歩4分",
+   "payment_store_text": "VISA・JCB・AMEX・Master・Diners・DISCOVER・デビットカード"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "brand": "breaks",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/breaks/nakameguro": "https://breaks.fit/store-information/access/"
+ },
+ "extra": [
+  "https://breaks.fit/",
+  "https://breaks.fit/trainingcourse-price/",
+  "https://breaks.fit/store-information/",
+  "https://breaks.fit/store-information/facility/",
+  "https://breaks.fit/terms/"
+ ],
+ "list_url": "https://breaks.fit/store-information/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。公式サイトは店名・住所の一致で特定（検索で特定）"
+}

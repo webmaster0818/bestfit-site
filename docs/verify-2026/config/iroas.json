@@ -3,10 +3,11 @@
  "kubun": "③その他",
  "stores": {
   "/gyms/iroas/ayase": "https://iroas-gym.com/shop/ayase/",
-  "/gyms/iroas/morishita": "https://iroas-gym.com/shop/"
+  "/gyms/iroas/morishita": "https://iroas-gym.com/shop/morishita-kiyosumishirakawa/"
  },
  "extra": [
-  "https://iroas-gym.com/price/"
+  "https://iroas-gym.com/price/",
+  "https://iroas-gym.com/shop/"
  ],
  "list_url": "https://iroas-gym.com/",
  "skip_unmatched": true,

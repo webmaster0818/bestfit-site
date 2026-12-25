@@ -1,0 +1,2 @@
+﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
+/gyms/blc/nogizaka,六本木店,店舗の特定,東京都港区赤坂9丁目6-30 乃木坂プレース401,,照合できない,,https://blc-personalgym.jp/,,"公式サイト blc-personalgym.jp（ClassPass掲載の公式URL・住所 赤坂9-6-30 乃木坂プレース401）は fetch_pages.sh（curl, UA Mozilla/5.0）で HTTP 403。robots.txt も403で読めない。値は転記していない（2026-12-25）",

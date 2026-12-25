@@ -1,0 +1,12 @@
+{
+ "brand": "rdcgym",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/rdcgym/meguro": "",
+  "/gyms/rdcgym/kanda": ""
+ },
+ "extra": [],
+ "list_url": "",
+ "note": "2026-12-25：公式サイトを特定できない（店名＋住所が当サイトと一致する公式サイトなし）。Web検索（「RDC GYM」目黒・神田小川町・OUTDOOR PLAZA・低酸素）で公式サイトが見つからない（地域情報サイト・紹介記事のみ）。候補ドメイン（rdc-gym.com 等）も該当なし",
+ "nostore": true
+}

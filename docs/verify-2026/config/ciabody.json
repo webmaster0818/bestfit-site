@@ -1,0 +1,11 @@
+{
+ "brand": "ciabody",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/ciabody/gihu": "https://cia-body.com/"
+ },
+ "extra": [],
+ "list_url": "https://cia-body.com/",
+ "skip_unmatched": true,
+ "note": "公式サイトは検索で特定（2026-12-25）。比較サイトに載る公式URL cia-body.com が DNS で解決できない（NXDOMAIN・2026-12-25）。ほかに公式サイトを特定できず。閉店か移転かは判断できない"
+}

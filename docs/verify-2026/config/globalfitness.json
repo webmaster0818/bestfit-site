@@ -5,7 +5,11 @@
   "/gyms/globalfitness/shibuya": "https://globalfitness.co.jp/",
   "/gyms/globalfitness/ginza": "https://globalfitness.co.jp/tokyo/ginza/"
  },
- "extra": [],
+ "extra": [
+  "https://globalfitness.co.jp/counseling/",
+  "https://globalfitness.co.jp/company/",
+  "https://globalfitness.co.jp/about/"
+ ],
  "list_url": "ekitan official link; title 銀座・渋谷松濤のプライベートジム",
  "skip_unmatched": true,
  "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",

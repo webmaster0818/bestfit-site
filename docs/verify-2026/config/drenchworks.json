@@ -1,0 +1,13 @@
+{
+ "brand": "drenchworks",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/drenchworks/sapporo": "https://customworks.jp/"
+ },
+ "extra": [
+  "https://customworks.jp/price/"
+ ],
+ "list_url": "https://customworks.jp/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。公式サイトは店名・住所の一致で特定（検索で特定）"
+}

@@ -1,0 +1,12 @@
+{
+ "brand": "allstargym",
+ "list_url": "https://nexus-gym.com/",
+ "common": {},
+ "stores": {
+  "/gyms/allstargym/tenjin": {
+   "status": "nostore",
+   "src": "https://nexus-gym.com/",
+   "memo": "公式サイトを特定できない（2026-12-25）。config の候補 nexus-gym.com（NEXUS）のトップには「天神南店代表トレーナー」の画像説明があるだけで、店名「天神南店」・住所「渡辺通5-24-37 天神JOEビル503」の画面表示なし。検索でも ALL STAR GYM／当サイトの住所に一致する公式ページは見つからず。名称と住所の一致を確認できないため照合しない"
+  }
+ }
+}

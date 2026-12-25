@@ -1,0 +1,129 @@
+{
+ "brand": "lim",
+ "list_url": "https://lim-gym.jp/studio/",
+ "common": {
+  "price_src": "https://lim-gym.jp/shinsaibasi/",
+  "plans": [
+   {
+    "label": "都度払い 1回 ¥10,000（税込）",
+    "count": 1,
+    "minutes": null,
+    "price": 10000
+   },
+   {
+    "label": "4回 ¥30,000（税込）",
+    "count": 4,
+    "minutes": null,
+    "price": 30000
+   },
+   {
+    "label": "6回 ¥45,000（税込）",
+    "count": 6,
+    "minutes": null,
+    "price": 45000
+   },
+   {
+    "label": "8回 ¥60,000（税込）",
+    "count": 8,
+    "minutes": null,
+    "price": 60000
+   },
+   {
+    "label": "24回 ¥168,000（税込）",
+    "count": 24,
+    "minutes": null,
+    "price": 168000
+   },
+   {
+    "label": "32回 ¥208,000（税込）",
+    "count": 32,
+    "minutes": null,
+    "price": 208000
+   },
+   {
+    "label": "40回 ¥240,000（税込）",
+    "count": 40,
+    "minutes": null,
+    "price": 240000
+   },
+   {
+    "label": "48回 ¥264,000（税込）",
+    "count": 48,
+    "minutes": null,
+    "price": 264000
+   },
+   {
+    "label": "16回 ¥120,000（税込・継続利用時の価格）",
+    "count": 16,
+    "minutes": null,
+    "price": 120000,
+    "memo": "公式の料金表の16回は「初回限定」行で通常¥120,000→¥99,800。継続利用は税込120,000円"
+   },
+   {
+    "label": "16回 初回限定キャンペーン ¥99,800（税込・通常¥120,000）",
+    "count": 16,
+    "minutes": null,
+    "price": 99800,
+    "memo": "初回限定。継続利用は税込120,000円"
+   },
+   {
+    "label": "平日限定 DAYプラン 月額24,800円（税込）月4回・1回60分（平日11:00〜15:00限定）",
+    "count": 4,
+    "minutes": 60,
+    "price": 24800,
+    "name_re": "DAY",
+    "memo": "平日11:00〜15:00限定の月額プラン（当サイトの「アフターALLプラン」と同額だが名称・時間帯の条件が違うため対応づけない）"
+   }
+  ],
+  "fee": null,
+  "trial": {
+   "text": "無料体験（カウンセリング・姿勢/可動域チェック・体験セッション）",
+   "prices": [
+    0
+   ],
+   "src": "https://lim-gym.jp/shinsaibasi/"
+  },
+  "trial_src": "https://lim-gym.jp/shinsaibasi/",
+  "payment": {
+   "text": "クレジットカード決済、銀行振込（特定商取引法に基づく表記）。店舗ページのFAQは「カウンセリングの際に、ご利用いただけるお支払い方法をあわせてご案内いたします。」",
+   "kinds": [
+    "クレジットカード",
+    "銀行振込"
+   ],
+   "src": "https://lim-gym.jp/terms/"
+  },
+  "payment_src": "https://lim-gym.jp/terms/",
+  "rental": null,
+  "rental_src": "https://lim-gym.jp/shinsaibasi/",
+  "campaign": {
+   "text": "初回限定キャンペーン 16回セッション 通常120,000円→99,800円（税込）",
+   "src": "https://lim-gym.jp/shinsaibasi/",
+   "until": null
+  }
+ },
+ "stores": {
+  "/gyms/lim/ebisu": {
+   "status": "closed",
+   "src": "https://lim-gym.jp/studio/",
+   "evidence": "公式の店舗一覧：心斎橋店",
+   "memo": "公式の店舗一覧（/studio/）は心斎橋店1店のみ（全ページ共通メニューも「心斎橋本店」のみ）。当サイトの恵比寿店（恵比寿4-11-8）は公式の保存ページのどこにも無い（閉店の告知も見当たらない。2026-12-25確認）"
+  },
+  "/gyms/lim/shinsaibashi": {
+   "src": "https://lim-gym.jp/shinsaibasi/",
+   "name": "心斎橋店",
+   "address": "大阪府大阪市中央区西心斎橋2-8-10 MU西心斎橋 5階",
+   "hours": "11:00〜15:00 / 17:00〜22:00",
+   "closed": "日曜日",
+   "access": "御堂筋線 心斎橋駅 徒歩5分／御堂筋線 なんば駅 徒歩4分／四つ橋線 四ツ橋駅 徒歩6分",
+   "name_memo": "公式の店舗一覧・店舗ページは「心斎橋店」、全ページ共通メニューは「心斎橋本店」。店舗ページ（/shinsaibasi/）は THE SCULPT GYM 男性向けLP（/lp/the-sculpt-gym/）へ転送され、サイト全体の表記も THE SCULPT GYM（運営は株式会社LIMのまま）",
+   "plans_memo": "料金は店舗ページ（男性向けLP）の文字の料金表。女性向けLPの料金表は画像のみで書き写していない",
+   "rental_memo": "レンタルの記載なし（「手ぶらでOK」「ウェアやシューズを持っていく必要はありません」のみ）"
+  },
+  "/gyms/lim/umeda": {
+   "status": "closed",
+   "src": "https://lim-gym.jp/studio/",
+   "evidence": "公式の店舗一覧：心斎橋店",
+   "memo": "公式の店舗一覧（/studio/）は心斎橋店1店のみ（全ページ共通メニューも「心斎橋本店」のみ）。当サイトの大阪梅田店（西天満4-15-18）は公式の保存ページのどこにも無い（閉店の告知も見当たらない。2026-12-25確認）"
+  }
+ }
+}

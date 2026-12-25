@@ -1,0 +1,19 @@
+{
+ "brand": "bodience",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/bodience/aoba": "https://www.bodience.com/store/",
+  "/gyms/bodience/yokohama": "https://www.bodience.com/store/",
+  "/gyms/bodience/tamapura": "https://www.bodience.com/store/"
+ },
+ "extra": [
+  "https://www.bodience.com/",
+  "https://www.bodience.com/course/",
+  "https://www.bodience.com/faq/",
+  "https://www.bodience.com/about/",
+  "https://www.bodience.com/rule"
+ ],
+ "list_url": "https://www.bodience.com/store/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。公式サイトはWeb検索・ドメイン確認で特定し、掲載住所と一致を確認"
+}

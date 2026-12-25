@@ -1,0 +1,19 @@
+{
+ "brand": "leading",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/leading/oizumigakuen": "https://leading-tbc.com/location/oizumigakuen/",
+  "/gyms/leading/shakuzii": "https://leading-tbc.com/location/shakujiikouen/",
+  "/gyms/leading/nerima": null
+ },
+ "extra": [
+  "https://leading-tbc.com/",
+  "https://leading-tbc.com/location/",
+  "https://leading-tbc.com/menu/",
+  "https://leading-tbc.com/faq/",
+  "https://leading-tbc.com/company/"
+ ],
+ "list_url": "https://leading-tbc.com/location/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。公式サイトはWeb検索・ドメイン確認で特定し、掲載住所と一致を確認"
+}

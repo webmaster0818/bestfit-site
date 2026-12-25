@@ -2,11 +2,14 @@
  "brand": "3beauty",
  "kubun": "③その他",
  "stores": {
-  "/gyms/3beauty/ueno": "https://3beauty-gym.com/info/topics/3148/"
+  "/gyms/3beauty/ueno": "https://3beauty-gym.com/studio/"
  },
  "extra": [
   "https://3beauty-gym.com/plan",
-  "https://3beauty-gym.com/plan/"
+  "https://3beauty-gym.com/plan/",
+  "https://3beauty-gym.com/faq/",
+  "https://3beauty-gym.com/",
+  "https://3beauty-gym.com/special/"
  ],
  "list_url": "https://3beauty-gym.com/",
  "skip_unmatched": true,

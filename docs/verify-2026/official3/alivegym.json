@@ -1,0 +1,12 @@
+{
+ "brand": "alivegym",
+ "list_url": "https://alive-gym.com/",
+ "common": {},
+ "stores": {
+  "/gyms/alivegym/sannomiya": {
+   "status": "nostore",
+   "src": "https://alive-gym.com/",
+   "memo": "公式サイトを確定できない（2026-12-25）。候補の alive-gym.com（ALIVE GYM 24H・三宮の24時間ジム）の所在地は「神戸市中央区磯上通 5-1-20 IPSX NORTH 201」で、当サイトの「御幸通6-1-31 5F」と違う。移転・別店舗の別は公式に記載がなく判断しない。ポータルには「栄町通1-1-24」とする掲載もある"
+  }
+ }
+}

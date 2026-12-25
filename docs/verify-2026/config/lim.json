@@ -1,0 +1,21 @@
+{
+ "brand": "lim",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/lim/shinsaibashi": "https://lim-gym.jp/shinsaibasi/",
+  "/gyms/lim/ebisu": null,
+  "/gyms/lim/umeda": null
+ },
+ "extra": [
+  "https://lim-gym.jp/",
+  "https://lim-gym.jp/studio/",
+  "https://lim-gym.jp/system/",
+  "https://lim-gym.jp/faq/",
+  "https://lim-gym.jp/terms/",
+  "https://lim-gym.jp/lp/the-sculpt-gym-woman/",
+  "https://lim-gym.jp/lp/the-sculpt-gym/"
+ ],
+ "list_url": "https://lim-gym.jp/studio/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。公式サイトはWeb検索・ドメイン確認で特定し、掲載住所と一致を確認"
+}

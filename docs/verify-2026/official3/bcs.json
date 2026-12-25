@@ -1,0 +1,91 @@
+{
+ "brand": "bcs",
+ "list_url": "https://bcs-gym.com/",
+ "common": {
+  "price_src": "https://bcs-gym.com/system/",
+  "plans": [
+   {
+    "label": "スタンダードコース 全24回 198,000円（税込）（週2回・3ヶ月目安）",
+    "count": 24,
+    "minutes": null,
+    "price": 198000
+   },
+   {
+    "label": "ライトコース 全12回 128,000円（税込）（週1回）",
+    "count": 12,
+    "minutes": null,
+    "price": 128000
+   },
+   {
+    "label": "ボディメイクプラン（食事指導なしの回数券） 1回 8,000円（税込か税別かの表記なし）",
+    "count": 1,
+    "minutes": null,
+    "price": 8000,
+    "memo": "税込・税別の表記なし"
+   },
+   {
+    "label": "ボディメイクプラン（食事指導なしの回数券） 4回 30,000円（税込か税別かの表記なし）",
+    "count": 4,
+    "minutes": null,
+    "price": 30000,
+    "memo": "税込・税別の表記なし"
+   },
+   {
+    "label": "ボディメイクプラン（食事指導なしの回数券） 8回 56,000円（税込か税別かの表記なし）",
+    "count": 8,
+    "minutes": null,
+    "price": 56000,
+    "memo": "税込・税別の表記なし"
+   },
+   {
+    "label": "ボディメイクプラン（食事指導なしの回数券） 12回 78,000円（税込か税別かの表記なし）",
+    "count": 12,
+    "minutes": null,
+    "price": 78000,
+    "memo": "税込・税別の表記なし"
+   },
+   {
+    "label": "ボディメイクプラン（食事指導なしの回数券） 16回 96,000円（税込か税別かの表記なし）",
+    "count": 16,
+    "minutes": null,
+    "price": 96000,
+    "memo": "税込・税別の表記なし"
+   }
+  ],
+  "plans_memo": "1回あたりの時間の記載なし。オンラインダイエットプラン（来店なし・1ヶ月18,900円）は除外",
+  "fee": {
+   "text": "入会金25,000円(税込)（スタンダード・ライトコース）",
+   "prices": [
+    25000
+   ]
+  },
+  "trial": {
+   "text": "無料体験&カウンセリング",
+   "prices": [
+    0
+   ],
+   "src": "https://bcs-gym.com/"
+  },
+  "trial_src": "https://bcs-gym.com/",
+  "payment": null,
+  "payment_src": "https://bcs-gym.com/system/",
+  "payment_memo": "「上記ブランドの決済を受け付けております」とあるがブランドは画像のみ。「分割のお支払も出来ます」はオンラインダイエットプランの欄",
+  "rental": {
+   "text": "運動出来る服装、タオル、ドリンクをお持ちください（室内シューズは任意）。レンタルの記載なし",
+   "items": {},
+   "src": "https://bcs-gym.com/qa/"
+  }
+ },
+ "stores": {
+  "/gyms/bcs/hakata": {
+   "src": "https://bcs-gym.com/",
+   "name": null,
+   "name_memo": "公式は1店舗のみで店名（博多店）の表記なし。屋号は「福岡博多のパーソナルトレーニングジム「BCS(ビークス)」」",
+   "address": "福岡県福岡市博多区博多駅南2-10-6 パークサイドコーポ1階",
+   "access": "",
+   "access_memo": "最寄駅・徒歩分数の記載なし",
+   "hours": "全曜日：10時～23時",
+   "closed": "不定休のため、ご確認ください。"
+  }
+ }
+}

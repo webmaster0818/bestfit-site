@@ -5,7 +5,8 @@
   "/gyms/adjust/sakuragicho": "https://adjust-gym.com/access/"
  },
  "extra": [
-  "https://adjust-gym.com/price/"
+  "https://adjust-gym.com/price/",
+  "https://adjust-gym.com/"
  ],
  "list_url": "https://adjust-gym.com/",
  "skip_unmatched": true,

@@ -6,7 +6,9 @@
   "/gyms/lifeby53/nozuta": "https://lifeby53.com/access/"
  },
  "extra": [
-  "https://lifeby53.com/price/"
+  "https://lifeby53.com/price/",
+  "https://lifeby53.com/",
+  "https://lifeby53.com/trial/"
  ],
  "list_url": "https://lifeby53.com/",
  "skip_unmatched": true,

@@ -2,15 +2,18 @@
  "brand": "luxgym",
  "kubun": "③その他",
  "stores": {
-  "/gyms/luxgym/mita": "https://luxgym-tokyo.com/",
-  "/gyms/luxgym/akasaka": "https://luxgym-tokyo.com/commerce/"
+  "/gyms/luxgym/mita": "https://luxgym-mita.com/",
+  "/gyms/luxgym/akasaka": "https://luxgym-tokyo.com/"
  },
  "extra": [
-  "https://luxgym-tokyo.com/course/"
+  "https://luxgym-tokyo.com/course/",
+  "https://luxgym-tokyo.com/commerce/",
+  "https://luxgym-mita.com/price/",
+  "https://luxgym-mita.com/commerce/"
  ],
  "list_url": "https://luxgym-tokyo.com/",
  "skip_unmatched": true,
- "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし。2026-12-25：三田店は系列店リンクの luxgym-mita.com",
  "store_memo": {
   "/gyms/luxgym/mita": "。公式サイトの調査メモ：title LUX GYM 赤坂店; address 港区赤坂6-6-19 メゾンドヴィレ赤坂; 三田店 open notice"
  },

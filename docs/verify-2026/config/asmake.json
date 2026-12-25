@@ -6,7 +6,10 @@
  },
  "extra": [
   "https://asmake.jp/menu",
-  "https://asmake.jp/menu/"
+  "https://asmake.jp/menu/",
+  "https://asmake.jp/qanda/",
+  "https://asmake.jp/law/",
+  "https://asmake.jp/flow/"
  ],
  "list_url": "https://asmake.jp/",
  "skip_unmatched": true,

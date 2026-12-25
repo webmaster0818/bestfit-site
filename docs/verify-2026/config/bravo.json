@@ -1,0 +1,11 @@
+{
+ "brand": "bravo",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/bravo/hamamatsucho": "https://www.studio-bravo.jp/"
+ },
+ "extra": [],
+ "list_url": "https://www.studio-bravo.jp/",
+ "skip_unmatched": true,
+ "note": "公式サイトは検索で特定（2026-12-25）。公式サイト studio-bravo.jp（STUDIO BRAVO。検索結果では浜松町店＝芝1-9-6 マツラビル2F）は curl で接続エラー（HTTP/2 PROTOCOL_ERROR・HTTP/1.1でも応答なし）。値は転記していない（2026-12-25）"
+}

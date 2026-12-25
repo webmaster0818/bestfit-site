@@ -1,0 +1,96 @@
+{
+ "brand": "3cfitness",
+ "list_url": "https://3cfitness.com/",
+ "common": {
+  "price_src": "https://3cfitness.com/plan-price/",
+  "plans": [
+   {
+    "label": "月額プラン 月2回プラン 合計17,600円（税込・1回60分・1回あたり8,800円）",
+    "count": 2,
+    "minutes": 60,
+    "price": 17600
+   },
+   {
+    "label": "月額プラン 週1回プラン 合計29,700円（税込・1回60分・1回あたり7,425円）",
+    "count": null,
+    "minutes": 60,
+    "price": 29700,
+    "memo": "公式は「週1回／週2回」の月額プラン（月の回数の記載なし）"
+   },
+   {
+    "label": "月額プラン 週2回プラン 合計52,800円（税込・1回60分・1回あたり6,600円）",
+    "count": null,
+    "minutes": 60,
+    "price": 52800,
+    "memo": "公式は「週1回／週2回」の月額プラン（月の回数の記載なし）"
+   },
+   {
+    "label": "回数券プラン 4回券プラン 合計35,200円（税込・1回60分・1回あたり8,800円）",
+    "count": 4,
+    "minutes": 60,
+    "price": 35200
+   },
+   {
+    "label": "回数券プラン 8回券プラン 合計70,400円（税込・1回60分・1回あたり8,800円）",
+    "count": 8,
+    "minutes": 60,
+    "price": 70400
+   },
+   {
+    "label": "回数券プラン 12回券プラン 合計105,600円（税込・1回60分・1回あたり8,800円）",
+    "count": 12,
+    "minutes": 60,
+    "price": 105600
+   }
+  ],
+  "fee": {
+   "text": "入会金 期間限定で0円（通常33,000円（税込））",
+   "prices": [
+    33000,
+    0
+   ],
+   "memo": "比較表の記載。期限の記載なし"
+  },
+  "trial": {
+   "text": "体験トレーニング無料（期間限定で入会金無料、体験料無料キャンペーン）",
+   "prices": [
+    0
+   ],
+   "src": "https://3cfitness.com/studio/itabashi/",
+   "memo": "通常の体験料の記載なし"
+  },
+  "trial_src": "https://3cfitness.com/studio/itabashi/",
+  "payment": {
+   "text": "現金、各種クレジットカード（VISA、mastercard、JCB、AMERICAN EXPRESS、Diners Club、Union Pay（銀聯）、DISCOVER）、コード決済（iD、suica（交通系）、QUICPay、Edy、nanaco、waon）",
+   "kinds": [
+    "現金",
+    "クレジットカード",
+    "電子マネー"
+   ]
+  },
+  "rental": {
+   "text": "無料サービス：レンタルウエア・レンタルシューズ（タオルの記載なし）",
+   "items": {
+    "ウェア": "無料",
+    "シューズ": "無料"
+   }
+  },
+  "campaign": {
+   "text": "期間限定で入会金無料、体験料無料キャンペーン",
+   "src": "https://3cfitness.com/studio/itabashi/",
+   "until": null
+  }
+ },
+ "stores": {
+  "/gyms/3cfitness/itabashi": {
+   "src": "https://3cfitness.com/studio/itabashi/",
+   "name": "板橋店",
+   "address": "東京都北区滝野川5－40－2 クレドハイツ滝野川 1F",
+   "access": "都営三田線 新板橋駅 徒歩3分／JR埼京線 板橋駅 徒歩6分／都営三田線 西巣鴨駅 徒歩9分／東武東上線 下板橋駅 徒歩10分",
+   "hours": "9:00 ~ 22:00／10:00 ~ 22:00（月曜日のみ）",
+   "closed": null,
+   "hours_memo": "公式の中で食い違う：店舗ページは「9:00 ~ 22:00／10:00 ~ 22:00（月曜日のみ）」（月曜も営業）、料金ページ・店舗ページの比較表は「9:00~22:00 板橋店：月曜定休日」。定休日は決めずに空欄",
+   "hold": "公式の中で月曜の扱い（10:00~22:00営業／月曜定休日）が食い違う"
+  }
+ }
+}

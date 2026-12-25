@@ -5,7 +5,9 @@
   "/gyms/4fgym/yoga": "https://4fgym.com/access/"
  },
  "extra": [
-  "https://4fgym.com/plan/"
+  "https://4fgym.com/plan/",
+  "https://4fgym.com/faq/",
+  "https://4fgym.com/"
  ],
  "list_url": "https://4fgym.com/",
  "skip_unmatched": true,

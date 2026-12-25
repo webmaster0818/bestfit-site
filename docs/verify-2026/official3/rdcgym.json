@@ -1,0 +1,17 @@
+{
+ "brand": "rdcgym",
+ "list_url": "",
+ "common": {},
+ "stores": {
+  "/gyms/rdcgym/kanda": {
+   "status": "nostore",
+   "src": "",
+   "memo": "公式サイトを特定できない（推測で埋めない）。Web検索（「RDC GYM」目黒・神田小川町・OUTDOOR PLAZA・低酸素）で公式サイトが見つからない（地域情報サイト・紹介記事のみ）。候補ドメイン（rdc-gym.com 等）も該当なし"
+  },
+  "/gyms/rdcgym/meguro": {
+   "status": "nostore",
+   "src": "",
+   "memo": "公式サイトを特定できない（推測で埋めない）。Web検索（「RDC GYM」目黒・神田小川町・OUTDOOR PLAZA・低酸素）で公式サイトが見つからない（地域情報サイト・紹介記事のみ）。候補ドメイン（rdc-gym.com 等）も該当なし"
+  }
+ }
+}

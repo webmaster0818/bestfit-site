@@ -1,0 +1,23 @@
+{
+ "brand": "riot",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/riot/ichihara": "https://riot-private-training-studio.com/ichihara/access/",
+  "/gyms/riot/inage": "https://riot-private-training-studio.com/chiba/access/",
+  "/gyms/riot/kisarazu": "https://riot-private-training-studio.com/kisarazu/access/"
+ },
+ "extra": [
+  "https://riot-private-training-studio.com/",
+  "https://riot-private-training-studio.com/ichihara/",
+  "https://riot-private-training-studio.com/chiba/",
+  "https://riot-private-training-studio.com/kisarazu/",
+  "https://riot-private-training-studio.com/ichihara/price/",
+  "https://riot-private-training-studio.com/chiba/price/",
+  "https://riot-private-training-studio.com/kisarazu/price/",
+  "https://riot-private-training-studio.com/support/",
+  "https://riot-private-training-studio.com/company/"
+ ],
+ "list_url": "https://riot-private-training-studio.com/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。公式サイトはWeb検索・ドメイン確認で特定し、掲載住所と一致を確認"
+}

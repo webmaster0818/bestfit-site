@@ -1,0 +1,12 @@
+{
+ "brand": "belloamuscolo",
+ "list_url": "",
+ "common": {},
+ "stores": {
+  "/gyms/belloamuscolo/sakae": {
+   "status": "nostore",
+   "src": "",
+   "memo": "公式サイトを特定できない（2026-12-25）。検索（「Bello a Muscolo」「栄3-23-24 NAGOYA FLAT」）とドメイン推測で、店名と住所が一致する公式ページが見つからない"
+  }
+ }
+}
