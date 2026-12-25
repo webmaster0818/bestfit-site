@@ -1,0 +1,21 @@
+{
+ "brand": "kbt",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/kbt/yurakucho": "",
+  "/gyms/kbt/melsaginza": "https://beauty-terrace.jp/shop/",
+  "/gyms/kbt/machida": "https://beauty-terrace.jp/shop/",
+  "/gyms/kbt/yokonewman": "",
+  "/gyms/kbt/ikebukuro": "https://beauty-terrace.jp/shop/",
+  "/gyms/kbt/umeda": "https://beauty-terrace.jp/shop/",
+  "/gyms/kbt/shinjuku": "https://beauty-terrace.jp/shop/"
+ },
+ "extra": [
+  "https://beauty-terrace.jp/course/",
+  "https://beauty-terrace.jp/courses/",
+  "https://beauty-terrace.jp/courses/beauty-stretch/"
+ ],
+ "list_url": "https://beauty-terrace.jp/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+}

@@ -1,0 +1,27 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/tralia/kikukawa,菊川店,③その他,店舗名,菊川店,菊川店,一致,https://tralia-gym.com/access/kikukawa/,2026-12-25,
+/gyms/tralia/kikukawa,菊川店,③その他,住所,東京都墨田区菊川３丁目８-５ M’s菊川駅前BLDG 3階,墨田区菊川3-8-5,一致,https://tralia-gym.com/access/kikukawa/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/tralia/kikukawa,菊川店,③その他,アクセス,菊川駅から徒歩1分,菊川駅から徒歩1分,一致,https://tralia-gym.com/access/kikukawa/,2026-12-25,
+/gyms/tralia/kikukawa,菊川店,③その他,営業時間,7時00分~0時00分,,照合できない,https://tralia-gym.com/access/kikukawa/,,当サイトに時刻の記載なし
+/gyms/tralia/kikukawa,菊川店,③その他,料金プラン,"月額プラン マンスリーBASE(40分)：16,280円","16,280円",一致,https://tralia-gym.com/access/kikukawa/ ／ https://tralia-gym.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/tralia/kikukawa,菊川店,③その他,料金プラン,"月額プラン マンスリーshape(60分)：24,000円","24,000円",一致,https://tralia-gym.com/access/kikukawa/ ／ https://tralia-gym.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/tralia/kikukawa,菊川店,③その他,料金プラン,"回数券プラン ダイエットコース Base2か月間(40分)：51,200円","51,200円",一致,https://tralia-gym.com/access/kikukawa/ ／ https://tralia-gym.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/tralia/kikukawa,菊川店,③その他,料金プラン,"回数券プラン ダイエットコース shape2か月間(60分)：96,800円","96,800円",一致,https://tralia-gym.com/access/kikukawa/ ／ https://tralia-gym.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/tralia/kikukawa,菊川店,③その他,料金プラン,"スペシャルプラン ダイエットコースspecial(40分)：307,200円","307,200円",一致,https://tralia-gym.com/access/kikukawa/ ／ https://tralia-gym.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/tralia/kikukawa,菊川店,③その他,料金プラン,"スペシャルプラン ボディメイクコースspecial(60分)：464,640円","464,640円",一致,https://tralia-gym.com/access/kikukawa/ ／ https://tralia-gym.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/tralia/kikukawa,菊川店,③その他,入会金,"33,000円","33,000円",一致,https://tralia-gym.com/access/kikukawa/ ／ https://tralia-gym.com/system/,2026-12-25,
+/gyms/tralia/suitengu,水天宮前店,③その他,店舗名,水天宮前店,水天宮前店,一致,https://tralia-gym.com/access/suitengu/,2026-12-25,
+/gyms/tralia/suitengu,水天宮前店,③その他,住所,東京都中央区日本橋蛎殻町２丁目１２-８栗原ビル 3階,中央区日本橋蛎殻町2-12-8,一致,https://tralia-gym.com/access/suitengu/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/tralia/suitengu,水天宮前店,③その他,アクセス,"水天宮前駅から徒歩3分
+、人形町駅から徒歩6分
+、浜町駅から徒歩8分","水天宮前駅から徒歩3分
+、人形町駅から徒歩6分
+、浜町駅から徒歩8分",一致,https://tralia-gym.com/access/suitengu/,2026-12-25,
+/gyms/tralia/suitengu,水天宮前店,③その他,営業時間,7時00分~0時00分,,照合できない,https://tralia-gym.com/access/suitengu/,,当サイトに時刻の記載なし
+/gyms/tralia/suitengu,水天宮前店,③その他,料金プラン,"月額プラン マンスリーBASE(40分)：16,280円","16,280円",一致,https://tralia-gym.com/access/suitengu/ ／ https://tralia-gym.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/tralia/suitengu,水天宮前店,③その他,料金プラン,"月額プラン マンスリーshape(60分)：24,000円","24,000円",一致,https://tralia-gym.com/access/suitengu/ ／ https://tralia-gym.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/tralia/suitengu,水天宮前店,③その他,料金プラン,"回数券プラン ダイエットコース Base2か月間(40分)：51,200円","51,200円",一致,https://tralia-gym.com/access/suitengu/ ／ https://tralia-gym.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/tralia/suitengu,水天宮前店,③その他,料金プラン,"回数券プラン ダイエットコース shape2か月間(60分)：96,800円","96,800円",一致,https://tralia-gym.com/access/suitengu/ ／ https://tralia-gym.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/tralia/suitengu,水天宮前店,③その他,料金プラン,"スペシャルプラン ダイエットコースspecial(40分)：307,200円","307,200円",一致,https://tralia-gym.com/access/suitengu/ ／ https://tralia-gym.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/tralia/suitengu,水天宮前店,③その他,料金プラン,"スペシャルプラン ボディメイクコースspecial(60分)：464,640円","464,640円",一致,https://tralia-gym.com/access/suitengu/ ／ https://tralia-gym.com/system/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/tralia/suitengu,水天宮前店,③その他,入会金,"33,000円","33,000円",一致,https://tralia-gym.com/access/suitengu/ ／ https://tralia-gym.com/system/,2026-12-25,

@@ -1,0 +1,13 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/3beauty/ueno,上野稲荷町店,③その他,店舗名,上野稲荷町店,上野稲荷町店,一致,https://3beauty-gym.com/info/topics/3148/,2026-12-25,
+/gyms/3beauty/ueno,上野稲荷町店,③その他,住所,東京都台東区東上野6丁目1-6 北富ビル3階,台東区東上野6-1-6,一致,https://3beauty-gym.com/info/topics/3148/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/3beauty/ueno,上野稲荷町店,③その他,アクセス,"稲荷町駅から徒歩1分
+上野駅から徒歩9分
+田原町駅から徒歩9分",,公式に記載なし,https://3beauty-gym.com/info/topics/3148/,2026-12-25,本文に同じ駅・分数が見つからない：稲荷町駅1分・上野駅9分・田原町駅9分
+/gyms/3beauty/ueno,上野稲荷町店,③その他,営業時間,"月、木:定休日 火水金:10:00〜21:00
+土日:10:00〜20:00",,公式に記載なし,https://3beauty-gym.com/info/topics/3148/,2026-12-25,本文に見つからない時刻：10:00・20:00・21:00
+/gyms/3beauty/ueno,上野稲荷町店,③その他,料金プラン,"月12回：82,500円",,公式に記載なし,https://3beauty-gym.com/info/topics/3148/ ／ https://3beauty-gym.com/plan ／ https://3beauty-gym.com/plan/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/3beauty/ueno,上野稲荷町店,③その他,料金プラン,"月8回：59,400円",,公式に記載なし,https://3beauty-gym.com/info/topics/3148/ ／ https://3beauty-gym.com/plan ／ https://3beauty-gym.com/plan/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/3beauty/ueno,上野稲荷町店,③その他,料金プラン,"月4回：31,900円",,公式に記載なし,https://3beauty-gym.com/info/topics/3148/ ／ https://3beauty-gym.com/plan ／ https://3beauty-gym.com/plan/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/3beauty/ueno,上野稲荷町店,③その他,入会金,"33,000円","33,000円",一致,https://3beauty-gym.com/info/topics/3148/ ／ https://3beauty-gym.com/plan ／ https://3beauty-gym.com/plan/,2026-12-25,
+/gyms/3beauty/ueno,上野稲荷町店,③その他,体験,0円,0円,一致,https://3beauty-gym.com/info/topics/3148/ ／ https://3beauty-gym.com/plan ／ https://3beauty-gym.com/plan/,2026-12-25,0円は「無料」の記載で確認

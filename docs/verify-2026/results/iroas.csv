@@ -1,0 +1,26 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/iroas/ayase,綾瀬店,③その他,店舗名,綾瀬店,綾瀬店,一致,https://iroas-gym.com/shop/ayase/,2026-12-25,
+/gyms/iroas/ayase,綾瀬店,③その他,住所,東京都足立区綾瀬3-21-13  クラウド綾瀬502,足立区綾瀬3-21-13,一致,https://iroas-gym.com/shop/ayase/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/iroas/ayase,綾瀬店,③その他,アクセス,"綾瀬駅（千代田線）から徒歩2分
+綾瀬駅（常磐線）から徒歩2分","綾瀬駅（千代田線）から徒歩2分
+綾瀬駅（常磐線）から徒歩2分",一致,https://iroas-gym.com/shop/ayase/,2026-12-25,
+/gyms/iroas/ayase,綾瀬店,③その他,営業時間,"8:00〜24:00
+定休日:月",,公式に記載なし,https://iroas-gym.com/shop/ayase/,2026-12-25,本文に見つからない時刻：24:00・8:00
+/gyms/iroas/ayase,綾瀬店,③その他,料金プラン,"短期集中コース75分：198,000円","198,000円",一致,https://iroas-gym.com/shop/ayase/ ／ https://iroas-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/iroas/ayase,綾瀬店,③その他,料金プラン,"短期集中コース90分：222,000円","222,000円",一致,https://iroas-gym.com/shop/ayase/ ／ https://iroas-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/iroas/ayase,綾瀬店,③その他,料金プラン,"月額制コース75分：74,800円",,公式に記載なし,https://iroas-gym.com/shop/ayase/ ／ https://iroas-gym.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/iroas/ayase,綾瀬店,③その他,料金プラン,"月額制コース90分：89,800円",,公式に記載なし,https://iroas-gym.com/shop/ayase/ ／ https://iroas-gym.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/iroas/ayase,綾瀬店,③その他,入会金,"22,000円","22,000円",一致,https://iroas-gym.com/shop/ayase/ ／ https://iroas-gym.com/price/,2026-12-25,
+/gyms/iroas/ayase,綾瀬店,③その他,体験,0円,0円,一致,https://iroas-gym.com/shop/ayase/ ／ https://iroas-gym.com/price/,2026-12-25,0円は「無料」の記載で確認
+/gyms/iroas/morishita,森下・清澄白河店,③その他,店舗名,森下・清澄白河店,森下・清澄白河店,一致,https://iroas-gym.com/shop/,2026-12-25,
+/gyms/iroas/morishita,森下・清澄白河店,③その他,住所,東京都江東区森下1-5-10 篠宮ビル602,江東区森下1-5-10,一致,https://iroas-gym.com/shop/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/iroas/morishita,森下・清澄白河店,③その他,アクセス,"森下駅（都営新宿線/大江戸線）から徒歩2分
+清澄白河駅（半蔵門線）から徒歩4分",,公式に記載なし,https://iroas-gym.com/shop/,2026-12-25,本文に同じ駅・分数が見つからない：森下駅2分・清澄白河駅4分
+/gyms/iroas/morishita,森下・清澄白河店,③その他,営業時間,"8:00〜24:00
+定休日:月",,公式に記載なし,https://iroas-gym.com/shop/,2026-12-25,本文に見つからない時刻：24:00・8:00
+/gyms/iroas/morishita,森下・清澄白河店,③その他,料金プラン,"短期集中コース75分：198,000円","198,000円",一致,https://iroas-gym.com/shop/ ／ https://iroas-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/iroas/morishita,森下・清澄白河店,③その他,料金プラン,"短期集中コース90分：222,000円","222,000円",一致,https://iroas-gym.com/shop/ ／ https://iroas-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/iroas/morishita,森下・清澄白河店,③その他,料金プラン,"月額制コース75分：74,800円",,公式に記載なし,https://iroas-gym.com/shop/ ／ https://iroas-gym.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/iroas/morishita,森下・清澄白河店,③その他,料金プラン,"月額制コース90分：89,800円",,公式に記載なし,https://iroas-gym.com/shop/ ／ https://iroas-gym.com/price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/iroas/morishita,森下・清澄白河店,③その他,入会金,"22,000円","22,000円",一致,https://iroas-gym.com/shop/ ／ https://iroas-gym.com/price/,2026-12-25,
+/gyms/iroas/morishita,森下・清澄白河店,③その他,体験,0円,0円,一致,https://iroas-gym.com/shop/ ／ https://iroas-gym.com/price/,2026-12-25,0円は「無料」の記載で確認

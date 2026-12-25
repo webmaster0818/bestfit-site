@@ -1,0 +1,11 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/globalfitness/ginza,銀座店,③その他,店舗名,銀座店,銀座店,一致,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,
+/gyms/globalfitness/ginza,銀座店,③その他,住所,東京都中央区銀座1-15-13　VORT銀座RESIDENCE 303,,公式に記載なし,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/globalfitness/ginza,銀座店,③その他,アクセス,"銀座駅（東京メトロ銀座線、丸の内線、日比谷線）から徒歩5分
+銀座一丁目駅（東京メトロ有楽町線）から徒歩5分",,公式に記載なし,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,本文に同じ駅・分数が見つからない：銀座一丁目駅5分
+/gyms/globalfitness/ginza,銀座店,③その他,営業時間,年中無休:7:00〜24:00,年中無休:7:00〜24:00,一致,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,
+/gyms/globalfitness/ginza,銀座店,③その他,料金プラン,"ファストコース（1ヶ月）：74,800円",,公式に記載なし,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/globalfitness/ginza,銀座店,③その他,料金プラン,"ファストコース（2ヶ月）：149,600円",,公式に記載なし,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/globalfitness/ginza,銀座店,③その他,入会金,"22,000円","22,000円",一致,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,
+/gyms/globalfitness/ginza,銀座店,③その他,入会金,"33,000円",,公式に記載なし,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,
+/gyms/globalfitness/ginza,銀座店,③その他,体験,0円,0円,一致,https://globalfitness.co.jp/tokyo/ginza/,2026-12-25,0円は「無料」の記載で確認

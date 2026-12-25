@@ -1,0 +1,42 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/arcs/miraidaira,みらい平店,③その他,店舗名,みらい平店,みらい平店,一致,https://arcs-trainingstudio.jp/studios/miraidaira/,2026-12-25,
+/gyms/arcs/miraidaira,みらい平店,③その他,住所,茨城県つくばみらい市紫峰ヶ丘 1-7-2 AJ-MIRAI 1B,つくばみらい市紫峰ヶ丘1-7-2,一致,https://arcs-trainingstudio.jp/studios/miraidaira/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/arcs/miraidaira,みらい平店,③その他,アクセス,みらい平駅から徒歩8分,,公式に記載なし,https://arcs-trainingstudio.jp/studios/miraidaira/,2026-12-25,本文に同じ駅・分数が見つからない：みらい平駅8分
+/gyms/arcs/miraidaira,みらい平店,③その他,営業時間,"平日:10:00〜22:00
+土日祝:9:00〜18:00
+定休日:年末年始",,公式に記載なし,https://arcs-trainingstudio.jp/studios/miraidaira/,2026-12-25,本文に見つからない時刻：18:00
+/gyms/arcs/miraidaira,みらい平店,③その他,料金プラン,"短期集中コース【フルタイム】：188,000円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/miraidaira/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/miraidaira,みらい平店,③その他,料金プラン,"短期集中コース【デイタイム】：176,000円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/miraidaira/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/miraidaira,みらい平店,③その他,料金プラン,"ブライダルコースＡ：322,500円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/miraidaira/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/miraidaira,みらい平店,③その他,料金プラン,"ブライダルコースB：211,500円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/miraidaira/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/miraidaira,みらい平店,③その他,料金プラン,"パーソナルトレーニング50分コース：29,800円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/miraidaira/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/miraidaira,みらい平店,③その他,料金プラン,"ペアトレーニング50分コース：37,800円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/miraidaira/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/miraidaira,みらい平店,③その他,入会金,"22,000円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/miraidaira/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,
+/gyms/arcs/tsukuba,つくば店,③その他,店舗名,つくば店,つくば店,一致,https://arcs-trainingstudio.jp/studios/tsukuba/,2026-12-25,
+/gyms/arcs/tsukuba,つくば店,③その他,住所,茨城県つくば市学園の森3丁目21-7 トコリーサ1-A,つくば市学園の森3-21-7,一致,https://arcs-trainingstudio.jp/studios/tsukuba/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/arcs/tsukuba,つくば店,③その他,アクセス,"研究学園駅（つくばエクスプレス線）から車で6分
+つくば駅（つくばエクスプレス線）から車6分",,照合できない,https://arcs-trainingstudio.jp/studios/tsukuba/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/arcs/tsukuba,つくば店,③その他,営業時間,"平日:10:00〜22:00
+土日祝:9:00〜18:00
+定休日:年末年始",,公式に記載なし,https://arcs-trainingstudio.jp/studios/tsukuba/,2026-12-25,本文に見つからない時刻：18:00
+/gyms/arcs/tsukuba,つくば店,③その他,料金プラン,"短期集中コース【フルタイム】：188,000円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/tsukuba/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/tsukuba,つくば店,③その他,料金プラン,"短期集中コース【デイタイム】：176,000円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/tsukuba/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/tsukuba,つくば店,③その他,料金プラン,"ブライダルコースＡ：322,500円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/tsukuba/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/tsukuba,つくば店,③その他,料金プラン,"ブライダルコースB：211,500円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/tsukuba/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/tsukuba,つくば店,③その他,料金プラン,"パーソナルトレーニング50分コース：29,800円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/tsukuba/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/tsukuba,つくば店,③その他,料金プラン,"ペアトレーニング50分コース：37,800円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/tsukuba/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/tsukuba,つくば店,③その他,入会金,"22,000円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/tsukuba/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,
+/gyms/arcs/ushiku,牛久店,③その他,店舗名,牛久店,牛久店,一致,https://arcs-trainingstudio.jp/studios/ushiku/,2026-12-25,
+/gyms/arcs/ushiku,牛久店,③その他,住所,茨城県牛久市上柏田4丁目52-2,牛久市上柏田4-52-2,一致,https://arcs-trainingstudio.jp/studios/ushiku/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/arcs/ushiku,牛久店,③その他,アクセス,"牛久駅（JR常磐線）から車で6分
+ひたち野うしく駅（JR常磐線）から車で7分",,公式に記載なし,https://arcs-trainingstudio.jp/studios/ushiku/,2026-12-25,本文に同じ駅・分数が見つからない：ひたち野うしく駅7分
+/gyms/arcs/ushiku,牛久店,③その他,営業時間,"平日:10:00〜22:00
+土日祝:9:00〜18:00
+定休日:年末年始",,公式に記載なし,https://arcs-trainingstudio.jp/studios/ushiku/,2026-12-25,本文に見つからない時刻：18:00
+/gyms/arcs/ushiku,牛久店,③その他,料金プラン,"短期集中コース【フルタイム】：188,000円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/ushiku/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/ushiku,牛久店,③その他,料金プラン,"短期集中コース【デイタイム】：176,000円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/ushiku/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/ushiku,牛久店,③その他,料金プラン,"ブライダルコースＡ：322,500円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/ushiku/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/ushiku,牛久店,③その他,料金プラン,"ブライダルコースB：211,500円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/ushiku/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/ushiku,牛久店,③その他,料金プラン,"パーソナルトレーニング50分コース：29,800円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/ushiku/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/ushiku,牛久店,③その他,料金プラン,"ペアトレーニング50分コース：37,800円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/ushiku/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/arcs/ushiku,牛久店,③その他,入会金,"22,000円",,公式に記載なし,https://arcs-trainingstudio.jp/studios/ushiku/ ／ https://arcs-trainingstudio.jp/corporate_plans/ ／ https://arcs-trainingstudio.jp/course/ ／ https://arcs-trainingstudio.jp/course/kaatsu-training/,2026-12-25,

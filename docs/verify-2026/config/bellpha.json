@@ -1,0 +1,14 @@
+{
+ "brand": "bellpha",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/bellpha/shinjuku": "https://bellpha.com/about/"
+ },
+ "extra": [
+  "https://bellpha.com/menu/",
+  "https://bellpha.com/price/"
+ ],
+ "list_url": "footer 新宿区のパーソナルトレーニング BELLPHA; address not shown on top (latest news 2021, verify active)",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+}

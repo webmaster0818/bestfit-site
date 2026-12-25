@@ -1,0 +1,16 @@
+{
+ "brand": "bele",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/bele/denenchofu": "https://belebodymake.jp/studio/denenchofu/",
+  "/gyms/bele/kichijyoji": "https://belebodymake.jp/studio/kichijoji/",
+  "/gyms/bele/sapporo": "https://belebodymake.jp/studio/maruyama/",
+  "/gyms/bele/youga": "https://belebodymake.jp/studio/yoga/"
+ },
+ "extra": [
+  "https://belebodymake.jp/price/"
+ ],
+ "list_url": "https://belebodymake.jp/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+}

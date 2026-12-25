@@ -1,0 +1,36 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/brillio/kawaguchi,西川口店,③その他,店舗名,西川口店,西川口店,一致,https://brillio-gym.com/kawaguchi,2026-12-25,
+/gyms/brillio/kawaguchi,西川口店,③その他,住所,埼玉県川口市西川口1丁目20-21西川口第一共同ビル2階,,公式に記載なし,https://brillio-gym.com/kawaguchi,2026-12-25,公式ページ本文に同じ番地が見つからない（要目視）
+/gyms/brillio/kawaguchi,西川口店,③その他,アクセス,西川口駅から徒歩2分,,公式に記載なし,https://brillio-gym.com/kawaguchi,2026-12-25,本文に同じ駅・分数が見つからない：西川口駅2分
+/gyms/brillio/kawaguchi,西川口店,③その他,営業時間,"月火水金土祝:10:00~22:00
+日:10:00~18:00
+定休日:木",,公式に記載なし,https://brillio-gym.com/kawaguchi,2026-12-25,本文に見つからない時刻：18:00
+/gyms/brillio/kawaguchi,西川口店,③その他,料金プラン,"月額2回コース：19,800円","19,800円",一致,https://brillio-gym.com/kawaguchi ／ https://brillio-gym.com/plan,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/kawaguchi,西川口店,③その他,料金プラン,"月額4回コース：37,400円","37,400円",一致,https://brillio-gym.com/kawaguchi ／ https://brillio-gym.com/plan,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/kawaguchi,西川口店,③その他,料金プラン,"月額6回コース：52,800円","52,800円",一致,https://brillio-gym.com/kawaguchi ／ https://brillio-gym.com/plan,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/kawaguchi,西川口店,③その他,料金プラン,"月額8回コース：66,000円","66,000円",一致,https://brillio-gym.com/kawaguchi ／ https://brillio-gym.com/plan,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/kawaguchi,西川口店,③その他,体験,0円,0円,一致,https://brillio-gym.com/kawaguchi ／ https://brillio-gym.com/plan,2026-12-25,0円は「無料」の記載で確認
+/gyms/brillio/omiya,大宮店,③その他,店舗名,大宮店,大宮店,一致,https://brillio-gym.com/oomiya/gym,2026-12-25,
+/gyms/brillio/omiya,大宮店,③その他,住所,埼玉県さいたま市大宮区高鼻町1-56 NRK大宮501,さいたま市大宮区高鼻町1-56,一致,https://brillio-gym.com/oomiya/gym,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/brillio/omiya,大宮店,③その他,アクセス,大宮駅（JR）から徒歩7分,大宮駅（JR）から徒歩7分,一致,https://brillio-gym.com/oomiya/gym,2026-12-25,
+/gyms/brillio/omiya,大宮店,③その他,営業時間,"月火水金土祝:10:00~22:00
+日:10:00~18:00
+定休日:木","月火水金土祝:10:00~22:00
+日:10:00~18:00
+定休日:木",一致,https://brillio-gym.com/oomiya/gym,2026-12-25,
+/gyms/brillio/omiya,大宮店,③その他,料金プラン,"月額2回コース：19,800円","19,800円",一致,https://brillio-gym.com/oomiya/gym ／ https://brillio-gym.com/plan,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/omiya,大宮店,③その他,料金プラン,"月額4回コース：37,400円","37,400円",一致,https://brillio-gym.com/oomiya/gym ／ https://brillio-gym.com/plan,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/omiya,大宮店,③その他,料金プラン,"月額6回コース：52,800円","52,800円",一致,https://brillio-gym.com/oomiya/gym ／ https://brillio-gym.com/plan,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/omiya,大宮店,③その他,料金プラン,"月額8回コース：66,000円","66,000円",一致,https://brillio-gym.com/oomiya/gym ／ https://brillio-gym.com/plan,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/omiya,大宮店,③その他,体験,0円,0円,一致,https://brillio-gym.com/oomiya/gym ／ https://brillio-gym.com/plan,2026-12-25,0円は「無料」の記載で確認
+/gyms/brillio/tokorozawa,所沢店,③その他,店舗名,所沢店,所沢店,一致,https://brillio-gym.com/tokorozawa,2026-12-25,
+/gyms/brillio/tokorozawa,所沢店,③その他,住所,埼玉県所沢市元町21-17 H-SQUARE201,所沢市元町21-17,一致,https://brillio-gym.com/tokorozawa,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/brillio/tokorozawa,所沢店,③その他,アクセス,所沢駅（JR）から徒歩10分,,公式に記載なし,https://brillio-gym.com/tokorozawa,2026-12-25,本文に同じ駅・分数が見つからない：所沢駅10分
+/gyms/brillio/tokorozawa,所沢店,③その他,営業時間,"月火水金土祝:10:00~22:00
+日:10:00~18:00
+定休日:木",,公式に記載なし,https://brillio-gym.com/tokorozawa,2026-12-25,本文に見つからない時刻：18:00
+/gyms/brillio/tokorozawa,所沢店,③その他,料金プラン,"月額2回コース：19,800円","19,800円",一致,https://brillio-gym.com/tokorozawa ／ https://brillio-gym.com/plan,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/tokorozawa,所沢店,③その他,料金プラン,"月額4回コース：37,400円","37,400円",一致,https://brillio-gym.com/tokorozawa ／ https://brillio-gym.com/plan,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/tokorozawa,所沢店,③その他,料金プラン,"月額6回コース：52,800円","52,800円",一致,https://brillio-gym.com/tokorozawa ／ https://brillio-gym.com/plan,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/tokorozawa,所沢店,③その他,料金プラン,"月額8回コース：66,000円","66,000円",一致,https://brillio-gym.com/tokorozawa ／ https://brillio-gym.com/plan,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/brillio/tokorozawa,所沢店,③その他,体験,0円,0円,一致,https://brillio-gym.com/tokorozawa ／ https://brillio-gym.com/plan,2026-12-25,0円は「無料」の記載で確認

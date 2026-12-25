@@ -1,0 +1,41 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/sense/ekimaeten,川崎駅前店,③その他,店舗名,川崎駅前店,川崎駅前店,一致,https://sense-bodydesign.jp/shoplist.html,2026-12-25,
+/gyms/sense/ekimaeten,川崎駅前店,③その他,住所,神奈川県川崎市川崎区砂子2-4-20 ニュータケウチビル401,川崎市川崎区砂子2-4-20,一致,https://sense-bodydesign.jp/shoplist.html,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/sense/ekimaeten,川崎駅前店,③その他,アクセス,"川崎駅（東海道本線・南武線・京浜東北線）から徒歩5分
+京急川崎駅（京急線）から徒歩4分",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html,2026-12-25,本文に同じ駅・分数が見つからない：川崎駅5分・川崎駅4分
+/gyms/sense/ekimaeten,川崎駅前店,③その他,営業時間,"平日:9:00~23:00
+土日祝:9:00~18:00
+定休日:なし",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html,2026-12-25,本文に見つからない時刻：9:00
+/gyms/sense/ekimaeten,川崎駅前店,③その他,料金プラン,"2ヶ月短期集中コース：190,000円","190,000円",一致,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/sense/ekimaeten,川崎駅前店,③その他,料金プラン,"月額会員4回コース：32,000円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sense/ekimaeten,川崎駅前店,③その他,料金プラン,"月額会員8回コース：60,000円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sense/ekimaeten,川崎駅前店,③その他,料金プラン,"月会員（デイタイム）4回：28,000円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sense/ekimaeten,川崎駅前店,③その他,料金プラン,"月会員（デイタイム）8回：54,400円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sense/ekimaeten,川崎駅前店,③その他,入会金,"22,000円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,
+/gyms/sense/honten,川崎本店,③その他,店舗名,川崎本店,川崎本店,一致,https://sense-bodydesign.jp/shoplist.html,2026-12-25,
+/gyms/sense/honten,川崎本店,③その他,住所,神奈川県川崎市川崎区藤崎4-33-7,川崎市川崎区藤崎4-33-7,一致,https://sense-bodydesign.jp/shoplist.html,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/sense/honten,川崎本店,③その他,アクセス,川崎大師駅（京急大師線）から徒歩18分,,公式に記載なし,https://sense-bodydesign.jp/shoplist.html,2026-12-25,本文に同じ駅・分数が見つからない：川崎大師駅18分
+/gyms/sense/honten,川崎本店,③その他,営業時間,"平日:10:00~21:00
+土祝日:10:00~18:00
+定休日:日曜日","平日:10:00~21:00
+土祝日:10:00~18:00
+定休日:日曜日",一致,https://sense-bodydesign.jp/shoplist.html,2026-12-25,
+/gyms/sense/honten,川崎本店,③その他,料金プラン,"2ヶ月短期集中コース：190,000円","190,000円",一致,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/sense/honten,川崎本店,③その他,料金プラン,"月額会員4回コース：32,000円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sense/honten,川崎本店,③その他,料金プラン,"月額会員8回コース：60,000円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sense/honten,川崎本店,③その他,料金プラン,"月会員（デイタイム）4回：28,000円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sense/honten,川崎本店,③その他,料金プラン,"月会員（デイタイム）8回：54,400円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sense/honten,川崎本店,③その他,入会金,"22,000円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,
+/gyms/sense/musashikosugi,武蔵小杉店,③その他,店舗名,武蔵小杉店,武蔵小杉店,一致,https://sense-bodydesign.jp/shoplist.html,2026-12-25,
+/gyms/sense/musashikosugi,武蔵小杉店,③その他,住所,神奈川県川崎市中原区新丸子東1-982 MOANA静2F,川崎市中原区新丸子東1-982,一致,https://sense-bodydesign.jp/shoplist.html,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/sense/musashikosugi,武蔵小杉店,③その他,アクセス,"新丸子駅（東横線）から徒歩1分
+武蔵小杉駅（南武線・横須賀線・湘南新宿ライン）から徒歩4分",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html,2026-12-25,本文に同じ駅・分数が見つからない：新丸子駅1分・武蔵小杉駅4分
+/gyms/sense/musashikosugi,武蔵小杉店,③その他,営業時間,"平日:9:00~23:00
+土日祝:9:00~18:00
+定休日なし",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html,2026-12-25,本文に見つからない時刻：9:00
+/gyms/sense/musashikosugi,武蔵小杉店,③その他,料金プラン,"2ヶ月短期集中コース：190,000円","190,000円",一致,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/sense/musashikosugi,武蔵小杉店,③その他,料金プラン,"月額会員4回コース：32,000円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sense/musashikosugi,武蔵小杉店,③その他,料金プラン,"月額会員8回コース：60,000円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sense/musashikosugi,武蔵小杉店,③その他,料金プラン,"月会員（デイタイム）4回：28,000円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sense/musashikosugi,武蔵小杉店,③その他,料金プラン,"月会員（デイタイム）8回：54,400円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/sense/musashikosugi,武蔵小杉店,③その他,入会金,"22,000円",,公式に記載なし,https://sense-bodydesign.jp/shoplist.html ／ https://sense-bodydesign.jp/fastcourse.html,2026-12-25,

@@ -1,0 +1,39 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/oxwm/nihonbashi,東日本橋店,③その他,店舗名,東日本橋店,東日本橋店,一致,https://oxwm.net/course/personal/,2026-12-25,
+/gyms/oxwm/nihonbashi,東日本橋店,③その他,住所,東京都中央区東日本橋3-3-17 REKNOW東日本橋4E室,中央区東日本橋3-3-17,一致,https://oxwm.net/course/personal/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/oxwm/nihonbashi,東日本橋店,③その他,アクセス,"東日本橋駅 （都営浅草線）から徒歩2分
+馬喰横山駅（都営新宿線）から徒歩2分
+馬喰町駅（JR総武快速線）から徒歩5分
+小伝馬町駅（東京メトロ日比谷線）から徒歩6分",,公式に記載なし,https://oxwm.net/course/personal/,2026-12-25,本文に同じ駅・分数が見つからない：東日本橋駅2分・馬喰横山駅2分・馬喰町駅5分・小伝馬町駅6分
+/gyms/oxwm/nihonbashi,東日本橋店,③その他,営業時間,"年中無休:9:00~23:00 定休日なし
+完全予約制になります。",,公式に記載なし,https://oxwm.net/course/personal/,2026-12-25,本文に見つからない時刻：23:00・9:00
+/gyms/oxwm/nihonbashi,東日本橋店,③その他,料金プラン,"【60分8回コース】：96,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/nihonbashi,東日本橋店,③その他,料金プラン,"【90分8回コース】：112,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/nihonbashi,東日本橋店,③その他,料金プラン,"1ヶ月延長コース（60分）：44,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/nihonbashi,東日本橋店,③その他,料金プラン,"1ヶ月延長コース（90分）：52,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/nihonbashi,東日本橋店,③その他,入会金,"10,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,
+/gyms/oxwm/nihonbashi,東日本橋店,③その他,体験,0円,0円,一致,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,0円は「無料」の記載で確認
+/gyms/oxwm/sendagaya,千駄ヶ谷店,③その他,店舗名,千駄ヶ谷店,千駄ヶ谷店,一致,https://oxwm.net/course/personal/,2026-12-25,
+/gyms/oxwm/sendagaya,千駄ヶ谷店,③その他,住所,東京都渋谷区千駄ヶ谷2-10-5 IBビル 302,渋谷区千駄ヶ谷2-10-5,一致,https://oxwm.net/course/personal/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/oxwm/sendagaya,千駄ヶ谷店,③その他,アクセス,"JR中央・総武線千駄ヶ谷駅から徒歩6分
+都営大江戸線国立競技場から徒歩6分
+JR山手線原宿駅から徒歩10分",,公式に記載なし,https://oxwm.net/course/personal/,2026-12-25,本文に同じ駅・分数が見つからない：千駄ヶ谷駅6分・原宿駅10分
+/gyms/oxwm/sendagaya,千駄ヶ谷店,③その他,営業時間,"年中無休:9:00~23:00 定休日なし
+完全予約制になります。",,公式に記載なし,https://oxwm.net/course/personal/,2026-12-25,本文に見つからない時刻：23:00・9:00
+/gyms/oxwm/sendagaya,千駄ヶ谷店,③その他,料金プラン,"【60分8回コース】：96,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/sendagaya,千駄ヶ谷店,③その他,料金プラン,"【90分8回コース】：112,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/sendagaya,千駄ヶ谷店,③その他,料金プラン,"1ヶ月延長コース（60分）：44,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/sendagaya,千駄ヶ谷店,③その他,料金プラン,"1ヶ月延長コース（90分）：52,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/sendagaya,千駄ヶ谷店,③その他,入会金,"10,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,
+/gyms/oxwm/sendagaya,千駄ヶ谷店,③その他,体験,0円,0円,一致,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,0円は「無料」の記載で確認
+/gyms/oxwm/ueno,新御徒町店,③その他,店舗名,新御徒町店,新御徒町店,一致,https://oxwm.net/course/personal/,2026-12-25,
+/gyms/oxwm/ueno,新御徒町店,③その他,住所,東京都台東区台東4丁目25-5 ラシクラス INFINA 御徒町 201,台東区台東4-25-5,一致,https://oxwm.net/course/personal/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/oxwm/ueno,新御徒町店,③その他,アクセス,新御徒町駅から徒歩1分,,公式に記載なし,https://oxwm.net/course/personal/,2026-12-25,本文に同じ駅・分数が見つからない：新御徒町駅1分
+/gyms/oxwm/ueno,新御徒町店,③その他,営業時間,"年中無休:9:00~23:00 定休日なし
+完全予約制になります。",,公式に記載なし,https://oxwm.net/course/personal/,2026-12-25,本文に見つからない時刻：23:00・9:00
+/gyms/oxwm/ueno,新御徒町店,③その他,料金プラン,"【60分8回コース】：96,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/ueno,新御徒町店,③その他,料金プラン,"【90分8回コース】：112,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/ueno,新御徒町店,③その他,料金プラン,"1ヶ月延長コース（60分）：44,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/ueno,新御徒町店,③その他,料金プラン,"1ヶ月延長コース（90分）：52,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/oxwm/ueno,新御徒町店,③その他,入会金,"10,000円",,公式に記載なし,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,
+/gyms/oxwm/ueno,新御徒町店,③その他,体験,0円,0円,一致,https://oxwm.net/course/personal/ ／ https://oxwm.net/course/personal/,2026-12-25,0円は「無料」の記載で確認

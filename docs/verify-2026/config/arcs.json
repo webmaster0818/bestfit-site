@@ -1,0 +1,17 @@
+{
+ "brand": "arcs",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/arcs/miraidaira": "https://arcs-trainingstudio.jp/studios/miraidaira/",
+  "/gyms/arcs/tsukuba": "https://arcs-trainingstudio.jp/studios/tsukuba/",
+  "/gyms/arcs/ushiku": "https://arcs-trainingstudio.jp/studios/ushiku/"
+ },
+ "extra": [
+  "https://arcs-trainingstudio.jp/corporate_plans/",
+  "https://arcs-trainingstudio.jp/course/",
+  "https://arcs-trainingstudio.jp/course/kaatsu-training/"
+ ],
+ "list_url": "https://arcs-trainingstudio.jp/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+}

@@ -1,0 +1,14 @@
+{
+ "brand": "b3fit",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/b3fit/joto": "https://b3fit.jp/shindan/",
+  "/gyms/b3fit/kokubo": "https://b3fit.jp/access/"
+ },
+ "extra": [
+  "https://b3fit.jp/plan/"
+ ],
+ "list_url": "https://b3fit.jp/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+}

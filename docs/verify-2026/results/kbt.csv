@@ -1,0 +1,54 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/kbt/ikebukuro,池袋東武店,③その他,店舗名,池袋東武店,,公式に記載なし,https://beauty-terrace.jp/shop/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/kbt/ikebukuro,池袋東武店,③その他,住所,東京都豊島区西池袋1-1-25 東武百貨店池袋店3F11番地,豊島区西池袋1-1-25,一致,https://beauty-terrace.jp/shop/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/kbt/ikebukuro,池袋東武店,③その他,アクセス,池袋駅（JR、東京メトロ各線）直結,,照合できない,https://beauty-terrace.jp/shop/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/kbt/ikebukuro,池袋東武店,③その他,営業時間,"10:00~20:00(受付19:00まで)
+不定休（東武百貨店池袋店の休館日に準ずる）","10:00~20:00(受付19:00まで)
+不定休（東武百貨店池袋店の休館日に準ずる）",一致,https://beauty-terrace.jp/shop/,2026-12-25,
+/gyms/kbt/ikebukuro,池袋東武店,③その他,料金プラン,"短時間ダイエットコース：198,000円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kbt/ikebukuro,池袋東武店,③その他,料金プラン,"集中短期間コース：396,000円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kbt/ikebukuro,池袋東武店,③その他,入会金,"25,300円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,
+/gyms/kbt/ikebukuro,池袋東武店,③その他,体験,"3,500円","3,500円",一致,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,
+/gyms/kbt/machida,町田小田急店,③その他,店舗名,町田小田急店,町田小田急店,一致,https://beauty-terrace.jp/shop/,2026-12-25,
+/gyms/kbt/machida,町田小田急店,③その他,住所,東京都町田市原町田6-12-20 小田急百貨店町田店3F,町田市原町田6-12-20,一致,https://beauty-terrace.jp/shop/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/kbt/machida,町田小田急店,③その他,アクセス,町田駅（JR、小田急）直結,,照合できない,https://beauty-terrace.jp/shop/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/kbt/machida,町田小田急店,③その他,営業時間,"月火水木金土10:00~20:30(受付19:30まで)
+日祝10:00~20:00(受付19:00まで)
+不定休（町田小田急店の定休日に準ずる）","月火水木金土10:00~20:30(受付19:30まで)
+日祝10:00~20:00(受付19:00まで)
+不定休（町田小田急店の定休日に準ずる）",一致,https://beauty-terrace.jp/shop/,2026-12-25,
+/gyms/kbt/machida,町田小田急店,③その他,料金プラン,"短時間ダイエットコース：198,000円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kbt/machida,町田小田急店,③その他,料金プラン,"集中短期間コース：396,000円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kbt/machida,町田小田急店,③その他,入会金,"25,300円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,
+/gyms/kbt/machida,町田小田急店,③その他,体験,"3,500円","3,500円",一致,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,
+/gyms/kbt/melsaginza,銀座マロニエゲート1店,③その他,店舗名,銀座マロニエゲート1店,銀座マロニエゲート1店,一致,https://beauty-terrace.jp/shop/,2026-12-25,
+/gyms/kbt/melsaginza,銀座マロニエゲート1店,③その他,住所,東京都中央区銀座2-2-14 マロニエゲート銀座1・3F,中央区銀座2-2-14,一致,https://beauty-terrace.jp/shop/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/kbt/melsaginza,銀座マロニエゲート1店,③その他,アクセス,"銀座一丁目駅（東京メトロ有楽町線）徒歩1分
+銀座駅（東京メトロ銀座線、丸の内線、日比谷線）から徒歩5分",,公式に記載なし,https://beauty-terrace.jp/shop/,2026-12-25,本文に同じ駅・分数が見つからない：銀座一丁目駅1分
+/gyms/kbt/melsaginza,銀座マロニエゲート1店,③その他,営業時間,"11:00~21:00(受付20:00まで)
+不定休（マロニエゲート銀座1店の定休日に準ずる）","11:00~21:00(受付20:00まで)
+不定休（マロニエゲート銀座1店の定休日に準ずる）",一致,https://beauty-terrace.jp/shop/,2026-12-25,
+/gyms/kbt/melsaginza,銀座マロニエゲート1店,③その他,料金プラン,"短時間ダイエットコース：198,000円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kbt/melsaginza,銀座マロニエゲート1店,③その他,料金プラン,"集中短期間コース：396,000円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kbt/melsaginza,銀座マロニエゲート1店,③その他,入会金,"25,300円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,
+/gyms/kbt/melsaginza,銀座マロニエゲート1店,③その他,体験,"3,500円","3,500円",一致,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,
+/gyms/kbt/shinjuku,新宿京王店,③その他,店舗名,新宿京王店,,公式に記載なし,https://beauty-terrace.jp/shop/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/kbt/shinjuku,新宿京王店,③その他,住所,東京都新宿区西新宿1-1-4 京王百貨店新宿店3F,新宿区西新宿1-1-4,一致,https://beauty-terrace.jp/shop/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/kbt/shinjuku,新宿京王店,③その他,アクセス,新宿駅直結,,照合できない,https://beauty-terrace.jp/shop/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/kbt/shinjuku,新宿京王店,③その他,営業時間,"10:00~20:00(受付19:00まで)
+不定休（京王百貨店新宿店の定休日に準ずる）","10:00~20:00(受付19:00まで)
+不定休（京王百貨店新宿店の定休日に準ずる）",一致,https://beauty-terrace.jp/shop/,2026-12-25,
+/gyms/kbt/shinjuku,新宿京王店,③その他,料金プラン,"短時間ダイエットコース：198,000円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kbt/shinjuku,新宿京王店,③その他,料金プラン,"集中短期間コース：396,000円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kbt/shinjuku,新宿京王店,③その他,入会金,"25,300円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,
+/gyms/kbt/shinjuku,新宿京王店,③その他,体験,"3,500円","3,500円",一致,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,
+/gyms/kbt/umeda,うめだ阪急店,③その他,店舗名,うめだ阪急店,,公式に記載なし,https://beauty-terrace.jp/shop/,2026-12-25,公式ページ本文に店名が見つからない（要目視）
+/gyms/kbt/umeda,うめだ阪急店,③その他,住所,大阪府大阪市北区角田町8-47 阪急グランドビル19階　HANKYU BEAUTY SALON内,大阪市北区角田町8-47,一致,https://beauty-terrace.jp/shop/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/kbt/umeda,うめだ阪急店,③その他,アクセス,大坂駅直結うめだ駅（阪急）直結,,照合できない,https://beauty-terrace.jp/shop/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/kbt/umeda,うめだ阪急店,③その他,営業時間,"10:00~20:00(受付19:00まで)
+不定休（休館日に準ずる）","10:00~20:00(受付19:00まで)
+不定休（休館日に準ずる）",一致,https://beauty-terrace.jp/shop/,2026-12-25,
+/gyms/kbt/umeda,うめだ阪急店,③その他,料金プラン,"短時間ダイエットコース：198,000円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kbt/umeda,うめだ阪急店,③その他,料金プラン,"集中短期間コース：396,000円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/kbt/umeda,うめだ阪急店,③その他,入会金,"25,300円",,公式に記載なし,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,
+/gyms/kbt/umeda,うめだ阪急店,③その他,体験,"3,500円","3,500円",一致,https://beauty-terrace.jp/shop/ ／ https://beauty-terrace.jp/course/ ／ https://beauty-terrace.jp/courses/ ／ https://beauty-terrace.jp/courses/beauty-stretch/,2026-12-25,

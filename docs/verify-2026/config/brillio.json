@@ -1,0 +1,16 @@
+{
+ "brand": "brillio",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/brillio/urawa": "",
+  "/gyms/brillio/omiya": "https://brillio-gym.com/oomiya/gym",
+  "/gyms/brillio/tokorozawa": "https://brillio-gym.com/tokorozawa",
+  "/gyms/brillio/kawaguchi": "https://brillio-gym.com/kawaguchi"
+ },
+ "extra": [
+  "https://brillio-gym.com/plan"
+ ],
+ "list_url": "https://brillio-gym.com/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+}

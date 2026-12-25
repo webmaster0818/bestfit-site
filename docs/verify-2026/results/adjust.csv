@@ -1,0 +1,18 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/adjust/sakuragicho,横浜桜木町店,③その他,店舗名,横浜桜木町店,横浜桜木町店,一致,https://adjust-gym.com/access/,2026-12-25,
+/gyms/adjust/sakuragicho,横浜桜木町店,③その他,住所,神奈川県横浜市中区日ノ出町1-27 VACATION INN YOKOHAMA KANNAI 601,横浜市中区日ノ出町1-27,一致,https://adjust-gym.com/access/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/adjust/sakuragicho,横浜桜木町店,③その他,アクセス,"桜木町駅（JR京浜東北線）から徒歩6分
+桜木町（横浜市営地下鉄ブルーライン）から徒歩6分
+日ノ出町駅（京浜急行電鉄本線）から徒歩1分
+関内駅（横浜市営地下鉄ブルーライン）から徒歩8分
+馬車道（みなとみらい線）から徒歩13分",,公式に記載なし,https://adjust-gym.com/access/,2026-12-25,本文に同じ駅・分数が見つからない：日の出町駅1分
+/gyms/adjust/sakuragicho,横浜桜木町店,③その他,営業時間,"月?土・祝:9:00〜22:00
+日:9:00〜13:00","月?土・祝:9:00〜22:00
+日:9:00〜13:00",一致,https://adjust-gym.com/access/,2026-12-25,
+/gyms/adjust/sakuragicho,横浜桜木町店,③その他,料金プラン,"ダイエットボディメイク16回コース：149,800円","149,800円",一致,https://adjust-gym.com/access/ ／ https://adjust-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/adjust/sakuragicho,横浜桜木町店,③その他,料金プラン,"トレーニング16回コース：134,800円","134,800円",一致,https://adjust-gym.com/access/ ／ https://adjust-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/adjust/sakuragicho,横浜桜木町店,③その他,料金プラン,"ダイエットボディメイク24回コース：211,800円","211,800円",一致,https://adjust-gym.com/access/ ／ https://adjust-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/adjust/sakuragicho,横浜桜木町店,③その他,料金プラン,"トレーニング24回コース：191,800円","191,800円",一致,https://adjust-gym.com/access/ ／ https://adjust-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/adjust/sakuragicho,横浜桜木町店,③その他,料金プラン,"ダイエットボディメイク32回コース：265,800円","265,800円",一致,https://adjust-gym.com/access/ ／ https://adjust-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/adjust/sakuragicho,横浜桜木町店,③その他,料金プラン,"トレーニング32回コース：239,800円","239,800円",一致,https://adjust-gym.com/access/ ／ https://adjust-gym.com/price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/adjust/sakuragicho,横浜桜木町店,③その他,体験,0円,0円,一致,https://adjust-gym.com/access/ ／ https://adjust-gym.com/price/,2026-12-25,0円は「無料」の記載で確認

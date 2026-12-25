@@ -1,0 +1,14 @@
+{
+ "brand": "iroas",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/iroas/ayase": "https://iroas-gym.com/shop/ayase/",
+  "/gyms/iroas/morishita": "https://iroas-gym.com/shop/"
+ },
+ "extra": [
+  "https://iroas-gym.com/price/"
+ ],
+ "list_url": "https://iroas-gym.com/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+}

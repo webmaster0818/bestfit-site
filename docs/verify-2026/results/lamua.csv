@@ -1,0 +1,52 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/lamua/hikarinomori,光の森店,③その他,店舗名,光の森店,光の森店,一致,https://lamua-fit.com/hikarinomori/,2026-12-25,
+/gyms/lamua/hikarinomori,光の森店,③その他,住所,熊本県熊本市北区武蔵ケ丘1丁目15-17  ムサシ1番館 H号室,熊本市北区武蔵ケ丘1-15-17,一致,https://lamua-fit.com/hikarinomori/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/lamua/hikarinomori,光の森店,③その他,アクセス,"武蔵塚（JR豊肥本線）から徒歩5分
+光の森（JR豊肥本線）から車で4分",,照合できない,https://lamua-fit.com/hikarinomori/,,当サイトの表記から駅と徒歩分数を読み取れない
+/gyms/lamua/hikarinomori,光の森店,③その他,営業時間,11:00~22:00不定休,,公式に記載なし,https://lamua-fit.com/hikarinomori/,2026-12-25,本文に見つからない時刻：11:00
+/gyms/lamua/hikarinomori,光の森店,③その他,料金プラン,"セミパーソナル　ライト4：11,880円","11,880円",一致,https://lamua-fit.com/hikarinomori/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/hikarinomori,光の森店,③その他,料金プラン,"セミパーソナル　スタンダード8：19,800円","19,800円",一致,https://lamua-fit.com/hikarinomori/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/hikarinomori,光の森店,③その他,料金プラン,"セミパーソナル　プラチナ10：22,000円","22,000円",一致,https://lamua-fit.com/hikarinomori/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/hikarinomori,光の森店,③その他,料金プラン,"パーソナル　ライト4：15,840円","15,840円",一致,https://lamua-fit.com/hikarinomori/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/hikarinomori,光の森店,③その他,料金プラン,"パーソナル　スタンダード8：31,680円","31,680円",一致,https://lamua-fit.com/hikarinomori/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/hikarinomori,光の森店,③その他,料金プラン,"パーソナル　プラチナ10：39,600円",,公式に記載なし,https://lamua-fit.com/hikarinomori/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lamua/hikarinomori,光の森店,③その他,入会金,"10,000円",,公式に記載なし,https://lamua-fit.com/hikarinomori/,2026-12-25,
+/gyms/lamua/hikarinomori,光の森店,③その他,体験,0円,0円,一致,https://lamua-fit.com/hikarinomori/,2026-12-25,0円は「無料」の記載で確認
+/gyms/lamua/kamitori,上通り店,③その他,店舗名,上通り店,上通り店,一致,https://lamua-fit.com/kamitori/,2026-12-25,
+/gyms/lamua/kamitori,上通り店,③その他,住所,熊本県熊本市中央区上通町4-14 大森ビル 3F-4,熊本市中央区上通町4-14,一致,https://lamua-fit.com/kamitori/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/lamua/kamitori,上通り店,③その他,アクセス,通町筋駅（熊本市電）から徒歩2分,通町筋駅（熊本市電）から徒歩2分,一致,https://lamua-fit.com/kamitori/,2026-12-25,
+/gyms/lamua/kamitori,上通り店,③その他,営業時間,年中無休:11:00~22:00不定休,,公式に記載なし,https://lamua-fit.com/kamitori/,2026-12-25,本文に見つからない時刻：11:00
+/gyms/lamua/kamitori,上通り店,③その他,料金プラン,"セミパーソナル　ライト4：11,880円","11,880円",一致,https://lamua-fit.com/kamitori/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/kamitori,上通り店,③その他,料金プラン,"セミパーソナル　スタンダード8：19,800円","19,800円",一致,https://lamua-fit.com/kamitori/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/kamitori,上通り店,③その他,料金プラン,"セミパーソナル　プラチナ10：22,000円","22,000円",一致,https://lamua-fit.com/kamitori/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/kamitori,上通り店,③その他,料金プラン,"パーソナル　ライト4：15,840円","15,840円",一致,https://lamua-fit.com/kamitori/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/kamitori,上通り店,③その他,料金プラン,"パーソナル　スタンダード8：31,680円","31,680円",一致,https://lamua-fit.com/kamitori/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/kamitori,上通り店,③その他,料金プラン,"パーソナル　プラチナ10：39,600円",,公式に記載なし,https://lamua-fit.com/kamitori/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lamua/kamitori,上通り店,③その他,入会金,"10,000円",,公式に記載なし,https://lamua-fit.com/kamitori/,2026-12-25,
+/gyms/lamua/kamitori,上通り店,③その他,体験,0円,0円,一致,https://lamua-fit.com/kamitori/,2026-12-25,0円は「無料」の記載で確認
+/gyms/lamua/kasugahara,春日原・大野城店,③その他,店舗名,春日原・大野城店,春日原・大野城店,一致,https://lamua-fit.com/kasuga/,2026-12-25,
+/gyms/lamua/kasugahara,春日原・大野城店,③その他,住所,福岡県春日市春日原北町3丁目6 SUGIYA ビル T105,春日市春日原北町3-6,一致,https://lamua-fit.com/kasuga/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/lamua/kasugahara,春日原・大野城店,③その他,アクセス,春日原駅から徒歩2分,春日原駅から徒歩2分,一致,https://lamua-fit.com/kasuga/,2026-12-25,
+/gyms/lamua/kasugahara,春日原・大野城店,③その他,営業時間,"11:00~22:00
+定休日:金",,公式に記載なし,https://lamua-fit.com/kasuga/,2026-12-25,本文に見つからない時刻：22:00
+/gyms/lamua/kasugahara,春日原・大野城店,③その他,料金プラン,"セミパーソナル　ライト4：11,880円","11,880円",一致,https://lamua-fit.com/kasuga/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/kasugahara,春日原・大野城店,③その他,料金プラン,"セミパーソナル　スタンダード8：19,800円","19,800円",一致,https://lamua-fit.com/kasuga/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/kasugahara,春日原・大野城店,③その他,料金プラン,"セミパーソナル　プラチナ10：22,000円","22,000円",一致,https://lamua-fit.com/kasuga/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/kasugahara,春日原・大野城店,③その他,料金プラン,"パーソナル　ライト4：15,840円","15,840円",一致,https://lamua-fit.com/kasuga/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/kasugahara,春日原・大野城店,③その他,料金プラン,"パーソナル　スタンダード8：31,680円","31,680円",一致,https://lamua-fit.com/kasuga/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/kasugahara,春日原・大野城店,③その他,料金プラン,"パーソナル　プラチナ10：39,600円",,公式に記載なし,https://lamua-fit.com/kasuga/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lamua/kasugahara,春日原・大野城店,③その他,入会金,"10,000円",,公式に記載なし,https://lamua-fit.com/kasuga/,2026-12-25,
+/gyms/lamua/kasugahara,春日原・大野城店,③その他,体験,0円,0円,一致,https://lamua-fit.com/kasuga/,2026-12-25,0円は「無料」の記載で確認
+/gyms/lamua/takamiya,高宮店,③その他,店舗名,高宮店,高宮店,一致,https://lamua-fit.com/takamiya/,2026-12-25,
+/gyms/lamua/takamiya,高宮店,③その他,住所,福岡県福岡市南区大楠3丁目19-6 SunMark高宮 203,福岡市南区大楠3-19-6,一致,https://lamua-fit.com/takamiya/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/lamua/takamiya,高宮店,③その他,アクセス,高宮駅から徒歩3分,,公式に記載なし,https://lamua-fit.com/takamiya/,2026-12-25,本文に同じ駅・分数が見つからない：高宮駅3分
+/gyms/lamua/takamiya,高宮店,③その他,営業時間,"11:00~22:00
+定休日:金",,公式に記載なし,https://lamua-fit.com/takamiya/,2026-12-25,本文に見つからない時刻：22:00
+/gyms/lamua/takamiya,高宮店,③その他,料金プラン,"セミパーソナル　ライト4：11,880円","11,880円",一致,https://lamua-fit.com/takamiya/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/takamiya,高宮店,③その他,料金プラン,"セミパーソナル　スタンダード8：19,800円","19,800円",一致,https://lamua-fit.com/takamiya/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/takamiya,高宮店,③その他,料金プラン,"セミパーソナル　プラチナ10：22,000円","22,000円",一致,https://lamua-fit.com/takamiya/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/takamiya,高宮店,③その他,料金プラン,"パーソナル　ライト4：15,840円","15,840円",一致,https://lamua-fit.com/takamiya/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/takamiya,高宮店,③その他,料金プラン,"パーソナル　スタンダード8：31,680円","31,680円",一致,https://lamua-fit.com/takamiya/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/lamua/takamiya,高宮店,③その他,料金プラン,"パーソナル　プラチナ10：39,600円",,公式に記載なし,https://lamua-fit.com/takamiya/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/lamua/takamiya,高宮店,③その他,入会金,"10,000円",,公式に記載なし,https://lamua-fit.com/takamiya/,2026-12-25,
+/gyms/lamua/takamiya,高宮店,③その他,体験,0円,0円,一致,https://lamua-fit.com/takamiya/,2026-12-25,0円は「無料」の記載で確認

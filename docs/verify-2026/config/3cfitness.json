@@ -1,0 +1,13 @@
+{
+ "brand": "3cfitness",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/3cfitness/itabashi": "https://3cfitness.com/studio/itabashi/"
+ },
+ "extra": [
+  "https://3cfitness.com/plan-price/"
+ ],
+ "list_url": "https://3cfitness.com/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+}

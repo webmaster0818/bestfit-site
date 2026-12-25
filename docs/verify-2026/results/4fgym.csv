@@ -1,0 +1,14 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/4fgym/yoga,用賀店,③その他,店舗名,用賀店,用賀店,一致,https://4fgym.com/access/,2026-12-25,
+/gyms/4fgym/yoga,用賀店,③その他,住所,東京都世田谷区用賀4-1-5 東京コーポレーション第10ビル 4F,世田谷区用賀4-1-5,一致,https://4fgym.com/access/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/4fgym/yoga,用賀店,③その他,アクセス,"用賀駅（東急田園都市線）から徒歩2分
+桜新町駅（東急田園都市線）から徒歩13分","用賀駅（東急田園都市線）から徒歩2分
+桜新町駅（東急田園都市線）から徒歩13分",一致,https://4fgym.com/access/,2026-12-25,
+/gyms/4fgym/yoga,用賀店,③その他,営業時間,7:00~21:00 定休日なし,7:00~21:00 定休日なし,一致,https://4fgym.com/access/,2026-12-25,
+/gyms/4fgym/yoga,用賀店,③その他,料金プラン,"LIGHT PLAN：202,400円","202,400円",一致,https://4fgym.com/access/ ／ https://4fgym.com/plan/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/4fgym/yoga,用賀店,③その他,料金プラン,"STANDARD PLAN：274,560円","274,560円",一致,https://4fgym.com/access/ ／ https://4fgym.com/plan/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/4fgym/yoga,用賀店,③その他,料金プラン,"PREMIUM PLAN：348,480円","348,480円",一致,https://4fgym.com/access/ ／ https://4fgym.com/plan/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/4fgym/yoga,用賀店,③その他,料金プラン,"MONTHLY PLAN 4：40,300円",,公式に記載なし,https://4fgym.com/access/ ／ https://4fgym.com/plan/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/4fgym/yoga,用賀店,③その他,料金プラン,"MONTHLY PLAN ８：76,400円",,公式に記載なし,https://4fgym.com/access/ ／ https://4fgym.com/plan/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/4fgym/yoga,用賀店,③その他,入会金,"33,000円",,公式に記載なし,https://4fgym.com/access/ ／ https://4fgym.com/plan/,2026-12-25,
+/gyms/4fgym/yoga,用賀店,③その他,体験,0円,0円,一致,https://4fgym.com/access/ ／ https://4fgym.com/plan/,2026-12-25,0円は「無料」の記載で確認

@@ -1,0 +1,12 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/improve/minamirinkan,南林間店,③その他,店舗名,南林間店,南林間店,一致,https://improve-minamirinkan.com/20261224-2/,2026-12-25,
+/gyms/improve/minamirinkan,南林間店,③その他,住所,神奈川県大和市南林間1-10-17 加瀬ビル182  4階,大和市南林間1-10-17,一致,https://improve-minamirinkan.com/20261224-2/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/improve/minamirinkan,南林間店,③その他,アクセス,南林間駅（小田急江ノ島線）から徒歩2分,,公式に記載なし,https://improve-minamirinkan.com/20261224-2/,2026-12-25,本文に同じ駅・分数が見つからない：南林間駅2分
+/gyms/improve/minamirinkan,南林間店,③その他,営業時間,年中無休:09:00~22:00不定休,年中無休:09:00~22:00不定休,一致,https://improve-minamirinkan.com/20261224-2/,2026-12-25,
+/gyms/improve/minamirinkan,南林間店,③その他,料金プラン,"ボディメイクプログラム2ヶ月コース：180,000円",,公式に記載なし,https://improve-minamirinkan.com/20261224-2/ ／ https://improve-minamirinkan.com/menu/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/improve/minamirinkan,南林間店,③その他,料金プラン,"ボディメイクプログラム3ヶ月コース：260,000円","260,000円",一致,https://improve-minamirinkan.com/20261224-2/ ／ https://improve-minamirinkan.com/menu/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/improve/minamirinkan,南林間店,③その他,料金プラン,"パーソナルトレーニング20回券：180,000円",,公式に記載なし,https://improve-minamirinkan.com/20261224-2/ ／ https://improve-minamirinkan.com/menu/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/improve/minamirinkan,南林間店,③その他,料金プラン,"パーソナルトレーニング5回券：49,000円",,公式に記載なし,https://improve-minamirinkan.com/20261224-2/ ／ https://improve-minamirinkan.com/menu/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/improve/minamirinkan,南林間店,③その他,料金プラン,"パーソナルトレーニング10回券：95,000円","95,000円",一致,https://improve-minamirinkan.com/20261224-2/ ／ https://improve-minamirinkan.com/menu/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/improve/minamirinkan,南林間店,③その他,入会金,"19,800円",,公式に記載なし,https://improve-minamirinkan.com/20261224-2/ ／ https://improve-minamirinkan.com/menu/,2026-12-25,
+/gyms/improve/minamirinkan,南林間店,③その他,体験,"4,378円",,公式に記載なし,https://improve-minamirinkan.com/20261224-2/ ／ https://improve-minamirinkan.com/menu/,2026-12-25,

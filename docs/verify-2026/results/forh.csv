@@ -1,0 +1,19 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/forh/sapporo,札幌店,③その他,店舗名,札幌店,札幌店,一致,https://forh.jp/interview,2026-12-25,
+/gyms/forh/sapporo,札幌店,③その他,住所,北海道札幌市中央区南2条西23丁目1-1 テイストビル2F,札幌市中央区南2,一致,https://forh.jp/interview,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/forh/sapporo,札幌店,③その他,アクセス,円山公園駅（札幌市営東西線）から徒歩5分,,公式に記載なし,https://forh.jp/interview,2026-12-25,本文に同じ駅・分数が見つからない：円山公園駅5分
+/gyms/forh/sapporo,札幌店,③その他,営業時間,"平日:9:00~21:00
+土祝:9:00~18:00
+定休日:日曜
+昼休み:12:00-13:00","平日:9:00~21:00
+土祝:9:00~18:00
+定休日:日曜
+昼休み:12:00-13:00",一致,https://forh.jp/interview,2026-12-25,
+/gyms/forh/sapporo,札幌店,③その他,料金プラン,"プレミアムダイエットコース：217,800円",,公式に記載なし,https://forh.jp/interview,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/forh/sapporo,札幌店,③その他,料金プラン,"premiere 8：66,000円",,公式に記載なし,https://forh.jp/interview,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/forh/sapporo,札幌店,③その他,料金プラン,"premiere 6：52,800円",,公式に記載なし,https://forh.jp/interview,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/forh/sapporo,札幌店,③その他,料金プラン,"premiere 4：39,600円",,公式に記載なし,https://forh.jp/interview,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/forh/sapporo,札幌店,③その他,料金プラン,"premiere 2：25,300円",,公式に記載なし,https://forh.jp/interview,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/forh/sapporo,札幌店,③その他,料金プラン,"premiere 1：14,300円",,公式に記載なし,https://forh.jp/interview,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/forh/sapporo,札幌店,③その他,入会金,"33,000円","33,000円",一致,https://forh.jp/interview,2026-12-25,
+/gyms/forh/sapporo,札幌店,③その他,体験,"8,800円",,公式に記載なし,https://forh.jp/interview,2026-12-25,

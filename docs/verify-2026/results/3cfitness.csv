@@ -1,0 +1,16 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/3cfitness/itabashi,板橋店,③その他,店舗名,板橋店,板橋店,一致,https://3cfitness.com/studio/itabashi/,2026-12-25,
+/gyms/3cfitness/itabashi,板橋店,③その他,住所,東京都北区滝野川5-40-2 クレドハイツ滝野川1F,北区滝野川5-40-2,一致,https://3cfitness.com/studio/itabashi/,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/3cfitness/itabashi,板橋店,③その他,アクセス,"新板橋駅（都営三田線）から徒歩3分
+板橋駅（埼京線）から徒歩6分
+西巣鴨駅（都営三田線）から徒歩9分","新板橋駅（都営三田線）から徒歩3分
+板橋駅（埼京線）から徒歩6分
+西巣鴨駅（都営三田線）から徒歩9分",一致,https://3cfitness.com/studio/itabashi/,2026-12-25,
+/gyms/3cfitness/itabashi,板橋店,③その他,営業時間,"平日:10:00~22:00
+土日祝:9:00~21:00
+定休日あり",,公式に記載なし,https://3cfitness.com/studio/itabashi/,2026-12-25,本文に見つからない時刻：10:00・21:00
+/gyms/3cfitness/itabashi,板橋店,③その他,料金プラン,"月2回コース：15,400円",,公式に記載なし,https://3cfitness.com/studio/itabashi/ ／ https://3cfitness.com/plan-price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/3cfitness/itabashi,板橋店,③その他,料金プラン,"月4回コース：27,478円",,公式に記載なし,https://3cfitness.com/studio/itabashi/ ／ https://3cfitness.com/plan-price/,2026-12-25,公式ページ本文に同じ金額が見つからない（要目視）
+/gyms/3cfitness/itabashi,板橋店,③その他,料金プラン,"月8回コース：52,800円","52,800円",一致,https://3cfitness.com/studio/itabashi/ ／ https://3cfitness.com/plan-price/,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/3cfitness/itabashi,板橋店,③その他,入会金,"30,000円",,公式に記載なし,https://3cfitness.com/studio/itabashi/ ／ https://3cfitness.com/plan-price/,2026-12-25,
+/gyms/3cfitness/itabashi,板橋店,③その他,体験,0円,0円,一致,https://3cfitness.com/studio/itabashi/ ／ https://3cfitness.com/plan-price/,2026-12-25,0円は「無料」の記載で確認

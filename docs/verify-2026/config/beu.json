@@ -1,0 +1,17 @@
+{
+ "brand": "beu",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/beu/tamachi": "https://beu.co.jp/tamachi/",
+  "/gyms/beu/ginza": "https://beu.co.jp/ginzatsukiji/",
+  "/gyms/beu/uehara": "https://beu.co.jp/yoyogi-uehara/",
+  "/gyms/beu/kannai": "https://beu.co.jp/kannai/",
+  "/gyms/beu/mita": ""
+ },
+ "extra": [
+  "https://beu.co.jp/plan-fee/"
+ ],
+ "list_url": "https://beu.co.jp/",
+ "skip_unmatched": true,
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+}
