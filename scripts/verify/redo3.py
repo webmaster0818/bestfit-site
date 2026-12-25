@@ -105,6 +105,7 @@ def run(brand):
             add(p, "店舗の状態", v.get("address", ""), o.get("evidence", ""), "不一致", "", src, o.get("memo", ""))
             cat[p] = ("閉店・移転の疑い", o.get("memo", "")); continue
         need = []  # 未転記の主要項目
+        hold = []  # 要確認（公開しない）の理由
         # 店舗名
         if o.get("name"):
             TOK = r"ANNEX|アネックス|PREMIUM|プレミアム|PRIVATE|プライベート|LITE|ライト|本店|2nd|II|Ⅱ|新館|別館|EAST|WEST|NORTH|SOUTH"
@@ -119,7 +120,8 @@ def run(brand):
             same = ka[0] == ko[0] and (ka[1] == ko[1] or ka[1].startswith(ko[1] + "-") or ko[1].startswith(ka[1] + "-"))
             if o.get("address_same"): same = True
             if not same:
-                add(p, "住所", v.get("address", ""), oa, "不一致", o.get("address_fix") or ("住所は直さない。当サイトの住所が公式の別ページにも出ているため、比べる店舗ページの取り違えか公式内の食い違いを確認する" if ASR.get(p, "").startswith("当サイトの住所") else f"住所を「{oa}」に直す"), src, o.get("address_memo") or ASR.get(p) or "番地が違う（公式の他店舗との照合は未実施）")
+                add(p, "住所", v.get("address", ""), oa, "不一致", o.get("address_fix") or ("要確認（公開しない）：公式の中で住所が食い違う。地図・道順・予約ページ・お知らせで2つ以上の根拠がそろった住所を採用する" if ASR.get(p, "").startswith("当サイトの住所") else f"公式の住所に更新：{oa}"), src, (o.get("address_memo") or ASR.get(p) or "番地が違う（公式の他店舗との照合は未実施）") + ("" if ASR.get(p, "").startswith("当サイトの住所") else "　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか"))
+                if ASR.get(p, "").startswith("当サイトの住所"): hold.append("公式の中で住所が食い違う（" + ASR[p][:60] + "）")
             else:
                 def bn(x): return re.sub(r"(\d)f", r"\1", re.sub(r"[()（）]", "", re.sub(r"〒?\d{3}-\d{4}", "", norm(x))))
                 bo = bn(akey_strip(oa)); bu = bn(akey_strip(v.get("address", "")))
@@ -224,7 +226,9 @@ def run(brand):
         if cp: add(p, "キャンペーン", "", cp["text"], "当サイト未掲載", "通常価格を主にし、「" + cp["text"] + f"（{D}確認・" + (cp.get("until") or "期限の記載なし") + "）」を添える", cp.get("src", psrc))
         mine = [r for r in rows if r[0] == p]
         nm = sum(r[5] == "不一致" for r in mine)
-        if need: cat[p] = ("要修正", "未転記：" + "・".join(need))
+        if o.get("hold"): hold.append(o["hold"])
+        if hold: cat[p] = ("要確認（公開しない）", "／".join(hold))
+        elif need: cat[p] = ("要修正", "未転記：" + "・".join(need))
         else: cat[p] = ("公開候補", f"不一致{nm}件の修正案あり" if nm else "")
     os.makedirs(OUT, exist_ok=True)
     with open(f"{OUT}/{brand}.csv", "w", newline="", encoding="utf-8-sig") as f:

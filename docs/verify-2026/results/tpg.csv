@@ -50,7 +50,7 @@
 /gyms/tpg/akiba,秋葉原店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
 /gyms/tpg/akiba,秋葉原店,①広告リンクあり,キャッチコピー（書き換えない）,日本大会優勝者や最難関資格保持者が在籍！完全オーダーメイド指導のパーソナルジム,,公式に記載なし,https://the-personal-gym.com/studio/akihabara/,2026-12-25,「日本大会優勝者や最難関資格保持者」は店舗ごとのトレーナー紹介で確認が必要（今回は未確認）
 /gyms/tpg/azabujuban,麻布十番店,①広告リンクあり,店舗名,麻布十番店,麻布十番店,一致,https://the-personal-gym.com/studio/azabujuban/,2026-12-25,
-/gyms/tpg/azabujuban,麻布十番店,①広告リンクあり,住所,東京都港区南麻布二丁目8番21号 SNUG MINAMI-AZABU501,東京都港区南麻布2丁目8-21 SNUG MINAMI-AZABU 501,不一致,https://the-personal-gym.com/studio/azabujuban/,2026-12-25,
+/gyms/tpg/azabujuban,麻布十番店,①広告リンクあり,住所,東京都港区南麻布二丁目8番21号 SNUG MINAMI-AZABU501,東京都港区南麻布2丁目8-21 SNUG MINAMI-AZABU 501,一致,https://the-personal-gym.com/studio/azabujuban/,2026-12-25,番地まで一致（表記の違い）
 /gyms/tpg/azabujuban,麻布十番店,①広告リンクあり,アクセス,"麻布十番駅1番出口から徒歩8分
 白金高輪駅4番出口から徒歩10分",東京メトロ南北線・都営大江戸線麻布十番駅1番出口徒歩8分、東京メトロ南北線・都営三田線白金高輪駅4番出口徒歩10分麻布十番駅徒歩8分、白金高輪駅徒歩10分と駅から徒歩でも10分以内でアクセス可能な非常に通いやすい立地にございます。,一致,https://the-personal-gym.com/studio/azabujuban/,2026-12-25,
 /gyms/tpg/azabujuban,麻布十番店,①広告リンクあり,営業時間,"年中無休:07:00~23:00
@@ -706,7 +706,7 @@
 /gyms/tpg/roppongi,六本木店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
 /gyms/tpg/roppongi,六本木店,①広告リンクあり,キャッチコピー（書き換えない）,日本大会優勝者や最難関資格保持者が在籍！完全オーダーメイド指導のパーソナルジム,,公式に記載なし,https://the-personal-gym.com/studio/roppongi/,2026-12-25,「日本大会優勝者や最難関資格保持者」は店舗ごとのトレーナー紹介で確認が必要（今回は未確認）
 /gyms/tpg/shinjuku,新宿御苑店,①広告リンクあり,店舗名,新宿御苑店,新宿御苑店,一致,https://the-personal-gym.com/studio/shinjukugyoen/,2026-12-25,
-/gyms/tpg/shinjuku,新宿御苑店,①広告リンクあり,住所,東京都新宿区新宿2丁目8-6  AOIHOUSE SHIUJUKU 3F,東京都新宿区新宿2丁目8-3 AOIHOUSE SHINJUKU3F,不一致,https://the-personal-gym.com/studio/shinjukugyoen/,2026-12-25,
+/gyms/tpg/shinjuku,新宿御苑店,①広告リンクあり,住所,東京都新宿区新宿2丁目8-6  AOIHOUSE SHIUJUKU 3F,東京都新宿区新宿2丁目8-3 AOIHOUSE SHINJUKU3F,不一致,https://the-personal-gym.com/studio/shinjukugyoen/,2026-12-25,公式の住所に更新：東京都新宿区新宿2丁目8-3 AOIHOUSE SHINJUKU3F（公式の保存ページに当サイトと同じ番地の店は無い）　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか
 /gyms/tpg/shinjuku,新宿御苑店,①広告リンクあり,アクセス,"新宿御苑前駅から徒歩1分
 新宿三丁目駅から徒歩5分
 新宿駅から徒歩10分",東京メトロ丸ノ内線新宿御苑前駅1番出口 徒歩1分 、新宿駅各線徒歩10分建物は新宿通り沿いに面しており、新宿駅、新宿三丁目駅からも徒歩でアクセス可能なため 非常に通いやすい立地に位置しております。,一致,https://the-personal-gym.com/studio/shinjukugyoen/,2026-12-25,公式に記載の無い駅：新宿三丁目

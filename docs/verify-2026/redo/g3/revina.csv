@@ -238,7 +238,7 @@
 /gyms/revina/motoyawata,本八幡店,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club・PayPay,"銀行振込・クレジットカード・PayPay・Alipay・分割払い（月々4,000円〜・最大36回）",一致,,https://revina-personalgym.com/motoyawata/#price,2026-12-25,公式にはほかに Alipay・分割・ローン
 /gyms/revina/motoyawata,本八幡店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,"ウェア・タオルレンタル 1,100円（税込）/回（シューズの記載なし）",不一致,レンタルを公式どおり（ウェア:有料・タオル:有料）に直す,https://revina-personalgym.com/motoyawata/#price,2026-12-25,
 /gyms/revina/nagatsuta,長津田店,店舗名,長津田店,長津田店,一致,,https://revina-personalgym.com/nagatsuta,2026-12-25,
-/gyms/revina/nagatsuta,長津田店,住所,神奈川県横浜市緑区長津田5-4-32スズキコーポラス201,神奈川県横浜市緑区長津田5丁目2-2 井上第3ビル1階,不一致,住所は直さない。当サイトの住所が公式の別ページにも出ているため、比べる店舗ページの取り違えか公式内の食い違いを確認する,https://revina-personalgym.com/nagatsuta,2026-12-25,当サイトの住所（津田5-4-32）が公式の別ページ（top.html）に出ている → 店舗の取り違えか公式内の食い違い。比べる店舗ページを確認
+/gyms/revina/nagatsuta,長津田店,住所,神奈川県横浜市緑区長津田5-4-32スズキコーポラス201,神奈川県横浜市緑区長津田5丁目2-2 井上第3ビル1階,不一致,要確認（公開しない）：公式の中で住所が食い違う。地図・道順・予約ページ・お知らせで2つ以上の根拠がそろった住所を採用する,https://revina-personalgym.com/nagatsuta,2026-12-25,当サイトの住所（津田5-4-32）が公式の別ページ（top.html）に出ている → 店舗の取り違えか公式内の食い違い。比べる店舗ページを確認
 /gyms/revina/nagatsuta,長津田店,アクセス,長津田駅から徒歩3分,東急田園都市線/横浜線　長津田駅徒歩3分,一致,,https://revina-personalgym.com/nagatsuta,2026-12-25,
 /gyms/revina/nagatsuta,長津田店,営業時間・定休日,年中無休:9:00~23:00 定休日なし,9:00〜23:00（定休日の記載なし）,一致,,https://revina-personalgym.com/nagatsuta,2026-12-25,
 /gyms/revina/nagatsuta,長津田店,料金プラン,"マンスリー月4回：28,160円・4回・40分","マンスリー・プラン ライト（40分）月4回 28,160円（税込）",一致,,https://revina-personalgym.com/nagatsuta#price,2026-12-25,
@@ -304,7 +304,7 @@
 /gyms/revina/oofuna,大船店,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club・PayPay,"銀行振込・クレジットカード・PayPay・Alipay・分割払い（月々4,000円〜・最大36回）",一致,,https://revina-personalgym.com/oofuna/#price,2026-12-25,公式にはほかに Alipay・分割・ローン
 /gyms/revina/oofuna,大船店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,"ウェア・タオルレンタル 1,100円（税込）/回（シューズの記載なし）",不一致,レンタルを公式どおり（ウェア:有料・タオル:有料）に直す,https://revina-personalgym.com/oofuna/#price,2026-12-25,
 /gyms/revina/oyumino,おゆみ野店,店舗名,おゆみ野店,おゆみ野店,一致,,https://revina-personalgym.com/oyumino/,2026-12-25,
-/gyms/revina/oyumino,おゆみ野店,住所,千葉県千葉市緑区おゆみ野3-13-9 アプロード301,千葉県千葉市緑区おゆみ野3丁目-40-8-1F,不一致,住所は直さない。当サイトの住所が公式の別ページにも出ているため、比べる店舗ページの取り違えか公式内の食い違いを確認する,https://revina-personalgym.com/oyumino/,2026-12-25,当サイトの住所（み野3-13-9）が公式の別ページ（top.html）に出ている → 店舗の取り違えか公式内の食い違い。比べる店舗ページを確認
+/gyms/revina/oyumino,おゆみ野店,住所,千葉県千葉市緑区おゆみ野3-13-9 アプロード301,千葉県千葉市緑区おゆみ野3丁目-40-8-1F,不一致,要確認（公開しない）：公式の中で住所が食い違う。地図・道順・予約ページ・お知らせで2つ以上の根拠がそろった住所を採用する,https://revina-personalgym.com/oyumino/,2026-12-25,当サイトの住所（み野3-13-9）が公式の別ページ（top.html）に出ている → 店舗の取り違えか公式内の食い違い。比べる店舗ページを確認
 /gyms/revina/oyumino,おゆみ野店,アクセス,鎌取駅（JR外房線）から徒歩5分,JR鎌取駅から徒歩5分,一致,,https://revina-personalgym.com/oyumino/,2026-12-25,
 /gyms/revina/oyumino,おゆみ野店,営業時間・定休日,年中無休:9:00~23:00 定休日なし,9:00〜23:00（定休日の記載なし）,一致,,https://revina-personalgym.com/oyumino/,2026-12-25,
 /gyms/revina/oyumino,おゆみ野店,料金プラン,"マンスリー月4回：28,160円・4回・40分","マンスリー・プラン ライト（40分）月4回 28,160円（税込）",一致,,https://revina-personalgym.com/oyumino/#price,2026-12-25,

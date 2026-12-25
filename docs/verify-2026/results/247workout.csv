@@ -1,6 +1,6 @@
 ﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
 /gyms/247workout/akabane,赤羽店,①広告リンクあり,店舗名,赤羽店,赤羽店,一致,https://247-sports.jp/workout/gym/kantou/tokyo/akabane.html,2026-12-25,
-/gyms/247workout/akabane,赤羽店,①広告リンクあり,住所,東京都北区赤羽1-30-12赤羽SKビル2F,東京都北区赤羽西1丁目4-15 グランデージ赤羽6F,不一致,https://247-sports.jp/workout/gym/kantou/tokyo/akabane.html,2026-12-25,
+/gyms/247workout/akabane,赤羽店,①広告リンクあり,住所,東京都北区赤羽1-30-12赤羽SKビル2F,東京都北区赤羽西1丁目4-15 グランデージ赤羽6F,不一致,https://247-sports.jp/workout/gym/kantou/tokyo/akabane.html,2026-12-25,公式の住所に更新：東京都北区赤羽西1丁目4-15 グランデージ赤羽6F（公式の保存ページに当サイトと同じ番地の店は無い）　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか
 /gyms/247workout/akabane,赤羽店,①広告リンクあり,アクセス,JR赤羽駅から徒歩6分,JR赤羽駅 徒歩1分,不一致,https://247-sports.jp/workout/gym/kantou/tokyo/akabane.html,2026-12-25,
 /gyms/247workout/akabane,赤羽店,①広告リンクあり,営業時間,7:00~24:00,7:00-24:00,一致,https://247-sports.jp/workout/gym/kantou/tokyo/akabane.html,2026-12-25,公式は「対応時間」の表記
 /gyms/247workout/akabane,赤羽店,①広告リンクあり,料金プラン,"【マンツーマン】フリープランゴールド：71,632円・8回・50分・30日・入会金0","フリープラン月8回 71,632円（税込）・1回50分・入会金不要（「ゴールド」の名称は公式に記載なし）",一致,https://247-sports.jp/workout/course/,2026-12-25,
@@ -567,7 +567,7 @@ JR山手線目黒駅から徒歩13分",恵比寿駅 徒歩5分,一致,https://24
 /gyms/247workout/hashimoto,橋本店,①広告リンクあり,キャッチコピー（書き換えない）,厳選された一流トレーナーが専属指導！完全個室のパーソナルトレーニングジム,完全個室は公式どおり,公式に記載なし,https://247-sports.jp/workout/gym/kantou/kanagawa/hashimoto.html,2026-12-25,「厳選された一流トレーナー」に当たる記載は公式で確認できない
 /gyms/247workout/hashimoto,橋本店,①広告リンクあり,紹介文（書き換えない）,24/7Workoutは、全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭が指導を行う、完全個室型のパーソナルトレーニングジムです。トレーナーの質に徹底…,,公式に記載なし,https://247-sports.jp/workout/gym/kantou/kanagawa/hashimoto.html,2026-12-25,「全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭」に当たる記載は公式で確認できない
 /gyms/247workout/higashikawaguchi,東川口店,①広告リンクあり,店舗名,東川口店,東川口店,一致,https://247-sports.jp/workout/gym/kantou/saitama/higashikawaguchi.html,2026-12-25,
-/gyms/247workout/higashikawaguchi,東川口店,①広告リンクあり,住所,埼玉県川口市?塚1丁目 4-7 バイオレットヒルズ 105号室,埼玉県川口市戸塚1丁目 4-7 バイオレットヒルズ 105号室,不一致,https://247-sports.jp/workout/gym/kantou/saitama/higashikawaguchi.html,2026-12-25,
+/gyms/247workout/higashikawaguchi,東川口店,①広告リンクあり,住所,埼玉県川口市?塚1丁目 4-7 バイオレットヒルズ 105号室,埼玉県川口市戸塚1丁目 4-7 バイオレットヒルズ 105号室,一致,https://247-sports.jp/workout/gym/kantou/saitama/higashikawaguchi.html,2026-12-25,番地まで一致（表記の違い）。表記の直し：文字化け（?塚→戸塚）
 /gyms/247workout/higashikawaguchi,東川口店,①広告リンクあり,アクセス,JR武蔵野線東川口駅から徒歩5分,東川口駅 徒歩5分,一致,https://247-sports.jp/workout/gym/kantou/saitama/higashikawaguchi.html,2026-12-25,
 /gyms/247workout/higashikawaguchi,東川口店,①広告リンクあり,営業時間,7:00~24:00,7:00-24:00,一致,https://247-sports.jp/workout/gym/kantou/saitama/higashikawaguchi.html,2026-12-25,公式は「対応時間」の表記
 /gyms/247workout/higashikawaguchi,東川口店,①広告リンクあり,料金プラン,"【マンツーマン】フリープランゴールド：71,632円・8回・50分・30日・入会金0","フリープラン月8回 71,632円（税込）・1回50分・入会金不要（「ゴールド」の名称は公式に記載なし）",一致,https://247-sports.jp/workout/course/,2026-12-25,
@@ -884,7 +884,7 @@ JR山手線目黒駅から徒歩13分",恵比寿駅 徒歩5分,一致,https://24
 /gyms/247workout/jiyugaoka,自由が丘店,①広告リンクあり,キャッチコピー（書き換えない）,厳選された一流トレーナーが専属指導！完全個室のパーソナルトレーニングジム,完全個室は公式どおり,公式に記載なし,https://247-sports.jp/workout/gym/kantou/tokyo/jiyugaoka.html,2026-12-25,「厳選された一流トレーナー」に当たる記載は公式で確認できない
 /gyms/247workout/jiyugaoka,自由が丘店,①広告リンクあり,紹介文（書き換えない）,24/7Workoutは、全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭が指導を行う、完全個室型のパーソナルトレーニングジムです。トレーナーの質に徹底…,,公式に記載なし,https://247-sports.jp/workout/gym/kantou/tokyo/jiyugaoka.html,2026-12-25,「全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭」に当たる記載は公式で確認できない
 /gyms/247workout/kagoshima,鹿児島店,①広告リンクあり,店舗名,鹿児島店,鹿児島店,一致,https://247-sports.jp/workout/gym/kyusyu/kagoshima/kagoshima.html,2026-12-25,
-/gyms/247workout/kagoshima,鹿児島店,①広告リンクあり,住所,鹿児島県鹿児島市東千石町13-19 天文館第2ビル,鹿児島県鹿児島市武２丁目２６-６ ３F,不一致,https://247-sports.jp/workout/gym/kyusyu/kagoshima/kagoshima.html,2026-12-25,
+/gyms/247workout/kagoshima,鹿児島店,①広告リンクあり,住所,鹿児島県鹿児島市東千石町13-19 天文館第2ビル,鹿児島県鹿児島市武２丁目２６-６ ３F,不一致,https://247-sports.jp/workout/gym/kyusyu/kagoshima/kagoshima.html,2026-12-25,公式の住所に更新：鹿児島県鹿児島市武２丁目２６-６ ３F（公式の保存ページに当サイトと同じ番地の店は無い）　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか
 /gyms/247workout/kagoshima,鹿児島店,①広告リンクあり,アクセス,鹿児島市電天文館通り駅から徒歩1分,鹿児島中央駅徒歩7分,公式に記載なし,https://247-sports.jp/workout/gym/kyusyu/kagoshima/kagoshima.html,2026-12-25,
 /gyms/247workout/kagoshima,鹿児島店,①広告リンクあり,営業時間,7:00~24:00,7:00-24:00,一致,https://247-sports.jp/workout/gym/kyusyu/kagoshima/kagoshima.html,2026-12-25,公式は「対応時間」の表記
 /gyms/247workout/kagoshima,鹿児島店,①広告リンクあり,料金プラン,"【マンツーマン】フリープランゴールド：71,632円・8回・50分・30日・入会金0","フリープラン月8回 71,632円（税込）・1回50分・入会金不要（「ゴールド」の名称は公式に記載なし）",一致,https://247-sports.jp/workout/course/,2026-12-25,
@@ -989,7 +989,7 @@ JR山手線目黒駅から徒歩13分",恵比寿駅 徒歩5分,一致,https://24
 /gyms/247workout/kanayama,金山店,①広告リンクあり,キャッチコピー（書き換えない）,厳選された一流トレーナーが専属指導！完全個室のパーソナルトレーニングジム,完全個室は公式どおり,公式に記載なし,https://247-sports.jp/workout/gym/toukai/aichi/kanayama.html,2026-12-25,「厳選された一流トレーナー」に当たる記載は公式で確認できない
 /gyms/247workout/kanayama,金山店,①広告リンクあり,紹介文（書き換えない）,24/7Workoutは、全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭が指導を行う、完全個室型のパーソナルトレーニングジムです。トレーナーの質に徹底…,,公式に記載なし,https://247-sports.jp/workout/gym/toukai/aichi/kanayama.html,2026-12-25,「全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭」に当たる記載は公式で確認できない
 /gyms/247workout/kannai,関内店,①広告リンクあり,店舗名,関内店,関内店,一致,https://247-sports.jp/workout/gym/kantou/kanagawa/kannai.html,2026-12-25,
-/gyms/247workout/kannai,関内店,①広告リンクあり,住所,神奈川県横浜市中区羽衣町３丁目７６-４,神奈川県横浜市中区羽衣町３丁目７６-３ アクセラ21ビル8F,不一致,https://247-sports.jp/workout/gym/kantou/kanagawa/kannai.html,2026-12-25,
+/gyms/247workout/kannai,関内店,①広告リンクあり,住所,神奈川県横浜市中区羽衣町３丁目７６-４,神奈川県横浜市中区羽衣町３丁目７６-３ アクセラ21ビル8F,不一致,https://247-sports.jp/workout/gym/kantou/kanagawa/kannai.html,2026-12-25,公式の住所に更新：神奈川県横浜市中区羽衣町３丁目７６-３ アクセラ21ビル8F（公式の保存ページに当サイトと同じ番地の店は無い）　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか
 /gyms/247workout/kannai,関内店,①広告リンクあり,アクセス,関内駅から徒歩3分,関内駅 徒歩5分,不一致,https://247-sports.jp/workout/gym/kantou/kanagawa/kannai.html,2026-12-25,
 /gyms/247workout/kannai,関内店,①広告リンクあり,営業時間,7:00~24:00,7:00-24:00,一致,https://247-sports.jp/workout/gym/kantou/kanagawa/kannai.html,2026-12-25,公式は「対応時間」の表記
 /gyms/247workout/kannai,関内店,①広告リンクあり,料金プラン,"【マンツーマン】フリープランゴールド：71,632円・8回・50分・30日・入会金0","フリープラン月8回 71,632円（税込）・1回50分・入会金不要（「ゴールド」の名称は公式に記載なし）",一致,https://247-sports.jp/workout/course/,2026-12-25,
@@ -1200,7 +1200,7 @@ JR山手線目黒駅から徒歩13分",恵比寿駅 徒歩5分,一致,https://24
 /gyms/247workout/kichijouji,吉祥寺店,①広告リンクあり,キャッチコピー（書き換えない）,厳選された一流トレーナーが専属指導！完全個室のパーソナルトレーニングジム,完全個室は公式どおり,公式に記載なし,https://247-sports.jp/workout/gym/kantou/tokyo/kichijoji.html,2026-12-25,「厳選された一流トレーナー」に当たる記載は公式で確認できない
 /gyms/247workout/kichijouji,吉祥寺店,①広告リンクあり,紹介文（書き換えない）,24/7Workoutは、全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭が指導を行う、完全個室型のパーソナルトレーニングジムです。トレーナーの質に徹底…,,公式に記載なし,https://247-sports.jp/workout/gym/kantou/tokyo/kichijoji.html,2026-12-25,「全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭」に当たる記載は公式で確認できない
 /gyms/247workout/kinshicho,錦糸町四ツ目通店,①広告リンクあり,店舗名,錦糸町四ツ目通店,錦糸町四ツ目通店,一致,https://247-sports.jp/workout/gym/kantou/tokyo/kinshichoyotsume.html,2026-12-25,
-/gyms/247workout/kinshicho,錦糸町四ツ目通店,①広告リンクあり,住所,東京都墨田区江東橋四丁目8番4号 南西江東ビル 2・3F,東京都墨田区江東橋4丁目15-1 第六小崎ビル1F,不一致,https://247-sports.jp/workout/gym/kantou/tokyo/kinshichoyotsume.html,2026-12-25,
+/gyms/247workout/kinshicho,錦糸町四ツ目通店,①広告リンクあり,住所,東京都墨田区江東橋四丁目8番4号 南西江東ビル 2・3F,東京都墨田区江東橋4丁目15-1 第六小崎ビル1F,不一致,https://247-sports.jp/workout/gym/kantou/tokyo/kinshichoyotsume.html,2026-12-25,公式の住所に更新：東京都墨田区江東橋4丁目15-1 第六小崎ビル1F（公式の保存ページに当サイトと同じ番地の店は無い）　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか
 /gyms/247workout/kinshicho,錦糸町四ツ目通店,①広告リンクあり,アクセス,錦糸町駅より徒歩5分,錦糸町駅 徒歩5分,一致,https://247-sports.jp/workout/gym/kantou/tokyo/kinshichoyotsume.html,2026-12-25,
 /gyms/247workout/kinshicho,錦糸町四ツ目通店,①広告リンクあり,営業時間,7:00~24:00,7:00-24:00,一致,https://247-sports.jp/workout/gym/kantou/tokyo/kinshichoyotsume.html,2026-12-25,公式は「対応時間」の表記
 /gyms/247workout/kinshicho,錦糸町四ツ目通店,①広告リンクあり,料金プラン,"【マンツーマン】フリープランゴールド：71,632円・8回・50分・30日・入会金0","フリープラン月8回 71,632円（税込）・1回50分・入会金不要（「ゴールド」の名称は公式に記載なし）",一致,https://247-sports.jp/workout/course/,2026-12-25,
@@ -1235,7 +1235,7 @@ JR山手線目黒駅から徒歩13分",恵比寿駅 徒歩5分,一致,https://24
 /gyms/247workout/kinshicho,錦糸町四ツ目通店,①広告リンクあり,キャッチコピー（書き換えない）,厳選された一流トレーナーが専属指導！完全個室のパーソナルトレーニングジム,完全個室は公式どおり,公式に記載なし,https://247-sports.jp/workout/gym/kantou/tokyo/kinshichoyotsume.html,2026-12-25,「厳選された一流トレーナー」に当たる記載は公式で確認できない
 /gyms/247workout/kinshicho,錦糸町四ツ目通店,①広告リンクあり,紹介文（書き換えない）,24/7Workoutは、全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭が指導を行う、完全個室型のパーソナルトレーニングジムです。トレーナーの質に徹底…,,公式に記載なし,https://247-sports.jp/workout/gym/kantou/tokyo/kinshichoyotsume.html,2026-12-25,「全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭」に当たる記載は公式で確認できない
 /gyms/247workout/kitasenjyu,北千住店,①広告リンクあり,店舗名,北千住店,北千住店,一致,https://247-sports.jp/workout/gym/kantou/tokyo/kitasenju.html,2026-12-25,
-/gyms/247workout/kitasenjyu,北千住店,①広告リンクあり,住所,東京都足立区千住3-5第2小寺ビル4F/5F(受付4F),東京都足立区千住3-1 ベニヤビル4階,不一致,https://247-sports.jp/workout/gym/kantou/tokyo/kitasenju.html,2026-12-25,
+/gyms/247workout/kitasenjyu,北千住店,①広告リンクあり,住所,東京都足立区千住3-5第2小寺ビル4F/5F(受付4F),東京都足立区千住3-1 ベニヤビル4階,不一致,https://247-sports.jp/workout/gym/kantou/tokyo/kitasenju.html,2026-12-25,公式の住所に更新：東京都足立区千住3-1 ベニヤビル4階（公式の保存ページに当サイトと同じ番地の店は無い）　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか
 /gyms/247workout/kitasenjyu,北千住店,①広告リンクあり,アクセス,JR北千住駅から徒歩6分,JR北千住駅 徒歩5分,不一致,https://247-sports.jp/workout/gym/kantou/tokyo/kitasenju.html,2026-12-25,
 /gyms/247workout/kitasenjyu,北千住店,①広告リンクあり,営業時間,7:00~24:00,7:00-24:00,一致,https://247-sports.jp/workout/gym/kantou/tokyo/kitasenju.html,2026-12-25,公式は「対応時間」の表記
 /gyms/247workout/kitasenjyu,北千住店,①広告リンクあり,料金プラン,"【マンツーマン】フリープランゴールド：71,632円・8回・50分・30日・入会金0","フリープラン月8回 71,632円（税込）・1回50分・入会金不要（「ゴールド」の名称は公式に記載なし）",一致,https://247-sports.jp/workout/course/,2026-12-25,
@@ -1375,7 +1375,7 @@ JR山手線目黒駅から徒歩13分",恵比寿駅 徒歩5分,一致,https://24
 /gyms/247workout/kumamoto,熊本店,①広告リンクあり,キャッチコピー（書き換えない）,厳選された一流トレーナーが専属指導！完全個室のパーソナルトレーニングジム,完全個室は公式どおり,公式に記載なし,https://247-sports.jp/workout/gym/kyusyu/kumamoto/kumamoto.html,2026-12-25,「厳選された一流トレーナー」に当たる記載は公式で確認できない
 /gyms/247workout/kumamoto,熊本店,①広告リンクあり,紹介文（書き換えない）,24/7Workoutは、全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭が指導を行う、完全個室型のパーソナルトレーニングジムです。トレーナーの質に徹底…,,公式に記載なし,https://247-sports.jp/workout/gym/kyusyu/kumamoto/kumamoto.html,2026-12-25,「全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭」に当たる記載は公式で確認できない
 /gyms/247workout/kyoto,京都河原町店,①広告リンクあり,店舗名,京都河原町店,京都河原町店,一致,https://247-sports.jp/workout/gym/kinki/kyoto/kyotokawaramachi.html,2026-12-25,
-/gyms/247workout/kyoto,京都河原町店,①広告リンクあり,住所,京都府京都市中京区塩屋町（河原町通）327-1 三条サクラヤビル7F,京都府京都市中京区河原町通蛸薬師下る塩屋町327 三條サクラヤビル7階,不一致,https://247-sports.jp/workout/gym/kinki/kyoto/kyotokawaramachi.html,2026-12-25,
+/gyms/247workout/kyoto,京都河原町店,①広告リンクあり,住所,京都府京都市中京区塩屋町（河原町通）327-1 三条サクラヤビル7F,京都府京都市中京区河原町通蛸薬師下る塩屋町327 三條サクラヤビル7階,一致,https://247-sports.jp/workout/gym/kinki/kyoto/kyotokawaramachi.html,2026-12-25,番地まで一致（表記の違い）。表記の直し：公式は「塩屋町327」（枝番なし）
 /gyms/247workout/kyoto,京都河原町店,①広告リンクあり,アクセス,"阪急河原町駅から徒歩3分
 京阪祇園四条駅から徒歩6分",河原町駅 徒歩3分,一致,https://247-sports.jp/workout/gym/kinki/kyoto/kyotokawaramachi.html,2026-12-25,公式は代表の1駅のみ掲載。他の駅は公式に記載なし
 /gyms/247workout/kyoto,京都河原町店,①広告リンクあり,営業時間,7:00~24:00,7:00-24:00,一致,https://247-sports.jp/workout/gym/kinki/kyoto/kyotokawaramachi.html,2026-12-25,公式は「対応時間」の表記
@@ -1590,7 +1590,7 @@ JR南越谷駅から徒歩2分",新越谷駅 徒歩1分,一致,https://247-sport
 /gyms/247workout/minamisenba,大阪心斎橋店,①広告リンクあり,キャッチコピー（書き換えない）,厳選された一流トレーナーが専属指導！完全個室のパーソナルトレーニングジム,完全個室は公式どおり,公式に記載なし,https://247-sports.jp/workout/gym/kinki/osaka/osakashinsaibashi.html,2026-12-25,「厳選された一流トレーナー」に当たる記載は公式で確認できない
 /gyms/247workout/minamisenba,大阪心斎橋店,①広告リンクあり,紹介文（書き換えない）,24/7Workoutは、全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭が指導を行う、完全個室型のパーソナルトレーニングジムです。トレーナーの質に徹底…,,公式に記載なし,https://247-sports.jp/workout/gym/kinki/osaka/osakashinsaibashi.html,2026-12-25,「全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭」に当たる記載は公式で確認できない
 /gyms/247workout/mito,水戸店,①広告リンクあり,店舗名,水戸店,水戸店,一致,https://247-sports.jp/workout/gym/kantou/ibaraki/mito.html,2026-12-25,
-/gyms/247workout/mito,水戸店,①広告リンクあり,住所,茨城県水戸市城南2-5-19 城南ビル1F,茨城県水戸市東桜川7番7,不一致,https://247-sports.jp/workout/gym/kantou/ibaraki/mito.html,2026-12-25,
+/gyms/247workout/mito,水戸店,①広告リンクあり,住所,茨城県水戸市城南2-5-19 城南ビル1F,茨城県水戸市東桜川7番7,不一致,https://247-sports.jp/workout/gym/kantou/ibaraki/mito.html,2026-12-25,公式の住所に更新：茨城県水戸市東桜川7番7（公式の保存ページに当サイトと同じ番地の店は無い）　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか
 /gyms/247workout/mito,水戸店,①広告リンクあり,アクセス,JR常磐線・水戸線「水戸駅」 徒歩7分,水戸駅 より車で約8分 (無料駐車場),不一致,https://247-sports.jp/workout/gym/kantou/ibaraki/mito.html,2026-12-25,
 /gyms/247workout/mito,水戸店,①広告リンクあり,営業時間,7:00~24:00,7:00-24:00,一致,https://247-sports.jp/workout/gym/kantou/ibaraki/mito.html,2026-12-25,公式は「対応時間」の表記
 /gyms/247workout/mito,水戸店,①広告リンクあり,料金プラン,"【マンツーマン】フリープランゴールド：71,632円・8回・50分・30日・入会金0","フリープラン月8回 71,632円（税込）・1回50分・入会金不要（「ゴールド」の名称は公式に記載なし）",一致,https://247-sports.jp/workout/course/,2026-12-25,
@@ -1804,7 +1804,7 @@ JR南越谷駅から徒歩2分",新越谷駅 徒歩1分,一致,https://247-sport
 /gyms/247workout/nanba,難波店,①広告リンクあり,キャッチコピー（書き換えない）,厳選された一流トレーナーが専属指導！完全個室のパーソナルトレーニングジム,完全個室は公式どおり,公式に記載なし,https://247-sports.jp/workout/gym/kinki/osaka/namba.html,2026-12-25,「厳選された一流トレーナー」に当たる記載は公式で確認できない
 /gyms/247workout/nanba,難波店,①広告リンクあり,紹介文（書き換えない）,24/7Workoutは、全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭が指導を行う、完全個室型のパーソナルトレーニングジムです。トレーナーの質に徹底…,,公式に記載なし,https://247-sports.jp/workout/gym/kinki/osaka/namba.html,2026-12-25,「全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭」に当たる記載は公式で確認できない
 /gyms/247workout/niigata,新潟店,①広告リンクあり,店舗名,新潟店,新潟店,一致,https://247-sports.jp/workout/gym/hokuetsu/niigata/niigata.html,2026-12-25,
-/gyms/247workout/niigata,新潟店,①広告リンクあり,住所,新潟県新潟市中央区東大通2丁目5-1 カープ新潟ビル1F,新潟県新潟市中央区月町１９８８ フレンディビル３０２,不一致,https://247-sports.jp/workout/gym/hokuetsu/niigata/niigata.html,2026-12-25,
+/gyms/247workout/niigata,新潟店,①広告リンクあり,住所,新潟県新潟市中央区東大通2丁目5-1 カープ新潟ビル1F,新潟県新潟市中央区月町１９８８ フレンディビル３０２,不一致,https://247-sports.jp/workout/gym/hokuetsu/niigata/niigata.html,2026-12-25,公式の住所に更新：新潟県新潟市中央区月町１９８８ フレンディビル３０２（公式の保存ページに当サイトと同じ番地の店は無い）　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか
 /gyms/247workout/niigata,新潟店,①広告リンクあり,アクセス,信越本線新潟駅万代口から徒歩3分,,公式に記載なし,https://247-sports.jp/workout/gym/hokuetsu/niigata/niigata.html,2026-12-25,
 /gyms/247workout/niigata,新潟店,①広告リンクあり,営業時間,7:00~24:00,7:00-24:00,一致,https://247-sports.jp/workout/gym/hokuetsu/niigata/niigata.html,2026-12-25,公式は「対応時間」の表記
 /gyms/247workout/niigata,新潟店,①広告リンクあり,料金プラン,"【マンツーマン】フリープランゴールド：71,632円・8回・50分・30日・入会金0","フリープラン月8回 71,632円（税込）・1回50分・入会金不要（「ゴールド」の名称は公式に記載なし）",一致,https://247-sports.jp/workout/course/,2026-12-25,
@@ -2735,7 +2735,7 @@ JR新宿駅から徒歩9分
 /gyms/247workout/tenjin,福岡薬院・天神店,①広告リンクあり,キャッチコピー（書き換えない）,厳選された一流トレーナーが専属指導！完全個室のパーソナルトレーニングジム,完全個室は公式どおり,公式に記載なし,https://247-sports.jp/workout/gym/kyusyu/fukuoka/fukuokayakuintenjin.html,2026-12-25,「厳選された一流トレーナー」に当たる記載は公式で確認できない
 /gyms/247workout/tenjin,福岡薬院・天神店,①広告リンクあり,紹介文（書き換えない）,24/7Workoutは、全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭が指導を行う、完全個室型のパーソナルトレーニングジムです。トレーナーの質に徹底…,,公式に記載なし,https://247-sports.jp/workout/gym/kyusyu/fukuoka/fukuokayakuintenjin.html,2026-12-25,「全国のプロトレーナーの中から独自の基準で選び抜かれた精鋭」に当たる記載は公式で確認できない
 /gyms/247workout/tennouji,天王寺店,①広告リンクあり,店舗名,天王寺店,天王寺店,一致,https://247-sports.jp/workout/gym/kinki/osaka/tennouji.html,2026-12-25,
-/gyms/247workout/tennouji,天王寺店,①広告リンクあり,住所,大阪市阿倍野区旭町1-1-9 ヨドノビル1階,大阪府大阪市阿倍野区旭町１丁目１-９ ヨドノビル１F,不一致,https://247-sports.jp/workout/gym/kinki/osaka/tennouji.html,2026-12-25,
+/gyms/247workout/tennouji,天王寺店,①広告リンクあり,住所,大阪市阿倍野区旭町1-1-9 ヨドノビル1階,大阪府大阪市阿倍野区旭町１丁目１-９ ヨドノビル１F,一致,https://247-sports.jp/workout/gym/kinki/osaka/tennouji.html,2026-12-25,番地まで一致（表記の違い）
 /gyms/247workout/tennouji,天王寺店,①広告リンクあり,アクセス,大阪メトロ御堂筋線「天王寺」駅より徒歩4分,天王寺駅 徒歩4分,一致,https://247-sports.jp/workout/gym/kinki/osaka/tennouji.html,2026-12-25,
 /gyms/247workout/tennouji,天王寺店,①広告リンクあり,営業時間,7:00~24:00,7:00-24:00,一致,https://247-sports.jp/workout/gym/kinki/osaka/tennouji.html,2026-12-25,公式は「対応時間」の表記
 /gyms/247workout/tennouji,天王寺店,①広告リンクあり,料金プラン,"【マンツーマン】フリープランゴールド：71,632円・8回・50分・30日・入会金0","フリープラン月8回 71,632円（税込）・1回50分・入会金不要（「ゴールド」の名称は公式に記載なし）",一致,https://247-sports.jp/workout/course/,2026-12-25,

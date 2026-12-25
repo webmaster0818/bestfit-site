@@ -486,7 +486,7 @@
 /gyms/element/itabashi,板橋店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
 /gyms/element/itabashi,板橋店,①広告リンクあり,キャッチコピー（書き換えない）,"月額38,280円で通い放題！続けやすさ抜群のパーソナルトレーニングジム","平日通い放題 38,280円/月・全日通い放題 43,780円/月",一致,https://element-gym.com/element-top/all/itabashi/,2026-12-25,"38,280円は平日（10:00〜18:00）の通い放題の金額"
 /gyms/element/jiyugaoka,自由が丘店,①広告リンクあり,店舗名,自由が丘店,自由が丘店,一致,https://element-gym.com/element-top/all/jiyugaoka/,2026-12-25,
-/gyms/element/jiyugaoka,自由が丘店,①広告リンクあり,住所,東京都世田谷区経堂1-21-22 ショップ経堂301,東京都世田谷区奥沢6-19-19 キャッスル自由が丘303,不一致,https://element-gym.com/element-top/all/jiyugaoka/,2026-12-25,
+/gyms/element/jiyugaoka,自由が丘店,①広告リンクあり,住所,東京都世田谷区経堂1-21-22 ショップ経堂301,東京都世田谷区奥沢6-19-19 キャッスル自由が丘303,不一致,https://element-gym.com/element-top/all/jiyugaoka/,2026-12-25,店舗の取り違え：当サイトの住所は公式の経堂店（経堂1-21-22 ショップ経堂301）のもの。公式の自由が丘店は「奥沢6-19-19 キャッスル自由が丘303」。当サイトには経堂店（/gyms/element/kyodo）が別にあり、自由が丘店のデータは住所以外も経堂店と同じ値（料金・体験・支払い・レンタル・紹介文・キャッチコピー・営業時間）。ただし紹介文・キャッチコピー・営業時間・料金はELEMENT全47店で同じ値で、経堂店からの混入とは言えない。アクセスだけは自由が丘の駅（公式は「自由が丘から徒歩8分」のみ、当サイトの九品仏・奥沢・田園調布は公式に記載なし）。営業時間は公式の自由が丘店が曜日別（月金土日10-20／火木10-22／水14-22）で、当サイトの「年中無休10-22」と違う　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか
 /gyms/element/jiyugaoka,自由が丘店,①広告リンクあり,アクセス,"自由が丘駅から徒歩8分
 九品仏駅から徒歩6分
 奥沢駅から徒歩8分
@@ -634,7 +634,7 @@
 /gyms/element/kamata,蒲田店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
 /gyms/element/kamata,蒲田店,①広告リンクあり,キャッチコピー（書き換えない）,"月額38,280円で通い放題！続けやすさ抜群のパーソナルトレーニングジム","平日通い放題 38,280円/月・全日通い放題 43,780円/月",一致,https://element-gym.com/element-top/all/kamata/,2026-12-25,"38,280円は平日（10:00〜18:00）の通い放題の金額"
 /gyms/element/kashiwa,柏店,①広告リンクあり,店舗名,柏店,柏店,一致,https://element-gym.com/element-top/all/kashiwa/,2026-12-25,
-/gyms/element/kashiwa,柏店,①広告リンクあり,住所,千葉県柏市明原1丁目2 第二柏田中ビル1F,千葉県柏市明原1丁目2-4 第二柏田中ビル1F,不一致,https://element-gym.com/element-top/all/kashiwa/,2026-12-25,
+/gyms/element/kashiwa,柏店,①広告リンクあり,住所,千葉県柏市明原1丁目2 第二柏田中ビル1F,千葉県柏市明原1丁目2-4 第二柏田中ビル1F,一致,https://element-gym.com/element-top/all/kashiwa/,2026-12-25,番地まで一致（表記の違い）。表記の直し：枝番「-4」が抜けている（明原1-2-4）
 /gyms/element/kashiwa,柏店,①広告リンクあり,アクセス,JR柏駅から徒歩6分,柏駅から徒歩7分,不一致,https://element-gym.com/element-top/all/kashiwa/,2026-12-25,
 /gyms/element/kashiwa,柏店,①広告リンクあり,営業時間,"年中無休:10:00〜22:00
 定休日なし年末年始はお休みさせていただきます。",月:10:00～22:00 火:10:00～22:00 水:10:00～22:00 金:10:00～22:00 土:10:00～22:00 日:10:00～22:00 木:10:00～18:00,不一致,https://element-gym.com/element-top/all/kashiwa/,2026-12-25,
@@ -1117,7 +1117,7 @@
 /gyms/element/musashisakai,武蔵境店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
 /gyms/element/musashisakai,武蔵境店,①広告リンクあり,キャッチコピー（書き換えない）,"月額38,280円で通い放題！続けやすさ抜群のパーソナルトレーニングジム","平日通い放題 38,280円/月・全日通い放題 43,780円/月",一致,https://element-gym.com/element-top/all/musashisakai/,2026-12-25,"38,280円は平日（10:00〜18:00）の通い放題の金額"
 /gyms/element/nakano,中野店,①広告リンクあり,店舗名,中野店,中野店,一致,https://element-gym.com/element-top/all/nakano/,2026-12-25,
-/gyms/element/nakano,中野店,①広告リンクあり,住所,東京都中野区新井2-6-10 1F,東京都中野区新井２丁目６−１０ ラフィーヌ中野 １F,不一致,https://element-gym.com/element-top/all/nakano/,2026-12-25,
+/gyms/element/nakano,中野店,①広告リンクあり,住所,東京都中野区新井2-6-10 1F,東京都中野区新井２丁目６−１０ ラフィーヌ中野 １F,一致,https://element-gym.com/element-top/all/nakano/,2026-12-25,番地まで一致（表記の違い）。表記の直し：建物名「ラフィーヌ中野」が抜けている（公式の東京店舗一覧と店舗ページの住所は同じで、食い違いではなかった）
 /gyms/element/nakano,中野店,①広告リンクあり,アクセス,"中野駅から徒歩8分
 沼袋駅・新井薬師駅から徒歩9分",中野駅から徒歩10分,不一致,https://element-gym.com/element-top/all/nakano/,2026-12-25,公式に記載の無い駅：沼袋
 /gyms/element/nakano,中野店,①広告リンクあり,営業時間,"年中無休:10:00〜22:00
@@ -1310,7 +1310,7 @@
 /gyms/element/okurayama,大倉山店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
 /gyms/element/okurayama,大倉山店,①広告リンクあり,キャッチコピー（書き換えない）,"月額38,280円で通い放題！続けやすさ抜群のパーソナルトレーニングジム","平日通い放題 38,280円/月・全日通い放題 43,780円/月",一致,https://element-gym.com/element-top/all/okurayama/,2026-12-25,"38,280円は平日（10:00〜18:00）の通い放題の金額"
 /gyms/element/otsuka,大塚店,①広告リンクあり,店舗名,大塚店,大塚店,一致,https://element-gym.com/element-top/all/otsuka/,2026-12-25,
-/gyms/element/otsuka,大塚店,①広告リンクあり,住所,東京都豊島区南大塚3丁目45-7,東京都豊島区南大塚2-41-10 河野ビルA棟3階,不一致,https://element-gym.com/element-top/all/otsuka/,2026-12-25,
+/gyms/element/otsuka,大塚店,①広告リンクあり,住所,東京都豊島区南大塚3丁目45-7,東京都豊島区南大塚2-41-10 河野ビルA棟3階,不一致,https://element-gym.com/element-top/all/otsuka/,2026-12-25,要確認（公開しない）：公式の東京店舗一覧は当サイトと同じ「南大塚3-45-7」、店舗ページは「南大塚2-41-10 河野ビルA棟3階」。店舗ページの地図リンク（検索・経路）は2-41-10を指す。道順・予約ページ・お知らせに住所の記載なし → 根拠は地図リンクの1つで、そろわない
 /gyms/element/otsuka,大塚店,①広告リンクあり,アクセス,山手線大塚駅から徒歩3分,大塚駅から徒歩3分,一致,https://element-gym.com/element-top/all/otsuka/,2026-12-25,
 /gyms/element/otsuka,大塚店,①広告リンクあり,営業時間,"年中無休:10:00〜22:00
 定休日なし年末年始はお休みさせていただきます。",10:00～22:00（月火水木金土日祝）,一致,https://element-gym.com/element-top/all/otsuka/,2026-12-25,「年中無休」「年末年始は休み」は店舗ページに記載なし
@@ -1795,7 +1795,7 @@
 /gyms/element/togoshiginza,戸越銀座店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
 /gyms/element/togoshiginza,戸越銀座店,①広告リンクあり,キャッチコピー（書き換えない）,"月額38,280円で通い放題！続けやすさ抜群のパーソナルトレーニングジム","平日通い放題 38,280円/月・全日通い放題 43,780円/月",一致,https://element-gym.com/element-top/all/togoshiginza/,2026-12-25,"38,280円は平日（10:00〜18:00）の通い放題の金額"
 /gyms/element/toyosu,豊洲店,①広告リンクあり,店舗名,豊洲店,豊洲店,一致,https://element-gym.com/element-top/all/toyosu/,2026-12-25,
-/gyms/element/toyosu,豊洲店,①広告リンクあり,住所,東京都江東区豊洲2丁目1-14 ららぽーと 豊洲2 2F　ドゥ・スポーツプラザ豊洲内,東京都江東区豊洲４丁目１−２ 豊洲ＴＯＳＫビル 304号室,不一致,https://element-gym.com/element-top/all/toyosu/,2026-12-25,
+/gyms/element/toyosu,豊洲店,①広告リンクあり,住所,東京都江東区豊洲2丁目1-14 ららぽーと 豊洲2 2F　ドゥ・スポーツプラザ豊洲内,東京都江東区豊洲４丁目１−２ 豊洲ＴＯＳＫビル 304号室,不一致,https://element-gym.com/element-top/all/toyosu/,2026-12-25,要確認（公開しない）：公式の東京店舗一覧は当サイトと同じ「豊洲2-1-14 ららぽーと豊洲2 2F ドゥ・スポーツプラザ豊洲内（パーソナルジム）」、店舗ページは「豊洲4-1-2 豊洲TOSKビル304号室」。店舗ページの地図リンクと道順（4番出口→TOSKビル3階304号室）はTOSKビルを指し根拠は2つそろうが、店舗ページは「マシンピラティススタジオ」と書かれており、一覧のパーソナルジム（ららぽーと内）と別の店の可能性がある → 店の特定が要る
 /gyms/element/toyosu,豊洲店,①広告リンクあり,アクセス,豊洲駅から徒歩1分,から徒歩分,公式に記載なし,https://element-gym.com/element-top/all/toyosu/,2026-12-25,
 /gyms/element/toyosu,豊洲店,①広告リンクあり,営業時間,"年中無休:10:00〜22:00
 定休日なし年末年始はお休みさせていただきます。",10:00～22:00（月火水木金土日祝）,一致,https://element-gym.com/element-top/all/toyosu/,2026-12-25,「年中無休」「年末年始は休み」は店舗ページに記載なし
@@ -1942,7 +1942,7 @@
 /gyms/element/tsurumi,鶴見店,①広告リンクあり,キャッチコピー（書き換えない）,"月額38,280円で通い放題！続けやすさ抜群のパーソナルトレーニングジム","平日通い放題 38,280円/月・全日通い放題 43,780円/月",一致,https://element-gym.com/element-top/all/tsurumi/,2026-12-25,"38,280円は平日（10:00〜18:00）の通い放題の金額"
 /gyms/element/tsurumichuo,鶴見中央店,①広告リンクあり,店舗の特定,神奈川県横浜市鶴見区鶴見中央5丁目1-3ツクダ中央ビル 1階,,照合できない,https://element-gym.com/,,公式の店舗ページに住所・店名が一致する店舗が見つからない
 /gyms/element/urawa,浦和店,①広告リンクあり,店舗名,浦和店,浦和店,一致,https://element-gym.com/element-top/all/urawa/,2026-12-25,
-/gyms/element/urawa,浦和店,①広告リンクあり,住所,埼玉県さいたま市浦和区仲町2丁目16-5 4階,埼玉県さいたま市浦和区仲町2丁目16-5 浦和CSBビル4F,不一致,https://element-gym.com/element-top/all/urawa/,2026-12-25,
+/gyms/element/urawa,浦和店,①広告リンクあり,住所,埼玉県さいたま市浦和区仲町2丁目16-5 4階,埼玉県さいたま市浦和区仲町2丁目16-5 浦和CSBビル4F,一致,https://element-gym.com/element-top/all/urawa/,2026-12-25,番地まで一致（表記の違い）
 /gyms/element/urawa,浦和店,①広告リンクあり,アクセス,京浜東北線 浦和駅徒歩10分,浦和駅から徒歩10分,一致,https://element-gym.com/element-top/all/urawa/,2026-12-25,
 /gyms/element/urawa,浦和店,①広告リンクあり,営業時間,"年中無休:10:00〜22:00
 定休日なし年末年始はお休みさせていただきます。",月:10:00～14:00 金:10:00～16:00 水:16:00～22:00 火:10:00～22:00 木:10:00～22:00 土:10:00～22:00 日:11:00～18:00,不一致,https://element-gym.com/element-top/all/urawa/,2026-12-25,
@@ -2091,7 +2091,7 @@
 /gyms/element/yokohama,横浜店,①広告リンクあり,特徴タグ,メニューアドバイス,,公式に記載なし,,2026-12-25,
 /gyms/element/yokohama,横浜店,①広告リンクあり,キャッチコピー（書き換えない）,"月額38,280円で通い放題！続けやすさ抜群のパーソナルトレーニングジム","平日通い放題 38,280円/月・全日通い放題 43,780円/月",一致,https://element-gym.com/element-top/all/yokohama/,2026-12-25,"38,280円は平日（10:00〜18:00）の通い放題の金額"
 /gyms/element/yoyogi,代々木店,①広告リンクあり,店舗名,代々木店,代々木店,一致,https://element-gym.com/element-top/all/yoyogi/,2026-12-25,
-/gyms/element/yoyogi,代々木店,①広告リンクあり,住所,東京都渋谷区代々木2丁目26-1 第1桑野ビル3階 3C号室,東京都渋谷区代々木２丁目２６−１ 1桑野ビル 3階 3C号室,不一致,https://element-gym.com/element-top/all/yoyogi/,2026-12-25,
+/gyms/element/yoyogi,代々木店,①広告リンクあり,住所,東京都渋谷区代々木2丁目26-1 第1桑野ビル3階 3C号室,東京都渋谷区代々木２丁目２６−１ 1桑野ビル 3階 3C号室,一致,https://element-gym.com/element-top/all/yoyogi/,2026-12-25,番地まで一致（表記の違い）
 /gyms/element/yoyogi,代々木店,①広告リンクあり,アクセス,代々木駅徒歩5分,代々木駅から徒歩5分,一致,https://element-gym.com/element-top/all/yoyogi/,2026-12-25,
 /gyms/element/yoyogi,代々木店,①広告リンクあり,営業時間,"年中無休:10:00〜22:00
 定休日なし年末年始はお休みさせていただきます。",10:00～22:00（月火水木金土日祝）,一致,https://element-gym.com/element-top/all/yoyogi/,2026-12-25,「年中無休」「年末年始は休み」は店舗ページに記載なし

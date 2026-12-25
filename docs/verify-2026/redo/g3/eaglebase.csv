@@ -28,7 +28,7 @@
 /gyms/eaglebase/gotanda,五反田店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,不一致,支払い方法を公式どおり（クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし））に直す,https://gym.eaglebase-gym.com/faq/,2026-12-25,公式に無い：PayPay
 /gyms/eaglebase/gotanda,五反田店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
 /gyms/eaglebase/hiyoshi,日吉店,店舗名,日吉店,日吉店,一致,,https://gym.eaglebase-gym.com/access/hiyoshi/,2026-12-25,
-/gyms/eaglebase/hiyoshi,日吉店,住所,神奈川県港北区日吉本町1-24-13 ヴィラ・マーレ1階,神奈川県横浜市港北区日吉本町１丁目５−７ 日吉センタービル 201号室,不一致,住所を「神奈川県横浜市港北区日吉本町１丁目５−７ 日吉センタービル 201号室」に直す,https://gym.eaglebase-gym.com/access/hiyoshi/,2026-12-25,番地が違う。公式の保存ページ25件に当サイトと同じ番地の店は無い → 移転・表記違いの疑い
+/gyms/eaglebase/hiyoshi,日吉店,住所,神奈川県港北区日吉本町1-24-13 ヴィラ・マーレ1階,神奈川県横浜市港北区日吉本町１丁目５−７ 日吉センタービル 201号室,不一致,公式の住所に更新：神奈川県横浜市港北区日吉本町１丁目５−７ 日吉センタービル 201号室,https://gym.eaglebase-gym.com/access/hiyoshi/,2026-12-25,番地が違う。公式の保存ページ25件に当サイトと同じ番地の店は無く、公式の店舗ページの住所は1つ → 公式の住所に更新する案　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか
 /gyms/eaglebase/hiyoshi,日吉店,アクセス,日吉駅から徒歩3分,東急東横線日吉駅より徒歩3分／東急目黒線日吉駅より徒歩3分,一致,,https://gym.eaglebase-gym.com/access/hiyoshi/,2026-12-25,
 /gyms/eaglebase/hiyoshi,日吉店,営業時間・定休日,平日祝:10:00-23:00 / 土日:9:00-20:00 / 定休日なし,平日10:00~23:00／土日9:00~20:00（定休日の記載なし）,一致,,https://gym.eaglebase-gym.com/access/hiyoshi/,2026-12-25,
 /gyms/eaglebase/hiyoshi,日吉店,料金プラン,"ダイヤモンドコース：264,000円・32回・60分",,公式に記載なし,,https://gym.eaglebase-gym.com/price/,2026-12-25,公式は「その他、高回数のプランもございますので、詳細は店頭にてご確認ください」とし、金額を載せていない
@@ -173,7 +173,7 @@
 /gyms/eaglebase/ookayama,大岡山店,支払い方法,VISA・JCB・American Express・Diners Club・PayPay,クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし）,不一致,支払い方法を公式どおり（クレジットカード（FAQに当日入会時のカード払いの記載。ほかの手段は記載なし））に直す,https://gym.eaglebase-gym.com/faq/,2026-12-25,公式に無い：PayPay
 /gyms/eaglebase/ookayama,大岡山店,レンタル,ウェア:レンタル不可・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://gym.eaglebase-gym.com/faq/,2026-12-25,
 /gyms/eaglebase/ookayamaannex,大岡山ANNEX店,店舗名,大岡山ANNEX店,大岡山ANNEX店,一致,,https://gym.eaglebase-gym.com/access/annex/,2026-12-25,
-/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,住所,東京都大田区北千束1-55-7 誠ビル201号室,東京都大田区北千束１丁目５１−１７ 1f,不一致,住所を「東京都大田区北千束１丁目５１−１７ 1f」に直す,https://gym.eaglebase-gym.com/access/annex/,2026-12-25,番地が違う。公式の保存ページ25件に当サイトと同じ番地の店は無い → 移転・表記違いの疑い
+/gyms/eaglebase/ookayamaannex,大岡山ANNEX店,住所,東京都大田区北千束1-55-7 誠ビル201号室,東京都大田区北千束１丁目５１−１７ 1f,不一致,公式の住所に更新：東京都大田区北千束１丁目５１−１７ 1f,https://gym.eaglebase-gym.com/access/annex/,2026-12-25,番地が違う。公式の保存ページ25件に当サイトと同じ番地の店は無く、公式の店舗ページの住所は1つ → 公式の住所に更新する案　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか
 /gyms/eaglebase/ookayamaannex,大岡山ANNEX店,アクセス,"大岡山（東急目黒線・東急大井町線）から徒歩3分
 緑ヶ丘（東急大井町線）から徒歩11分
 洗足（東急目黒線）から徒歩13分",東急目黒線大岡山駅より徒歩1分／東急大井町線大岡山駅より徒歩1分,不一致,アクセスを「東急目黒線大岡山駅より徒歩1分／東急大井町線大岡山駅より徒歩1分」に直す,https://gym.eaglebase-gym.com/access/annex/,2026-12-25,公式と違う：大岡山駅3分・緑ヶ丘駅11分・洗足駅13分

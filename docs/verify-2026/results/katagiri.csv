@@ -82,7 +82,7 @@
 /gyms/katagiri/asakusabashi,浅草橋店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
 /gyms/katagiri/asakusabashi,浅草橋店,①広告リンクあり,キャッチコピー（書き換えない）,“リバウンドしない”美しいダイエット。健康と理想を両立するかたぎり塾,,公式に記載なし,https://katagirijuku.jp/gyms/asakusabashi,2026-12-25,公式の表現ではない（内容の食い違いはなし）
 /gyms/katagiri/awaji,淡路店,①広告リンクあり,店舗名,淡路店,淡路店,一致,https://katagirijuku.jp/gyms/awaji,2026-12-25,
-/gyms/katagiri/awaji,淡路店,①広告リンクあり,住所,大阪府東淀川区淡路4丁目8-12 山田貸店舗,大阪府大阪市東淀川区淡路4丁目8-12 1階,不一致,https://katagirijuku.jp/gyms/awaji,2026-12-25,
+/gyms/katagiri/awaji,淡路店,①広告リンクあり,住所,大阪府東淀川区淡路4丁目8-12 山田貸店舗,大阪府大阪市東淀川区淡路4丁目8-12 1階,一致,https://katagirijuku.jp/gyms/awaji,2026-12-25,番地まで一致（表記の違い）。表記の直し：「大阪市」が抜けている
 /gyms/katagiri/awaji,淡路店,①広告リンクあり,アクセス,阪急京都線淡路駅から徒歩1分,阪急電鉄京都線 淡路駅 徒歩1分,一致,https://katagirijuku.jp/gyms/awaji,2026-12-25,
 /gyms/katagiri/awaji,淡路店,①広告リンクあり,営業時間・定休日,"火水金:10:00~22:00
 土日祝9:00~20:00",月：10:00~22:00 / 水：10:00~22:00 / 木：10:00~22:00 / 金：10:00~22:00 / 土：10:00~22:00 / 定休日：火・日,不一致,https://katagirijuku.jp/gyms/awaji,2026-12-25,時刻の組み合わせと定休日の曜日で比較
@@ -205,7 +205,7 @@
 /gyms/katagiri/fudomae,不動前店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
 /gyms/katagiri/fudomae,不動前店,①広告リンクあり,キャッチコピー（書き換えない）,“リバウンドしない”美しいダイエット。健康と理想を両立するかたぎり塾,,公式に記載なし,https://katagirijuku.jp/gyms/fudomae,2026-12-25,公式の表現ではない（内容の食い違いはなし）
 /gyms/katagiri/fujigaoka,藤が丘店,①広告リンクあり,店舗名,藤が丘店,藤が丘店,一致,https://katagirijuku.jp/gyms/fujigaoka,2026-12-25,
-/gyms/katagiri/fujigaoka,藤が丘店,①広告リンクあり,住所,愛知県名古屋市名東区明が丘124-1 ami ami 207,愛知県名古屋市名東区明が丘124–1 207 amiami,不一致,https://katagirijuku.jp/gyms/fujigaoka,2026-12-25,
+/gyms/katagiri/fujigaoka,藤が丘店,①広告リンクあり,住所,愛知県名古屋市名東区明が丘124-1 ami ami 207,愛知県名古屋市名東区明が丘124–1 207 amiami,一致,https://katagirijuku.jp/gyms/fujigaoka,2026-12-25,番地まで一致（表記の違い）
 /gyms/katagiri/fujigaoka,藤が丘店,①広告リンクあり,アクセス,名古屋市営地下鉄東山線藤が丘駅から徒歩1分,名古屋市営地下鉄 藤が丘駅 徒歩1分,一致,https://katagirijuku.jp/gyms/fujigaoka,2026-12-25,
 /gyms/katagiri/fujigaoka,藤が丘店,①広告リンクあり,営業時間・定休日,"火水金:10:00~22:00
 土日:09:00~20:00
@@ -451,7 +451,7 @@
 /gyms/katagiri/higashikoenji,東高円寺店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
 /gyms/katagiri/higashikoenji,東高円寺店,①広告リンクあり,キャッチコピー（書き換えない）,“リバウンドしない”美しいダイエット。健康と理想を両立するかたぎり塾,,公式に記載なし,https://katagirijuku.jp/gyms/higashi-koenji,2026-12-25,公式の表現ではない（内容の食い違いはなし）
 /gyms/katagiri/higashimikuni,東三国店,①広告リンクあり,店舗名,東三国店,東三国店,一致,https://katagirijuku.jp/gyms/higashimikuni,2026-12-25,
-/gyms/katagiri/higashimikuni,東三国店,①広告リンクあり,住所,大阪府大阪市淀川区東三国6丁目16-3(1階),大阪府大阪市淀川区東三国６丁目１６−３ 1階,不一致,https://katagirijuku.jp/gyms/higashimikuni,2026-12-25,
+/gyms/katagiri/higashimikuni,東三国店,①広告リンクあり,住所,大阪府大阪市淀川区東三国6丁目16-3(1階),大阪府大阪市淀川区東三国６丁目１６−３ 1階,一致,https://katagirijuku.jp/gyms/higashimikuni,2026-12-25,番地まで一致（表記の違い）
 /gyms/katagiri/higashimikuni,東三国店,①広告リンクあり,アクセス,東三国駅から徒歩8分,大阪メトロ御堂筋線 東三国駅 徒歩8分,一致,https://katagirijuku.jp/gyms/higashimikuni,2026-12-25,
 /gyms/katagiri/higashimikuni,東三国店,①広告リンクあり,営業時間・定休日,"火木金10:00~22:00
 日9:00~20:00
@@ -873,7 +873,7 @@ JR板橋駅から徒歩2分",JR埼京線 板橋駅 徒歩2分 / 都営三田線 
 /gyms/katagiri/kannai,関内店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
 /gyms/katagiri/kannai,関内店,①広告リンクあり,キャッチコピー（書き換えない）,“リバウンドしない”美しいダイエット。健康と理想を両立するかたぎり塾,,公式に記載なし,https://katagirijuku.jp/gyms/kannai,2026-12-25,公式の表現ではない（内容の食い違いはなし）
 /gyms/katagiri/kayabacho,茅場町店,①広告リンクあり,店舗名,茅場町店,茅場町店,一致,https://katagirijuku.jp/gyms/kayabacho,2026-12-25,
-/gyms/katagiri/kayabacho,茅場町店,①広告リンクあり,住所,東京都中央区茅場町3丁目5-4マエダビル3階,東京都中央区日本橋茅場町３丁目５−４ マエダビル 3階,不一致,https://katagirijuku.jp/gyms/kayabacho,2026-12-25,
+/gyms/katagiri/kayabacho,茅場町店,①広告リンクあり,住所,東京都中央区茅場町3丁目5-4マエダビル3階,東京都中央区日本橋茅場町３丁目５−４ マエダビル 3階,一致,https://katagirijuku.jp/gyms/kayabacho,2026-12-25,番地まで一致（表記の違い）。表記の直し：町名は「日本橋茅場町」
 /gyms/katagiri/kayabacho,茅場町店,①広告リンクあり,アクセス,茅場町駅から徒歩1分,東京メトロ 日比谷線 東西線 茅場町駅 徒歩1分,一致,https://katagirijuku.jp/gyms/kayabacho,2026-12-25,
 /gyms/katagiri/kayabacho,茅場町店,①広告リンクあり,営業時間・定休日,"月火水木祝10:00~22:00
 土日9:00~20:00
@@ -1654,7 +1654,7 @@ JR板橋駅から徒歩2分",JR埼京線 板橋駅 徒歩2分 / 都営三田線 
 /gyms/katagiri/sugamo,巣鴨店,①広告リンクあり,特徴タグ,レシピ提供,,公式に記載なし,,2026-12-25,
 /gyms/katagiri/sugamo,巣鴨店,①広告リンクあり,キャッチコピー（書き換えない）,“リバウンドしない”美しいダイエット。健康と理想を両立するかたぎり塾,,公式に記載なし,https://katagirijuku.jp/gyms/sugamo,2026-12-25,公式の表現ではない（内容の食い違いはなし）
 /gyms/katagiri/sumiyoshi,住吉店,①広告リンクあり,店舗名,住吉店,住吉店,一致,https://katagirijuku.jp/gyms/sumiyoshi,2026-12-25,
-/gyms/katagiri/sumiyoshi,住吉店,①広告リンクあり,住所,東京都江東区住吉2-6網代ビル2Ｆ,東京都江東区住吉２丁目６−７ 網代ビル ２F,不一致,https://katagirijuku.jp/gyms/sumiyoshi,2026-12-25,
+/gyms/katagiri/sumiyoshi,住吉店,①広告リンクあり,住所,東京都江東区住吉2-6網代ビル2Ｆ,東京都江東区住吉２丁目６−７ 網代ビル ２F,一致,https://katagirijuku.jp/gyms/sumiyoshi,2026-12-25,番地まで一致（表記の違い）。表記の直し：枝番「-7」が抜けている（住吉2-6-7）
 /gyms/katagiri/sumiyoshi,住吉店,①広告リンクあり,アクセス,住吉駅から徒歩1分,東京メトロ半蔵門線 住吉駅 徒歩1分,一致,https://katagirijuku.jp/gyms/sumiyoshi,2026-12-25,
 /gyms/katagiri/sumiyoshi,住吉店,①広告リンクあり,営業時間・定休日,"月火水木金祝10:00~22:00
 土日9:00~20:00",平日：10:00~22:00 / 土：09:00~20:00 / 日：09:00~21:00 / 定休日：月・木,不一致,https://katagirijuku.jp/gyms/sumiyoshi,2026-12-25,時刻の組み合わせと定休日の曜日で比較

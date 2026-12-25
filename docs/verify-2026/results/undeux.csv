@@ -950,7 +950,7 @@
 /gyms/undeux/kyoto,京都スタジオ,①広告リンクあり,紹介文（書き換えない）,「全国に44店舗（2025年1月現在）」,公式のスタジオ一覧は53件（うち2件は2027年1月29日オープン予定）,不一致,https://www.diet-undeux.jp/studio/,2026-12-25,店舗数が古い。食い違い一覧に入れる
 /gyms/undeux/kyoto,京都スタジオ,①広告リンクあり,紹介文（書き換えない）,「一流トレーナーが在籍」,,公式に記載なし,https://www.diet-undeux.jp/studio/kyoto/,2026-12-25,公式で確認できない表現。食い違い一覧に入れる
 /gyms/undeux/machida,町田スタジオ,①広告リンクあり,店舗名,町田スタジオ,町田スタジオ,一致,https://www.diet-undeux.jp/studio/machida/,2026-12-25,
-/gyms/undeux/machida,町田スタジオ,①広告リンクあり,住所,東京都東京都町田市原町田6丁目13番21号町田アミックスビル4階,東京都町田市原町田6丁目13番21号 町田アミックスビル4階,不一致,https://www.diet-undeux.jp/studio/machida/,2026-12-25,
+/gyms/undeux/machida,町田スタジオ,①広告リンクあり,住所,東京都東京都町田市原町田6丁目13番21号町田アミックスビル4階,東京都町田市原町田6丁目13番21号 町田アミックスビル4階,一致,https://www.diet-undeux.jp/studio/machida/,2026-12-25,番地まで一致（表記の違い）。表記の直し：「東京都」が重複
 /gyms/undeux/machida,町田スタジオ,①広告リンクあり,アクセス,JR町田駅から徒歩2分,「町田駅」より徒歩2分,一致,https://www.diet-undeux.jp/studio/machida/,2026-12-25,
 /gyms/undeux/machida,町田スタジオ,①広告リンクあり,営業時間・定休日,8:00 ~ 22:00不定休あり,8:00〜22:00・定休日 不定休,一致,https://www.diet-undeux.jp/studio/machida/,2026-12-25,
 /gyms/undeux/machida,町田スタジオ,①広告リンクあり,料金プラン,"スタンダードプラン 月2回（ALL会員）：20,500円・2回・50分","ALL会員月2回 20,500円（税込）",一致,https://www.diet-undeux.jp/studio/machida/,2026-12-25,1回50分の記載はコミットプランのみ
@@ -1562,7 +1562,7 @@
 /gyms/undeux/shinbashi,銀座ANNEXスタジオ,①広告リンクあり,紹介文（書き換えない）,「全国に44店舗（2025年1月現在）」,公式のスタジオ一覧は53件（うち2件は2027年1月29日オープン予定）,不一致,https://www.diet-undeux.jp/studio/,2026-12-25,店舗数が古い。食い違い一覧に入れる
 /gyms/undeux/shinbashi,銀座ANNEXスタジオ,①広告リンクあり,紹介文（書き換えない）,「一流トレーナーが在籍」,,公式に記載なし,https://www.diet-undeux.jp/studio/shimbashi/,2026-12-25,公式で確認できない表現。食い違い一覧に入れる
 /gyms/undeux/shinjuku,新宿スタジオ,①広告リンクあり,店舗名,新宿スタジオ,新宿スタジオ,一致,https://www.diet-undeux.jp/studio/shinjuku/,2026-12-25,
-/gyms/undeux/shinjuku,新宿スタジオ,①広告リンクあり,住所,東京都新宿区西新宿7-10-18 7F,東京都新宿区西新宿7-10-18 小滝橋パシフィカビル7F,不一致,https://www.diet-undeux.jp/studio/shinjuku/,2026-12-25,
+/gyms/undeux/shinjuku,新宿スタジオ,①広告リンクあり,住所,東京都新宿区西新宿7-10-18 7F,東京都新宿区西新宿7-10-18 小滝橋パシフィカビル7F,一致,https://www.diet-undeux.jp/studio/shinjuku/,2026-12-25,番地まで一致（表記の違い）
 /gyms/undeux/shinjuku,新宿スタジオ,①広告リンクあり,アクセス,JR新宿駅より徒歩5分,「新宿駅」徒歩4分,不一致,https://www.diet-undeux.jp/studio/shinjuku/,2026-12-25,
 /gyms/undeux/shinjuku,新宿スタジオ,①広告リンクあり,営業時間・定休日,8:00 ~ 22:00不定休あり,8:00〜22:00・定休日 不定休,一致,https://www.diet-undeux.jp/studio/shinjuku/,2026-12-25,
 /gyms/undeux/shinjuku,新宿スタジオ,①広告リンクあり,料金プラン,"スタンダードプラン 月2回（ALL会員）：21,300円・2回・50分","ALL会員月2回 21,300円（税込）",一致,https://www.diet-undeux.jp/studio/shinjuku/,2026-12-25,1回50分の記載はコミットプランのみ
@@ -1608,7 +1608,7 @@
 /gyms/undeux/shinjuku,新宿スタジオ,①広告リンクあり,紹介文（書き換えない）,「全国に44店舗（2025年1月現在）」,公式のスタジオ一覧は53件（うち2件は2027年1月29日オープン予定）,不一致,https://www.diet-undeux.jp/studio/,2026-12-25,店舗数が古い。食い違い一覧に入れる
 /gyms/undeux/shinjuku,新宿スタジオ,①広告リンクあり,紹介文（書き換えない）,「一流トレーナーが在籍」,,公式に記載なし,https://www.diet-undeux.jp/studio/shinjuku/,2026-12-25,公式で確認できない表現。食い違い一覧に入れる
 /gyms/undeux/shinsaibashi,心斎橋スタジオ,①広告リンクあり,店舗名,心斎橋スタジオ,心斎橋スタジオ,一致,https://www.diet-undeux.jp/studio/shinsaibashi/,2026-12-25,
-/gyms/undeux/shinsaibashi,心斎橋スタジオ,①広告リンクあり,住所,大阪府大阪市西区北堀江1-5-8 STORK北堀江4F,大阪府大阪市西区北堀江1丁目5-8 4F,不一致,https://www.diet-undeux.jp/studio/shinsaibashi/,2026-12-25,
+/gyms/undeux/shinsaibashi,心斎橋スタジオ,①広告リンクあり,住所,大阪府大阪市西区北堀江1-5-8 STORK北堀江4F,大阪府大阪市西区北堀江1丁目5-8 4F,一致,https://www.diet-undeux.jp/studio/shinsaibashi/,2026-12-25,番地まで一致（表記の違い）
 /gyms/undeux/shinsaibashi,心斎橋スタジオ,①広告リンクあり,アクセス,"心斎橋駅（地下鉄御堂筋線）から徒歩5分
 四ツ橋駅（地下鉄四つ橋線）から徒歩1分",地下鉄四つ橋線「四ツ橋駅」徒歩1分,一致,https://www.diet-undeux.jp/studio/shinsaibashi/,2026-12-25,公式に記載の無い駅：心斎橋
 /gyms/undeux/shinsaibashi,心斎橋スタジオ,①広告リンクあり,営業時間・定休日,8:00 ~ 22:00不定休あり,8:00〜22:00・定休日 不定休,一致,https://www.diet-undeux.jp/studio/shinsaibashi/,2026-12-25,
@@ -1768,7 +1768,7 @@
 /gyms/undeux/tenjin,天神スタジオ,①広告リンクあり,キャッチコピー（書き換えない）,女性の美しさを引き出す、月額制の女性専用パーソナルジム,,公式に記載なし,https://www.diet-undeux.jp/studio/tenjin/,2026-12-25,女性専用・月額制は公式どおり。文言そのものは公式の表現ではない
 /gyms/undeux/tenjin,天神スタジオ,①広告リンクあり,紹介文（書き換えない）,「一流トレーナーが在籍」,,公式に記載なし,https://www.diet-undeux.jp/studio/tenjin/,2026-12-25,公式で確認できない表現。食い違い一覧に入れる
 /gyms/undeux/tennoji,天王寺スタジオ,①広告リンクあり,店舗名,天王寺スタジオ,天王寺スタジオ,一致,https://www.diet-undeux.jp/studio/tennoji/,2026-12-25,
-/gyms/undeux/tennoji,天王寺スタジオ,①広告リンクあり,住所,大阪府阿倍野区松崎町2丁目2番28号 アーバンシュールビル4階,大阪府大阪市阿倍野区松崎町2丁目2番28号アーバンシュールビル4階,不一致,https://www.diet-undeux.jp/studio/tennoji/,2026-12-25,
+/gyms/undeux/tennoji,天王寺スタジオ,①広告リンクあり,住所,大阪府阿倍野区松崎町2丁目2番28号 アーバンシュールビル4階,大阪府大阪市阿倍野区松崎町2丁目2番28号アーバンシュールビル4階,一致,https://www.diet-undeux.jp/studio/tennoji/,2026-12-25,番地まで一致（表記の違い）。表記の直し：「大阪市」が抜けている
 /gyms/undeux/tennoji,天王寺スタジオ,①広告リンクあり,アクセス,地下鉄御堂筋線天王寺駅、JR天王寺駅(松崎口・5出口)より徒歩1分,「地下鉄御堂筋線天王寺駅」「JR天王寺駅」(松崎口・5出口)より徒歩1分,公式に記載なし,https://www.diet-undeux.jp/studio/tennoji/,2026-12-25,公式に記載の無い駅：天王寺
 /gyms/undeux/tennoji,天王寺スタジオ,①広告リンクあり,営業時間・定休日,8:00~22:00 不定休,8:00〜22:00・定休日 不定休,一致,https://www.diet-undeux.jp/studio/tennoji/,2026-12-25,
 /gyms/undeux/tennoji,天王寺スタジオ,①広告リンクあり,料金プラン,"スタンダードプラン 月2回（ALL会員）：20,500円・2回・50分","ALL会員月2回 20,500円（税込）",一致,https://www.diet-undeux.jp/studio/tennoji/,2026-12-25,1回50分の記載はコミットプランのみ
@@ -1814,7 +1814,7 @@
 /gyms/undeux/tennoji,天王寺スタジオ,①広告リンクあり,紹介文（書き換えない）,「全国に44店舗（2025年1月現在）」,公式のスタジオ一覧は53件（うち2件は2027年1月29日オープン予定）,不一致,https://www.diet-undeux.jp/studio/,2026-12-25,店舗数が古い。食い違い一覧に入れる
 /gyms/undeux/tennoji,天王寺スタジオ,①広告リンクあり,紹介文（書き換えない）,「一流トレーナーが在籍」,,公式に記載なし,https://www.diet-undeux.jp/studio/tennoji/,2026-12-25,公式で確認できない表現。食い違い一覧に入れる
 /gyms/undeux/umeda,梅田スタジオ,①広告リンクあり,店舗名,梅田スタジオ,梅田スタジオ,一致,https://www.diet-undeux.jp/studio/umeda/,2026-12-25,
-/gyms/undeux/umeda,梅田スタジオ,①広告リンクあり,住所,大阪市北区茶屋町4-4 茶屋町ガーデンビル2階,大阪府大阪市北区茶屋町4-4 茶屋町ガーデンビル2階,不一致,https://www.diet-undeux.jp/studio/umeda/,2026-12-25,
+/gyms/undeux/umeda,梅田スタジオ,①広告リンクあり,住所,大阪市北区茶屋町4-4 茶屋町ガーデンビル2階,大阪府大阪市北区茶屋町4-4 茶屋町ガーデンビル2階,一致,https://www.diet-undeux.jp/studio/umeda/,2026-12-25,番地まで一致（表記の違い）
 /gyms/undeux/umeda,梅田スタジオ,①広告リンクあり,アクセス,"梅田駅（阪急）から徒歩1分
 大阪駅（JR）から徒歩7分",阪急電車「大阪梅田駅」徒歩2分,公式に記載なし,https://www.diet-undeux.jp/studio/umeda/,2026-12-25,公式に記載の無い駅：梅田・大阪
 /gyms/undeux/umeda,梅田スタジオ,①広告リンクあり,営業時間・定休日,8:00 ~ 22:00不定休あり,8:00〜22:00・定休日 不定休,一致,https://www.diet-undeux.jp/studio/umeda/,2026-12-25,
