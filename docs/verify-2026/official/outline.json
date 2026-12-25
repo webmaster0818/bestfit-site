@@ -1,0 +1,104 @@
+{
+ "stores": {
+  "chiba": {
+   "url": "https://www.outline-gym.com/gym/chiba",
+   "name": "千葉店",
+   "address": "千葉県千葉市中央区新田町4-25 パルサンライト 605号室",
+   "access": "千葉駅より徒歩5分",
+   "hours": "9:00-23:00",
+   "closed": "不定休",
+   "price_on_page": true
+  },
+  "ebisu": {
+   "url": "https://www.outline-gym.com/gym/ebisu",
+   "name": "恵比寿店",
+   "address": "東京都渋谷区恵比寿2-8-13アクセスビルド恵比寿3階",
+   "access": "恵比寿駅から徒歩8分",
+   "hours": "9:00-23:00",
+   "closed": "不定休",
+   "price_on_page": true
+  },
+  "funabashi": {
+   "url": "https://www.outline-gym.com/gym/funabashi",
+   "name": "船橋店",
+   "address": "千葉県船橋市本町5-3-3杉川ビル501",
+   "access": "船橋駅より徒歩1分",
+   "hours": "9:00-23:00",
+   "closed": "不定休",
+   "price_on_page": true
+  },
+  "ikebukuro": {
+   "url": "https://www.outline-gym.com/gym/ikebukuro",
+   "name": "池袋店",
+   "address": "東京都豊島区西池袋3-4-3 エクセレンス西池袋101",
+   "access": "池袋駅（JR）より徒歩4分",
+   "hours": "9：00～23：00",
+   "closed": "不定休",
+   "price_on_page": false
+  },
+  "kamata": {
+   "url": "https://www.outline-gym.com/gym/kamata",
+   "name": "蒲田店",
+   "address": "東京都大田区西蒲田５丁目２７−１５ 東武ハイライン西蒲田　306号室",
+   "access": "蒲田駅から徒歩4分、蓮沼駅から徒歩7分",
+   "hours": "9:00-23:00",
+   "closed": "不定休",
+   "price_on_page": true
+  },
+  "kitasenju": {
+   "url": "https://www.outline-gym.com/gym/kitasenju",
+   "name": "北千住店",
+   "address": "東京都足立区千住1-18-14 OM.S102",
+   "access": "北千住駅から徒歩4分",
+   "hours": "9:00-23:00",
+   "closed": "不定休",
+   "price_on_page": true
+  },
+  "nerima": {
+   "url": "https://www.outline-gym.com/gym/nerima",
+   "name": "練馬店",
+   "address": "東京都練馬区豊玉北4-25-12 Stretzia101号室",
+   "access": "練馬駅から徒歩4分",
+   "hours": "9:00-23:00",
+   "closed": "不定休",
+   "price_on_page": true
+  },
+  "shinjuku": {
+   "url": "https://www.outline-gym.com/gym/shinjuku",
+   "name": "新宿店",
+   "address": "東京都新宿区西新宿7丁目22-31柏木MURA206",
+   "access": "JR総武線 大久保駅から徒歩4分\n都営大江戸線 新宿西口駅から徒歩8分\n東京メトロ丸ノ内線 西新宿駅から徒歩9分\n西武新宿線 西武新宿駅から徒歩10分\nJR山手線 新宿駅から徒歩10分\nJR山手線 新大久保駅から徒歩11分",
+   "hours": "9:00-23:00",
+   "closed": "不定休",
+   "price_on_page": true
+  },
+  "utsunomiya": {
+   "url": "https://www.outline-gym.com/gym/utsunomiya",
+   "name": "宇都宮店",
+   "address": "栃木県宇都宮市元今泉4丁目13-23 シャンポールミヤ3F（専用駐車場完備：※駐車にはご予約が必要です。）",
+   "access": "宇都宮駅から徒歩7分",
+   "hours": "9:00-23:00",
+   "closed": "不定休",
+   "price_on_page": true
+  },
+  "yokohama": {
+   "url": "https://www.outline-gym.com/gym/yokohama",
+   "name": "横浜西口新店",
+   "address": "神奈川県横浜市神奈川区鶴屋町2丁目9-7 グローリア初穂横浜306号室",
+   "access": "横浜駅から徒歩8分",
+   "hours": "9:00-23:00",
+   "closed": "不定休",
+   "price_on_page": true
+  }
+ },
+ "404": [
+  "akabane",
+  "kawasaki",
+  "kichijouji",
+  "koshigaya",
+  "machida",
+  "nanba",
+  "shimokitazawa",
+  "totsuka"
+ ]
+}
