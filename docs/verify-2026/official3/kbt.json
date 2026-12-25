@@ -29,7 +29,7 @@
    "hours": "10:00～20:00(受付19:00まで)",
    "closed_text": "不定休（東武百貨店池袋店の休館日に準ずる）",
    "access": "各線「池袋駅」西口直結",
-   "closed": null
+   "closed": "不定休（東武百貨店池袋店の休館日に準ずる）"
   },
   "/gyms/kbt/machida": {
    "src": "https://beauty-terrace.jp/shop/machida-odakyu/",
@@ -39,7 +39,7 @@
    "hours": "月～土 10:00～20:30 (受付19:30まで) | 日・祝 10:00～20:00(受付19:00まで)",
    "closed_text": "不定休（町田小田急店の定休日に準ずる）",
    "access": "小田急小田原線「町田駅」直結",
-   "closed": null
+   "closed": "不定休（町田小田急店の定休日に準ずる）"
   },
   "/gyms/kbt/melsaginza": {
    "src": "https://beauty-terrace.jp/shop/ginza-marronniergate1/",
@@ -48,8 +48,8 @@
    "address": "東京都中央区銀座2-2-14 マロニエゲート銀座1 3階",
    "hours": "11:00～21:00(受付20:00まで)",
    "closed_text": "不定休（マロニエゲート銀座1店の定休日に準ずる）",
-   "access": "JR山手線・京浜東北線「有楽町」駅 | 東京メトロ有楽町線「銀座一丁目」駅 | 東京メトロ丸の内線・銀座線・日比谷線「銀座」駅",
-   "closed": null
+   "access": "JR山手線・京浜東北線「有楽町」駅／東京メトロ有楽町線「銀座一丁目」駅／東京メトロ丸の内線・銀座線・日比谷線「銀座」駅",
+   "closed": "不定休（マロニエゲート銀座1店の定休日に準ずる）"
   },
   "/gyms/kbt/shinjuku": {
    "src": "https://beauty-terrace.jp/shop/shinjuku-keio/",
@@ -59,7 +59,7 @@
    "hours": "10:00～20:00(受付19:00まで)",
    "closed_text": "不定休（京王百貨店新宿店の定休日に準ずる）",
    "access": "新宿駅",
-   "closed": null
+   "closed": "不定休（京王百貨店新宿店の定休日に準ずる）"
   },
   "/gyms/kbt/umeda": {
    "src": "https://beauty-terrace.jp/shop/umeda-hankyu/",
@@ -68,8 +68,8 @@
    "address": "大阪府大阪市北区角田町8-47 阪急グランドビル19階 HANKYU BEAUTY SALON内",
    "hours": "10：00～20：00(受付19:00まで)",
    "closed_text": "不定休（休館日に準ずる）",
-   "access": "阪急梅田駅から徒歩3分 | JR大阪駅から徒歩3分",
-   "closed": null
+   "access": "阪急梅田駅から徒歩3分／JR大阪駅から徒歩3分",
+   "closed": "不定休（休館日に準ずる）"
   },
   "/gyms/kbt/yokonewman": {
    "src": "https://beauty-terrace.jp/shop/yokohama-newoman/",
@@ -78,8 +78,13 @@
    "address": "神奈川県横浜市西区高島2-18-1 横浜新都市ビル（そごう横浜店）9階",
    "hours": "10：00～20：00(受付19:00まで)",
    "closed_text": "不定休（休館日に準ずる）",
-   "access": "JR横浜駅 中央北改札または中央南改札よりすぐ | 施設詳細 | https://www.shimin-floor.jp/ | ※フロアマップの③の区画となります。",
-   "closed": null
+   "access": "JR横浜駅 中央北改札または中央南改札よりすぐ",
+   "closed": "不定休（休館日に準ずる）",
+   "name_mismatch": true,
+   "name_memo": "公式の店名は「横浜店」。2026/04/01「店舗移転のお知らせ」で横浜NEWoMan店がそごう横浜店9Fへ移転し「横浜店」として4/3オープン（https://beauty-terrace.jp/news/%e5%ba%97%e8%88%97%e7%a7%bb%e8%bb%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/）",
+   "address_resolved": true,
+   "address_memo": "店舗ページと公式のお知らせ（2026/04/01 店舗移転のお知らせ）の2つが高島2-18-1 横浜新都市ビル（そごう横浜店）9Fで一致。当サイトの南幸1-1-1 NEWoMan横浜3F は移転前の住所",
+   "access_memo": "公式の最寄駅欄にある施設案内（施設詳細・shimin-floor.jp・フロアマップの区画）はアクセスではないため除いた"
   },
   "/gyms/kbt/yurakucho": {
    "status": "closed",

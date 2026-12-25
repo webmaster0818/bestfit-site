@@ -2,7 +2,8 @@
 /gyms/kbt/ikebukuro,池袋東武店,店舗名,池袋東武店,池袋店,一致,,https://beauty-terrace.jp/shop/ikebukuro-tobu/,2026-12-25,
 /gyms/kbt/ikebukuro,池袋東武店,住所,東京都豊島区西池袋1-1-25 東武百貨店池袋店3F11番地,東京都豊島区西池袋1-1-25 東武百貨店池袋店 3階11番地,一致,,https://beauty-terrace.jp/shop/ikebukuro-tobu/,2026-12-25,番地まで一致
 /gyms/kbt/ikebukuro,池袋東武店,アクセス,池袋駅（JR、東京メトロ各線）直結,各線「池袋駅」西口直結,一致,,https://beauty-terrace.jp/shop/ikebukuro-tobu/,2026-12-25,駅直結の表記が公式にもある
-/gyms/kbt/ikebukuro,池袋東武店,営業時間・定休日,10:00~20:00(受付19:00まで) / 不定休（東武百貨店池袋店の休館日に準ずる）,10:00～20:00(受付19:00まで)（定休日の記載なし）,一致,,https://beauty-terrace.jp/shop/ikebukuro-tobu/,2026-12-25,
+/gyms/kbt/ikebukuro,池袋東武店,営業時間,10:00~20:00(受付19:00まで) / 不定休（東武百貨店池袋店の休館日に準ずる）,10:00～20:00(受付19:00まで),一致,,https://beauty-terrace.jp/shop/ikebukuro-tobu/,2026-12-25,
+/gyms/kbt/ikebukuro,池袋東武店,定休日,不定休,不定休（東武百貨店池袋店の休館日に準ずる）,一致,,https://beauty-terrace.jp/shop/ikebukuro-tobu/,2026-12-25,
 /gyms/kbt/ikebukuro,池袋東武店,料金プラン,"短時間ダイエットコース：198,000円・20回・30分",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,公式サイトにコース料金の記載なし（体験価格のみ）
 /gyms/kbt/ikebukuro,池袋東武店,料金プラン,"集中短期間コース：396,000円・20回・60分",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,公式サイトにコース料金の記載なし（体験価格のみ）
 /gyms/kbt/ikebukuro,池袋東武店,入会金,"25,300円",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,
@@ -12,7 +13,8 @@
 /gyms/kbt/machida,町田小田急店,店舗名,町田小田急店,町田店,一致,,https://beauty-terrace.jp/shop/machida-odakyu/,2026-12-25,
 /gyms/kbt/machida,町田小田急店,住所,東京都町田市原町田6-12-20 小田急百貨店町田店3F,東京都町田市原町田6-12-20 小田急百貨店町田店 3階,一致,,https://beauty-terrace.jp/shop/machida-odakyu/,2026-12-25,番地まで一致
 /gyms/kbt/machida,町田小田急店,アクセス,町田駅（JR、小田急）直結,小田急小田原線「町田駅」直結,一致,,https://beauty-terrace.jp/shop/machida-odakyu/,2026-12-25,駅直結の表記が公式にもある
-/gyms/kbt/machida,町田小田急店,営業時間・定休日,月火水木金土10:00~20:30(受付19:30まで) / 日祝10:00~20:00(受付19:00まで) / 不定休（町田小田急店の定休日に準ずる）,月～土 10:00～20:30 (受付19:30まで) | 日・祝 10:00～20:00(受付19:00まで)（定休日の記載なし）,一致,,https://beauty-terrace.jp/shop/machida-odakyu/,2026-12-25,
+/gyms/kbt/machida,町田小田急店,営業時間,月火水木金土10:00~20:30(受付19:30まで) / 日祝10:00~20:00(受付19:00まで) / 不定休（町田小田急店の定休日に準ずる）,月～土 10:00～20:30 (受付19:30まで) | 日・祝 10:00～20:00(受付19:00まで),一致,,https://beauty-terrace.jp/shop/machida-odakyu/,2026-12-25,
+/gyms/kbt/machida,町田小田急店,定休日,不定休,不定休（町田小田急店の定休日に準ずる）,一致,,https://beauty-terrace.jp/shop/machida-odakyu/,2026-12-25,
 /gyms/kbt/machida,町田小田急店,料金プラン,"短時間ダイエットコース：198,000円・20回・30分",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,公式サイトにコース料金の記載なし（体験価格のみ）
 /gyms/kbt/machida,町田小田急店,料金プラン,"集中短期間コース：396,000円・20回・60分",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,公式サイトにコース料金の記載なし（体験価格のみ）
 /gyms/kbt/machida,町田小田急店,入会金,"25,300円",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,
@@ -22,8 +24,9 @@
 /gyms/kbt/melsaginza,銀座マロニエゲート1店,店舗名,銀座マロニエゲート1店,銀座マロニエゲート1店,一致,,https://beauty-terrace.jp/shop/ginza-marronniergate1/,2026-12-25,
 /gyms/kbt/melsaginza,銀座マロニエゲート1店,住所,東京都中央区銀座2-2-14 マロニエゲート銀座1・3F,東京都中央区銀座2-2-14 マロニエゲート銀座1 3階,一致,建物名・部屋番号を公式の表記「東京都中央区銀座2-2-14 マロニエゲート銀座1 3階」に合わせる,https://beauty-terrace.jp/shop/ginza-marronniergate1/,2026-12-25,番地まで一致・建物名等の表記が異なる
 /gyms/kbt/melsaginza,銀座マロニエゲート1店,アクセス,"銀座一丁目駅（東京メトロ有楽町線）徒歩1分
-銀座駅（東京メトロ銀座線、丸の内線、日比谷線）から徒歩5分",JR山手線・京浜東北線「有楽町」駅 | 東京メトロ有楽町線「銀座一丁目」駅 | 東京メトロ丸の内線・銀座線・日比谷線「銀座」駅,一致,,https://beauty-terrace.jp/shop/ginza-marronniergate1/,2026-12-25,公式は駅名のみで分の記載なし：銀座一丁目駅1分・銀座駅5分
-/gyms/kbt/melsaginza,銀座マロニエゲート1店,営業時間・定休日,11:00~21:00(受付20:00まで) / 不定休（マロニエゲート銀座1店の定休日に準ずる）,11:00～21:00(受付20:00まで)（定休日の記載なし）,一致,,https://beauty-terrace.jp/shop/ginza-marronniergate1/,2026-12-25,
+銀座駅（東京メトロ銀座線、丸の内線、日比谷線）から徒歩5分",JR山手線・京浜東北線「有楽町」駅／東京メトロ有楽町線「銀座一丁目」駅／東京メトロ丸の内線・銀座線・日比谷線「銀座」駅,一致,,https://beauty-terrace.jp/shop/ginza-marronniergate1/,2026-12-25,公式は駅名のみで分の記載なし：銀座一丁目駅1分・銀座駅5分
+/gyms/kbt/melsaginza,銀座マロニエゲート1店,営業時間,11:00~21:00(受付20:00まで) / 不定休（マロニエゲート銀座1店の定休日に準ずる）,11:00～21:00(受付20:00まで),一致,,https://beauty-terrace.jp/shop/ginza-marronniergate1/,2026-12-25,
+/gyms/kbt/melsaginza,銀座マロニエゲート1店,定休日,不定休,不定休（マロニエゲート銀座1店の定休日に準ずる）,一致,,https://beauty-terrace.jp/shop/ginza-marronniergate1/,2026-12-25,
 /gyms/kbt/melsaginza,銀座マロニエゲート1店,料金プラン,"短時間ダイエットコース：198,000円・20回・30分",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,公式サイトにコース料金の記載なし（体験価格のみ）
 /gyms/kbt/melsaginza,銀座マロニエゲート1店,料金プラン,"集中短期間コース：396,000円・20回・60分",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,公式サイトにコース料金の記載なし（体験価格のみ）
 /gyms/kbt/melsaginza,銀座マロニエゲート1店,入会金,"25,300円",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,
@@ -33,7 +36,8 @@
 /gyms/kbt/shinjuku,新宿京王店,店舗名,新宿京王店,新宿店,一致,,https://beauty-terrace.jp/shop/shinjuku-keio/,2026-12-25,
 /gyms/kbt/shinjuku,新宿京王店,住所,東京都新宿区西新宿1-1-4 京王百貨店新宿店3F,東京都新宿区西新宿1-1-4 京王百貨店新宿店 3階,一致,,https://beauty-terrace.jp/shop/shinjuku-keio/,2026-12-25,番地まで一致
 /gyms/kbt/shinjuku,新宿京王店,アクセス,新宿駅直結,新宿駅,一致,,https://beauty-terrace.jp/shop/shinjuku-keio/,2026-12-25,公式は駅名のみ（直結・分の記載なし）
-/gyms/kbt/shinjuku,新宿京王店,営業時間・定休日,10:00~20:00(受付19:00まで) / 不定休（京王百貨店新宿店の定休日に準ずる）,10:00～20:00(受付19:00まで)（定休日の記載なし）,一致,,https://beauty-terrace.jp/shop/shinjuku-keio/,2026-12-25,
+/gyms/kbt/shinjuku,新宿京王店,営業時間,10:00~20:00(受付19:00まで) / 不定休（京王百貨店新宿店の定休日に準ずる）,10:00～20:00(受付19:00まで),一致,,https://beauty-terrace.jp/shop/shinjuku-keio/,2026-12-25,
+/gyms/kbt/shinjuku,新宿京王店,定休日,不定休,不定休（京王百貨店新宿店の定休日に準ずる）,一致,,https://beauty-terrace.jp/shop/shinjuku-keio/,2026-12-25,
 /gyms/kbt/shinjuku,新宿京王店,料金プラン,"短時間ダイエットコース：198,000円・20回・30分",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,公式サイトにコース料金の記載なし（体験価格のみ）
 /gyms/kbt/shinjuku,新宿京王店,料金プラン,"集中短期間コース：396,000円・20回・60分",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,公式サイトにコース料金の記載なし（体験価格のみ）
 /gyms/kbt/shinjuku,新宿京王店,入会金,"25,300円",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,
@@ -42,18 +46,20 @@
 /gyms/kbt/shinjuku,新宿京王店,レンタル,ウェア:有料・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://beauty-terrace.jp/qa/,2026-12-25,
 /gyms/kbt/umeda,うめだ阪急店,店舗名,うめだ阪急店,うめだ店,一致,,https://beauty-terrace.jp/shop/umeda-hankyu/,2026-12-25,
 /gyms/kbt/umeda,うめだ阪急店,住所,大阪府大阪市北区角田町8-47 阪急グランドビル19階　HANKYU BEAUTY SALON内,大阪府大阪市北区角田町8-47 阪急グランドビル19階 HANKYU BEAUTY SALON内,一致,,https://beauty-terrace.jp/shop/umeda-hankyu/,2026-12-25,番地まで一致
-/gyms/kbt/umeda,うめだ阪急店,アクセス,大坂駅直結うめだ駅（阪急）直結,阪急梅田駅から徒歩3分 | JR大阪駅から徒歩3分,不一致,アクセスを「阪急梅田駅から徒歩3分 | JR大阪駅から徒歩3分」に直す,https://beauty-terrace.jp/shop/umeda-hankyu/,2026-12-25,
-/gyms/kbt/umeda,うめだ阪急店,営業時間・定休日,10:00~20:00(受付19:00まで) / 不定休（休館日に準ずる）,10：00～20：00(受付19:00まで)（定休日の記載なし）,一致,,https://beauty-terrace.jp/shop/umeda-hankyu/,2026-12-25,
+/gyms/kbt/umeda,うめだ阪急店,アクセス,大坂駅直結うめだ駅（阪急）直結,阪急梅田駅から徒歩3分／JR大阪駅から徒歩3分,不一致,アクセスを「阪急梅田駅から徒歩3分／JR大阪駅から徒歩3分」に直す,https://beauty-terrace.jp/shop/umeda-hankyu/,2026-12-25,
+/gyms/kbt/umeda,うめだ阪急店,営業時間,10:00~20:00(受付19:00まで) / 不定休（休館日に準ずる）,10：00～20：00(受付19:00まで),一致,,https://beauty-terrace.jp/shop/umeda-hankyu/,2026-12-25,
+/gyms/kbt/umeda,うめだ阪急店,定休日,不定休,不定休（休館日に準ずる）,一致,,https://beauty-terrace.jp/shop/umeda-hankyu/,2026-12-25,
 /gyms/kbt/umeda,うめだ阪急店,料金プラン,"短時間ダイエットコース：198,000円・20回・30分",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,公式サイトにコース料金の記載なし（体験価格のみ）
 /gyms/kbt/umeda,うめだ阪急店,料金プラン,"集中短期間コース：396,000円・20回・60分",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,公式サイトにコース料金の記載なし（体験価格のみ）
 /gyms/kbt/umeda,うめだ阪急店,入会金,"25,300円",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,
 /gyms/kbt/umeda,うめだ阪急店,体験,"3,500円","加圧トレーニング体験（約30分）通常価格9,900円（税込）→お試し価格3,000円（税込）",不一致,"体験料金を公式どおり（加圧トレーニング体験（約30分）通常価格9,900円（税込）→お試し価格3,000円（税込））に直す",https://beauty-terrace.jp/campain/,2026-12-25,
 /gyms/kbt/umeda,うめだ阪急店,支払い方法,銀行振込・VISA・JCB・American Express・Diners Club・PayPay,,不一致,空欄にする（公式に支払い方法の記載なし）,https://beauty-terrace.jp/qa/,2026-12-25,公式に記載のない支払い方法は載せない
 /gyms/kbt/umeda,うめだ阪急店,レンタル,ウェア:有料・シューズ:レンタル不可・タオル:レンタル不可,,公式に記載なし,,https://beauty-terrace.jp/qa/,2026-12-25,
-/gyms/kbt/yokonewman,横浜NEWoMan店,店舗名,横浜NEWoMan店,横浜店,一致,,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,
-/gyms/kbt/yokonewman,横浜NEWoMan店,住所,神奈川県横浜市西区南幸1-1-1 JR横浜タワー NEWoMan横浜3F,神奈川県横浜市西区高島2-18-1 横浜新都市ビル（そごう横浜店）9階,不一致,公式の住所に更新：神奈川県横浜市西区高島2-18-1 横浜新都市ビル（そごう横浜店）9階,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,番地が違う。公式の保存ページ21件に当サイトと同じ番地の店は無く、公式の店舗ページの住所は1つ → 公式の住所に更新する案　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか
-/gyms/kbt/yokonewman,横浜NEWoMan店,アクセス,横浜駅（JR、東急線）直結,JR横浜駅 中央北改札または中央南改札よりすぐ | 施設詳細 | https://www.shimin-floor.jp/ | ※フロアマップの③の区画となります。,一致,,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,公式は駅名のみ（直結・分の記載なし）
-/gyms/kbt/yokonewman,横浜NEWoMan店,営業時間・定休日,10:00~20:00(受付19:00まで) / 不定休（休館日に準ずる）,10：00～20：00(受付19:00まで)（定休日の記載なし）,一致,,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,
+/gyms/kbt/yokonewman,横浜NEWoMan店,店舗名,横浜NEWoMan店,横浜店,不一致,店名を「横浜店」に直す,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,店名が公式と違う　公式の店名は「横浜店」。2026/04/01「店舗移転のお知らせ」で横浜NEWoMan店がそごう横浜店9Fへ移転し「横浜店」として4/3オープン（https://beauty-terrace.jp/news/%e5%ba%97%e8%88%97%e7%a7%bb%e8%bb%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/）
+/gyms/kbt/yokonewman,横浜NEWoMan店,住所,神奈川県横浜市西区南幸1-1-1 JR横浜タワー NEWoMan横浜3F,神奈川県横浜市西区高島2-18-1 横浜新都市ビル（そごう横浜店）9階,不一致,公式の住所に更新：神奈川県横浜市西区高島2-18-1 横浜新都市ビル（そごう横浜店）9階,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,店舗ページと公式のお知らせ（2026/04/01 店舗移転のお知らせ）の2つが高島2-18-1 横浜新都市ビル（そごう横浜店）9Fで一致。当サイトの南幸1-1-1 NEWoMan横浜3F は移転前の住所　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか
+/gyms/kbt/yokonewman,横浜NEWoMan店,アクセス,横浜駅（JR、東急線）直結,JR横浜駅 中央北改札または中央南改札よりすぐ,一致,,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,公式は駅名のみ（直結・分の記載なし）
+/gyms/kbt/yokonewman,横浜NEWoMan店,営業時間,10:00~20:00(受付19:00まで) / 不定休（休館日に準ずる）,10：00～20：00(受付19:00まで),一致,,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,
+/gyms/kbt/yokonewman,横浜NEWoMan店,定休日,不定休,不定休（休館日に準ずる）,一致,,https://beauty-terrace.jp/shop/yokohama-newoman/,2026-12-25,
 /gyms/kbt/yokonewman,横浜NEWoMan店,料金プラン,"短時間ダイエットコース：198,000円・20回・30分",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,公式サイトにコース料金の記載なし（体験価格のみ）
 /gyms/kbt/yokonewman,横浜NEWoMan店,料金プラン,"集中短期間コース：396,000円・20回・60分",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,公式サイトにコース料金の記載なし（体験価格のみ）
 /gyms/kbt/yokonewman,横浜NEWoMan店,入会金,"25,300円",,公式に記載なし,,https://beauty-terrace.jp/campain/,2026-12-25,

@@ -61,7 +61,9 @@ def times(s):
 DOW = "月火水木金土日祝"
 def closed_days(s):
     s = nf(s)
-    if not s or re.search(r"なし|無休|年中無休|無し", s): return set()
+    if not s: return set()
+    if "不定" in s: return {"不定休"}
+    if re.search(r"なし|無休|年中無休|無し", s): return set()
     s = s.replace("平日", "月火水木金")
     out = {c for c in s if c in DOW}
     return out
@@ -111,7 +113,13 @@ def run(brand):
             TOK = r"ANNEX|アネックス|PREMIUM|プレミアム|PRIVATE|プライベート|LITE|ライト|本店|2nd|II|Ⅱ|新館|別館|EAST|WEST|NORTH|SOUTH"
             tu = {t.upper() for t in re.findall(TOK, nf(v["name"]), re.I)}; to = {t.upper() for t in re.findall(TOK, nf(o["name"]), re.I)}
             if tu != to: add(p, "店舗名", v["name"], o["name"], "不一致", f"店名を「{o['name']}」に直す", src, "店名の " + "・".join(sorted(tu ^ to)) + " の有無が公式と違う" + ("　" + o["name_memo"] if o.get("name_memo") else ""))
-            else: add(p, "店舗名", v["name"], o["name"], "一致", "", src, o.get("name_memo", ""))
+            else:
+                def core(x): return re.sub(r"[\s・/／()（）\-－ー]|店$|店舗$", "", re.sub(r"店(?=[\s（(]|$)", "", nf(x))).lower()
+                cu_, co_ = core(v["name"]), core(o["name"])
+                _set = lambda x: set(re.split(r"[・/／]", re.sub(r"店$", "", nf(x).strip())))
+                if o.get("name_mismatch") or not (cu_ == co_ or _set(v["name"]) == _set(o["name"]) or (cu_ and co_ and (cu_ in co_ or co_ in cu_))):
+                    add(p, "店舗名", v["name"], o["name"], "不一致", f"店名を「{o['name']}」に直す", src, ("店名が公式と違う　" + o.get("name_memo", "")).strip())
+                else: add(p, "店舗名", v["name"], o["name"], "一致", "", src, o.get("name_memo", ""))
         # 住所
         oa = o.get("address", "")
         if not oa: add(p, "住所", v.get("address", ""), "", "公式に記載なし", "", src); need.append("住所") if o.get("address") is None else None
@@ -119,7 +127,9 @@ def run(brand):
             ka, ko = akey(v.get("address", "")), akey(oa)
             same = ka[0] == ko[0] and (ka[1] == ko[1] or ka[1].startswith(ko[1] + "-") or ko[1].startswith(ka[1] + "-"))
             if o.get("address_same"): same = True
-            if not same:
+            if not same and o.get("address_keep"):
+                add(p, "住所", v.get("address", ""), oa, "一致", "", src, o["address_keep"])
+            elif not same:
                 _cf = ASR.get(p, "").startswith("当サイトの住所") and not o.get("address_resolved")
                 add(p, "住所", v.get("address", ""), oa, "不一致", o.get("address_fix") or ("要確認（公開しない）：公式の中で住所が食い違う。地図・道順・予約ページ・お知らせで2つ以上の根拠がそろった住所を採用する" if _cf else f"公式の住所に更新：{oa}"), src, (o.get("address_memo") or ASR.get(p) or "番地が違う（公式の他店舗との照合は未実施）") + ("" if _cf else "　⚠公開前確認：アクセスと Google マップの口コミ・評点が旧住所の店のものでないか"))
                 if _cf: hold.append("公式の中で住所が食い違う（" + ASR[p][:60] + "）")
@@ -147,21 +157,25 @@ def run(brand):
                 if miss and len(nomin) == len(miss):
                     add(p, "アクセス", our, oc, "一致", "", src, "公式は駅名のみで分の記載なし：" + "・".join(nomin)); miss = None
                 if miss is not None: add(p, "アクセス", our, oc, "一致" if not miss else "不一致", "" if not miss else f"アクセスを「{oc}」に直す", src, (("公式と違う：" + "・".join(miss)) if miss else "") + ("　" + o["access_memo"] if o.get("access_memo") else ""))
-        # 営業時間・定休日
+        # 営業時間・定休日（tomomi-2 1585949039445155912：営業時間と定休日を分けて判定。公式に無い定休日は載せない）
         oh = o.get("hours", ""); ocl = o.get("closed")
         ours_h = v.get("openingHours", "") or ""
-        if not oh: add(p, "営業時間・定休日", ours_h, "", "公式に記載なし", "", src)
+        if not oh: add(p, "営業時間", ours_h.replace("\n", " / "), "", "公式に記載なし", "", src)
         else:
-            to, tu = times(oh), times(ours_h)
-            off_txt = oh + (f"／定休日 {ocl}" if ocl else "（定休日の記載なし）" if ocl is None else "")
-            bad = []
-            if to != tu: bad.append("時刻")
-            if ocl is not None:
-                cu = closed_days(re.sub(r"^.*?定休日?[:：]?", "", ours_h) if "定休" in ours_h else ("" if "無休" not in ours_h else "なし"))
-                if "定休" in ours_h or "無休" in ours_h:
-                    if cu != closed_days(ocl): bad.append("定休日")
-                elif closed_days(ocl): bad.append("定休日（当サイトに記載なし）")
-            add(p, "営業時間・定休日", ours_h.replace("\n", " / "), off_txt, "一致" if not bad else "不一致", "" if not bad else f"営業時間・定休日を「{off_txt}」に直す", src, ("違い：" + "・".join(bad)) if bad else o.get("hours_memo", ""))
+            okh = times(oh) == times(ours_h)
+            add(p, "営業時間", ours_h.replace("\n", " / "), oh, "一致" if okh else "不一致", "" if okh else f"営業時間を「{oh}」に直す", src, o.get("hours_memo", "") if okh else "違い：時刻")
+        _hn = nf(ours_h)
+        _um = re.search(r"(定休日?[:：]?\s*[^\n/／]*|年中無休|無休|不定休|休館日?[:：]?[^\n/／]*|休業日?[:：]?[^\n/／]*)", _hn)
+        ucl = _um.group(1).strip() if _um else ""
+        if ocl is None or (not oh and ocl is None):
+            if ucl: add(p, "定休日", ucl, "", "不一致", "定休日の記載を外す（公式に記載なし）", src, "公式に定休日の記載が無いため載せない")
+            else: add(p, "定休日", "（記載なし）", "", "公式に記載なし", "", src)
+        elif not ucl:
+            add(p, "定休日", "（記載なし）", ocl, "当サイト未掲載", f"足す：定休日 {ocl}", src)
+        else:
+            cu = closed_days(re.sub(r"^.*?定休日?[:：]?", "", ucl) if "定休" in ucl and "不定" not in ucl else ucl)
+            okc = cu == closed_days(ocl)
+            add(p, "定休日", ucl, ocl, "一致" if okc else "不一致", "" if okc else f"定休日を「{ocl}」に直す", src)
         # 料金
         plans = o.get("plans", C.get("plans")); psrc = o.get("price_src", C.get("price_src", src))
         if plans is None: add(p, "料金プラン", "", "", "公式に記載なし", "", psrc, C.get("plans_memo", "")); 
@@ -224,7 +238,13 @@ def run(brand):
             if not un: add(p, "支払い方法", "（記載なし）", pay["text"], "当サイト未掲載", f"足す：{pay['text']}", pay.get("src", psrc))
             else:
                 extra = pu_ - po_
-                add(p, "支払い方法", "・".join(un), pay["text"], "一致" if not extra else "不一致", "" if not extra else f"支払い方法を公式どおり（{pay['text']}）に直す", pay.get("src", psrc), ("公式に無い：" + "・".join(sorted(extra))) if extra else ("公式にはほかに " + "・".join(sorted(po_ - pu_)) if po_ - pu_ else "") )
+                _bn = [n for n in un if nf(n) in CARDS or nf(n).lower() in ("visa", "mastercard", "jcb", "amex", "diners")]
+                _al = {"visa": ["visa"], "mast": ["master"], "jcb": ["jcb"], "amer": ["amex", "american", "アメックス", "アメリカン"], "amex": ["amex", "american", "アメックス", "アメリカン"], "dine": ["diners", "ダイナース"]}
+                _pt = nf(pay["text"]).lower().replace(" ", "")
+                _bx = [n for n in _bn if not any(a in _pt for a in _al.get(nf(n).lower().replace(" ", "")[:4], [nf(n).lower()]))]
+                if _bx and not extra:
+                    add(p, "支払い方法", "・".join(un), pay["text"], "不一致", f"カード名（{'・'.join(_bx)}）を外し「クレジットカード」とする（公式どおり：{pay['text']}）", pay.get("src", psrc), "公式にカード名の記載なし"); _bx = "done"
+                if _bx != "done": add(p, "支払い方法", "・".join(un), pay["text"], "一致" if not extra else "不一致", "" if not extra else f"支払い方法を公式どおり（{pay['text']}）に直す", pay.get("src", psrc), ("公式に無い：" + "・".join(sorted(extra))) if extra else ("公式にはほかに " + "・".join(sorted(po_ - pu_)) if po_ - pu_ else "") )
         # レンタル
         rn = o.get("rental", C.get("rental"))
         ur = {RENTAL.get(x["itemId"], x["itemId"]): RTYPE.get(x["type"], x["type"]) for x in v.get("rentalItems") or []}

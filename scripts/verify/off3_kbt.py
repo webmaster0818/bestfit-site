@@ -28,7 +28,17 @@ for p in sorted(json.load(open(os.path.join(ROOT, "docs/verify-2026/config/kbt.j
     o = {"src": u, "price_src": B + "/campain/"}
     m = re.search(r"加圧ビューティーテラス \| (\S+店) \| 住所 \| (?:〒[\d\-]+ \| )?(.+?) \| 電話番号 \| .+? \| 営業時間 \| (.+?) \| 定休日 \| (.+?) \| 最寄駅 \| (.+?) \| Photo", s)
     o["name"], o["address"], o["hours"], o["closed_text"], o["access"] = m.groups()
-    o["closed"] = None
+    o["closed"] = o["closed_text"]
+    o["access"] = re.split(r" \| 施設詳細", o["access"])[0].replace(" | ", "／")
+    if p == "/gyms/kbt/yokonewman":
+        NEWS = B + "/news/%e5%ba%97%e8%88%97%e7%a7%bb%e8%bb%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/"
+        n = " | ".join(text(open(os.path.join(SRC, "pages", "beauty-terrace_jp_news_iten_.html"), encoding="utf-8", errors="ignore").read()).split("\n"))
+        assert "横浜NEWoMan店は､店舗リニューアルのため、下記に移転" in n and "高島2-18-1" in n
+        o["name_mismatch"] = True
+        o["name_memo"] = "公式の店名は「横浜店」。2026/04/01「店舗移転のお知らせ」で横浜NEWoMan店がそごう横浜店9Fへ移転し「横浜店」として4/3オープン（" + NEWS + "）"
+        o["address_resolved"] = True
+        o["address_memo"] = "店舗ページと公式のお知らせ（2026/04/01 店舗移転のお知らせ）の2つが高島2-18-1 横浜新都市ビル（そごう横浜店）9Fで一致。当サイトの南幸1-1-1 NEWoMan横浜3F は移転前の住所"
+        o["access_memo"] = "公式の最寄駅欄にある施設案内（施設詳細・shimin-floor.jp・フロアマップの区画）はアクセスではないため除いた"
     out["stores"][p] = o
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/kbt.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for p, o in out["stores"].items(): print(p.split("/")[-1], o.get("status", ""), o.get("name"), "|", o.get("address"), "|", o.get("access"), "|", o.get("hours"), "|", o.get("evidence", "")[:80])

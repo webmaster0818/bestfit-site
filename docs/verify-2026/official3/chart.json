@@ -104,15 +104,81 @@
    "src": "https://chart-happiness.com/nakaitabashi/",
    "price_src": "https://chart-happiness.com/nakaitabashi/",
    "trial_src": "https://chart-happiness.com/nakaitabashi/",
-   "status": "nostore",
-   "memo": "店舗ページのアクセス欄を読めない"
+   "name": "中板橋店",
+   "address": "東京都板橋区仲町37-6 星ビル1F",
+   "hours": "8:00-20:00",
+   "closed": "不定休",
+   "access": "東武東上線 中板橋駅徒歩２分",
+   "plans": [
+    {
+     "label": "整体×トレーニング 月4回 月額 33,000円（税込・1回 8,250円）",
+     "count": 4,
+     "price": 33000
+    },
+    {
+     "label": "整体×トレーニング 月8回 月額 61,600円（税込・1回 7,700円）",
+     "count": 8,
+     "price": 61600
+    },
+    {
+     "label": "ペア割り（2人で入会・永年10%OFF） 月4回 月額 29,700円（税込・1回 7,425円）",
+     "count": 4,
+     "price": 29700,
+     "hide": true
+    },
+    {
+     "label": "ペア割り（2人で入会・永年10%OFF） 月8回 月額 55,440円（税込・1回 6,930円）",
+     "count": 8,
+     "price": 55440,
+     "hide": true
+    }
+   ],
+   "fee": {
+    "text": "入会金 44,000円（税込・税別40,000円）",
+    "prices": [
+     44000
+    ]
+   }
   },
   "/gyms/chart/nishiochiai": {
    "src": "https://chart-happiness.com/nishiochiai/",
    "price_src": "https://chart-happiness.com/nishiochiai/",
    "trial_src": "https://chart-happiness.com/nishiochiai/",
-   "status": "nostore",
-   "memo": "店舗ページのアクセス欄を読めない"
+   "name": "落合南長崎/西落合店",
+   "address": "東京都新宿区西落合２丁目１０−１２ 地下1階",
+   "hours": "平日8:00-20:00 土日祝:8:00-20:00",
+   "closed": null,
+   "access": "都営大江戸線 落合南長崎駅徒歩9分／西武新宿線 新井薬師前駅徒歩12分／哲学堂公園徒歩2分",
+   "plans": [
+    {
+     "label": "整体×トレーニング 月4回 月額 37,400円（税込・1回 9,350円）",
+     "count": 4,
+     "price": 37400
+    },
+    {
+     "label": "整体×トレーニング 月8回 月額 66,000円（税込・1回 8,250円）",
+     "count": 8,
+     "price": 66000
+    },
+    {
+     "label": "ペア割り（2人で入会・永年10%OFF） 月4回 月額 33,660円（税込・1回 8,415円）",
+     "count": 4,
+     "price": 33660,
+     "hide": true
+    },
+    {
+     "label": "ペア割り（2人で入会・永年10%OFF） 月8回 月額 59,400円（税込・1回 7,425円）",
+     "count": 8,
+     "price": 59400,
+     "hide": true
+    }
+   ],
+   "fee": {
+    "text": "入会金 44,000円（税込・税別40,000円）",
+    "prices": [
+     44000
+    ]
+   }
   },
   "/gyms/chart/omotesamdo": {
    "src": "https://chart-happiness.com/omotesando/",

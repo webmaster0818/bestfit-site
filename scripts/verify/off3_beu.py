@@ -28,6 +28,9 @@ for p in sorted(json.load(open(os.path.join(ROOT, "docs/verify-2026/config/beu.j
     if not ms: print("NG", p); continue
     m = ms[0]
     out["stores"][p] = {"src": B + pg + "/", "name": m.group(1), "address": m.group(2).replace("&;", "&").replace("K&R;", "K&R"), "hours": re.sub(r" \| (定休日：.+)$", "", m.group(3)).replace(" | ", " "), "closed": (re.search(r"定休日：(.+)$", m.group(3)) or [None, None])[1], "access": m.group(4).replace(" | ", "／")}
+if "/gyms/beu/mita" in out["stores"]:
+    out["stores"]["/gyms/beu/mita"].update({"name_mismatch": True, "address_resolved": True,
+        "name_memo": "公式の店舗一覧で田町の店は「田町芝浦店」「田町三田店」の2つだけ（tomomi-2 確認 1585949039445155912）。当サイトの「三田店」は「田町三田店」に直す"})
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/beu.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print([(q["count"], q["price"]) for q in PL])
 for p, o in out["stores"].items(): print(p.split("/")[-1], o["name"], "|", o["address"], "|", o["access"], "|", o["hours"])

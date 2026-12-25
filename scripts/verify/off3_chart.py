@@ -20,7 +20,7 @@ out = {"brand": "chart", "list_url": cfg.get("list_url", ""), "common": {
 for p, u in sorted(cfg["stores"].items()):
     s = " | ".join(text(open(os.path.join(SRC, "pages", fn(u) + ".html"), encoding="utf-8", errors="ignore").read()).split("\n"))
     o = {"src": u, "price_src": u, "trial_src": u}
-    m = re.search(r"アクセス \| パーソナルジムCHART \| (\S+店) \| 〒 \| [\d\-]+ \| (.+?) \| (.+?) \| (?:※.+? \| )?定休日： \| (.+?) \| [\d\-]+（全店舗共通） \| (.+?) \| \S+駅? \| からパーソナルジムCHART", s)
+    m = re.search(r"アクセス \| パーソナルジムCHART \| (\S+店) \| 〒 \| [\d\-]+ \| (.+?) \| (.+?) \| (?:※.+? \| )?(?:定休日： \| (.+?) \| )?[\d\-]+(?:（全店舗共通）)? \| (.+?) \| (?:\S+駅? \| からパーソナルジムCHART|\S+の補足情報)", s)
     if not m: o["status"] = "nostore"; o["memo"] = "店舗ページのアクセス欄を読めない"; out["stores"][p] = o; continue
     o["name"], o["address"], o["hours"], o["closed"] = m.group(1), m.group(2), m.group(3).replace("\u3000", "／"), m.group(4)
     o["access"] = re.sub(r"(線|ライン|ライナー) \| ", r"\1 ", m.group(5)).replace(" | ", "／")
