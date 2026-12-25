@@ -1,0 +1,3698 @@
+{
+ "brand": "katagiri",
+ "checked": "2026-12-25",
+ "list_url": "https://katagirijuku.jp/gyms",
+ "common": {},
+ "stores": {
+  "/gyms/katagiri/abiko": {
+   "src": "https://katagirijuku.jp/gyms/abiko",
+   "price_src": "https://katagirijuku.jp/gyms/abiko",
+   "trial_src": "https://katagirijuku.jp/gyms/abiko",
+   "name": "あびこ店",
+   "address": "大阪府大阪市住吉区我孫子東2丁目6-29 サンシャイン寿202号室",
+   "access": "あびこ駅 徒歩1分",
+   "hours": "月・水・木：10:00~22:00／土・日：09:00~20:00",
+   "closed": "火・金",
+   "plans": [
+    {
+     "label": "月4プラン 合計30,800円（税込）・1回60分あたり7,700円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 30800
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）46,200円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 46200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施。店舗ページ：体験パーソナルトレーニング（60分）を無料で受けることができます",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/abiko"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/abiko ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェア、シューズレンタル、タオルが無料（全店舗共通：ウェア・シューズ レンタル 無料）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/abiko"
+   }
+  },
+  "/gyms/katagiri/asakusabashi": {
+   "src": "https://katagirijuku.jp/gyms/asakusabashi",
+   "price_src": "https://katagirijuku.jp/gyms/asakusabashi",
+   "trial_src": "https://katagirijuku.jp/gyms/asakusabashi",
+   "name": "浅草橋店",
+   "hours": "平日：10:00~22:00／土：09:00~20:00",
+   "closed": "木・日",
+   "address": "東京都台東区浅草橋１丁目７−４ 穴原ビル 2階",
+   "access": "JR総武線・都営浅草線 浅草橋駅 徒歩2分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/asakusabashi"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/asakusabashi ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/asakusabashi"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/awaji": {
+   "src": "https://katagirijuku.jp/gyms/awaji",
+   "price_src": "https://katagirijuku.jp/gyms/awaji",
+   "trial_src": "https://katagirijuku.jp/gyms/awaji",
+   "name": "淡路店",
+   "address": "大阪府大阪市東淀川区淡路4丁目8-12 1階",
+   "access": "阪急電鉄京都線 淡路駅 徒歩1分",
+   "hours": "月・水・木・金・土：10:00~22:00",
+   "closed": "火・日",
+   "plans": [
+    {
+     "label": "月4プラン 合計30,800円（税込）・1回60分あたり7,700円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 30800
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）46,200円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 46200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/awaji"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/awaji ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/awaji"
+   }
+  },
+  "/gyms/katagiri/edogawabashi": {
+   "src": "https://katagirijuku.jp/gyms/edogawabashi",
+   "price_src": "https://katagirijuku.jp/gyms/edogawabashi",
+   "trial_src": "https://katagirijuku.jp/gyms/edogawabashi",
+   "name": "江戸川橋店",
+   "address": "東京都新宿区山吹町１１−３ 相生ビル 1階",
+   "access": "東京メトロ有楽町線 江戸川橋駅 徒歩5分　東京メトロ東西線 神楽坂駅 徒歩6分",
+   "hours": "月・火・水・木・金：10:00~22:00／土・日：09:00~20:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 49500,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で33,000円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     33000
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施。店舗ページ：体験パーソナルトレーニング（60分）を無料で受けることができます",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/edogawabashi"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/edogawabashi ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/edogawabashi"
+   },
+   "hours_memo": "曜日ごとの表に「定休日」の曜日なし（定休日の記載なし）"
+  },
+  "/gyms/katagiri/fudomae": {
+   "src": "https://katagirijuku.jp/gyms/fudomae",
+   "price_src": "https://katagirijuku.jp/gyms/fudomae",
+   "trial_src": "https://katagirijuku.jp/gyms/fudomae",
+   "name": "不動前店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": "月・水",
+   "address": "東京都品川区西五反田４丁目２９−１８ 大貫ビル 2階",
+   "access": "東急電鉄 目黒線 不動前駅 徒歩1分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/fudomae"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/fudomae ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/fudomae"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/fujigaoka": {
+   "src": "https://katagirijuku.jp/gyms/fujigaoka",
+   "price_src": "https://katagirijuku.jp/gyms/fujigaoka",
+   "trial_src": "https://katagirijuku.jp/gyms/fujigaoka",
+   "name": "藤が丘店",
+   "address": "愛知県名古屋市名東区明が丘124–1 207 amiami",
+   "access": "名古屋市営地下鉄 藤が丘駅 徒歩1分",
+   "hours": "月・火・水・金：10:00~22:00／土・日：09:00~21:00",
+   "closed": "木",
+   "plans": [
+    {
+     "label": "月4プラン 合計30,800円（税込）・1回60分あたり7,700円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 30800
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）46,200円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 46200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で33,000円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     33000
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/fujigaoka"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/fujigaoka ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/fujigaoka"
+   }
+  },
+  "/gyms/katagiri/fuse": {
+   "src": "https://katagirijuku.jp/gyms/fuse",
+   "price_src": "https://katagirijuku.jp/gyms/fuse",
+   "trial_src": "https://katagirijuku.jp/gyms/fuse",
+   "name": "布施店",
+   "hours": "平日：07:00~22:00／土・日：07:00~20:00",
+   "closed": "月・木",
+   "address": "大阪府東大阪市足代１丁目１９−６ 足代1丁目店舗",
+   "access": "布施駅 徒歩3分",
+   "plans": [
+    {
+     "label": "月4プラン 合計30,800円（税込）・1回60分あたり7,700円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 30800
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）46,200円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 46200
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/fuse"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/fuse ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/fuse"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/gakudai": {
+   "src": "https://katagirijuku.jp/gyms/gakugeidaigaku-woman",
+   "price_src": "https://katagirijuku.jp/gyms/gakugeidaigaku-woman",
+   "trial_src": "https://katagirijuku.jp/gyms/gakugeidaigaku-woman",
+   "name": "学芸大学女性専門店",
+   "address": "東京都目黒区鷹番３丁目１−１０ 牡丹ビル 3階",
+   "access": "東急東横線 学芸大学駅 徒歩1分",
+   "hours": "月・火・水・木・金：10:00~22:00／土・日：09:00~20:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 49500,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で33,000円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     33000
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/gakugeidaigaku-woman"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカードと、コンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/gakugeidaigaku-woman ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/gakugeidaigaku-woman"
+   },
+   "hours_memo": "曜日ごとの表に「定休日」の曜日なし（定休日の記載なし）"
+  },
+  "/gyms/katagiri/hamadayama": {
+   "src": "https://katagirijuku.jp/gyms/hamadayama",
+   "price_src": "https://katagirijuku.jp/gyms/hamadayama",
+   "trial_src": "https://katagirijuku.jp/gyms/hamadayama",
+   "name": "浜田山店",
+   "address": "東京都杉並区浜田山２丁目２０−８ 志村ビル 2階 202号室",
+   "access": "京王電鉄井の頭線 浜田山駅 徒歩3分",
+   "hours": "火・水・木：10:00~22:00／土・日：09:00~20:00",
+   "closed": "月・金",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 49500,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で33,000円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     33000
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/hamadayama"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/hamadayama ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/hamadayama"
+   }
+  },
+  "/gyms/katagiri/higashijujo": {
+   "src": "https://katagirijuku.jp/gyms/higashijujo",
+   "price_src": "https://katagirijuku.jp/gyms/higashijujo",
+   "trial_src": "https://katagirijuku.jp/gyms/higashijujo",
+   "name": "東十条店",
+   "address": "東京都北区東十条４丁目１−１ 加藤ビル 101",
+   "access": "京浜東北線 東十条 徒歩1分",
+   "hours": "火・水・金：10:00~22:00／土・日：09:00~20:00",
+   "closed": "月・木",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 49500,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/higashijujo"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/higashijujo ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/higashijujo"
+   }
+  },
+  "/gyms/katagiri/higashikoenji": {
+   "src": "https://katagirijuku.jp/gyms/higashi-koenji",
+   "price_src": "https://katagirijuku.jp/gyms/higashi-koenji",
+   "trial_src": "https://katagirijuku.jp/gyms/higashi-koenji",
+   "name": "東高円寺店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": "月・木",
+   "address": "東京都杉並区和田３丁目５６−１２ 荒川ビル 301号室",
+   "access": "東京メトロ丸ノ内線 東高円寺駅 徒歩1分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/higashi-koenji"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/higashi-koenji ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/higashi-koenji"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/higashimikuni": {
+   "src": "https://katagirijuku.jp/gyms/higashimikuni",
+   "price_src": "https://katagirijuku.jp/gyms/higashimikuni",
+   "trial_src": "https://katagirijuku.jp/gyms/higashimikuni",
+   "name": "東三国店",
+   "address": "大阪府大阪市淀川区東三国６丁目１６−３ 1階",
+   "access": "大阪メトロ御堂筋線 東三国駅 徒歩8分",
+   "hours": "月・火・水・木・金：10:00~22:00／土・日：09:00~19:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "月4プラン 合計30,800円（税込）・1回60分あたり7,700円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 30800
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）46,200円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 46200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/higashimikuni"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/higashimikuni ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/higashimikuni"
+   },
+   "hours_memo": "曜日ごとの表に「定休日」の曜日なし（定休日の記載なし）"
+  },
+  "/gyms/katagiri/higobashi": {
+   "src": "https://katagirijuku.jp/gyms/higobashi",
+   "price_src": "https://katagirijuku.jp/gyms/higobashi",
+   "trial_src": "https://katagirijuku.jp/gyms/higobashi",
+   "name": "肥後橋店",
+   "address": "大阪府大阪市西区江戸堀１丁目21番4 ＭＲＫ ＥＤＯＢＯＲＩ 702",
+   "access": "肥後橋駅 徒歩3分　渡辺橋駅 徒歩7分　本町駅 徒歩9分",
+   "hours": "月・火・水・木・金：08:00~22:00／土・日：08:00~21:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "月4プラン 合計30,800円（税込）・1回60分あたり7,700円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 30800
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）46,200円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 46200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/higobashi"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/higobashi ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/higobashi"
+   },
+   "hours_memo": "曜日ごとの表に「定休日」の曜日なし（定休日の記載なし）"
+  },
+  "/gyms/katagiri/ibaraki": {
+   "src": "https://katagirijuku.jp/gyms/ibaraki",
+   "price_src": "https://katagirijuku.jp/gyms/ibaraki",
+   "trial_src": "https://katagirijuku.jp/gyms/ibaraki",
+   "name": "茨木店",
+   "address": "大阪府茨木市春日１丁目４番 １２号",
+   "access": "JR東海道・山陽本線 茨木駅 徒歩4分",
+   "hours": "月・火・水・木・金：10:00~22:00／土・日：09:00~20:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "月4プラン 合計30,800円（税込）・1回60分あたり7,700円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 30800
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）46,200円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 46200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施。店舗ページ：体験パーソナルトレーニング（60分）を無料で受けることができます",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/ibaraki"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/ibaraki ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/ibaraki"
+   },
+   "hours_memo": "曜日ごとの表に「定休日」の曜日なし（定休日の記載なし）"
+  },
+  "/gyms/katagiri/ikebukuro": {
+   "src": "https://katagirijuku.jp/gyms/ikebukuro",
+   "price_src": "https://katagirijuku.jp/gyms/ikebukuro",
+   "trial_src": "https://katagirijuku.jp/gyms/ikebukuro",
+   "name": "池袋店",
+   "hours": "平日：10:00~22:00",
+   "closed": "土・日",
+   "address": "東京都豊島区西池袋１丁目１８−１ 五光ビル 3F",
+   "access": "池袋駅 徒歩1分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/ikebukuro"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/ikebukuro ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/ikebukuro"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/imaike": {
+   "src": "https://katagirijuku.jp/gyms/imaike",
+   "price_src": "https://katagirijuku.jp/gyms/imaike",
+   "trial_src": "https://katagirijuku.jp/gyms/imaike",
+   "name": "今池店",
+   "hours": "平日：09:00~23:00／土・日：08:00~21:00",
+   "closed": null,
+   "address": "愛知県名古屋市千種区今池４丁目１４−１１ いのうビル 2階 202号室",
+   "access": "地下鉄東山線・桜通線 今池駅 徒歩2分",
+   "plans": [
+    {
+     "label": "月4プラン 合計30,800円（税込）・1回60分あたり7,700円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 30800
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）46,200円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 46200
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/imaike"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/imaike ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/imaike"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/inage": {
+   "src": "https://katagirijuku.jp/gyms/inage",
+   "price_src": "https://katagirijuku.jp/gyms/inage",
+   "trial_src": "https://katagirijuku.jp/gyms/inage",
+   "name": "稲毛店",
+   "hours": "火：10:00〜22:00／水：10:00〜22:00／金：10:00〜22:00／土・日：09:00〜20:00",
+   "closed": "月・木",
+   "address": "千葉県千葉市稲毛区小仲台２丁目７−８ トモエビル ２F",
+   "access": "JR中央線 総武線 稲毛駅 徒歩3分 JR横須賀線 総武線快速 成田線 稲毛駅 徒歩3分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無制限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    }
+   ],
+   "fee": {
+    "text": "体験当日ご入会で入会金55,000円（税込）が無料",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：約40分のパーソナルトレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/inage"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：お振込・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／【お支払い方法】お振込・またはクレジットカード（Visa、Mastercard、JCB、American／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "銀行振込",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/inage ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/inage"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/itabashi": {
+   "src": "https://katagirijuku.jp/gyms/itabashi",
+   "price_src": "https://katagirijuku.jp/gyms/itabashi",
+   "trial_src": "https://katagirijuku.jp/gyms/itabashi",
+   "name": "板橋店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": "月・木",
+   "address": "東京都板橋区板橋１丁目４６−３ k101 アビターレ",
+   "access": "JR埼京線 板橋駅 徒歩2分／都営三田線 新板橋駅 徒歩1分",
+   "campaign": {
+    "text": "新規入会者限定プラン：月2プラン 合計17,050円（税込）・1回60分あたり8,525円（税込）",
+    "src": "https://katagirijuku.jp/gyms/itabashi",
+    "until": null
+   },
+   "plans": [
+    {
+     "label": "月2プラン 合計17,050円（税込）・1回60分あたり8,525円（税込）［新規入会者限定プラン］",
+     "count": 2,
+     "minutes": 60,
+     "price": 17050,
+     "exclude": true,
+     "memo": "店舗ページで「新規入会者限定プラン」と表示（条件つきのため料金表には入れずキャンペーン欄へ）"
+    },
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回8,800円（税込）",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800,
+     "memo": "店舗ページの料金表に1人用の無期限チケットは無く、よくある質問に「無期限チケットが1回8,800円です（すべて税込）」（1回60分のマンツーマン指導）"
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/itabashi"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/itabashi ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/itabashi"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/jujo": {
+   "src": "https://katagirijuku.jp/gyms/jujo",
+   "price_src": "https://katagirijuku.jp/gyms/jujo",
+   "trial_src": "https://katagirijuku.jp/gyms/jujo",
+   "name": "十条店",
+   "hours": "月：17:00~21:00／火・水：10:00~22:00／金：10:00~21:00／土・日：09:00~20:00",
+   "closed": "木",
+   "address": "東京都北区上十条１丁目１５−１１ 田中ビル 1階",
+   "access": "JR 埼京線 十条駅 徒歩2分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/jujo"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/jujo ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/jujo"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/kanamachi": {
+   "src": "https://katagirijuku.jp/gyms/kanamachi",
+   "price_src": "https://katagirijuku.jp/gyms/kanamachi",
+   "trial_src": "https://katagirijuku.jp/gyms/kanamachi",
+   "name": "金町店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": "月・木",
+   "address": "東京都葛飾区東金町１丁目２２−８ 第一カトービル 3F",
+   "access": "JR常磐線 金町駅 徒歩1分　 京成電鉄金町線 金町駅 徒歩3分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/kanamachi"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/kanamachi ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/kanamachi"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/kannai": {
+   "src": "https://katagirijuku.jp/gyms/kannai",
+   "price_src": "https://katagirijuku.jp/gyms/kannai",
+   "trial_src": "https://katagirijuku.jp/gyms/kannai",
+   "name": "関内店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": "月・木",
+   "address": "神奈川県横浜市中区不老町１丁目６−８ ポートサイドビル 4F",
+   "access": "JR東日本・横浜市営地下鉄 関内駅 徒歩3分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で11,000円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     11000
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/kannai"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/kannai ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/kannai"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/kayabacho": {
+   "src": "https://katagirijuku.jp/gyms/kayabacho",
+   "price_src": "https://katagirijuku.jp/gyms/kayabacho",
+   "trial_src": "https://katagirijuku.jp/gyms/kayabacho",
+   "name": "茅場町店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": "火・金",
+   "address": "東京都中央区日本橋茅場町３丁目５−４ マエダビル 3階",
+   "access": "東京メトロ 日比谷線 東西線 茅場町駅 徒歩1分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/kayabacho"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/kayabacho ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/kayabacho"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/kiba": {
+   "src": "https://katagirijuku.jp/gyms/kiba",
+   "price_src": "https://katagirijuku.jp/gyms/kiba",
+   "trial_src": "https://katagirijuku.jp/gyms/kiba",
+   "name": "木場店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": null,
+   "address": "東京都江東区木場５丁目５−１１ 大阪屋電気ビル 1階",
+   "access": "東京メトロ東西線 木場駅 徒歩1分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/kiba"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/kiba ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/kiba"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/kichijoji": {
+   "src": "https://katagirijuku.jp/gyms/kichijoji",
+   "price_src": "https://katagirijuku.jp/gyms/kichijoji",
+   "trial_src": "https://katagirijuku.jp/gyms/kichijoji",
+   "name": "吉祥寺店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": null,
+   "address": "東京都武蔵野市吉祥寺南町１丁目４−１ 井の頭ビル ５０６号室",
+   "access": "JR中央線　吉祥寺駅　徒歩1分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/kichijoji"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/kichijoji ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/kichijoji"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/kitakoshigaya": {
+   "src": "https://katagirijuku.jp/gyms/kita-koshigaya",
+   "price_src": "https://katagirijuku.jp/gyms/kita-koshigaya",
+   "trial_src": "https://katagirijuku.jp/gyms/kita-koshigaya",
+   "name": "北越谷店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": "月・木",
+   "address": "埼玉県越谷市北越谷４丁目 2-13 ＳＡＫＵＲＡ Ｐｉａ 101号室",
+   "access": "東武伊勢崎線　北越谷駅 徒歩1分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で11,000円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     11000
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/kita-koshigaya"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/kita-koshigaya ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/kita-koshigaya"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/kitasenju": {
+   "src": "https://katagirijuku.jp/gyms/kita-senju",
+   "price_src": "https://katagirijuku.jp/gyms/kita-senju",
+   "trial_src": "https://katagirijuku.jp/gyms/kita-senju",
+   "name": "北千住店",
+   "hours": "平日：10:00~22:00／日：09:00~20:00",
+   "closed": "月・木・土",
+   "address": "東京都足立区千住２丁目３４ 大久保・渡沼ビル ・501号室",
+   "access": "千代田線　北千住駅　徒歩4分",
+   "campaign": {
+    "text": "新規入会者限定プラン：月2プラン 合計17,050円（税込）・1回60分あたり8,525円（税込）",
+    "src": "https://katagirijuku.jp/gyms/kita-senju",
+    "until": null
+   },
+   "plans": [
+    {
+     "label": "月2プラン 合計17,050円（税込）・1回60分あたり8,525円（税込）［新規入会者限定プラン］",
+     "count": 2,
+     "minutes": 60,
+     "price": 17050,
+     "exclude": true,
+     "memo": "店舗ページで「新規入会者限定プラン」と表示（条件つきのため料金表には入れずキャンペーン欄へ）"
+    },
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回8,800円（税込）",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800,
+     "memo": "店舗ページの料金表に1人用の無期限チケットは無く、よくある質問に「無期限チケットが1回8,800円です（すべて税込）」（1回60分のマンツーマン指導）"
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/kita-senju"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/kita-senju ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/kita-senju"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/koiwa": {
+   "src": "https://katagirijuku.jp/gyms/koiwa-women",
+   "price_src": "https://katagirijuku.jp/gyms/koiwa-women",
+   "trial_src": "https://katagirijuku.jp/gyms/koiwa-women",
+   "name": "小岩店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": "月・木",
+   "address": "東京都江戸川区南小岩８丁目２２−２３ フラットビル 2階",
+   "access": "JR総武線 小岩駅 徒歩6分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/koiwa-women"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/koiwa-women ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/koiwa-women"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/meidaimae": {
+   "src": "https://katagirijuku.jp/gyms/meidaimae",
+   "price_src": "https://katagirijuku.jp/gyms/meidaimae",
+   "trial_src": "https://katagirijuku.jp/gyms/meidaimae",
+   "name": "明大前店",
+   "address": "東京都世田谷区松原２丁目２６−６ 明大前ニューコーポ １０２",
+   "access": "京王線 明大前駅 徒歩1分",
+   "hours": "月・火・水・木・金：10:00~22:00／土・日：09:00~22:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 49500,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/meidaimae"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/meidaimae ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/meidaimae"
+   },
+   "hours_memo": "曜日ごとの表に「定休日」の曜日なし（定休日の記載なし）"
+  },
+  "/gyms/katagiri/minowa": {
+   "src": "https://katagirijuku.jp/gyms/minowa",
+   "price_src": "https://katagirijuku.jp/gyms/minowa",
+   "trial_src": "https://katagirijuku.jp/gyms/minowa",
+   "name": "三ノ輪店",
+   "address": "東京都荒川区東日暮里１丁目１６−４ リヴェールS.A 1F",
+   "access": "東京メトロ日比谷線 三ノ輪駅 徒歩3分",
+   "hours": "火・水・木・金：10:00~22:00／土・日：09:00~20:00",
+   "closed": "月",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 49500,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で22,000円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     22000
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/minowa"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/minowa ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/minowa"
+   }
+  },
+  "/gyms/katagiri/musashikosugi": {
+   "src": "https://katagirijuku.jp/gyms/musashikosugi",
+   "price_src": "https://katagirijuku.jp/gyms/musashikosugi",
+   "trial_src": "https://katagirijuku.jp/gyms/musashikosugi",
+   "name": "武蔵小杉店",
+   "hours": "平日：10:00~22:00／土：09:00~21:00／日：09:00~20:00",
+   "closed": "月・金",
+   "address": "神奈川県川崎市中原区小杉御殿町２丁目35−９ BENCH-BLD 2階",
+   "access": "JR・東急電鉄 武蔵小杉駅 徒歩5分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/musashikosugi"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/musashikosugi ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/musashikosugi"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/musashikoyama": {
+   "src": "https://katagirijuku.jp/gyms/musashikoyama",
+   "price_src": "https://katagirijuku.jp/gyms/musashikoyama",
+   "trial_src": "https://katagirijuku.jp/gyms/musashikoyama",
+   "name": "武蔵小山本店",
+   "hours": "平日：10:00~22:00／土・日：09:00~21:00",
+   "closed": null,
+   "address": "東京都目黒区目黒本町４丁目２−８ テナント クーカイテラス 1階",
+   "access": "東急目黒線 武蔵小山駅 徒歩7分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/musashikoyama"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/musashikoyama ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/musashikoyama"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/nakameguro": {
+   "src": "https://katagirijuku.jp/gyms/nakameguro",
+   "price_src": "https://katagirijuku.jp/gyms/nakameguro",
+   "trial_src": "https://katagirijuku.jp/gyms/nakameguro",
+   "name": "中目黒店",
+   "address": "東京都目黒区上目黒２丁目１２−１３ 前田ビル 301号室",
+   "access": "東急東横線・東京メトロ日比谷線 中目黒駅 徒歩2分",
+   "hours": "月・火・水・木・金：10:00~22:00／土：09:00~21:00／日：09:00~20:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 49500,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で33,000円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     33000
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/nakameguro"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/nakameguro ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/nakameguro"
+   },
+   "hours_memo": "曜日ごとの表に「定休日」の曜日なし（定休日の記載なし）"
+  },
+  "/gyms/katagiri/nakano": {
+   "status": "closed",
+   "closed_confirmed": true,
+   "src": "https://katagirijuku.jp/gyms/nakano",
+   "evidence": "2026年3月末をもって閉業とさせて頂きました",
+   "memo": "公式の店舗ページに「2026年3月末をもって閉業とさせて頂きました」と記載"
+  },
+  "/gyms/katagiri/nippori": {
+   "src": "https://katagirijuku.jp/gyms/nippori",
+   "price_src": "https://katagirijuku.jp/gyms/nippori",
+   "trial_src": "https://katagirijuku.jp/gyms/nippori",
+   "name": "日暮里店",
+   "address": "東京都荒川区西日暮里２丁目１３−５ 高橋ビル １F",
+   "access": "JR東日本・京成電鉄 日暮里駅 徒歩3分",
+   "hours": "月・火・水・木・金：10:00~23:00／土・日：09:00~22:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 49500,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施。店舗ページ：体験パーソナルトレーニング（60分）を無料で受けることができます",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/nippori"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/nippori ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/nippori"
+   },
+   "hours_memo": "曜日ごとの表に「定休日」の曜日なし（定休日の記載なし）"
+  },
+  "/gyms/katagiri/ogikubo": {
+   "src": "https://katagirijuku.jp/gyms/ogikubo",
+   "price_src": "https://katagirijuku.jp/gyms/ogikubo",
+   "trial_src": "https://katagirijuku.jp/gyms/ogikubo",
+   "name": "荻窪店",
+   "hours": "平日：10:00~22:00／土・日：10:00~21:00",
+   "closed": null,
+   "address": "東京都杉並区荻窪５丁目８−１６ ピノ荻窪 102",
+   "access": "JR中央線 荻窪駅 徒歩5分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で22,000円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     22000
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/ogikubo"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/ogikubo ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/ogikubo"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/ogikuboannex": {
+   "src": "https://katagirijuku.jp/gyms/ogikubo-annex",
+   "price_src": "https://katagirijuku.jp/gyms/ogikubo-annex",
+   "trial_src": "https://katagirijuku.jp/gyms/ogikubo-annex",
+   "name": "荻窪ANNEX店",
+   "address": "東京都杉並区上荻１丁目１１−１９ ビュール荻窪 102",
+   "access": "JR中央線 荻窪駅 徒歩2分",
+   "hours": "月・金：10:00~22:00／火・水・木：11:00~23:00／土・日：09:00~20:00",
+   "closed": null,
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 49500,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 79200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": null,
+     "price": 13200,
+     "memo": "よくある質問の記載（店舗ページにペアの料金表なし。1回の時間は記載なし）"
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で33,000円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     33000
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/ogikubo-annex"
+   },
+   "payment": {
+    "text": "店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/ogikubo-annex ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/ogikubo-annex"
+   },
+   "hours_memo": "曜日ごとの表に「定休日」の曜日なし（定休日の記載なし）"
+  },
+  "/gyms/katagiri/oji": {
+   "src": "https://katagirijuku.jp/gyms/oji",
+   "price_src": "https://katagirijuku.jp/gyms/oji",
+   "trial_src": "https://katagirijuku.jp/gyms/oji",
+   "name": "王子店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": null,
+   "address": "東京都北区王子1丁目21-2 王子OＪビル 502",
+   "access": "JR京浜東北線 王子駅 徒歩3分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で33,000円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     33000
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/oji"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/oji ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/oji"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/oshima": {
+   "src": "https://katagirijuku.jp/gyms/ojima",
+   "price_src": "https://katagirijuku.jp/gyms/ojima",
+   "trial_src": "https://katagirijuku.jp/gyms/ojima",
+   "name": "大島店",
+   "hours": "月〜日：09:00~22:00",
+   "closed": null,
+   "address": "東京都江東区大島６丁目２９−１０ 服部ビル 101",
+   "access": "都営新宿線 大島駅 徒歩3分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 55,000円（税込）。当日の入会で入会金 無料（0円）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：約40分のパーソナルトレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/ojima"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード・ご利用いただけるクレジットカードは下記をご参照ください／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/ojima ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/ojima"
+   }
+  },
+  "/gyms/katagiri/sakuragawa": {
+   "src": "https://katagirijuku.jp/gyms/sakuragawa",
+   "price_src": "https://katagirijuku.jp/gyms/sakuragawa",
+   "trial_src": "https://katagirijuku.jp/gyms/sakuragawa",
+   "name": "桜川店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": "月",
+   "address": "大阪府大阪市浪速区桜川２丁目５−２９ 昭和ビル 203号室",
+   "access": "大阪メトロ千日前線・阪神なんば線 桜川駅徒歩1分",
+   "plans": [
+    {
+     "label": "月4プラン 合計30,800円（税込）・1回60分あたり7,700円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 30800
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）46,200円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 46200
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/sakuragawa"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/sakuragawa ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/sakuragawa"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/shimoochiai": {
+   "src": "https://katagirijuku.jp/gyms/shimo-ochiai",
+   "price_src": "https://katagirijuku.jp/gyms/shimo-ochiai",
+   "trial_src": "https://katagirijuku.jp/gyms/shimo-ochiai",
+   "name": "下落合店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": "月・金",
+   "address": "東京都新宿区下落合１丁目１６−７ 松田ビル 103",
+   "access": "西武新宿線 下落合駅 徒歩1分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 55,000円（税込）。当日の入会で入会金 無料（0円）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：約40分のパーソナルトレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/shimo-ochiai"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード・ご利用いただけるクレジットカードは下記をご参照ください／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/shimo-ochiai ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/shimo-ochiai"
+   }
+  },
+  "/gyms/katagiri/sugamo": {
+   "src": "https://katagirijuku.jp/gyms/sugamo",
+   "price_src": "https://katagirijuku.jp/gyms/sugamo",
+   "trial_src": "https://katagirijuku.jp/gyms/sugamo",
+   "name": "巣鴨店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": "火・金",
+   "address": "東京都豊島区北大塚１丁目２−１２ 大塚第２ロイコーポ １階",
+   "access": "JR山手線・都営地下鉄三田線 巣鴨駅 徒歩3分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 55,000円（税込）。当日の入会で入会金 無料（0円）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：約40分のパーソナルトレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/sugamo"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード・ご利用いただけるクレジットカードは下記をご参照ください／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/sugamo ／ https://katagirijuku.jp/price"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/sugamo"
+   }
+  },
+  "/gyms/katagiri/sumiyoshi": {
+   "src": "https://katagirijuku.jp/gyms/sumiyoshi",
+   "price_src": "https://katagirijuku.jp/gyms/sumiyoshi",
+   "trial_src": "https://katagirijuku.jp/gyms/sumiyoshi",
+   "name": "住吉店",
+   "hours": "平日：10:00~22:00／土：09:00~20:00／日：09:00~21:00",
+   "closed": "月・木",
+   "address": "東京都江東区住吉２丁目６−７ 網代ビル ２F",
+   "access": "東京メトロ半蔵門線 住吉駅 徒歩1分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/sumiyoshi"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/sumiyoshi ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/sumiyoshi"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/toritsudaigaku": {
+   "src": "https://katagirijuku.jp/gyms/toritsu-daigaku",
+   "price_src": "https://katagirijuku.jp/gyms/toritsu-daigaku",
+   "trial_src": "https://katagirijuku.jp/gyms/toritsu-daigaku",
+   "name": "都立大学店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": "火・金",
+   "address": "東京都目黒区柿の木坂1丁目30-6杉浦ビル3F",
+   "access": "都立大学駅徒歩2分／緑が丘駅徒歩20分",
+   "campaign": {
+    "text": "新規入会者限定プラン：月2プラン 合計17,050円（税込）・1回60分あたり8,525円（税込）",
+    "src": "https://katagirijuku.jp/gyms/toritsu-daigaku",
+    "until": null
+   },
+   "plans": [
+    {
+     "label": "月2プラン 合計17,050円（税込）・1回60分あたり8,525円（税込）［新規入会者限定プラン］",
+     "count": 2,
+     "minutes": 60,
+     "price": 17050,
+     "exclude": true,
+     "memo": "店舗ページで「新規入会者限定プラン」と表示（条件つきのため料金表には入れずキャンペーン欄へ）"
+    },
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/toritsu-daigaku"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/toritsu-daigaku ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/toritsu-daigaku"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/toyotashi": {
+   "src": "https://katagirijuku.jp/gyms/toyotashi",
+   "price_src": "https://katagirijuku.jp/gyms/toyotashi",
+   "trial_src": "https://katagirijuku.jp/gyms/toyotashi",
+   "name": "豊田市店",
+   "hours": "月：10:00〜22:00／火：10:00〜22:00／水：10:00〜22:00／木：10:00〜22:00／日：09:00〜20:00",
+   "closed": "金・土",
+   "address": "愛知県豊田市若宮町2-71 石黒ビル1F",
+   "access": "豊田市駅 徒歩2分",
+   "plans": [
+    {
+     "label": "月4プラン 合計30,800円（税込）・1回60分あたり7,700円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 30800
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無制限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    }
+   ],
+   "fee": {
+    "text": "体験当日ご入会で入会金55,000円（税込）が無料",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：約40分のパーソナルトレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/toyotashi"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：お振込・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／【お支払い方法】お振込・またはクレジットカード（Visa、Mastercard、JCB、American／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "銀行振込",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/toyotashi ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料"
+    },
+    "src": "https://katagirijuku.jp/gyms/toyotashi"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/tsurumai": {
+   "src": "https://katagirijuku.jp/gyms/tsurumai",
+   "price_src": "https://katagirijuku.jp/gyms/tsurumai",
+   "trial_src": "https://katagirijuku.jp/gyms/tsurumai",
+   "name": "鶴舞店",
+   "hours": "平日：10:00~22:00／土・日：09:00~21:00",
+   "closed": null,
+   "address": "愛知県名古屋市中区千代田３丁目８−２ 大池ビル 2階",
+   "access": "鶴舞駅 徒歩1分",
+   "plans": [
+    {
+     "label": "月4プラン 合計30,800円（税込）・1回60分あたり7,700円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 30800
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）46,200円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 46200
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/tsurumai"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／店舗ページのよくある質問：クレジットカード払いとコンビニ払いに対応しております／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/tsurumai ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/tsurumai"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  },
+  "/gyms/katagiri/yamato": {
+   "src": "https://katagirijuku.jp/gyms/yamato",
+   "price_src": "https://katagirijuku.jp/gyms/yamato",
+   "trial_src": "https://katagirijuku.jp/gyms/yamato",
+   "name": "大和店",
+   "hours": "平日：10:00~22:00／土・日：09:00~20:00",
+   "closed": "火・金",
+   "address": "神奈川県大和市大和東１丁目３−８ 第7しいの木ビル3階",
+   "access": "小田急江ノ島線・相鉄本線　大和駅 徒歩4分",
+   "plans": [
+    {
+     "label": "月4プラン 合計33,000円（税込）・1回60分あたり8,250円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 33000
+    },
+    {
+     "label": "月8プラン 合計59,400円（税込）・1回60分あたり7,425円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 59400
+    },
+    {
+     "label": "無期限チケット 1回60分あたり8,800円（税込）※有効期限はありません",
+     "count": 1,
+     "minutes": 60,
+     "price": 8800
+    },
+    {
+     "label": "月4ペアプラン（2人合計）49,500円（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 49500
+    },
+    {
+     "label": "月8ペアプラン（2人合計）79,200円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 79200
+    },
+    {
+     "label": "ペア回数券 1枚13,200円（税込・2人で1回60分）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    }
+   ],
+   "fee": {
+    "text": "入会金 通常55,000円（税込）。体験トレーニング後、当日入会で0円（税込）。※割引額は店舗ごとに異なります",
+    "prices": [
+     55000,
+     0
+    ]
+   },
+   "trial": {
+    "text": "体験トレーニング 0円（無料体験。入会前に無料でかたぎり塾のセッションを体験できます。カウンセリングとトレーニング、振り返りをする60分〔/price〕）。店舗ページの体験の流れ：20分程度の体験トレーニングを実施",
+    "prices": [
+     0
+    ],
+    "src": "https://katagirijuku.jp/gyms/yamato"
+   },
+   "payment": {
+    "text": "店舗ページのお支払い方法：コンビニ決済・クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）／/price：クレジットカード払いとコンビニ払いに対応（使用可能カード JCB,VISA,Master,アメリカンエクスプレス,Diners）。同ページのよくある質問：原則クレジットカード、お持ちでない場合は現金払い",
+    "kinds": [
+     "クレジットカード",
+     "コンビニ払い",
+     "現金"
+    ],
+    "src": "https://katagirijuku.jp/gyms/yamato ／ https://katagirijuku.jp/price",
+    "memo": "⚠カード名が公式の中で食い違う：店舗ページ「クレジットカード（Visa、Mastercard、JCB、American Express、ディスカバー、銀聯(UnionPay)）」、/price「JCB,VISA,Master,アメリカンエクスプレス,Diners」"
+   },
+   "rental": {
+    "text": "ウェアやシューズは無料レンタル（体験の流れ）。「トレーニングは手ぶらでOK：ウェア・タオル／シューズ／アメニティ」（タオルの料金の記載なし）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "あり"
+    },
+    "src": "https://katagirijuku.jp/gyms/yamato"
+   },
+   "hold": "カード名が公式の中で食い違う（店舗ページはディスカバー・銀聯あり、/price は Diners あり）"
+  }
+ }
+}

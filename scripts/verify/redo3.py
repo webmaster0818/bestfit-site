@@ -292,7 +292,7 @@ def run(brand):
                 elif o.get("plans_unlisted", C.get("plans_unlisted")):
                     add(p, "料金プラン", ours_s, "", "公式に記載なし", "", psrc, o.get("plans_unlisted", C.get("plans_unlisted")))
                 else:
-                    add(p, "料金プラン", ours_s, "公式に同じ金額のプランなし", "不一致", "公式の料金表に差し替える：" + "／".join(q["label"] for q in plans), _ps(plans))
+                    add(p, "料金プラン", ours_s, "公式に同じ金額のプランなし", "不一致", "公式の料金表に差し替える：" + "／".join(q["label"] for q in plans if not q.get("exclude")), _ps([q for q in plans if not q.get("exclude")]))
             rest = [q for i, q in enumerate(plans) if i not in used and not q.get("hide") and not q.get("exclude")]
             _img = "　".join(dict.fromkeys(q["memo"] for q in plans if "画像から書き写し" in (q.get("memo") or "")))
             if rest: add(p, "料金プラン（当サイト未掲載）", "", "／".join(q["label"] for q in rest), "当サイト未掲載", "", _ps(rest), _img)
