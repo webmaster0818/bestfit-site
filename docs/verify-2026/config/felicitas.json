@@ -1,0 +1,13 @@
+{
+ "brand": "felicitas",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/felicitas/ueno": ""
+ },
+ "extra": [],
+ "list_url": "",
+ "note": "公式サイトを特定できない（2026-12-25）。official3 は status nostore",
+ "store_memo": {
+  "/gyms/felicitas/ueno": "公式サイトを特定できない（2026-12-25）。検索（「felicitas パーソナルジム 上野」「フェリシタス 上野」「東上野3-22-2 クレアツィオーネ上野」）とドメイン推測（felicitas-gym.com・felicitas-ueno.com は応答なし）で、店名 felicitas と住所「台東区東上野3丁目22番2号クレアツィオーネ上野201」が一致する公式ページが見つからない（比較記事にも掲載なし）"
+ }
+}

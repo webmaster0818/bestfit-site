@@ -4,14 +4,12 @@
  "stores": {
   "/gyms/hirooplatinum/hiroo": "https://kingplatinum-gym.jp/"
  },
- "extra": [
-  "https://kingplatinum-gym.jp/plan/"
- ],
+ "extra": [],
  "list_url": "https://kingplatinum-gym.jp/",
  "skip_unmatched": true,
- "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",
+ "note": "公式サイトを特定できない（2026-12-25）。候補 https://kingplatinum-gym.jp/ は該当店の掲載なし。official3 は status nostore",
  "store_memo": {
-  "/gyms/hirooplatinum/hiroo": "。公式サイトの調査メモ：self-titled 'HIROO PLATINUM GYM Official Site'; top now shows 'platina-GYM' 港区麻布十番 - relocated?"
+  "/gyms/hirooplatinum/hiroo": "公式サイトを特定できない（2026-12-25）。config の候補 kingplatinum-gym.jp は「platina-GYM」（2018年から麻布十番のフィットネスジム）で、HIROO PLATINUM GYM・広尾店・住所「南麻布4-12-26 草間ビルB1F」の掲載なし。検索で見つかるのはホットペッパービューティー・fitmap 等の掲載のみ。ドメイン推測（hiroo-platinum.com 等）も応答なし"
  },
  "require_addr": true
 }

@@ -1,0 +1,13 @@
+{
+ "brand": "ivy",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/ivy/sannnomiya": "https://ivy-u.com/"
+ },
+ "extra": [],
+ "list_url": "https://ivy-u.com/",
+ "note": "公式サイトを特定できない（2026-12-25）。候補 https://ivy-u.com/ は該当店の掲載なし。official3 は status nostore",
+ "store_memo": {
+  "/gyms/ivy/sannnomiya": "公式サイトを特定できない（2026-12-25）。以前の公式 ivy-u.com/honten/（三ノ宮本店・八幡通4-2-9）は404、ivy-u.com のトップは「ピラティス開業セミナー」で女性専門プライベートジム IVY・三ノ宮本店の掲載なし。diet-ivy.jp は応答なし。検索でも求人（株式会社IVY U・八幡通4-2-9）とランキング記事のみ。店名と住所の一致を公式で確認できないため照合しない（閉店の告知も確認できないため closed にはしない）"
+ }
+}

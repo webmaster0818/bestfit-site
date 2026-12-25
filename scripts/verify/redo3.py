@@ -79,7 +79,9 @@ DOW = "月火水木金土日祝"
 def closed_days(s):
     s = nf(s)
     if not s: return set()
-    if "不定" in s: return {"不定休"}
+    if "不定" in s:  # 曜日も書いてあれば曜日と「不定休」の両方で比べる（「木曜・不定」と「月曜・不定」を一致にしない）
+        rest = re.sub(r"不定休?日?|(定休|休館|休業|お休み|休み)日?", "", s).replace("平日", "月火水木金").replace("曜日", "").replace("曜", "")
+        return {"不定休"} | {c for c in rest if c in DOW}
     _per = {w for w in ("年末年始", "GW", "ゴールデンウィーク", "お盆", "夏季", "祝") if w in s}  # 期間の休み（「年中無休」とは別の値）
     if _per and not re.search(r"[月火水木金土日](?:曜|・|、|,|\s|$)", re.sub(r"(定休|休館|休業|休み)日?|祝日?", "", s)):
         return {"休業期間:" + "・".join(sorted(_per))}

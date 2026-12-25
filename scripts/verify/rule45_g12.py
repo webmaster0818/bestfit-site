@@ -29,7 +29,9 @@ def cl_of(s):
 def days(s):
     s = nf(s)
     if not s: return None
-    if "不定" in s: return {"不定休"}
+    if "不定" in s:  # 曜日も書いてあれば曜日と「不定休」の両方で比べる
+        rest = re.sub(r"不定休?日?|(定休|休館|休業|お休み|休み)日?", "", s).replace("平日", "月火水木金").replace("曜日", "").replace("曜", "")
+        return {"不定休"} | {c for c in rest if c in DOW}
     if re.search(r"なし|無休|無し", s): return set()
     s = re.sub(r"(定休日?|休館日?|休業日?|休み)[:：]?", "", s).replace("平日", "月火水木金").replace("曜日", "").replace("曜", "")
     return {c for c in s if c in DOW}
