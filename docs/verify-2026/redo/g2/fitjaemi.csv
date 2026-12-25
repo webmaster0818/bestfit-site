@@ -1,7 +1,7 @@
 ﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
 /gyms/fitjaemi/bententyo,弁天町店,店舗名,弁天町店,弁天町店,一致,,https://fitjaemi.jp/access/bententyo/,2026-12-25,,
 /gyms/fitjaemi/bententyo,弁天町店,住所,大阪府大阪市港区磯路3-8-24 藤和市岡ハイタウン206号,大阪府大阪市港区磯路3-8-24藤和市岡ハイタウン206号,一致,,https://fitjaemi.jp/access/bententyo/,2026-12-25,番地まで一致,
-/gyms/fitjaemi/bententyo,弁天町店,アクセス,大阪メトロ弁天町駅から徒歩10分,弁天町駅・朝潮橋駅から徒歩10分／（店舗MAP）大阪メトロ “弁天町駅”から600m 徒歩10分／阪神電車 “九条駅”から1.9km 自転車で9分／大阪メトロ “朝潮橋駅”から850m 自転車5分,一致,,https://fitjaemi.jp/access/bententyo/,2026-12-25,　公式の中でアクセスが食い違う：店舗ページ冒頭「弁天町駅・朝潮橋駅から徒歩10分」／同じページの店舗MAP「大阪メトロ“朝潮橋駅”から850m 自転車5分」（弁天町駅は600m 徒歩10分で同じ）,
+/gyms/fitjaemi/bententyo,弁天町店,アクセス,大阪メトロ弁天町駅から徒歩10分,弁天町駅から徒歩10分,一致,,https://fitjaemi.jp/access/bententyo/,2026-12-25,　公式の中でアクセスが食い違う：店舗ページ冒頭「弁天町駅・朝潮橋駅から徒歩10分」／同じページの店舗MAP「大阪メトロ“朝潮橋駅”から850m 自転車5分」（弁天町駅は600m 徒歩10分で同じ）　→ 食い違う朝潮橋駅は外し、2か所とも同じ「弁天町駅から徒歩10分」だけを載せる,
 /gyms/fitjaemi/bententyo,弁天町店,営業時間,9:00〜21:00 / 定休日：年中無休（完全予約制）,9:00～21:00,一致,,https://fitjaemi.jp/access/bententyo/,2026-12-25,,
 /gyms/fitjaemi/bententyo,弁天町店,定休日,定休日:年中無休(完全予約制),年中無休,一致,,https://fitjaemi.jp/access/bententyo/,2026-12-25,,
 /gyms/fitjaemi/bententyo,弁天町店,料金プラン,"パーソナルトレーニング 会員（30分）：3,500円・30分","パーソナルトレーニング（30分）会員 3,500円（税込・会費15,000円が別途1回）",一致,,https://fitjaemi.jp/access/bententyo/,2026-12-25,,

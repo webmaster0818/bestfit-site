@@ -67,6 +67,11 @@ for p, u in sorted(cfg["stores"].items()):
         o["hold"] = "公式の中でアクセスが食い違う（朝潮橋駅：冒頭は徒歩10分、店舗MAPは850m 自転車5分）"
     out["stores"][p] = o
 out["common"]["plans"] = PL
+# tomomi-2 1585979907844866119：アクセスの一部だけが食い違うときは、食い違う駅だけを外して公開候補（①〜③共通）。弁天町は2か所とも同じ「弁天町駅から徒歩10分」だけを載せ、朝潮橋駅は書かない
+_o = out["stores"].get("/gyms/fitjaemi/bententyo")
+if _o and (_o.get("hold") or "").startswith("公式の中でアクセスが食い違う"):
+    _o.pop("hold"); _o["access_memo"] = (_o.get("access_memo", "") + "　→ 食い違う朝潮橋駅は外し、2か所とも同じ「弁天町駅から徒歩10分」だけを載せる").strip()
+    _o["access"] = "弁天町駅から徒歩10分"
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official2/fitjaemi.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for p, o in out["stores"].items(): print(p, o)
 for q in PL: print(q["label"], q["price"])
