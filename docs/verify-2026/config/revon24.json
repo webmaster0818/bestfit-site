@@ -2,10 +2,14 @@
  "brand": "revon24",
  "kubun": "③その他",
  "stores": {
-  "/gyms/revon24/gaienmae": "https://beast-m.com/course/"
+  "/gyms/revon24/gaienmae": "https://beast-m.com/access/"
  },
  "extra": [
-  "https://beast-m.com/course/"
+  "https://beast-m.com/course/",
+  "https://beast-m.com/course/bodymake01/",
+  "https://beast-m.com/course/bodymake02/",
+  "https://beast-m.com/faq/",
+  "https://beast-m.com/reserve/"
  ],
  "list_url": "https://beast-m.com/",
  "skip_unmatched": true,

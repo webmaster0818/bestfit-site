@@ -2,12 +2,21 @@
  "brand": "switchibody",
  "kubun": "③その他",
  "stores": {
-  "/gyms/switchibody/okayama": "https://switchbody-dietgym.com/facility"
+  "/gyms/switchibody/okayama": "https://switchbody-dietgym.com/gymdetail02/"
  },
  "extra": [
-  "https://switchbody-dietgym.com/price"
+  "https://switchbody-dietgym.com/price",
+  "https://switchbody-dietgym.com/gymdetail01/",
+  "https://switchbody-dietgym.com/gymdetail02/",
+  "https://switchbody-dietgym.com/gymdetail03/",
+  "https://switchbody-dietgym.com/freetrial/",
+  "https://switchbody-dietgym.com/womens-subsc-training",
+  "https://switchbody-dietgym.com/lp/campaign06/",
+  "https://switchbody-dietgym.com/",
+  "https://switchbody-dietgym.com/news",
+  "https://switchbody-dietgym.com/facility"
  ],
- "list_url": "https://switchbody-dietgym.com/",
+ "list_url": "https://switchbody-dietgym.com/facility",
  "skip_unmatched": true,
  "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
 }

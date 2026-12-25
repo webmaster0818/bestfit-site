@@ -1,0 +1,80 @@
+{
+ "brand": "stepupstyle",
+ "list_url": "https://step-up-style.jp/",
+ "common": {
+  "price_src": "https://step-up-style.jp/lp/",
+  "plans": [
+   {
+    "label": "月額制 月2回 60分 24,000円（税込）",
+    "count": 2,
+    "minutes": 60,
+    "price": 24000
+   },
+   {
+    "label": "月額制 月2回 90分（トレーニング＋コンディショニング）32,000円（税込）",
+    "count": 2,
+    "minutes": 90,
+    "price": 32000
+   },
+   {
+    "label": "月額制 月4回 60分 44,000円（税込）",
+    "count": 4,
+    "minutes": 60,
+    "price": 44000
+   },
+   {
+    "label": "月額制 月4回 90分（トレーニング＋コンディショニング）55,000円（税込）",
+    "count": 4,
+    "minutes": 90,
+    "price": 55000
+   },
+   {
+    "label": "月額制 月6回 60分 55,000円（税込）",
+    "count": 6,
+    "minutes": 60,
+    "price": 55000
+   },
+   {
+    "label": "都度利用 60分 13,000円（税込）",
+    "count": 1,
+    "minutes": 60,
+    "price": 13000
+   },
+   {
+    "label": "都度利用 90分（トレーニング＋コンディショニング）18,000円（税込）",
+    "count": 1,
+    "minutes": 90,
+    "price": 18000
+   }
+  ],
+  "fee": {
+   "text": "入会金0円（料金はすべて税込。入会金はかかりません）",
+   "prices": [
+    0
+   ]
+  },
+  "trial": {
+   "text": "初回体験30分 2,980円（税込・初めての方限定。カウンセリングは無料）",
+   "prices": [
+    2980
+   ],
+   "src": "https://step-up-style.jp/lp/"
+  },
+  "trial_src": "https://step-up-style.jp/lp/",
+  "payment": null,
+  "payment_src": "https://step-up-style.jp/lp/",
+  "rental": null,
+  "rental_src": "https://step-up-style.jp/lp/"
+ },
+ "stores": {
+  "/gyms/stepupstyle/umeda": {
+   "src": "https://step-up-style.jp/lp/",
+   "name": "STEP up style",
+   "address": "大阪府大阪市北区豊崎5丁目1-16 ミヤプラザ中津 7階 701号室",
+   "address_memo": "LPの末尾・トップのアクセス欄は「ミヤプラザ中津701」",
+   "access": "大阪メトロ御堂筋線「中津駅」1番出口から徒歩3分／阪急「大阪梅田駅」から徒歩約10分",
+   "hours": "平日 10:00–22:00 土日祝 10:00–20:00",
+   "closed": "不定休"
+  }
+ }
+}

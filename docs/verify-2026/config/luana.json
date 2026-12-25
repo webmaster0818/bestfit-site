@@ -5,7 +5,11 @@
   "/gyms/luana/kawagoe": "https://luana-fitness.com/studio"
  },
  "extra": [
-  "https://luana-fitness.com/price"
+  "https://luana-fitness.com/",
+  "https://luana-fitness.com/concept",
+  "https://luana-fitness.com/news/post-367/",
+  "https://luana-fitness.com/price",
+  "https://luana-fitness.com/topics"
  ],
  "list_url": "https://luana-fitness.com/",
  "skip_unmatched": true,

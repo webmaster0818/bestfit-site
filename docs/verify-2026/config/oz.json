@@ -2,9 +2,14 @@
  "brand": "oz",
  "kubun": "③その他",
  "stores": {
-  "/gyms/oz/omiya": "https://oz-kaatsu.com/"
+  "/gyms/oz/omiya": "https://oz-kaatsu.com/store/omiyaten"
  },
  "extra": [
+  "https://oz-kaatsu.com/",
+  "https://oz-kaatsu.com/contact",
+  "https://oz-kaatsu.com/flow",
+  "https://oz-kaatsu.com/law",
+  "https://oz-kaatsu.com/news/campaign/oz-omiyaten-2026nen11tsukigenteikyampen--taikenryo-nyukaikingamuryo--tojitsuyoyakudaikangei--kuwashikuwakochira-048-871-9700",
   "https://oz-kaatsu.com/plancorp",
   "https://oz-kaatsu.com/studiomenu"
  ],

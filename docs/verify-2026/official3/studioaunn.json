@@ -1,0 +1,65 @@
+{
+ "brand": "studioaunn",
+ "list_url": "https://aunnsport.com/",
+ "common": {
+  "price_src": "https://aunnsport.com/price/",
+  "plans": [
+   {
+    "label": "パーソナルトレーニング 月会員 1セッション7,700円（税込・3ヶ月継続利用・1ヶ月あたり30,800円）",
+    "count": 1,
+    "minutes": null,
+    "price": 7700
+   },
+   {
+    "label": "パーソナルトレーニング 単発会員 1セッション11,000円（税込）",
+    "count": 1,
+    "minutes": null,
+    "price": 11000
+   },
+   {
+    "label": "ダイエットコース 週2回×2ヶ月（16回）248,000円（分割払い可・税込/税別の表記なし）",
+    "count": 16,
+    "minutes": null,
+    "price": 248000,
+    "memo": "税込・税別の表記なし。1回の時間の記載なし"
+   }
+  ],
+  "fee": {
+   "text": "入会金10,000円（初回時のみ。税込・税別の表記なし）",
+   "prices": [
+    10000
+   ],
+   "memo": "税込・税別の表記なし"
+  },
+  "trial": {
+   "text": "無料体験（1時間：カウンセリング・改善策提案・改善トレーニング体験）",
+   "prices": [
+    0
+   ],
+   "src": "https://aunnsport.com/reserve/"
+  },
+  "trial_src": "https://aunnsport.com/reserve/",
+  "payment": {
+   "text": "ダイエットコースは分割払い可（ほかの支払い方法の記載なし）",
+   "kinds": [
+    "分割・ローン"
+   ],
+   "src": "https://aunnsport.com/price/"
+  },
+  "payment_src": "https://aunnsport.com/price/",
+  "rental": null,
+  "rental_src": "https://aunnsport.com/price/"
+ },
+ "stores": {
+  "/gyms/studioaunn/odawara": {
+   "src": "https://aunnsport.com/access/",
+   "name": "studioAUNN(スタジオアウン)",
+   "address": "神奈川県小田原市荻窪314正和ビル201",
+   "address_memo": "公式の補足：「スタジオは正和ビルみなみの2階」",
+   "access": "大雄山線『井細田駅』より徒歩10分／小田急線『足柄駅』より徒歩11分／小田急線、東海道線『小田原駅』より徒歩1３分",
+   "hours": "平日8:30～21:00 土曜7:30～21:00",
+   "closed": "日・祝日",
+   "hours_memo": "公式の中で営業時間が2通り。/access/ の店舗情報は「平日8:30～21:00 土曜7:30～21:00」、/reserve/ の営業日程表は「月・水・木・金 8:30〜19:00／火 13:30〜19:00／土 8:00〜19:00（日曜祝日休み）」"
+  }
+ }
+}

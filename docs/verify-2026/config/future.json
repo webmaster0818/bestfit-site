@@ -2,10 +2,11 @@
  "brand": "future",
  "kubun": "③その他",
  "stores": {
-  "/gyms/future/taniroku": "https://future-gym.com/toku/"
+  "/gyms/future/taniroku": "https://future-gym.com/access/"
  },
  "extra": [
-  "https://future-gym.com/course/"
+  "https://future-gym.com/course/",
+  "https://future-gym.com/"
  ],
  "list_url": "https://future-gym.com/",
  "skip_unmatched": true,

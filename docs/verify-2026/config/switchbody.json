@@ -1,0 +1,17 @@
+{
+ "brand": "switchbody",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/switchbody/fukuyama": "https://switchbody-dietgym.com/gymdetail01/"
+ },
+ "extra": [
+  "https://switchbody-dietgym.com/facility",
+  "https://switchbody-dietgym.com/price",
+  "https://switchbody-dietgym.com/",
+  "https://switchbody-dietgym.com/news"
+ ],
+ "list_url": "https://switchbody-dietgym.com/facility",
+ "skip_unmatched": true,
+ "note": "2026-12-25作成。公式サイトは switchibody（岡山駅前店）と同じ switchbody-dietgym.com（店舗一覧に福山駅前店・東桜町1-1 アイネス福山ビルB1F を掲載）。robots.txt は User-agent: * Disallow: 空（不許可なし）。ブランド switchbody と switchibody は同じ SWITCH BODY（S-Style Group）で、当サイトでは別ブランド登録（福山／岡山）",
+ "require_addr": true
+}

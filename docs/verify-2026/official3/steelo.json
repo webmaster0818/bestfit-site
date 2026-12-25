@@ -1,0 +1,120 @@
+{
+ "brand": "steelo",
+ "list_url": "https://www.steelogym.jp/",
+ "common": {
+  "price_src": "https://www.steelogym.jp/menu",
+  "plans": [
+   {
+    "label": "月会費 Aコース 月2回×40分 10,000円（税込・3ヶ月以上の契約・午前10時〜13時）",
+    "count": 2,
+    "minutes": 40,
+    "price": 10000
+   },
+   {
+    "label": "月会費 Bコース 月4回×40分 20,000円（税込・3ヶ月以上の契約）",
+    "count": 4,
+    "minutes": 40,
+    "price": 20000
+   },
+   {
+    "label": "60分コース 1ヶ月コース（全8回）79,750円（税込）",
+    "count": 8,
+    "minutes": 60,
+    "price": 79750
+   },
+   {
+    "label": "60分コース 2ヶ月コース（全16回）159,500円（税込）",
+    "count": 16,
+    "minutes": 60,
+    "price": 159500
+   },
+   {
+    "label": "60分コース 3ヶ月コース（全24回）239,250円（税込）",
+    "count": 24,
+    "minutes": 60,
+    "price": 239250
+   },
+   {
+    "label": "60分コース 4ヶ月コース（全32回）319,000円（税込）",
+    "count": 32,
+    "minutes": 60,
+    "price": 319000
+   },
+   {
+    "label": "80分コース 1ヶ月コース（全8回）107,250円（税込）",
+    "count": 8,
+    "minutes": 80,
+    "price": 107250
+   },
+   {
+    "label": "80分コース 2ヶ月コース（全16回）187,000円（税込）",
+    "count": 16,
+    "minutes": 80,
+    "price": 187000
+   },
+   {
+    "label": "80分コース 3ヶ月コース（全24回）266,750円（税込）",
+    "count": 24,
+    "minutes": 80,
+    "price": 266750
+   },
+   {
+    "label": "80分コース 4ヶ月コース（全32回）346,500円（税込）",
+    "count": 32,
+    "minutes": 80,
+    "price": 346500
+   }
+  ],
+  "fee": {
+   "text": "入会金22,000円（税込）。期間限定で当日入会の方は半額（2ヶ月コース〜）。入会金無料キャンペーン（2027年1月4日〜2月4日・月会費コース／ダイエットモニターは対象外）",
+   "prices": [
+    22000,
+    11000,
+    0
+   ],
+   "src": "https://www.steelogym.jp/menu"
+  },
+  "trial": {
+   "text": "体験レッスン 1回30分 3,300円（税込）。毎月2名様限定キャンペーンで1,650円",
+   "prices": [
+    3300,
+    1650
+   ],
+   "src": "https://www.steelogym.jp/menu"
+  },
+  "trial_src": "https://www.steelogym.jp/menu",
+  "payment": {
+   "text": "コース代金は銀行振り込みまたはクレジットカード（各社カード）のみ。入会金は指定口座へのお振込（その場での支払いも可）",
+   "kinds": [
+    "銀行振込",
+    "クレジットカード"
+   ],
+   "src": "https://www.steelogym.jp/qa"
+  },
+  "payment_src": "https://www.steelogym.jp/qa",
+  "rental": {
+   "text": "レンタルウェアとタオルはレンタル可能、シューズはレンタル不可（料金の記載なし）",
+   "items": {
+    "ウェア": "あり",
+    "タオル": "あり"
+   },
+   "src": "https://www.steelogym.jp/qa"
+  },
+  "rental_src": "https://www.steelogym.jp/qa",
+  "campaign": {
+   "text": "入会金無料キャンペーン：通常22,000円→0円（期間2027年1月4日〜2月4日。月会費コース・ダイエットモニターは対象外）／ダイエットモニター毎月1名限定：2ヶ月・3ヶ月コース（60分）が半額（入会金別途）／体験レッスン毎月2名様限定1,650円",
+   "src": "https://www.steelogym.jp/news/859",
+   "until": "2027-02-04（入会金無料キャンペーン）"
+  }
+ },
+ "stores": {
+  "/gyms/steelo/sakai": {
+   "src": "https://www.steelogym.jp/gym",
+   "name": "STEELO GYM（スティーロ ジム）",
+   "address": "大阪府堺市東区草尾768-3 オニシビル3F",
+   "hours": "10:00〜22:00（最終受付21:00）",
+   "closed": "日曜日",
+   "access": "南海高野線 北野田駅西出口から徒歩13分／（南海バス） 北野田線32系統『伊勢道』バス停下車 3分"
+  }
+ }
+}

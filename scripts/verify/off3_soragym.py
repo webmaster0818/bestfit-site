@@ -23,5 +23,7 @@ for p, f, u, nm in (("/gyms/soragym/todoroki", "soragym_com_todoroki_.html", B +
         "fee": {"text": f"入会金 ¥{fee}（税込）", "prices": [int(fee.replace(",", ""))]},
         "trial": None, "trial_memo": "公式に体験料金の記載なし（お問い合わせフォームに「カウンセリング希望日時」の欄のみ）",
         "payment": None, "rental": {"text": "ウェア・タオル・お水も無料（シューズの記載なし）", "items": {"ウェア": "無料", "タオル": "無料"}}}
+for _p, _o in out["stores"].items():
+    _o["hold"] = "住所を確かめられる文字が公式に無い（埋め込み地図のみ。tomomi-2 も地図を確認 1585959540984258611）"
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/soragym.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for p, o in out["stores"].items(): print(p.split("/")[-1], o["name"], o["plans"], o["fee"])

@@ -1,6 +1,6 @@
 {
  "/gyms/crategym/hakata": {
-  "分類": "確認できない",
-  "要点": "公式サイト候補 millgym.jp（「MILL GYM 福岡天神」）は Studio.Design の JavaScript 描画で、curl で得た HTML に本文（住所・料金）が無い（text() でタイトルのみ）。当サイトの住所（博多区中洲5-1-22 松月堂ビル4F）と公式の店舗を照合できない。robots.txt は許可"
+  "分類": "公開候補",
+  "要点": "不一致5件の修正案あり"
  }
 }

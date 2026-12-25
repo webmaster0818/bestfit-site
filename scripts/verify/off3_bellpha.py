@@ -25,5 +25,7 @@ out = {"brand": "bellpha", "list_url": B + "about/", "common": {"price_src": B +
     "trial": {"text": "お試しトレーニング（カウンセリング有り・１回限り）10,000円（税込）。カウンセリングは初回無料", "prices": [10000], "src": B + "price/"}, "trial_src": B + "price/",
     "payment": None, "payment_src": B + "price/", "rental": None},
     "stores": {"/gyms/bellpha/shinjuku": o}}
+for _p, _o in out["stores"].items():
+    _o["hold"] = "営業しているか確かめられない：公式の題名が「出張・オンライントレーニングジム」で、お知らせの最新が2021年（tomomi-2 1585959540984258611）"
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/bellpha.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(o)

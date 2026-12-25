@@ -1,0 +1,10 @@
+{
+ "brand": "gym",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/gym/jiyugaoka": "https://jiyugaoka-gym.com/access/"
+ },
+ "extra": ["https://jiyugaoka-gym.com/pricing/", "https://jiyugaoka-gym.com/faq/", "https://jiyugaoka-gym.com/"],
+ "list_url": "https://jiyugaoka-gym.com/",
+ "note": "公式サイトは manual-20261225 の照合で使った jiyugaoka-gym.com（JIYUGAOKA GYM PLAYGRAND・奥沢6-20-1）。robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。当サイトのブランド名 JIYUGAOKA GYM・スラッグ gym。別ブランド playgrand（元住吉・playgrand.jp）とは別サイト"
+}

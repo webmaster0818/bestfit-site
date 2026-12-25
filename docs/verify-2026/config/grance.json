@@ -5,7 +5,9 @@
   "/gyms/grance/okayama": "https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/access"
  },
  "extra": [
-  "https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/price/"
+  "https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/price/",
+  "https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/qanda/",
+  "https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/"
  ],
  "list_url": "https://xn--3ckwafb5a0mi7jfb9843jpqa.jp/",
  "skip_unmatched": true,

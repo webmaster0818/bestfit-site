@@ -1,0 +1,12 @@
+{
+ "brand": "rebogym",
+ "list_url": "https://rebogym.com/",
+ "common": {},
+ "stores": {
+  "/gyms/rebogym/chiba": {
+   "status": "nostore",
+   "src": "https://rebogym.com/",
+   "memo": "公式サイト（第三者サイトが公式として掲載する https://rebogym.com/）は DNS で NXDOMAIN（ドメインが存在しない）・2026-12-25 確認。当サイトの住所（千葉市中央区登戸1-1-1 登戸K1ビル4階）と照合できる公式ページが無い。Instagram（@rebo_personalgym）は存在するが公式サイトではないため照合に使っていない。値は転記していない"
+  }
+ }
+}

@@ -4,7 +4,9 @@
  "stores": {
   "/gyms/trigger/sapporo": "https://trigger0301.com/"
  },
- "extra": [],
+ "extra": [
+  "https://lp.trigger0301.com/sapporo"
+ ],
  "list_url": "https://trigger0301.com/",
  "skip_unmatched": true,
  "note": "公式サイトは2026-12-25に検索で特定（店舗ページを内部リンクから自動割当できなかった店は公式トップ／アクセスページで照合）。robots.txt にAIエージェント・全体の不許可なし",

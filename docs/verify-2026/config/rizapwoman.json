@@ -6,6 +6,9 @@
   "/gyms/rizapwoman/ginza": "https://www.rizap.jp/studios/studio143"
  },
  "extra": [
-  "https://www.rizap.jp/plan"
- ]
+  "https://www.rizap.jp/plan",
+  "https://www.rizap.jp/guide/payment",
+  "https://www.rizap.jp/guide/flow"
+ ],
+ "list_url": "https://www.rizap.jp/studios"
 }

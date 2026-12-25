@@ -37,6 +37,15 @@ BRANDS = {"visa": ["visa"], "mast": ["master"], "jcb": ["jcb"], "amer": ["amex",
 def brand_names(our):
     return [n for n in re.split(r"[・、,/／\n]", nf(our)) if n.strip() and n.strip().lower().replace(" ", "")[:4] in BRANDS]
 
+def concise(t):
+    """店舗ページに載せる値は事実だけに短く（tomomi-2 1585959540984258611）：宣伝文・参照ページ名・感嘆符を外す"""
+    t = re.sub(r"[（(](?:/[^）)]*/|よくある質問|店舗ページ|料金ページ|トップ|特商法[^）)]*)[）)]", "", t)
+    t = re.sub(r"ミニマムで|、?\s*月々[\d,]+円[〜~]?(ご入会いただけます)?|・?月々[\d,]+円[〜~]?", "", t)
+    t = re.sub(r"[！!]+|♪", "", t)
+    t = re.sub(r"[。．][^。]*?(お得|ぜひ|お気軽|手ぶらでOK|嬉し)[^。]*", "", t)
+    t = re.sub(r"（\s*・?", "（", t); t = re.sub(r"（\s*）", "", t)
+    return re.sub(r"\s{2,}", " ", t).strip()
+
 H = ["店舗URL", "店舗名", "区分", "項目", "当サイトの値", "公式の値", "元の判定", "判定", "修正案", "出典URL", "確認日", "メモ"]
 out = []
 srcs = [(f, None) for f in sorted(glob.glob(os.path.join(V, "results/*.csv")))] + [(os.path.join(V, "redo/group2.csv"), "②問い合わせから新規作成")]
@@ -70,7 +79,7 @@ for f, g in srcs:
                 if ex: why.append("公式に記載が無い手段：" + "・".join(ex))
                 if cond: why.append("公式はクレジットカードの使える範囲に条件あり")
                 if not why: why.append("元の判定が不一致")
-                out.append(base + ["支払い方法", ours.replace("\n", " "), off, j, "不一致", f"支払い方法の欄を公式の内容に丸ごと差し替える：{off}", r.get("出典URL", ""), r.get("確認日", ""), "／".join(why) + "（条件・カード名は公式の記載どおり。公式に無いカード名は載せない）"])
+                out.append(base + ["支払い方法", ours.replace("\n", " "), off, j, "不一致", f"支払い方法の欄を公式の内容に丸ごと差し替える：{concise(off)}", r.get("出典URL", ""), r.get("確認日", ""), "／".join(why) + "（条件・カード名は公式の記載どおり。公式に無いカード名は載せない）"])
 os.makedirs(os.path.join(V, "redo"), exist_ok=True)
 with open(os.path.join(V, "redo/rule45-g12.csv"), "w", newline="", encoding="utf-8-sig") as fo:
     w = csv.writer(fo, lineterminator="\n"); w.writerow(H); w.writerows(out)

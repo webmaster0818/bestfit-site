@@ -5,7 +5,12 @@
   "/gyms/steelo/sakai": "https://www.steelogym.jp/gym"
  },
  "extra": [
-  "https://www.steelogym.jp/menu"
+  "https://www.steelogym.jp/menu",
+  "https://www.steelogym.jp/",
+  "https://www.steelogym.jp/qa",
+  "https://www.steelogym.jp/flow",
+  "https://www.steelogym.jp/news/859",
+  "https://www.steelogym.jp/news/845"
  ],
  "list_url": "https://www.steelogym.jp/",
  "skip_unmatched": true,

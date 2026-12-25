@@ -5,8 +5,8 @@
   "/gyms/sante/numazu": "https://santedasuke.com/store/"
  },
  "extra": [
-  "https://santedasuke.com/course-sindann/",
-  "https://santedasuke.com/system/"
+  "https://santedasuke.com/system/",
+  "https://santedasuke.com/faq/"
  ],
  "list_url": "https://santedasuke.com/",
  "skip_unmatched": true,

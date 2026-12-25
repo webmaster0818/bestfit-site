@@ -62,5 +62,8 @@ out["stores"]["/gyms/improve/yokohama"] = {"src": H + "location-hodogaya/", "nam
     "hours_memo": "営業時間はサイト共通フッターの「保土ヶ谷店・中山店 【営業時間】10:00〜22:00 【営業日】月曜〜日曜（不定休）」",
     "address_memo": "公式は「植木第3ビル2〜3階」（当サイトは2階）"}
 assert "ウェア・タオル（フェイス・バス）・ウォーターサーバーのお水をご利用いただけます。シューズは無料でお預かりも可能" in hh
+for _p, _o in out["stores"].items():
+    if _o.get("name"):
+        _o.update({"name_mismatch": True, "name_memo": "公式の表記どおり。「旧 IMPROVE」とは公式に書かれていないため、その説明は付けない。URL は今のまま（tomomi-2 1585959540984258611）"})
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/improve.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for p, o in out["stores"].items(): print(p.split("/")[-1], o.get("name"), "|", o.get("address"), "|", o.get("access"), "|", o.get("hours"), "|", o.get("closed"), len(o["plans"]))

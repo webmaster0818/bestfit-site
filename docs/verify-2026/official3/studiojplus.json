@@ -1,0 +1,81 @@
+{
+ "brand": "studiojplus",
+ "list_url": "https://studio-jplus.com/",
+ "common": {
+  "price_src": "https://studio-jplus.com/price",
+  "plans": [
+   {
+    "label": "ベーシックセッション 1回券 10,000円（税抜・1回60分、初回のみ90分）",
+    "count": 1,
+    "minutes": 60,
+    "price": null,
+    "memo": "税抜表記のみ（税込換算しない）"
+   },
+   {
+    "label": "ベーシックセッション 4回券 40,000円（税抜・1回60分、初回のみ90分）",
+    "count": 4,
+    "minutes": 60,
+    "price": null,
+    "memo": "税抜表記のみ（税込換算しない）"
+   },
+   {
+    "label": "ベーシックセッション 8回券 76,000円（税抜・1回60分、初回のみ90分）",
+    "count": 8,
+    "minutes": 60,
+    "price": null,
+    "memo": "税抜表記のみ（税込換算しない）"
+   },
+   {
+    "label": "ベーシックセッション 12回券 108,000円（税抜・1回60分、初回のみ90分）",
+    "count": 12,
+    "minutes": 60,
+    "price": null,
+    "memo": "税抜表記のみ（税込換算しない）"
+   }
+  ],
+  "fee": {
+   "text": "入会金30,000円（税抜）",
+   "prices": [],
+   "memo": "税抜表記のみ（税込換算しない）"
+  },
+  "trial": {
+   "text": "体験セッション 5,000円（税抜・60分）",
+   "prices": [],
+   "src": "https://studio-jplus.com/price",
+   "memo": "税抜表記のみ（税込換算しない）"
+  },
+  "trial_src": "https://studio-jplus.com/price",
+  "payment": {
+   "text": "現金・クレジットカード・各種QRコード決済・交通系IC",
+   "kinds": [
+    "現金",
+    "クレジットカード",
+    "QRコード決済",
+    "交通系IC"
+   ],
+   "src": "https://studio-jplus.com/price"
+  },
+  "payment_src": "https://studio-jplus.com/price",
+  "rental": {
+   "text": "ウェア・タオルの無料レンタル（室内シューズは持参）",
+   "items": {
+    "ウェア": "無料",
+    "タオル": "無料"
+   },
+   "src": "https://studio-jplus.com/faq"
+  },
+  "rental_src": "https://studio-jplus.com/faq"
+ },
+ "stores": {
+  "/gyms/studiojplus/sangenchaya": {
+   "src": "https://studio-jplus.com/access",
+   "name": "スタジオ J+",
+   "address": "東京都世田谷区代沢5-30-2 AG下北沢6F",
+   "address_memo": "公式（トップ・/access・/price）の住所は代沢5-30-2 AG下北沢6F の1か所のみ。当サイトの太子堂2-8-17 88.SANGENJAYA 101 は公式に無い。移転の告知は公式のニュース一覧に見当たらない（過去のニュースに「世田谷・三軒茶屋のおすすめパーソナルジム」掲載の記事あり）",
+   "access": null,
+   "access_memo": "公式に最寄駅・徒歩分の記載なし（住所のみ）",
+   "hours": "10:00〜22:00",
+   "closed": "月曜日・不定"
+  }
+ }
+}

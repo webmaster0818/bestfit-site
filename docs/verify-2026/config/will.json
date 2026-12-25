@@ -2,10 +2,12 @@
  "brand": "will",
  "kubun": "③その他",
  "stores": {
-  "/gyms/will/befu": "https://will-pg.com/facility-flow/"
+  "/gyms/will/befu": "https://will-pg.com/company/"
  },
  "extra": [
-  "https://will-pg.com/menu-price/"
+  "https://will-pg.com/menu-price/",
+  "https://will-pg.com/facility-flow/",
+  "https://will-pg.com/faq/"
  ],
  "list_url": "https://will-pg.com/",
  "skip_unmatched": true,

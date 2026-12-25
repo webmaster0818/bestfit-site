@@ -5,7 +5,9 @@
   "/gyms/rinorise/yokohama": "https://www.rino-rise.com/"
  },
  "extra": [
-  "https://www.rino-rise.com/price/"
+  "https://www.rino-rise.com/price/",
+  "https://www.rino-rise.com/faq/",
+  "https://www.rino-rise.com/about/"
  ],
  "list_url": "https://www.rino-rise.com/",
  "skip_unmatched": true,

@@ -2,9 +2,12 @@
  "brand": "marbellgym",
  "kubun": "③その他",
  "stores": {
-  "/gyms/marbellgym/hachiouji": "https://marbellgym.com/"
+  "/gyms/marbellgym/hachiouji": "https://marbellgym.com/hachioji/"
  },
  "extra": [
+  "https://marbellgym.com/",
+  "https://marbellgym.com/access",
+  "https://marbellgym.com/faq",
   "https://marbellgym.com/price"
  ],
  "list_url": "https://marbellgym.com/",

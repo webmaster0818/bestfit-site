@@ -2,9 +2,13 @@
  "brand": "privatefit",
  "kubun": "③その他",
  "stores": {
-  "/gyms/privatefit/takamatsu": "https://raisepg.com/personal_trainer"
+  "/gyms/privatefit/takamatsu": "https://raisepg.com/"
  },
- "extra": [],
+ "extra": [
+  "https://raisepg.com/equipment/",
+  "https://raisepg.com/overview/",
+  "https://raisepg.com/terms_of_servise/"
+ ],
  "list_url": "https://raisepg.com/",
  "skip_unmatched": true,
  "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"

@@ -2,11 +2,11 @@
  "brand": "sinyou",
  "kubun": "③その他",
  "stores": {
-  "/gyms/sinyou/gotanda": "https://sin-you.skillup-gym.com/after-health-check-workweek-gotanda/"
+  "/gyms/sinyou/gotanda": "https://sin-you.skillup-gym.com/"
  },
  "extra": [
-  "https://sin-you.skillup-gym.com/price-service",
-  "https://sin-you.skillup-gym.com/price-service/"
+  "https://sin-you.skillup-gym.com/price-service/",
+  "https://sin-you.skillup-gym.com/faq/"
  ],
  "list_url": "https://sin-you.skillup-gym.com/",
  "skip_unmatched": true,

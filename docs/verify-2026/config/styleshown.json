@@ -2,10 +2,15 @@
  "brand": "styleshown",
  "kubun": "③その他",
  "stores": {
-  "/gyms/styleshown/akasaka": "https://styleshown.com/"
+  "/gyms/styleshown/akasaka": "https://styleshown.tokyo/gym/"
  },
- "extra": [],
- "list_url": "https://styleshown.com/",
+ "extra": [
+  "https://styleshown.tokyo/",
+  "https://styleshown.tokyo/course/",
+  "https://styleshown.tokyo/info/",
+  "https://styleshown.com/"
+ ],
+ "list_url": "https://styleshown.tokyo/",
  "skip_unmatched": true,
- "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）。2026-12-25：ジム本体の公式は styleshown.tokyo（styleshown.com は「筋トレ教習所」LP）。robots.txt にAIエージェント・全体の不許可なし"
 }

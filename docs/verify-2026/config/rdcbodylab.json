@@ -5,7 +5,9 @@
   "/gyms/rdcbodylab/meguro": "https://bodylab.rdc-run.com/"
  },
  "extra": [
-  "https://bodylab.rdc-run.com/pages/feestructure"
+  "https://bodylab.rdc-run.com/pages/feestructure",
+  "https://bodylab.rdc-run.com/pages/counseling",
+  "https://bodylab.rdc-run.com/pages/rule"
  ],
  "list_url": "https://bodylab.rdc-run.com/",
  "skip_unmatched": true,

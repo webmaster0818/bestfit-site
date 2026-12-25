@@ -2,12 +2,15 @@
  "brand": "grap",
  "kubun": "③その他",
  "stores": {
-  "/gyms/grap/sakae": "https://grap-gym.com/"
+  "/gyms/grap/sakae": "https://grap-gym.com/access/"
  },
  "extra": [
+  "https://grap-gym.com/",
   "https://grap-gym.com/planprice-light/",
   "https://grap-gym.com/planprice-pair/",
-  "https://grap-gym.com/planprice-vip/"
+  "https://grap-gym.com/planprice-vip/",
+  "https://grap-gym.com/planprice_standard/",
+  "https://grap-gym.com/q-and-a/"
  ],
  "list_url": "https://grap-gym.com/",
  "skip_unmatched": true,

@@ -5,6 +5,8 @@
   "/gyms/lifetime/takamatsu": "https://gym-lifetime.com/store/"
  },
  "extra": [
+  "https://gym-lifetime.com/",
+  "https://gym-lifetime.com/about-us/",
   "https://gym-lifetime.com/course/"
  ],
  "list_url": "https://gym-lifetime.com/",

@@ -5,7 +5,9 @@
   "/gyms/rise/nakameguro": "https://www.rise-personalgym.com/shop/nakameguro/"
  },
  "extra": [
-  "https://www.rise-personalgym.com/course/"
+  "https://www.rise-personalgym.com/course/",
+  "https://www.rise-personalgym.com/",
+  "https://www.rise-personalgym.com/feature/"
  ],
  "list_url": "https://www.rise-personalgym.com/",
  "skip_unmatched": true,

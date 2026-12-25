@@ -1,6 +1,6 @@
 ﻿店舗URL,店舗名,項目,当サイトの値,公式の値,判定,修正案,出典URL,確認日,メモ,期限
 /gyms/lim/ebisu,恵比寿店,店舗の状態,東京都渋谷区恵比寿4-11-8 グラン・ヌーノ501,公式の店舗一覧：心斎橋店,不一致,,https://lim-gym.jp/studio/,2026-12-25,公式の店舗一覧（/studio/）は心斎橋店1店のみ（全ページ共通メニューも「心斎橋本店」のみ）。当サイトの恵比寿店（恵比寿4-11-8）は公式の保存ページのどこにも無い（閉店の告知も見当たらない。2026-12-25確認）,
-/gyms/lim/shinsaibashi,心斎橋本店,店舗名,心斎橋本店,心斎橋店,不一致,店名を「心斎橋店」に直す,https://lim-gym.jp/shinsaibasi/,2026-12-25,店名の 本店 の有無が公式と違う　公式の店舗一覧・店舗ページは「心斎橋店」、全ページ共通メニューは「心斎橋本店」。店舗ページ（/shinsaibasi/）は THE SCULPT GYM 男性向けLP（/lp/the-sculpt-gym/）へ転送され、サイト全体の表記も THE SCULPT GYM（運営は株式会社LIMのまま）,
+/gyms/lim/shinsaibashi,心斎橋本店,店舗名,心斎橋本店,THE SCULPT GYM（LIM 心斎橋）,不一致,店名を「THE SCULPT GYM（LIM 心斎橋）」に直す,https://lim-gym.jp/shinsaibasi/,2026-12-25,店名の 本店 の有無が公式と違う　公式トップ・サイト全体の名称が「THE SCULPT GYM」（運営は株式会社LIM）。URL は今のまま（tomomi-2 1585959540984258611）,
 /gyms/lim/shinsaibashi,心斎橋本店,住所,大阪府大阪市中央区西心斎橋2丁目8-10 MU西心斎橋5階,大阪府大阪市中央区西心斎橋2-8-10 MU西心斎橋 5階,一致,,https://lim-gym.jp/shinsaibasi/,2026-12-25,番地まで一致,
 /gyms/lim/shinsaibashi,心斎橋本店,アクセス,"心斎橋駅（御堂筋線）から徒歩5分
 なんば駅（御堂筋線）から徒歩4分

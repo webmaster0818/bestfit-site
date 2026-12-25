@@ -5,7 +5,11 @@
   "/gyms/studiojplus/sangenchaya": "https://studio-jplus.com/"
  },
  "extra": [
-  "https://studio-jplus.com/price"
+  "https://studio-jplus.com/price",
+  "https://studio-jplus.com/access",
+  "https://studio-jplus.com/faq",
+  "https://studio-jplus.com/trial",
+  "https://studio-jplus.com/news"
  ],
  "list_url": "https://studio-jplus.com/",
  "skip_unmatched": true,

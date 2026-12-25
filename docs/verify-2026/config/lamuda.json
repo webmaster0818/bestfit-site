@@ -5,7 +5,10 @@
   "/gyms/lamuda/utsunomiya": "https://lamuda.co/access"
  },
  "extra": [
+  "https://lamuda.co/",
   "https://lamuda.co/course",
+  "https://lamuda.co/faq",
+  "https://lamuda.co/info/20210828",
   "https://lamuda.co/ladies-plan"
  ],
  "list_url": "https://lamuda.co/",

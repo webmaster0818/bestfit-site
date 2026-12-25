@@ -110,14 +110,15 @@
   },
   "/gyms/lim/shinsaibashi": {
    "src": "https://lim-gym.jp/shinsaibasi/",
-   "name": "心斎橋店",
+   "name": "THE SCULPT GYM（LIM 心斎橋）",
    "address": "大阪府大阪市中央区西心斎橋2-8-10 MU西心斎橋 5階",
    "hours": "11:00〜15:00 / 17:00〜22:00",
    "closed": "日曜日",
    "access": "御堂筋線 心斎橋駅 徒歩5分／御堂筋線 なんば駅 徒歩4分／四つ橋線 四ツ橋駅 徒歩6分",
-   "name_memo": "公式の店舗一覧・店舗ページは「心斎橋店」、全ページ共通メニューは「心斎橋本店」。店舗ページ（/shinsaibasi/）は THE SCULPT GYM 男性向けLP（/lp/the-sculpt-gym/）へ転送され、サイト全体の表記も THE SCULPT GYM（運営は株式会社LIMのまま）",
+   "name_memo": "公式トップ・サイト全体の名称が「THE SCULPT GYM」（運営は株式会社LIM）。URL は今のまま（tomomi-2 1585959540984258611）",
    "plans_memo": "料金は店舗ページ（男性向けLP）の文字の料金表。女性向けLPの料金表は画像のみで書き写していない",
-   "rental_memo": "レンタルの記載なし（「手ぶらでOK」「ウェアやシューズを持っていく必要はありません」のみ）"
+   "rental_memo": "レンタルの記載なし（「手ぶらでOK」「ウェアやシューズを持っていく必要はありません」のみ）",
+   "name_mismatch": true
   },
   "/gyms/lim/umeda": {
    "status": "closed",

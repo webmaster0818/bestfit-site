@@ -1,0 +1,11 @@
+{
+ "brand": "seazons",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/seazons/omiya": null
+ },
+ "extra": [],
+ "list_url": "https://seazons.jp/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定を試みた。第三者サイトが公式として seazons.jp を掲載するが、DNS で NXDOMAIN（ドメインが存在しない）。同じ住所（第16ナミキビル2F）は現在 BumpUp 大宮本店の公式住所として検索に出る。値は転記していない"
+}

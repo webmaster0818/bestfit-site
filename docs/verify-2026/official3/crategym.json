@@ -4,9 +4,34 @@
  "common": {},
  "stores": {
   "/gyms/crategym/hakata": {
-   "status": "nostore",
+   "name": "MILL GYM 福岡天神",
+   "name_mismatch": true,
+   "name_memo": "公式の店名は「MILL GYM 福岡天神」。当サイトの「博多店」とは名前が違うが、住所（中洲5-1-22 博多人形会館松月堂ビル4階）は一致",
+   "address": "〒810-0801 福岡県福岡市博多区中洲5-1-22 博多人形会館松月堂ビル4階",
+   "access": "地下鉄空港線「中洲川端駅」3番出口 より徒歩1分／地下鉄空港線「天神駅」15番出口 より徒歩5分／博多駅より2駅",
+   "hours": "平日7:00~22:00／土日祝10:00~19:00",
+   "closed": null,
    "src": "https://millgym.jp/",
-   "memo": "公式サイト候補 millgym.jp（「MILL GYM 福岡天神」）は Studio.Design の JavaScript 描画で、curl で得た HTML に本文（住所・料金）が無い（text() でタイトルのみ）。当サイトの住所（博多区中洲5-1-22 松月堂ビル4F）と公式の店舗を照合できない。robots.txt は許可"
+   "price_src": "https://millgym.jp/",
+   "trial_src": "https://millgym.jp/",
+   "plans": [],
+   "plans_unlisted": "公式には「月1〜8回のプラン」とだけあり、金額の記載なし（PRICE 欄に金額の文字・画像なし。ブラウザで描画して確認）",
+   "fee": null,
+   "trial": {
+    "text": "初回トレーニング（体験）無料",
+    "prices": [
+     0
+    ],
+    "src": "https://millgym.jp/"
+   },
+   "rental": {
+    "text": "レンタルウェアなど無料で貸し出し",
+    "items": {
+     "ウェア": "無料"
+    }
+   },
+   "payment": null,
+   "memo": "curl では本文が取れない（Studio.Design の JavaScript 描画）ため、ブラウザで描画して書き写した"
   }
  }
 }

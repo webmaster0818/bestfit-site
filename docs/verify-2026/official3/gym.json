@@ -1,0 +1,120 @@
+{
+ "brand": "gym",
+ "list_url": "https://jiyugaoka-gym.com/",
+ "common": {},
+ "stores": {
+  "/gyms/gym/jiyugaoka": {
+   "src": "https://jiyugaoka-gym.com/access/",
+   "name": "JIYUGAOKA GYM PLAYGRAND（自由が丘）",
+   "name_memo": "公式サイト名は「PLAYGRAND」（著作権表記 JIYUGAOKA GYM PLAYGRAND）。1店舗のみで「自由が丘店」の表記なし",
+   "address": "東京都世田谷区奥沢６丁目２０−１ ユタカフォレスト自由ケ丘 １０３",
+   "access": "東横線 自由が丘駅 南口より徒歩約6分",
+   "hours": "月・水〜日 10:00〜22:00",
+   "closed": "火曜日",
+   "hours_memo": "全ページ下部は「10:00〜22:00（毎週火曜休）※年末年始など時期により変更する場合があります」",
+   "price_src": "https://jiyugaoka-gym.com/pricing/",
+   "plans": [
+    {
+     "label": "60DAYS PROGRAM（2ヶ月の短期集中・食事サポート）217,800円（税込）",
+     "count": null,
+     "minutes": null,
+     "price": 217800
+    },
+    {
+     "label": "PAIR PROGRAM 327,800円（税込）/2名様",
+     "count": null,
+     "minutes": null,
+     "price": 327800,
+     "name_re": "ペア|PAIR|pair"
+    },
+    {
+     "label": "MONTHLY PLAN 週1ペース（月4回）45分 28,600円/月（税込）",
+     "count": 4,
+     "minutes": 45,
+     "price": 28600
+    },
+    {
+     "label": "MONTHLY PLAN 週1ペース（月4回）60分 39,600円/月（税込）",
+     "count": 4,
+     "minutes": 60,
+     "price": 39600
+    },
+    {
+     "label": "MONTHLY PLAN 週1＆2ペース（月6回）45分 39,600円/月（税込）",
+     "count": 6,
+     "minutes": 45,
+     "price": 39600
+    },
+    {
+     "label": "MONTHLY PLAN 週1＆2ペース（月6回）60分 56,100円/月（税込）",
+     "count": 6,
+     "minutes": 60,
+     "price": 56100
+    },
+    {
+     "label": "TICKET PLAN 45分×1回券 8,800円（税込）",
+     "count": 1,
+     "minutes": 45,
+     "price": 8800
+    },
+    {
+     "label": "TICKET PLAN 60分×1回券 13,200円（税込）",
+     "count": 1,
+     "minutes": 60,
+     "price": 13200
+    },
+    {
+     "label": "TICKET PLAN 45分×5回券 41,250円（税込）",
+     "count": 5,
+     "minutes": 45,
+     "price": 41250
+    },
+    {
+     "label": "TICKET PLAN 45分×10回券 77,000円（税込）",
+     "count": 10,
+     "minutes": 45,
+     "price": 77000
+    },
+    {
+     "label": "TICKET PLAN 60分×5回券 60,500円（税込）",
+     "count": 5,
+     "minutes": 60,
+     "price": 60500
+    },
+    {
+     "label": "TICKET PLAN 60分×10回券 110,000円（税込）",
+     "count": 10,
+     "minutes": 60,
+     "price": 110000
+    }
+   ],
+   "fee": null,
+   "fee_memo": "チケットプランは「入会金なし」。他のプランの入会金の記載は公式に無い",
+   "trial": {
+    "text": "体験トレーニング 6,600円（税込）。無料カウンセリングもあり",
+    "prices": [
+     6600
+    ],
+    "src": "https://jiyugaoka-gym.com/pricing/"
+   },
+   "trial_src": "https://jiyugaoka-gym.com/pricing/",
+   "payment": {
+    "text": "クレジットカード（Visa, Mastercard, JCB, American Expressなど主要ブランド）、各種電子マネー、QRコード決済（マンスリープランはクレジットカードによる自動引落）",
+    "kinds": [
+     "クレジットカード",
+     "電子マネー",
+     "QRコード決済"
+    ],
+    "src": "https://jiyugaoka-gym.com/faq/"
+   },
+   "rental": {
+    "text": "タオルやアメニティを完備。持ち物は「動きやすい服装と室内シューズ」（料金ページは「基本的に手ぶらでお越しいただけますが、ご自身のトレーニングウェアやシューズをご持参いただくことも可能」）。ウェア・シューズ保管は月額550円",
+    "items": {
+     "タオル": "あり"
+    },
+    "src": "https://jiyugaoka-gym.com/faq/"
+   },
+   "rental_memo": "ウェア・シューズの貸出の有無は公式の中で書き方が分かれる（FAQは服装とシューズを持参、料金ページは手ぶらで可）ため items に入れていない"
+  }
+ }
+}

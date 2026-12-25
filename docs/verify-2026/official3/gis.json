@@ -1,0 +1,100 @@
+{
+ "brand": "gis",
+ "list_url": "https://getinshape21.com/",
+ "common": {},
+ "stores": {
+  "/gyms/gis/iidabashi": {
+   "src": "https://getinshape21.com/",
+   "name": "パーソナルトレーニングジム・整体gis飯田橋",
+   "name_memo": "公式は1店舗のみ（gis飯田橋）",
+   "address": "東京都千代田区飯田橋1-7-4 モリカワビル3階",
+   "access": "JR飯田橋駅西口7分／東西線飯田橋駅A4出口7分（A5出口5分）／東西線九段下駅3ｂ出口7分（7出口5分）",
+   "hours": "24時間営業（当日22時～翌7時のご予約は17時までの受付となります）",
+   "closed": null,
+   "hours_memo": "公式のアクセス欄は「24時間営業」、同じトップの本文見出しは「営業時間が6時-24時！」で食い違う。定休日の記載なし",
+   "price_src": "https://getinshape21.com/",
+   "plans": [
+    {
+     "label": "定額制ショートコース（30分）月額制 40,000円（税込）",
+     "count": null,
+     "minutes": 30,
+     "price": 40000
+    },
+    {
+     "label": "定額制基本コース（60分）月額制 66,000円（税込）",
+     "count": null,
+     "minutes": 60,
+     "price": 66000
+    },
+    {
+     "label": "回数券ショートコース（30分）8回 44,000円（税込）",
+     "count": 8,
+     "minutes": 30,
+     "price": 44000
+    },
+    {
+     "label": "回数券ショートコース（30分）12回 63,000円（税込）",
+     "count": 12,
+     "minutes": 30,
+     "price": 63000
+    },
+    {
+     "label": "回数券基本コース（60分）8回 88,000円（税込）",
+     "count": 8,
+     "minutes": 60,
+     "price": 88000
+    },
+    {
+     "label": "回数券基本コース（60分）12回 126,000円（税込）",
+     "count": 12,
+     "minutes": 60,
+     "price": 126000
+    },
+    {
+     "label": "回数券ロングコース（90分）8回 124,000円（税込）",
+     "count": 8,
+     "minutes": 90,
+     "price": 124000
+    },
+    {
+     "label": "回数券ロングコース（90分）12回 180,000円（税込）",
+     "count": 12,
+     "minutes": 90,
+     "price": 180000
+    }
+   ],
+   "fee": {
+    "text": "入会金 20,000円（税込）",
+    "prices": [
+     20000
+    ],
+    "src": "https://getinshape21.com/"
+   },
+   "trial": {
+    "text": "初回トレーニング体験（2回）10,000円（税込）・カウンセリング無料",
+    "prices": [
+     10000
+    ],
+    "src": "https://getinshape21.com/"
+   },
+   "trial_src": "https://getinshape21.com/",
+   "payment": {
+    "text": "現金またはクレジットカード（各種カードに対応）",
+    "kinds": [
+     "現金",
+     "クレジットカード"
+    ],
+    "src": "https://getinshape21.com/"
+   },
+   "rental": {
+    "text": "トレーニングシャツ・ハーフパンツ・靴下・シューズ・タオル、ドリンク・サプリメントがすべて無料",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://getinshape21.com/"
+   }
+  }
+ }
+}

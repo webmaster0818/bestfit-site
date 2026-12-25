@@ -1,0 +1,64 @@
+{
+ "brand": "gasy",
+ "list_url": "https://gasygym.jp/lp4/",
+ "common": {},
+ "stores": {
+  "/gyms/gasy/akihabara": {
+   "src": "https://gasygym.jp/lp4/",
+   "name": "秋葉原店",
+   "address": "東京都千代田区神田岩本町１−１３ 秋葉原 清新ビル 6F",
+   "access": "日比谷線 秋葉原駅 徒歩1分／JR 秋葉原駅 徒歩４分／都営新宿線 岩本町駅 徒歩１分／丸ノ内線 淡路町駅 徒歩９分",
+   "hours": "平日：10:00～22:00／土日・祝日：9:00～21:00",
+   "closed": null,
+   "hours_memo": "公式に定休日の記載なし",
+   "price_src": "https://gasygym.jp/lp4/",
+   "plans": [
+    {
+     "label": "月4回プラン ¥23,760～（税込）",
+     "count": 4,
+     "minutes": null,
+     "price": 23760
+    },
+    {
+     "label": "月6回プラン ¥35,640～（税込）",
+     "count": 6,
+     "minutes": null,
+     "price": 35640
+    },
+    {
+     "label": "月8回プラン ¥47,520～（税込）",
+     "count": 8,
+     "minutes": null,
+     "price": 47520
+    }
+   ],
+   "fee": null,
+   "fee_memo": "入会金の金額は公式に記載なし（特定商取引法に基づく表示：入会金等が発生する場合がある・金額はカウンセリングで案内）",
+   "trial": {
+    "text": "無料体験トレーニング（90分無料カウンセリング＋体験トレーニング）",
+    "prices": [
+     0
+    ],
+    "src": "https://gasygym.jp/lp4/"
+   },
+   "trial_src": "https://gasygym.jp/lp4/",
+   "payment": {
+    "text": "支払い方法：クレジットカード（VISA/MasterCard/JCB/AmericanExpress）",
+    "kinds": [
+     "クレジットカード"
+    ],
+    "src": "https://gasygym.jp/tokutei/"
+   },
+   "rental": {
+    "text": "ウェア、シューズ、タオルは全て無料レンタル（シューズのお預かりも無料）",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://gasygym.jp/lp4/"
+   },
+   "access_memo": "公式の店舗ページはトップから導線のない「秋葉原店」ページ（/lp4/）"
+  }
+ }
+}

@@ -3,8 +3,65 @@
  "list_url": "https://personalgymcarat.com/",
  "common": {
   "price_src": "https://personalgymcarat.com/price/",
-  "plans": [],
-  "plans_unlisted": "公式の料金表は画像（uploads/2024/11/price_shokuji2411・price_tuujou2411・plan_keizoku2411）のみで画面の文字に無い。画像の値：食事管理込み 月4回×2ヶ月119,000円・月8回×2ヶ月199,000円／通常 月4回×2ヶ月99,000円・月8回×2ヶ月179,000円／継続 8回80,000円・16回152,000円・24回216,000円・32回272,000円（税込）",
+  "plans": [
+   {
+    "label": "通常コース 月4回×2ヶ月 99,000円（税込）",
+    "count": 8,
+    "minutes": null,
+    "price": 99000,
+    "memo": "画像から書き写し：https://personalgymcarat.com/wp-content/uploads/2024/11/price_tuujou2411-scaled.webp"
+   },
+   {
+    "label": "通常コース 月8回×2ヶ月 179,000円（税込）",
+    "count": 16,
+    "minutes": null,
+    "price": 179000,
+    "memo": "画像から書き写し：https://personalgymcarat.com/wp-content/uploads/2024/11/price_tuujou2411-scaled.webp"
+   },
+   {
+    "label": "食事管理込みコース 月4回×2ヶ月 119,000円（税込）",
+    "count": 8,
+    "minutes": null,
+    "price": 119000,
+    "memo": "画像から書き写し：https://personalgymcarat.com/wp-content/uploads/2024/11/price_shokuji2411-scaled.webp"
+   },
+   {
+    "label": "食事管理込みコース 月8回×2ヶ月 199,000円（税込）",
+    "count": 16,
+    "minutes": null,
+    "price": 199000,
+    "memo": "画像から書き写し：https://personalgymcarat.com/wp-content/uploads/2024/11/price_shokuji2411-scaled.webp"
+   },
+   {
+    "label": "継続コース 8回 80,000円（税込・有効期限2ヶ月）",
+    "count": 8,
+    "minutes": null,
+    "price": 80000,
+    "memo": "画像から書き写し：https://personalgymcarat.com/wp-content/uploads/2024/11/plan_keizoku2411.webp"
+   },
+   {
+    "label": "継続コース 16回 152,000円（税込・有効期限4ヶ月）",
+    "count": 16,
+    "minutes": null,
+    "price": 152000,
+    "memo": "画像から書き写し：https://personalgymcarat.com/wp-content/uploads/2024/11/plan_keizoku2411.webp"
+   },
+   {
+    "label": "継続コース 24回 216,000円（税込・有効期限6ヶ月）",
+    "count": 24,
+    "minutes": null,
+    "price": 216000,
+    "memo": "画像から書き写し：https://personalgymcarat.com/wp-content/uploads/2024/11/plan_keizoku2411.webp"
+   },
+   {
+    "label": "継続コース 32回 272,000円（税込・有効期限8ヶ月）",
+    "count": 32,
+    "minutes": null,
+    "price": 272000,
+    "memo": "画像から書き写し：https://personalgymcarat.com/wp-content/uploads/2024/11/plan_keizoku2411.webp"
+   }
+  ],
+  "plans_memo": "料金表は画像のみ。2026-12-25 に画像を目で読んで書き写した",
   "fee": {
    "text": "入会金50,000円（体験当日入会は入会金無料）",
    "prices": [
@@ -22,12 +79,13 @@
    "src": "https://personalgymcarat.com/price/"
   },
   "payment": {
-   "text": "最大24回のクレジットカードでの分割払いに対応しており、ミニマムで月々4,130円〜ご入会いただけます。（よくある質問）",
+   "text": "クレジットカード（分割は最大24回）",
    "kinds": [
     "クレジットカード",
     "分割・ローン"
    ],
-   "src": "https://personalgymcarat.com/"
+   "src": "https://personalgymcarat.com/",
+   "memo": "公式（よくある質問）の原文：最大24回のクレジットカードでの分割払いに対応しており、ミニマムで月々4,130円〜ご入会いただけます。。宣伝文は載せず事実だけに短くした（tomomi-2 1585959540984258611）"
   },
   "rental": null
  },

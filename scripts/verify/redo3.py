@@ -62,6 +62,18 @@ def times(s):
     s = re.sub(r"(\d{1,2})時(?![\d間])", r"\1:00", s)  # 「朝7時～夜23時」
     s = re.sub(r"[（(]?\s*(最終)?(受付|入館|チェックイン|最終)[^0-9（）()]{0,6}\d{1,2}:\d{2}\s*(まで)?\s*[）)]?", "", s)  # 最終受付の時刻は営業時間に含めない
     return sorted({f"{int(h)}:{mm}" for h, mm in re.findall(r"(\d{1,2}):(\d{2})", s)})
+def concise(t):
+    """店舗ページに載せる値は事実だけに短く（tomomi-2 1585959540984258611）：宣伝文・参照ページ名・感嘆符を外す"""
+    t = re.sub(r"[（(](?:/[^）)]*/|よくある質問|店舗ページ|料金ページ|トップ|特商法[^）)]*)[）)]", "", t)
+    t = re.sub(r"ミニマムで|、?\s*月々[\d,]+円[〜~]?(ご入会いただけます)?|・?月々[\d,]+円[〜~]?", "", t)
+    t = re.sub(r"[！!]+|♪", "", t)
+    t = re.sub(r"[。．][^。]*?(お得|ぜひ|お気軽|手ぶらでOK|嬉し)[^。]*", "", t)
+    t = re.sub(r"（\s*・?", "（", t); t = re.sub(r"（\s*）", "", t)
+    return re.sub(r"\s{2,}", " ", t).strip()
+def promo_strip(t):
+    """料金表の値から宣伝の添え書きだけ外す（金額・回数・条件は残す）"""
+    t = re.sub(r"[（(][^（）()]*(おすすめ|オススメ|人気|お得|大好評|一番|No\.?1)[^（）()]*[）)]", "", t)
+    return re.sub(r"[！!]+|♪", "", t)
 DOW = "月火水木金土日祝"
 def closed_days(s):
     s = nf(s)
@@ -104,6 +116,8 @@ def run(brand):
     rows = []; cat = {}
     def add(p, item, ours, off, judge, fix, src, memo="", until=""):
         assert judge in ("一致", "不一致", "公式に記載なし", "当サイト未掲載", "照合できない", "修正案"), judge
+        if item.split("（")[0] in ("支払い方法", "体験", "入会金", "キャンペーン", "レンタル", "受付状況"): fix = concise(fix)
+        elif item.startswith("料金"): fix = promo_strip(fix)
         rows.append([p, S[p]["name"], item, ours, off, judge, fix, src, D if judge != "照合できない" else "", memo, until])
     for p in sorted(O["stores"]):
         o = O["stores"][p]; v = S[p]; src = o.get("src", "")
@@ -211,17 +225,18 @@ def run(brand):
                 elif cand:
                     q = plans[cand[0]]; used.add(cand[0])
                     add(p, "料金プラン", ours_s, q["label"], "不一致", f"回数・時間を公式どおり（{q['label']}）に直す", psrc, "金額は一致・回数か時間が違う")
-                elif (kn := [q for q in plans if (k := re.sub(r"(コース|プラン|\s).*$", "", re.sub(r"^(定額プラン|定額|回数券|ダイエットプラン|スタンダードプラン) ", "", q["label"]))) and len(k) >= 2 and k in pl["name"]]):
+                elif (kn := [q for q in plans if (k := re.sub(r"(コース|プラン|\s).*$", "", re.sub(r"^(定額プラン|定額|回数券|ダイエットプラン|スタンダードプラン) ", "", q["label"]))) and len(k) >= 2 and k in pl["name"] and q.get("count") is not None and cnt is not None and q.get("count") == cnt and (q.get("minutes") is None or mn is None or q.get("minutes") == mn)]):  # 回数（と時間）も同じときだけ「金額違い」（tomomi-2 1585959540984258611）
                     add(p, "料金プラン", ours_s, kn[0]["label"], "不一致", f"金額を公式どおり（{kn[0]['label']}）に直す", psrc, "同じコース名で金額が違う")
                 elif o.get("plans_unlisted", C.get("plans_unlisted")):
                     add(p, "料金プラン", ours_s, "", "公式に記載なし", "", psrc, o.get("plans_unlisted", C.get("plans_unlisted")))
                 else:
                     add(p, "料金プラン", ours_s, "公式に同じ金額のプランなし", "不一致", "公式の料金表に差し替える：" + "／".join(q["label"] for q in plans), psrc)
             rest = [q for i, q in enumerate(plans) if i not in used and not q.get("hide") and not q.get("exclude")]
-            if rest: add(p, "料金プラン（当サイト未掲載）", "", "／".join(q["label"] for q in rest), "当サイト未掲載", "", psrc, "")
+            _img = "　".join(dict.fromkeys(q["memo"] for q in plans if "画像から書き写し" in (q.get("memo") or "")))
+            if rest: add(p, "料金プラン（当サイト未掲載）", "", "／".join(q["label"] for q in rest), "当サイト未掲載", "", psrc, _img)
             if rest or any(r[0] == p and r[2] == "料金プラン" and r[5] == "不一致" for r in rows):
                 full = [q["label"] for q in plans if not q.get("exclude")]
-                add(p, "料金表（載せ直し案）", "", "／".join(full), "修正案", "店舗ページの料金表を公式の表に合わせて丸ごと載せ直す：" + "／".join(full), psrc, "ストレッチのみ・法人向け・物販・オプションは除外" + ("。" + C.get("plans_unlisted") if C.get("plans_unlisted") else ""))
+                add(p, "料金表（載せ直し案）", "", "／".join(full), "修正案", "店舗ページの料金表を公式の表に合わせて丸ごと載せ直す：" + "／".join(full), psrc, "ストレッチのみ・法人向け・物販・オプションは除外" + ("。" + C.get("plans_unlisted") if C.get("plans_unlisted") else "") + ("。" + _img if _img else ""))
         # 入会金
         fee = o.get("fee", C.get("fee"))
         uf = sorted({pl.get("membershipFee") for pl in v.get("pricePlans") or [] if pl.get("membershipFee") is not None})

@@ -2,10 +2,12 @@
  "brand": "privegym",
  "kubun": "③その他",
  "stores": {
-  "/gyms/privegym/tachikawa": "https://prive-gym.com/access"
+  "/gyms/privegym/tachikawa": "https://prive-gym.com/access/"
  },
  "extra": [
-  "https://prive-gym.com/price/"
+  "https://prive-gym.com/price/",
+  "https://prive-gym.com/",
+  "https://prive-gym.com/rule"
  ],
  "list_url": "https://prive-gym.com/",
  "skip_unmatched": true,

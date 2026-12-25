@@ -5,7 +5,10 @@
   "/gyms/wivo/higashiyamakoeneki": "https://wivo-c.com/lesson/"
  },
  "extra": [
-  "https://wivo-c.com/price/"
+  "https://wivo-c.com/price/",
+  "https://wivo-c.com/",
+  "https://wivo-c.com/company/",
+  "https://wivo-c.com/trial/"
  ],
  "list_url": "https://wivo-c.com/",
  "skip_unmatched": true,

@@ -2,10 +2,11 @@
  "brand": "veatm",
  "kubun": "③その他",
  "stores": {
-  "/gyms/veatm/azabujuban": "https://gym.veatm.com/azabu/plan-e/"
+  "/gyms/veatm/azabujuban": "https://gym.veatm.com/azabu/"
  },
  "extra": [
-  "https://gym.veatm.com/azabu/plan-e/"
+  "https://gym.veatm.com/azabu/plan-e/",
+  "https://gym.veatm.com/azabu/commercial-law"
  ],
  "list_url": "https://gym.veatm.com/azabu/",
  "skip_unmatched": true,

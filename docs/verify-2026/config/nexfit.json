@@ -5,6 +5,8 @@
   "/gyms/nexfit/centers": "https://personal.nexfit-yokohama.com/access/"
  },
  "extra": [
+  "https://personal.nexfit-yokohama.com/faq/",
+  "https://personal.nexfit-yokohama.com/legal/",
   "https://personal.nexfit-yokohama.com/price/"
  ],
  "list_url": "https://personal.nexfit-yokohama.com/",

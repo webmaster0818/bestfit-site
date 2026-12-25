@@ -5,7 +5,9 @@
   "/gyms/pulse/yokohama": "https://www.fit-studio-pulse.com/"
  },
  "extra": [
-  "https://www.fit-studio-pulse.com/price.html"
+  "https://www.fit-studio-pulse.com/price.html",
+  "https://www.fit-studio-pulse.com/access.html",
+  "https://www.fit-studio-pulse.com/flow.html"
  ],
  "list_url": "https://www.fit-studio-pulse.com/",
  "skip_unmatched": true,

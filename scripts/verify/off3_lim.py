@@ -50,6 +50,9 @@ for p in sorted(json.load(open(os.path.join(ROOT, "docs/verify-2026/config/lim.j
          "plans_memo": "料金は店舗ページ（男性向けLP）の文字の料金表。女性向けLPの料金表は画像のみで書き写していない",
          "rental_memo": "レンタルの記載なし（「手ぶらでOK」「ウェアやシューズを持っていく必要はありません」のみ）"}
     out["stores"][p] = o
+for _p, _o in out["stores"].items():
+    if _p == "/gyms/lim/shinsaibashi":
+        _o.update({"name": "THE SCULPT GYM（LIM 心斎橋）", "name_mismatch": True, "name_memo": "公式トップ・サイト全体の名称が「THE SCULPT GYM」（運営は株式会社LIM）。URL は今のまま（tomomi-2 1585959540984258611）"})
 json.dump(out, open(os.path.join(ROOT, "docs/verify-2026/official3/lim.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print([(q["label"], q["price"]) for q in PL])
 for p, o in out["stores"].items(): print(p.split("/")[-1], o.get("status", ""), o.get("name"), "|", o.get("address"), "|", o.get("access"), "|", o.get("hours"), "|", o.get("closed"), o.get("evidence", ""))

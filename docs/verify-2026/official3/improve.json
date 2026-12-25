@@ -228,8 +228,9 @@
      "タオル": "無料"
     }
    },
-   "name_memo": "公式は「HIBIQA南林間店」（improve から名称変更。ドメインは improve-minamirinkan.com のまま）",
-   "hours_memo": "公式トップは「9:00〜22:00（最終受付21:00） 不定休」、フッターは「9:00〜22:00（不定休）」"
+   "name_memo": "公式の表記どおり。「旧 IMPROVE」とは公式に書かれていないため、その説明は付けない。URL は今のまま（tomomi-2 1585959540984258611）",
+   "hours_memo": "公式トップは「9:00〜22:00（最終受付21:00） 不定休」、フッターは「9:00〜22:00（不定休）」",
+   "name_mismatch": true
   },
   "/gyms/improve/yokohama": {
    "src": "https://hibiqa.com/location-hodogaya/",
@@ -381,9 +382,10 @@
      "タオル": "あり"
     }
    },
-   "name_memo": "公式は「HIBIQA保土ヶ谷店」（hibiqa.com）",
+   "name_memo": "公式の表記どおり。「旧 IMPROVE」とは公式に書かれていないため、その説明は付けない。URL は今のまま（tomomi-2 1585959540984258611）",
    "hours_memo": "営業時間はサイト共通フッターの「保土ヶ谷店・中山店 【営業時間】10:00〜22:00 【営業日】月曜〜日曜（不定休）」",
-   "address_memo": "公式は「植木第3ビル2〜3階」（当サイトは2階）"
+   "address_memo": "公式は「植木第3ビル2〜3階」（当サイトは2階）",
+   "name_mismatch": true
   }
  }
 }

@@ -1,0 +1,116 @@
+{
+ "brand": "gs",
+ "list_url": "https://gs-training.jp/",
+ "common": {},
+ "stores": {
+  "/gyms/gs/nishishinjuku": {
+   "src": "https://gs-training.jp/",
+   "name": "西新宿店",
+   "address": "東京都新宿区西新宿8-3-32 カーメル I 102号室・103号室",
+   "address_memo": "公式は「西新宿8-3-32 カーメル I 102号室・103号室」。当サイトは「103号室・203号室」",
+   "access": "丸の内線 西新宿駅 1番出口から徒歩３分／JR線 大久保駅 南口から徒歩６分／大江戸線 新宿西口駅 D5出口から徒歩７分",
+   "hours": "",
+   "closed": null,
+   "hours_memo": "公式に営業時間・定休日の記載なし（「24時間いつでもOK!」は無料カウンセリング・体験の申し込み受付の文言）",
+   "price_src": "https://gs-training.jp/",
+   "plans": [
+    {
+     "label": "ショートコース（45分）1回 7,500円（税別）",
+     "count": 1,
+     "minutes": 45,
+     "price": null
+    },
+    {
+     "label": "ショートコース（45分）8回 60,000円（税別）",
+     "count": 8,
+     "minutes": 45,
+     "price": null
+    },
+    {
+     "label": "ショートコース（45分）12回 85,500円（税別）",
+     "count": 12,
+     "minutes": 45,
+     "price": null
+    },
+    {
+     "label": "ショートコース（45分）16回 108,000円（税別）",
+     "count": 16,
+     "minutes": 45,
+     "price": null
+    },
+    {
+     "label": "ショートコース（45分）24回 153,000円（税別）",
+     "count": 24,
+     "minutes": 45,
+     "price": null
+    },
+    {
+     "label": "ショートコース（45分）48回 288,000円（税別）",
+     "count": 48,
+     "minutes": 45,
+     "price": null
+    },
+    {
+     "label": "ベーシックコース（75分）1回 10,000円（税別）",
+     "count": 1,
+     "minutes": 75,
+     "price": null
+    },
+    {
+     "label": "ベーシックコース（75分）8回 80,000円（税別）",
+     "count": 8,
+     "minutes": 75,
+     "price": null
+    },
+    {
+     "label": "ベーシックコース（75分）12回 114,000円（税別）",
+     "count": 12,
+     "minutes": 75,
+     "price": null
+    },
+    {
+     "label": "ベーシックコース（75分）16回 144,000円（税別）",
+     "count": 16,
+     "minutes": 75,
+     "price": null
+    },
+    {
+     "label": "ベーシックコース（75分）24回 204,000円（税別）",
+     "count": 24,
+     "minutes": 75,
+     "price": null
+    },
+    {
+     "label": "グループセッション 2名様でのご利用（トレーナー1名）75分 1回 15,000円（税別）",
+     "count": 1,
+     "minutes": 75,
+     "price": null,
+     "name_re": "グループ|ペア|2名"
+    }
+   ],
+   "plans_memo": "料金表はすべて税別表示のため price は入れていない（税込に換算しない）。リモート（オンライン）・もみほぐし・法人プランは除いた",
+   "fee": {
+    "text": "入会金￥0（コース契約に限る）",
+    "prices": [
+     0
+    ],
+    "src": "https://gs-training.jp/"
+   },
+   "trial": null,
+   "trial_memo": "「無料カウンセリングと体験申し込みを受け付けています」のみで、体験の料金の記載なし",
+   "trial_src": "https://gs-training.jp/",
+   "payment": null,
+   "payment_memo": "公式に支払い方法の記載なし",
+   "rental": {
+    "text": "レンタル料無料で、ウェア、シューズ、タオルを貸出",
+    "items": {
+     "ウェア": "無料",
+     "シューズ": "無料",
+     "タオル": "無料"
+    },
+    "src": "https://gs-training.jp/"
+   },
+   "name_memo": "公式サイトは https 証明書が期限切れ・著作権表記 ©2018-2020（更新が止まっている可能性）"
+  }
+ }
+}

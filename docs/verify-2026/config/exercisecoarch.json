@@ -2,10 +2,14 @@
  "brand": "exercisecoarch",
  "kubun": "③その他",
  "stores": {
-  "/gyms/exercisecoarch/yokohama": "https://www.exercisecoach.co.jp/"
+  "/gyms/exercisecoarch/yokohama": "https://exercisecoach.co.jp/store/yokohama/"
  },
- "extra": [],
- "list_url": "Japan operator site; page contains 北幸 (横浜店)",
+ "extra": [
+  "https://exercisecoach.co.jp/program",
+  "https://exercisecoach.co.jp/faq",
+  "https://exercisecoach.co.jp/store/"
+ ],
+ "list_url": "https://exercisecoach.co.jp/store/",
  "skip_unmatched": true,
- "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。exercisecoach と同じ公式（エクササイズコーチ）。当サイトのスラッグ exercisecoarch は exercisecoach の綴り違いの別ブランド登録で、横浜店だけがこちらにある"
 }

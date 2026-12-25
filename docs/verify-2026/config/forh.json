@@ -2,9 +2,14 @@
  "brand": "forh",
  "kubun": "③その他",
  "stores": {
-  "/gyms/forh/sapporo": "https://forh.jp/interview"
+  "/gyms/forh/sapporo": "https://forh.jp/"
  },
- "extra": [],
+ "extra": [
+  "https://forh.jp/membership",
+  "https://forh.jp/faq",
+  "https://forh.jp/facilities",
+  "https://forh.jp/about"
+ ],
  "list_url": "https://forh.jp/",
  "skip_unmatched": true,
  "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"

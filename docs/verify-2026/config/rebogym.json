@@ -1,0 +1,11 @@
+{
+ "brand": "rebogym",
+ "kubun": "③その他",
+ "stores": {
+  "/gyms/rebogym/chiba": null
+ },
+ "extra": [],
+ "list_url": "https://rebogym.com/",
+ "skip_unmatched": true,
+ "note": "公式サイトは2026-12-25に検索で特定を試みた。第三者サイトが公式として rebogym.com を掲載するが、DNS で NXDOMAIN（ドメインが存在しない）。Instagram @rebo_personalgym のみ確認。値は転記していない"
+}

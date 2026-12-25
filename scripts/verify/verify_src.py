@@ -16,13 +16,18 @@ G = os.path.join(ROOT, "docs/verify-2026/redo/g3")
 def fn(u): return re.sub(r"[^A-Za-z0-9_-]", "_", re.sub(r"^https?://", "", u.split("#")[0]))
 IDX = {}
 for p in glob.glob(f"{S}/*/pages*/*.html"): IDX.setdefault(os.path.basename(p)[:-5], p)
+IDXT = {}
+for p in glob.glob(f"{S}/*/pages*/*.txt"): IDXT.setdefault(os.path.basename(p)[:-4], []).append(p)  # 本文の写し（ブラウザで描画した crategym など）も合わせて読む
 IDX2 = {}
 for k, p in IDX.items(): IDX2.setdefault(re.sub(r"[^A-Za-z0-9]", "", k), p)
 _T = {}
 def page_text(key):
     if key not in _T:
         p = IDX.get(key) or IDX.get(key + "_") or IDX.get(key.rstrip("_")) or IDX2.get(re.sub(r"[^A-Za-z0-9]", "", key))
-        _T[key] = unicodedata.normalize("NFKC", text(open(p, encoding="utf-8", errors="ignore").read())).replace(",", "") if p else None
+        t = text(open(p, encoding="utf-8", errors="ignore").read()) if p else ""
+        for k2 in (key, key + "_", key.rstrip("_")):
+            for q in IDXT.get(k2, []): t += "\n" + open(q, encoding="utf-8", errors="ignore").read()
+        _T[key] = unicodedata.normalize("NFKC", t).replace(",", "") if t else None
     return _T[key]
 def url_of(key, host_urls):
     return host_urls.get(key)
@@ -70,6 +75,7 @@ def run(brand):
         item = r[ix["項目"]]
         ns = nums(r[ix["公式の値"]])
         if not ns: continue
+        if "画像から書き写し" in r[ix["メモ"]]: continue  # 画像を目で読んだ値（メモに画像URL。tomomi-2 が画像で確かめる）
         srcs = [u.strip() for u in r[ix["出典URL"]].split("／") if u.strip()]
         keys = [fn(u) for u in srcs]
         if not any(page_text(k) for k in keys): continue  # 出典を保存していない（判定できない）

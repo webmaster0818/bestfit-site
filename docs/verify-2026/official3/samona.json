@@ -3,8 +3,71 @@
  "list_url": "https://samona.training/access/",
  "common": {
   "price_src": "https://samona.training/price/",
-  "plans": [],
-  "plans_unlisted": "公式の料金表（/price/）は金額がすべて画像で、文字の記載なし（画像の alt：短期集中ボディメイク＆ダイエットプラン・ダイエット月額コース・月額コース・LINE食事サポート・回数券）",
+  "plans": [
+   {
+    "label": "短期集中ボディメイク＆ダイエットプラン 2ヶ月16回 税込140,800円（税抜128,000円）",
+    "count": 16,
+    "minutes": null,
+    "price": 140800,
+    "memo": "画像から書き写し：https://samona.training/wp-content/uploads/2026/11/tanki02.png"
+   },
+   {
+    "label": "短期集中ボディメイク＆ダイエットプラン 4ヶ月32回 税込261,800円（税抜238,000円）",
+    "count": 32,
+    "minutes": null,
+    "price": 261800,
+    "memo": "画像から書き写し：https://samona.training/wp-content/uploads/2026/11/tanki02.png"
+   },
+   {
+    "label": "短期集中ボディメイク＆ダイエットプラン 6ヶ月48回 税込382,800円（税抜348,000円）",
+    "count": 48,
+    "minutes": null,
+    "price": 382800,
+    "memo": "画像から書き写し：https://samona.training/wp-content/uploads/2026/11/tanki02.png"
+   },
+   {
+    "label": "ダイエット月額コース 月8回（LINE食事サポート付き）税込72,600円/月（税抜66,000円）",
+    "count": 8,
+    "minutes": null,
+    "price": 72600,
+    "memo": "画像から書き写し：https://samona.training/wp-content/uploads/2026/11/diet_month02.png"
+   },
+   {
+    "label": "ダイエット月額コース 月12回（LINE食事サポート付き）税込99,000円/月（税抜90,000円）",
+    "count": 12,
+    "minutes": null,
+    "price": 99000,
+    "memo": "画像から書き写し：https://samona.training/wp-content/uploads/2026/11/diet_month02.png"
+   },
+   {
+    "label": "月額コース 月4回 税込26,400円/月（税抜24,000円）",
+    "count": 4,
+    "minutes": null,
+    "price": 26400,
+    "memo": "画像から書き写し：https://samona.training/wp-content/uploads/2026/11/month02-1.png"
+   },
+   {
+    "label": "月額コース 月6回 税込38,500円/月（税抜35,000円）",
+    "count": 6,
+    "minutes": null,
+    "price": 38500,
+    "memo": "画像から書き写し：https://samona.training/wp-content/uploads/2026/11/month02-1.png"
+   },
+   {
+    "label": "月額コース 月8回 税込50,600円/月（税抜46,000円）",
+    "count": 8,
+    "minutes": null,
+    "price": 50600,
+    "memo": "画像から書き写し：https://samona.training/wp-content/uploads/2026/11/month02-1.png"
+   },
+   {
+    "label": "回数券 4回分 税込33,000円（税抜30,000円）",
+    "count": 4,
+    "minutes": null,
+    "price": 33000,
+    "memo": "画像から書き写し：https://samona.training/wp-content/uploads/2024/04/p-ticket.png"
+   }
+  ],
   "fee": null,
   "fee_memo": "入会金の記載なし",
   "trial": {
@@ -30,7 +93,8 @@
     "タオル": "無料"
    },
    "src": "https://samona.training/qa/"
-  }
+  },
+  "plans_memo": "料金表は画像のみ。2026-12-25 に画像を目で読んで書き写した（4店共通の料金ページ /price/）"
  },
  "stores": {
   "/gyms/samona/ojima": {

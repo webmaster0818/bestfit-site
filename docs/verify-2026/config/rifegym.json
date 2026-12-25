@@ -5,7 +5,10 @@
   "/gyms/rifegym/yoyogi": "https://ryoreha12.com/access/"
  },
  "extra": [
-  "https://ryoreha12.com/price/"
+  "https://ryoreha12.com/price/",
+  "https://ryoreha12.com/faq/",
+  "https://ryoreha12.com/reserve/",
+  "https://ryoreha12.com/"
  ],
  "list_url": "https://ryoreha12.com/",
  "skip_unmatched": true,

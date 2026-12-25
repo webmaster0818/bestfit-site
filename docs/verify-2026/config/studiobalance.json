@@ -5,7 +5,11 @@
   "/gyms/studiobalance/tenma": "https://sss-balance.com/"
  },
  "extra": [
-  "https://sss-balance.com/menu/"
+  "https://sss-balance.com/menu/",
+  "https://sss-balance.com/access/",
+  "https://sss-balance.com/blog/",
+  "https://sss-balance.com/relocation/",
+  "https://sss-balance.com/new-studio/"
  ],
  "list_url": "https://sss-balance.com/",
  "skip_unmatched": true,

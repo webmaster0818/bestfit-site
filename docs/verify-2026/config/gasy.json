@@ -2,10 +2,13 @@
  "brand": "gasy",
  "kubun": "③その他",
  "stores": {
-  "/gyms/gasy/akihabara": "https://gasygym.jp/tokutei/"
+  "/gyms/gasy/akihabara": "https://gasygym.jp/lp4/"
  },
- "extra": [],
- "list_url": "https://gasygym.jp/",
+ "extra": [
+  "https://gasygym.jp/tokutei/",
+  "https://gasygym.jp/"
+ ],
+ "list_url": "https://gasygym.jp/lp4/",
  "skip_unmatched": true,
- "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）"
+ "note": "robots.txt にAIエージェント・全体の不許可なし（2026-12-25確認）。店舗ページは公式サイトの内部リンクから自動割当（スラッグ／番地）。店舗ページは公式（株式会社GASY）のWordPress固定ページ一覧（/wp-json/wp/v2/pages）で見つけた「秋葉原店」/lp4/。トップ（gasygym.jp/）はブログ一覧で店舗への導線なし。/shoplist/ は404"
 }

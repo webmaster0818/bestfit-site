@@ -1,7 +1,7 @@
 バッチ4：98店（3beauty・3cfitness・4fgym・8proud・adjust・afford・aim・ales・alivegym・allstargym・ambition・aokijyuku・ashiyase・asmake・bcs・bejyu・belion・belloamuscolo・bellpha・belue・bewell・beyond_g3・bfit・blc・bodience・bodyimage・bodyinnovation・bodyleap・bravo・breaks・calore・caras・carat・chf・ciabody・crategym・create・cuetre・daction・drenchworks・drfitplus・entwulf・esthree・force・globalfitness・halle・improve・iroas・leading・libertex・lifeby53・lim・luxgym・mp・peachgym・plume・rdcgym・riot・salus・shine・soragym・tralia・tryve・waple・zilch）
-分類：公開候補 50／確認できない 38／閉店・移転の疑い 6／要確認（公開しない） 2／要修正 2
-項目の判定：不一致 303／一致 279／公式に記載なし 106／当サイト未掲載 86／修正案 41／照合できない 38
-不一致の項目（行数）：料金プラン 115／支払い方法 43／定休日 31／入会金 24／営業時間 22／体験 22／アクセス 19／レンタル 15／店舗の状態 6／住所 3／店舗名 3
+分類：公開候補 50／確認できない 37／閉店・移転の疑い 6／要確認（公開しない） 5
+項目の判定：不一致 310／一致 285／公式に記載なし 105／当サイト未掲載 87／修正案 42／照合できない 37
+不一致の項目（行数）：料金プラン 115／支払い方法 44／定休日 31／入会金 24／営業時間 23／体験 22／アクセス 20／レンタル 16／店舗名 6／店舗の状態 6／住所 3
   3beauty: 1店 公開候補1
   3cfitness: 1店 要確認（公開しない）1
   4fgym: 1店 公開候補1
@@ -20,7 +20,7 @@
   bejyu: 1店 確認できない1
   belion: 1店 確認できない1
   belloamuscolo: 1店 確認できない1
-  bellpha: 1店 公開候補1
+  bellpha: 1店 要確認（公開しない）1
   belue: 1店 公開候補1
   bewell: 1店 確認できない1
   beyond_g3: 1店 公開候補1
@@ -37,7 +37,7 @@
   carat: 1店 公開候補1
   chf: 1店 確認できない1
   ciabody: 1店 確認できない1
-  crategym: 1店 確認できない1
+  crategym: 1店 公開候補1
   create: 1店 公開候補1
   cuetre: 1店 公開候補1
   daction: 1店 閉店・移転の疑い1
@@ -62,7 +62,7 @@
   riot: 3店 公開候補3
   salus: 3店 確認できない3
   shine: 2店 確認できない2
-  soragym: 2店 要修正2
+  soragym: 2店 要確認（公開しない）2
   tralia: 2店 公開候補2
   tryve: 2店 公開候補2
   waple: 2店 公開候補2

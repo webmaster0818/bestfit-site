@@ -2,11 +2,12 @@
  "brand": "vibrun",
  "kubun": "③その他",
  "stores": {
-  "/gyms/vibrun/kinsichou": "https://vibrun-pg.com/comapny/"
+  "/gyms/vibrun/kinsichou": "https://vibrun-pg.com/sumiyoshi/"
  },
  "extra": [
   "https://vibrun-pg.com/course/",
-  "https://vibrun-pg.com/monitor-plan/"
+  "https://vibrun-pg.com/monitor-plan/",
+  "https://vibrun-pg.com/comapny/"
  ],
  "list_url": "https://vibrun-pg.com/",
  "skip_unmatched": true,

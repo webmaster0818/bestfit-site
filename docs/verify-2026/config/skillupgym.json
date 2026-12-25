@@ -2,11 +2,11 @@
  "brand": "skillupgym",
  "kubun": "③その他",
  "stores": {
-  "/gyms/skillupgym/kawasaki": "https://skillup-gym.com/online/"
+  "/gyms/skillupgym/kawasaki": "https://skillup-gym.com/"
  },
  "extra": [
-  "https://skillup-gym.com/price-service",
-  "https://skillup-gym.com/price-service/"
+  "https://skillup-gym.com/price-service/",
+  "https://skillup-gym.com/faq/"
  ],
  "list_url": "https://skillup-gym.com/",
  "skip_unmatched": true,
