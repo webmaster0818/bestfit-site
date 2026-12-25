@@ -1,0 +1,25 @@
+{
+ "brand": "bodyhl",
+ "kubun": "③その他",
+ "note": "robots.txt は /wp-admin/ のみ不許可（2026-12-25確認）",
+ "stores": {
+  "/gyms/bodyhl/chihaya": "https://bodyhackerslab.com/f-chihaya/",
+  "/gyms/bodyhl/efukuoka": "https://bodyhackerslab.com/f-higashiku/",
+  "/gyms/bodyhl/fujisaki": "https://bodyhackerslab.com/f-nishijin/",
+  "/gyms/bodyhl/kasugahara": "https://bodyhackerslab.com/kasugabaru-onojou/",
+  "/gyms/bodyhl/kurume": "https://bodyhackerslab.com/f-kurume/",
+  "/gyms/bodyhl/meinohama": "https://bodyhackerslab.com/meinohama/",
+  "/gyms/bodyhl/ohashi": "https://bodyhackerslab.com/f-ohashi/",
+  "/gyms/bodyhl/ohori": "https://bodyhackerslab.com/ohorikoen-akasaka/",
+  "/gyms/bodyhl/ropponmatsu": "https://bodyhackerslab.com/ropponmatsu/",
+  "/gyms/bodyhl/sumiyoshi": "https://bodyhackerslab.com/hakata-sumiyoshi/",
+  "/gyms/bodyhl/takamiya": "https://bodyhackerslab.com/f-takamiya/",
+  "/gyms/bodyhl/yakuin": "https://bodyhackerslab.com/yakuin/"
+ },
+ "extra": [
+  "https://bodyhackerslab.com/"
+ ],
+ "memo": {
+  "price": "。公式トップの料金表は月2回コースのみ（最低7か月21,890円・最低3か月26,290円・継続条件なし32,890円／税込）。当サイトの週1回・週2回の料金は公式本文に無い"
+ }
+}
