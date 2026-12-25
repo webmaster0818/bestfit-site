@@ -1,0 +1,11 @@
+{
+ "brand": "rizapwoman",
+ "kubun": "③その他",
+ "note": "当サイトのブランドslugは rizapwoman。公式はライザップ（www.rizap.jp）の店舗ページ studio143「ライザップ銀座(女性専用)店」。ページは 2026-12-25 にライザップ照合（rizap.py）で取得したもの。robots.txt 不許可なし",
+ "stores": {
+  "/gyms/rizapwoman/ginza": "https://www.rizap.jp/studios/studio143"
+ },
+ "extra": [
+  "https://www.rizap.jp/plan"
+ ]
+}

@@ -61,7 +61,8 @@
   "/gyms/ver/umesima": "",
   "/gyms/w/roppongi": "",
   "/gyms/waple/nakano": "https://waple.jp/nakano.php",
-  "/gyms/waple/totsuka": "https://waple.jp/totsuka.php"
+  "/gyms/waple/totsuka": "https://waple.jp/totsuka.php",
+  "/gyms/mileswoman/aoyama": "https://www.miles-life.jp/"
  },
  "extra": [],
  "official_addr": {
@@ -161,7 +162,8 @@
   "/gyms/ver/umesima": "公式サイトまたは公式の店舗情報を特定できない（2026-12-25 検索・確認）。whoever.jp lists 横浜/武蔵小杉/新横浜/綱島 only (not this brand); no 身体新変論VER official site found",
   "/gyms/w/roppongi": "公式サイトまたは公式の店舗情報を特定できない（2026-12-25 検索・確認）。whoever.jp has no 六本木; no official site for パーソナルトレーニング W found",
   "/gyms/waple/nakano": "",
-  "/gyms/waple/totsuka": ""
+  "/gyms/waple/totsuka": "",
+  "/gyms/mileswoman/aoyama": "。MILES WOMANS は MILES 南青山店と同じ施設の女性向けコース（公式 miles-life.jp）。公式ページの本文は読み込み時に表示されるため、住所はHTMLで確認できない"
  },
  "store_src": {
   "/gyms/blueoceangym/sannomiya": "https://www.blueocean-gym.com/",

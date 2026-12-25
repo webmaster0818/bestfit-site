@@ -1,0 +1,10 @@
+﻿店舗URL,店舗名,区分,項目,当サイトの値,公式の値,判定,出典URL,確認日,メモ
+/gyms/rizapwoman/ginza,銀座(女性専用)店,③その他,店舗名,銀座(女性専用)店,銀座(女性専用)店,一致,https://www.rizap.jp/studios/studio143,2026-12-25,
+/gyms/rizapwoman/ginza,銀座(女性専用)店,③その他,住所,東京都中央区銀座6-13-6 ヒューリック銀座ウォールビル2階,中央区銀座6-13-6,一致,https://www.rizap.jp/studios/studio143,2026-12-25,番地まで一致（建物名は未照合）
+/gyms/rizapwoman/ginza,銀座(女性専用)店,③その他,アクセス,"銀座駅から徒歩5分
+東銀座駅（東京メトロ日比谷線）から徒歩4分","銀座駅から徒歩5分
+東銀座駅（東京メトロ日比谷線）から徒歩4分",一致,https://www.rizap.jp/studios/studio143,2026-12-25,
+/gyms/rizapwoman/ginza,銀座(女性専用)店,③その他,営業時間,7:00〜23:00,7:00〜23:00,一致,https://www.rizap.jp/studios/studio143,2026-12-25,
+/gyms/rizapwoman/ginza,銀座(女性専用)店,③その他,料金プラン,"BASICプラン（月8回×2ヶ月）：327,800円","327,800円",一致,https://www.rizap.jp/studios/studio143 ／ https://www.rizap.jp/plan,2026-12-25,金額のみ照合（プラン名の対応は未確認）
+/gyms/rizapwoman/ginza,銀座(女性専用)店,③その他,入会金,"55,000円","55,000円",一致,https://www.rizap.jp/studios/studio143 ／ https://www.rizap.jp/plan,2026-12-25,
+/gyms/rizapwoman/ginza,銀座(女性専用)店,③その他,体験,0円,0円,一致,https://www.rizap.jp/studios/studio143 ／ https://www.rizap.jp/plan,2026-12-25,0円は「無料」の記載で確認
