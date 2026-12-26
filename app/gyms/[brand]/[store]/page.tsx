@@ -10,6 +10,15 @@ import { IcoPin, IcoTrain, IcoYen, IcoClock, IcoPhone, IcoStore, IcoChevron } fr
 import PageHero from "@/components/PageHero";
 import { planPriceLabel } from "@/lib/data";
 import { isSeoPilot, freshRating, storeDisplayName, compareRows, areaPerSessionMedian, storeFaq } from "@/lib/store-seo";
+import StoreDetailV2, { type StoreV2 } from "@/components/StoreDetailV2";
+import storeV2Data from "@/data/store-v2.json";
+
+// 新レイアウト（見本・2026-12-26）：data/store-v2.json に照合済みデータがある店舗だけ新レイアウトで出す。見本の間は noindex
+const STORE_V2 = storeV2Data as unknown as Record<string, StoreV2>;
+function v2For(p: string): StoreV2 | null {
+  const v = STORE_V2[p];
+  return v && typeof v === "object" && "courses" in v ? v : null;
+}
 
 // 現行サイト踏襲: カテゴリ別の全項目マスタ(該当=青・非該当=薄グレー表示)
 const FEATURE_CATEGORIES: { en: string; ja: string; items: string[] }[] = [
@@ -89,6 +98,20 @@ export async function generateMetadata({ params }: { params: Promise<{ brand: st
   const p = pagePath(prm);
   const m = metaFor(p);
   if (!m) return {};
+  const v2m = v2For(p);
+  if (v2m) {
+    const s = stores()[p];
+    const brand = Object.values(brands()).find((b) => b.slug.toLowerCase() === prm.brand.toLowerCase());
+    const nm = `${brand?.name || ""} ${s?.name || ""}`.trim();
+    const desc = `${nm}の料金（${v2m.glance.cheapest.label} 月額${v2m.glance.cheapest.price.toLocaleString()}円〜）、体験と入会金、貸し出し、支払い方法、行き方と営業時間を、公式サイトで確認した内容でまとめています。`;
+    return {
+      title: { absolute: `${nm}の料金・体験・行き方｜BEST-FIT` },
+      description: desc,
+      robots: { index: false, follow: false },
+      alternates: { canonical: `https://fit-best.com${p}` },
+      openGraph: { title: `${nm}の料金・体験・行き方`, description: desc },
+    };
+  }
   // 試験導入店（lib/store-seo.ts）：title に読みを入れ、取得30日以内の Google 評点がある店だけ「口コミ・評判」を入れる
   if (isSeoPilot(p)) {
     const s = stores()[p];
@@ -169,6 +192,46 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
     .filter(([path]) => path.split("/")[2] === prm.brand.toLowerCase() && path !== p)
     .slice(0, 12)
     .map(([path, st]: [string, any]) => ({ path, name: st.name, city: st._cityName as string | undefined }));
+  const v2 = v2For(p);
+  if (v2) {
+    const nm = `${brand?.name || ""} ${s.name}`.trim();
+    const prefName = s._prefName as string | undefined;
+    const ld = {
+      "@context": "https://schema.org",
+      "@type": "ExerciseGym",
+      name: nm,
+      ...(v2.address ? { address: { "@type": "PostalAddress", addressCountry: "JP", ...(prefName ? { addressRegion: prefName } : {}), ...(s._cityName ? { addressLocality: s._cityName } : {}), streetAddress: v2.address } } : {}),
+      ...(v2.openingHoursLd ? { openingHours: v2.openingHoursLd } : {}),
+      priceRange: `月額${v2.glance.cheapest.price.toLocaleString()}円〜`,
+      url: `https://fit-best.com${p}`,
+    };
+    const crumbs = [
+      { path: "/", label: "ホーム" },
+      ...(s._prefCode ? [{ path: `/gyms/list/pref-${s._prefCode}`, label: prefName || "" }] : []),
+      ...(s._prefCode && s._cityCode ? [{ path: `/gyms/list/pref-${s._prefCode}/city-${s._cityCode}`, label: (s._cityName as string) || "" }] : []),
+      { path: p, label: nm },
+    ];
+    const crumbLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.label, item: `https://fit-best.com${c.path === "/" ? "" : c.path}` })) };
+    return (
+      <>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbLd) }} />
+        <StoreDetailV2
+          brandName={brand?.name || ""}
+          storeName={s.name}
+          catchcopy={s.catchcopy}
+          lead={s.lead}
+          v2={v2}
+          affiliateLink={s.affiliateLink}
+          affiliateLinkCvTag={s.affiliateLinkCvTag}
+          crumbs={crumbs}
+          nearby={nearby.filter((n) => !isStoreHidden(n.path)).map((n) => ({ path: n.path, label: n.label, sub: [n.access, n.km != null ? `約${n.km}km` : ""].filter(Boolean).join("　") }))}
+          sameBrand={sameBrand.filter((n) => !isStoreHidden(n.path)).map((n) => ({ path: n.path, label: `${n.name}${n.city ? `（${n.city}）` : ""}` }))}
+          brandArticleHref={brandArticleHref}
+        />
+      </>
+    );
+  }
   const minPlan = plans.filter((pl) => typeof pl.price === "number" && pl.price > 0).sort((a, c) => a.price - c.price)[0];
   const prefName = s._prefName as string | undefined;
   const pilot = isSeoPilot(p);

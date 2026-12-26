@@ -1,7 +1,9 @@
 {
   "_説明": "店舗詳細ページ(/gyms/{brand}/{store})の一時非公開の切替（掲載内容の確認のため・2026-12-25）。hideAll=true で全店舗を非公開（ページを生成しない＝404・sitemap から除外・一覧/記事/検索/AI診断からのリンクを外す）。show に入れた店舗パスだけ公開に戻す。hide は hideAll=false のときに個別に非公開にする店舗パス。",
   "hideAll": true,
-  "show": [],
+  "show": [
+    "/gyms/element/nerima"
+  ],
   "hide": [],
   "removed": [
     "/gyms/gprime/sapporo",
