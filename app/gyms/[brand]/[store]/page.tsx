@@ -31,6 +31,14 @@ const FEATURE_CATEGORIES: { en: string; ja: string; items: string[] }[] = [
 ];
 const RENTAL_ITEM_MAP: Record<string, string> = { "8CMxu7D9N8vxonZd": "ウェア", "6yWXeMc7LMI1deai": "シューズ", "rmNeHCFxvd5Sf6Jt": "タオル" };
 // 行ごとの個数を揃えるための均等分割(例: 9個→3+3+3、12個→4+4+4、7個→4+3)
+// 構造化データの streetAddress は、addressRegion（都道府県）・addressLocality（市区町村）と重ならないよう、先頭の都道府県名・市区町村名を外す（tomomi-2 1586182943129215018）
+function streetOnly(addr: string, pref?: string, city?: string): string {
+  let a = addr.trim();
+  if (pref && a.startsWith(pref)) a = a.slice(pref.length);
+  if (city && a.startsWith(city)) a = a.slice(city.length);
+  return a.trim() || addr;
+}
+
 function balancedRows<T>(items: T[], maxPerRow = 4): T[][] {
   if (items.length === 0) return [];
   const rows = Math.ceil(items.length / maxPerRow);
@@ -200,7 +208,7 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
       "@context": "https://schema.org",
       "@type": "ExerciseGym",
       name: nm,
-      ...(v2.address ? { address: { "@type": "PostalAddress", addressCountry: "JP", ...(prefName ? { addressRegion: prefName } : {}), ...(s._cityName ? { addressLocality: s._cityName } : {}), streetAddress: v2.address } } : {}),
+      ...(v2.address ? { address: { "@type": "PostalAddress", addressCountry: "JP", ...(prefName ? { addressRegion: prefName } : {}), ...(s._cityName ? { addressLocality: s._cityName } : {}), streetAddress: streetOnly(v2.address, prefName, s._cityName) } } : {}),
       ...(v2.openingHoursLd ? { openingHours: v2.openingHoursLd } : {}),
       priceRange: `月額${v2.glance.cheapest.price.toLocaleString()}円〜`,
       url: `https://fit-best.com${p}`,
@@ -262,7 +270,7 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
             addressCountry: "JP",
             ...(prefName ? { addressRegion: prefName } : {}),
             ...(cityName ? { addressLocality: cityName } : {}),
-            streetAddress: s.address,
+            streetAddress: streetOnly(s.address, prefName, cityName),
           },
         }
       : {}),
