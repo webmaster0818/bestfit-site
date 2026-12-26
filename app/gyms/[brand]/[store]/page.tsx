@@ -161,13 +161,14 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
   })();
   const plans: any[] = Array.isArray(s.pricePlans) ? s.pricePlans : [];
   const features: any[] = Array.isArray(s.features) ? s.features : [];
+  // 2026-12-26: 非公開店は件数を切る前に外す（公開店が増えると近い順・同ブランドの公開店で自動的に埋まる）
   // 近隣店舗: CMSのnearbyStoresは全nullのため、concierge座標DBから実距離で算出(ブランド不問・4件)
   const nearby: { path: string; label: string; access: string; km: number | null }[] = (() => {
     try {
       const cs = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "concierge-stores.json"), "utf-8")) as any[];
       const byPath = new Map(cs.map((x) => [x.path, x]));
       const meC = byPath.get(p);
-      const validTargets = cs.filter((x) => x.path !== p && (stores() as Record<string, any>)[x.path]);
+      const validTargets = cs.filter((x) => x.path !== p && !isStoreHidden(x.path) && (stores() as Record<string, any>)[x.path]);
       if (meC && typeof meC.lat === "number" && typeof meC.lng === "number") {
         const R = 6371;
         const dist = (a: any, b: any) => {
@@ -184,7 +185,7 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
       // 座標なし店舗: 同市区の店舗から4件
       const all = stores() as Record<string, any>;
       const sameArea = Object.entries(all)
-        .filter(([sp, st2]) => sp !== p && (st2._wardCode ? st2._wardCode === s._wardCode : st2._cityCode === s._cityCode))
+        .filter(([sp, st2]) => sp !== p && !isStoreHidden(sp) && (st2._wardCode ? st2._wardCode === s._wardCode : st2._cityCode === s._cityCode))
         .slice(0, 4)
         .map(([sp, st2]) => {
           const b2 = Object.values(brands()).find((x) => x.brandId === st2.brandId);
@@ -197,7 +198,7 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
   })();
   const allStores = stores();
   const sameBrand = Object.entries(allStores)
-    .filter(([path]) => path.split("/")[2] === prm.brand.toLowerCase() && path !== p)
+    .filter(([path]) => path.split("/")[2] === prm.brand.toLowerCase() && path !== p && !isStoreHidden(path))
     .slice(0, 12)
     .map(([path, st]: [string, any]) => ({ path, name: st.name, city: st._cityName as string | undefined }));
   const v2 = v2For(p);
