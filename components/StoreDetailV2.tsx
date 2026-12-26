@@ -65,7 +65,7 @@ export default function StoreDetailV2({
   const yen = (n: number) => `${n.toLocaleString()}円`;
   const title = `${brandName} ${storeName}`.trim();
   return (
-    <article style={{ color: ink }}>
+    <article style={{ color: ink, background: "#fff" }}>
       <div className="max-w-3xl mx-auto px-4 pt-6 md:pt-10 pb-12">
         <nav className="text-xs mb-6" style={{ color: sub }} aria-label="パンくずリスト">
           {crumbs.map((c, i) => (
