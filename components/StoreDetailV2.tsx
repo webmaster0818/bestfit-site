@@ -101,7 +101,7 @@ export default function StoreDetailV2({
             <figure className="-mx-4 sm:mx-0 mb-5">
               <img src={v2.capture.src} width={v2.capture.width} height={v2.capture.height} alt={`${v2.capture.siteLabel} 公式サイトの画面`}
                 className="block w-full h-auto sm:rounded-lg" style={{ border: `1px solid ${line}` }} decoding="async" />
-              <figcaption className="px-4 sm:px-0 mt-2 text-xs" style={{ color: sub }}>
+              <figcaption className="mx-4 sm:mx-0 mt-2 text-xs" style={{ color: sub }}>
                 画像：{v2.capture.siteLabel}公式サイトより（{v2.capture.takenAt} 撮影）{" "}
                 <a href={v2.capture.pageUrl} target="_blank" rel="noopener" className="underline">公式ページを見る</a>
               </figcaption>
