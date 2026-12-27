@@ -201,7 +201,7 @@ export default function StoreDetailV2({
                       {r.extra.map((x) => <div key={x.item} className="flex justify-between py-1"><dt>{x.item}</dt><dd>{yen(x.price)}</dd></div>)}
                       <div className="flex justify-between py-1"><dt>{r.baseLabel}</dt><dd>{yen(r.baseLabel.includes("× 3") ? r.base * 3 : r.base)}</dd></div>
                       <div className="flex justify-between py-2 mt-1 font-extrabold text-base" style={{ borderTop: `1px solid ${line}` }}><dt>3か月の総額</dt><dd>{yen(r.total)}</dd></div>
-                      {r.perVisit != null && <div className="flex justify-between py-1"><dt>1回あたり</dt><dd className="font-bold">{yen(r.perVisit)}{r.perVisitNote && <span className="text-xs font-normal ml-1" style={{ color: sub }}>（{r.perVisitNote}）</span>}</dd></div>}
+                      {r.perVisit != null && <div className="flex justify-between gap-3 py-1"><dt className="whitespace-nowrap">1回あたり</dt><dd className="font-bold text-right">{yen(r.perVisit)}{r.perVisitNote && <span className="text-xs font-normal ml-1" style={{ color: sub }}>（{r.perVisitNote}）</span>}</dd></div>}
                     </dl>
                   </div>
                 </div>
@@ -235,7 +235,8 @@ export default function StoreDetailV2({
             <Head no={no()}>近隣ジムとの料金比較</Head>
             {v2.compare.note && <p className="text-sm leading-7 mb-3 rounded-lg px-4 py-3" style={{ background: "#fff8e6" }}>{v2.compare.note}</p>}
             <div className="overflow-x-auto -mx-4 px-4">
-              <table className="w-full text-xs md:text-sm border-collapse" style={{ minWidth: 560 }}>
+              <table className="w-full text-xs md:text-sm border-collapse" style={{ minWidth: 570, tableLayout: "fixed" }}>
+                <colgroup><col style={{ width: 112 }} /><col style={{ width: 88 }} /><col style={{ width: 66 }} /><col style={{ width: 84 }} /><col style={{ width: 62 }} /><col style={{ width: 58 }} /><col style={{ width: 100 }} /></colgroup>
                 <thead>
                   <tr style={{ background: "#f6f7f9", color: sub }}>
                     {["店舗", "3か月総額", "月の回数", "1回あたり", "時間", "距離", "確認日"].map((h) => <th key={h} className="text-left font-semibold px-2 py-2 whitespace-nowrap" style={{ borderBottom: `1px solid ${line}` }}>{h}</th>)}
@@ -246,11 +247,11 @@ export default function StoreDetailV2({
                     const odd = !/^月4回$|月4回相当|月4〜5回/.test(r.visits);
                     return (
                       <tr key={r.name + r.course + i} style={{ background: r.self ? accentSoft : undefined, borderBottom: `1px solid ${line}` }}>
-                        <td className="px-2 py-2 align-top" style={{ width: "8.5em" }}>{r.path && !r.self && !isStoreHidden(r.path) ? <Link href={r.path} className="font-semibold underline" style={{ color: accent }}>{r.name}</Link> : <span className="font-semibold">{r.name}</span>}{r.self && <span className="ml-1 text-[10px] font-bold" style={{ color: accent }}>この店舗</span>}<span className="block text-[11px]" style={{ color: sub }}>{r.course}</span>{r.note && <span className="block text-[10px] mt-0.5" style={{ color: "#b45309" }}>{r.note}</span>}</td>
+                        <td className="px-2 py-2 align-top break-words">{r.path && !r.self && !isStoreHidden(r.path) ? <Link href={r.path} className="font-semibold underline" style={{ color: accent }}>{r.name}</Link> : <span className="font-semibold">{r.name}</span>}{r.self && <span className="ml-1 text-[10px] font-bold" style={{ color: accent }}>この店舗</span>}<span className="block text-[11px]" style={{ color: sub }}>{r.course}</span>{r.note && <span className="block text-[10px] mt-0.5" style={{ color: "#b45309" }}>{r.note}</span>}</td>
                         <td className="px-2 py-2 align-top whitespace-nowrap font-bold">{yen(r.total)}{r.tilde ? "〜" : ""}</td>
-                        <td className="px-2 py-2 align-top" style={odd ? { color: "#b45309", fontWeight: 700, minWidth: "5em" } : { minWidth: "5em" }}>{r.visits}</td>
-                        <td className="px-2 py-2 align-top whitespace-nowrap">{r.perVisit == null ? "—" : `${yen(r.perVisit)}${r.tilde ? "〜" : ""}`}{r.perVisitNote && <span className="block text-[10px]" style={{ color: sub }}>{r.perVisitNote}</span>}</td>
-                        <td className="px-2 py-2 align-top whitespace-nowrap">{r.minutes}</td>
+                        <td className="px-2 py-2 align-top" style={odd ? { color: "#b45309", fontWeight: 700 } : undefined}>{r.visits}</td>
+                        <td className="px-2 py-2 align-top">{r.perVisit == null ? "—" : `${yen(r.perVisit)}${r.tilde ? "〜" : ""}`}{r.perVisitNote && <span className="block text-[10px]" style={{ color: sub }}>{r.perVisitNote}</span>}</td>
+                        <td className="px-2 py-2 align-top">{r.minutes}</td>
                         <td className="px-2 py-2 align-top whitespace-nowrap">{r.km == null ? "—" : `約${r.km.toFixed(1)}km`}</td>
                         <td className="px-2 py-2 align-top whitespace-nowrap">{jpDate(r.checkedAt)}</td>
                       </tr>
