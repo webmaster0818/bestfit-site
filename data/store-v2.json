@@ -31,7 +31,7 @@
       {
         "item": "入会金",
         "price": "33,000円",
-        "note": ""
+        "note": "税込・税抜の表記なし"
       }
     ],
     "courses": [
@@ -88,7 +88,8 @@
           "baseLabel": "月額 31,200円 × 3か月",
           "total": 126600,
           "perVisit": 3900,
-          "perVisitNote": ""
+          "perVisitNote": "",
+          "feeTaxUnstated": true
         }
       ],
       "others": [
@@ -234,7 +235,7 @@
       {
         "item": "入会金",
         "price": "11,000円",
-        "note": ""
+        "note": "税込・税抜の表記なし"
       }
     ],
     "courses": [
@@ -353,7 +354,8 @@
           "baseLabel": "月額 33,440円 × 3か月",
           "total": 111320,
           "perVisit": 8360,
-          "perVisitNote": ""
+          "perVisitNote": "",
+          "feeTaxUnstated": true
         }
       ],
       "others": [
@@ -1182,7 +1184,8 @@
           "baseLabel": "コース料金 237,600円",
           "total": 287600,
           "perVisit": 9900,
-          "perVisitNote": "月8回相当"
+          "perVisitNote": "月8回相当",
+          "feeTaxUnstated": true
         }
       ],
       "others": [
@@ -1938,7 +1941,8 @@
           "baseLabel": "月額 32,000円 × 3か月",
           "total": 96000,
           "perVisit": 8000,
-          "perVisitNote": ""
+          "perVisitNote": "",
+          "feeTaxUnstated": true
         }
       ],
       "others": [
@@ -2139,7 +2143,8 @@
           "baseLabel": "月額 32,000円 × 3か月",
           "total": 96000,
           "perVisit": 8000,
-          "perVisitNote": ""
+          "perVisitNote": "",
+          "feeTaxUnstated": true
         }
       ],
       "others": [
@@ -3058,7 +3063,7 @@
       {
         "item": "入会金",
         "price": "22,000円",
-        "note": "当日入会で無料"
+        "note": "税込・税抜の表記なし。当日入会で無料"
       }
     ],
     "courses": [
@@ -3160,7 +3165,8 @@
           "baseLabel": "月額 48,400円 × 3か月",
           "total": 167200,
           "perVisit": 12100,
-          "perVisitNote": ""
+          "perVisitNote": "",
+          "feeTaxUnstated": true
         }
       ],
       "others": [
@@ -3274,7 +3280,7 @@
       {
         "item": "入会金",
         "price": "10,000円",
-        "note": "初回のみ・税込/税別の表記なし"
+        "note": "税込・税抜の表記なし。初回のみ・税込/税別の表記なし"
       }
     ],
     "courses": [
@@ -3318,7 +3324,8 @@
           "baseLabel": "月額 30,800円 × 3か月",
           "total": 102400,
           "perVisit": 7700,
-          "perVisitNote": ""
+          "perVisitNote": "",
+          "feeTaxUnstated": true
         }
       ],
       "others": [],
@@ -4696,7 +4703,8 @@
           "baseLabel": "月額 32,000円 × 3か月",
           "total": 96000,
           "perVisit": 8000,
-          "perVisitNote": ""
+          "perVisitNote": "",
+          "feeTaxUnstated": true
         }
       ],
       "others": [
@@ -6110,7 +6118,7 @@
       {
         "item": "入会金",
         "price": "33,000円",
-        "note": "税込"
+        "note": "税込・税抜の表記なし。公式トップページの料金画像に記載"
       }
     ],
     "courses": [
@@ -6237,7 +6245,8 @@
           "baseLabel": "月額 33,440円 × 3か月",
           "total": 133320,
           "perVisit": 8360,
-          "perVisitNote": ""
+          "perVisitNote": "",
+          "feeTaxUnstated": true
         }
       ],
       "others": [
@@ -7352,7 +7361,7 @@
       {
         "item": "入会金（都度払い・回数券コース）",
         "price": "11,000円",
-        "note": "別途月会費3,300円"
+        "note": "税込・税抜の表記なし。別途月会費3,300円"
       }
     ],
     "courses": [
@@ -7472,7 +7481,8 @@
           "baseLabel": "月額 37,400円 × 3か月",
           "total": 122200,
           "perVisit": 9350,
-          "perVisitNote": ""
+          "perVisitNote": "",
+          "feeTaxUnstated": true
         }
       ],
       "others": [

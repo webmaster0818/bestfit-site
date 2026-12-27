@@ -16,7 +16,7 @@ export type StoreV2 = {
   startup: { item: string; price: string; note: string }[];
   courses: { name: string; visits: string; hours: string; minutes: string; price: number; unit?: string }[];
   total3?: {
-    rows: { course: string; visits: string; minutes: string; tax: string; joinFee: number; extra: { item: string; price: number }[]; base: number; baseLabel: string; total: number; perVisit: number | null; perVisitNote: string }[];
+    rows: { course: string; visits: string; minutes: string; tax: string; joinFee: number; extra: { item: string; price: number }[]; base: number; baseLabel: string; total: number; perVisit: number | null; perVisitNote: string; feeTaxUnstated?: boolean }[];
     others: { course: string; total: number; perVisit?: number; note: string }[];
     conditional: string[];
     notes: string[];
@@ -209,7 +209,7 @@ export default function StoreDetailV2({
             </div>
             {v2.total3.others.length > 0 && (
               <div className="mt-4">
-                <p className="text-xs font-bold mb-1" style={{ color: sub }}>その他のプランの3か月総額（入会金込み{v2.total3.rows[0]?.tax === "税込" ? "・税込" : ""}）</p>
+                <p className="text-xs font-bold mb-1" style={{ color: sub }}>その他のプランの3か月総額（入会金込み{v2.total3.rows[0]?.tax === "税込" && !v2.total3.rows[0]?.feeTaxUnstated ? "・税込" : ""}）</p>
                 <ul className="text-sm">
                   {v2.total3.others.map((o) => (
                     <li key={o.course} className="flex flex-wrap justify-between gap-x-3 py-1.5" style={{ borderBottom: `1px dashed ${line}` }}>
