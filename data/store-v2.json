@@ -693,11 +693,11 @@
     },
     "accessNote": "公式サイトでの店名は「小田原本店」です。",
     "capture": {
-      "src": "/images/store-captures/highlight-odawara.webp",
-      "width": 2560,
-      "height": 1600,
+      "src": "/images/store-captures/highlight-top.webp",
+      "width": 1680,
+      "height": 1050,
       "siteLabel": "ハイライト仙台",
-      "pageUrl": "https://highlight-sendai.com/access/odawara/",
+      "pageUrl": "https://highlight-sendai.com/",
       "takenAt": "2026年12月27日"
     }
   }
