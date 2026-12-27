@@ -13,7 +13,8 @@ import { isSeoPilot, freshRating, storeDisplayName, compareRows, areaPerSessionM
 import StoreDetailV2, { type StoreV2 } from "@/components/StoreDetailV2";
 import storeV2Data from "@/data/store-v2.json";
 
-// 新レイアウト（見本・2026-12-26）：data/store-v2.json に照合済みデータがある店舗だけ新レイアウトで出す。見本の間は noindex
+// 新レイアウト（2026-12-26 見本・12-28 公開開始）：data/store-v2.json に照合済みデータがある店舗だけ新レイアウトで出す。
+// 公開は data/store-visibility.json の show に入れた店だけ（非公開店は上の HiddenStorePage のまま noindex）
 const STORE_V2 = storeV2Data as unknown as Record<string, StoreV2>;
 function v2For(p: string): StoreV2 | null {
   const v = STORE_V2[p];
@@ -111,11 +112,12 @@ export async function generateMetadata({ params }: { params: Promise<{ brand: st
     const s = stores()[p];
     const brand = Object.values(brands()).find((b) => b.slug.toLowerCase() === prm.brand.toLowerCase());
     const nm = `${brand?.name || ""} ${s?.name || ""}`.trim();
-    const desc = `${nm}の料金（${v2m.glance.cheapest.label} 月額${v2m.glance.cheapest.price.toLocaleString()}円〜）、体験と入会金、貸し出し、支払い方法、行き方と営業時間を、公式サイトで確認した内容でまとめています。`;
+    const unit = /月額/.test(v2m.glance.cheapest.unit) ? "月額" : "";
+    const desc = `${nm}の料金（${v2m.glance.cheapest.label} ${unit}${v2m.glance.cheapest.price.toLocaleString()}円〜）、3か月の総額、近隣ジムとの料金比較、体験・入会金、アクセス・営業時間を掲載しています。`;
     return {
       title: { absolute: `${nm}の料金・体験・行き方｜BEST-FIT` },
       description: desc,
-      robots: { index: false, follow: false },
+      robots: { index: true, follow: true },
       alternates: { canonical: `https://fit-best.com${p}` },
       openGraph: { title: `${nm}の料金・体験・行き方`, description: desc },
     };
@@ -211,7 +213,7 @@ export default async function StorePage({ params }: { params: Promise<{ brand: s
       name: nm,
       ...(v2.address ? { address: { "@type": "PostalAddress", addressCountry: "JP", ...(prefName ? { addressRegion: prefName } : {}), ...(s._cityName ? { addressLocality: s._cityName } : {}), streetAddress: streetOnly(v2.address, prefName, s._cityName) } } : {}),
       ...(v2.openingHoursLd ? { openingHours: v2.openingHoursLd } : {}),
-      priceRange: `月額${v2.glance.cheapest.price.toLocaleString()}円〜`,
+      priceRange: `${/月額/.test(v2.glance.cheapest.unit) ? "月額" : ""}${v2.glance.cheapest.price.toLocaleString()}円〜`,
       url: `https://fit-best.com${p}`,
     };
     const crumbs = [

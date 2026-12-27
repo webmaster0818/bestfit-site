@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { isStoreHidden } from "@/lib/store-visibility";
 
 // 店舗ページの新しいレイアウト（見本・2026-12-26）。照合済みの項目（data/store-v2.json）だけを表示する。
 // 公式に記載の無い項目は欄ごと出さない。紹介文・キャッチコピーは店舗データ（MediaXAI の文章）をそのまま表示する。
@@ -22,7 +23,7 @@ export type StoreV2 = {
   };
   compare?: {
     note: string | null;
-    rows: { name: string; km: number | null; course: string; total: number; perVisit: number | null; perVisitNote: string; visits: string; minutes: string; checkedAt: string; self: boolean; tilde: boolean; note?: string }[];
+    rows: { name: string; path?: string; km: number | null; course: string; total: number; perVisit: number | null; perVisitNote: string; visits: string; minutes: string; checkedAt: string; self: boolean; tilde: boolean; note?: string }[];
     extraNote?: string;
   };
   fit?: { good: string[]; bad: string[] };
@@ -127,7 +128,7 @@ export default function StoreDetailV2({
                   <dt className="text-xs mb-1" style={{ color: sub }}>初期費用</dt>
                   <dd>
                     <span className="block text-xl font-extrabold">{yen(v2.glance.startCost.price)}</span>
-                    <span className="block text-xs mt-1" style={{ color: sub }}>{v2.glance.startCost.breakdown}／{v2.glance.startCost.condition}</span>
+                    <span className="block text-xs mt-1" style={{ color: sub }}>{v2.glance.startCost.breakdown}{v2.glance.startCost.condition ? `／${v2.glance.startCost.condition}` : ""}</span>
                   </dd>
                 </div>
               )}
@@ -245,7 +246,7 @@ export default function StoreDetailV2({
                     const odd = !/^月4回$|月4回相当|月4〜5回/.test(r.visits);
                     return (
                       <tr key={r.name + r.course + i} style={{ background: r.self ? accentSoft : undefined, borderBottom: `1px solid ${line}` }}>
-                        <td className="px-2 py-2 align-top" style={{ width: "8.5em" }}><span className="font-semibold">{r.name}</span>{r.self && <span className="ml-1 text-[10px] font-bold" style={{ color: accent }}>この店舗</span>}<span className="block text-[11px]" style={{ color: sub }}>{r.course}</span>{r.note && <span className="block text-[10px] mt-0.5" style={{ color: "#b45309" }}>{r.note}</span>}</td>
+                        <td className="px-2 py-2 align-top" style={{ width: "8.5em" }}>{r.path && !r.self && !isStoreHidden(r.path) ? <Link href={r.path} className="font-semibold underline" style={{ color: accent }}>{r.name}</Link> : <span className="font-semibold">{r.name}</span>}{r.self && <span className="ml-1 text-[10px] font-bold" style={{ color: accent }}>この店舗</span>}<span className="block text-[11px]" style={{ color: sub }}>{r.course}</span>{r.note && <span className="block text-[10px] mt-0.5" style={{ color: "#b45309" }}>{r.note}</span>}</td>
                         <td className="px-2 py-2 align-top whitespace-nowrap font-bold">{yen(r.total)}{r.tilde ? "〜" : ""}</td>
                         <td className="px-2 py-2 align-top" style={odd ? { color: "#b45309", fontWeight: 700, minWidth: "5em" } : { minWidth: "5em" }}>{r.visits}</td>
                         <td className="px-2 py-2 align-top whitespace-nowrap">{r.perVisit == null ? "—" : `${yen(r.perVisit)}${r.tilde ? "〜" : ""}`}{r.perVisitNote && <span className="block text-[10px]" style={{ color: sub }}>{r.perVisitNote}</span>}</td>
