@@ -191,6 +191,14 @@
         "1回60分のトレーニングを毎回受けたい人（通常のプランは1回30分。60分はハイブリッド月8回プランで日によって選ぶ形です）",
         "現金で支払いたい人（クレジットカードと口座振替のみです）"
       ]
+    },
+    "capture": {
+      "src": "/images/store-captures/element-nerima.webp",
+      "width": 2560,
+      "height": 1600,
+      "siteLabel": "ELEMENT",
+      "pageUrl": "https://element-gym.com/element-top/all/nerima/",
+      "takenAt": "2026年12月27日"
     }
   },
   "/gyms/personalland/takadanobaba": {
@@ -460,6 +468,14 @@
         "ウェアやタオルを借りて手ぶらで通いたい人（無料で借りられるのはシューズだけと公式にあります）",
         "カード以外で支払いたい人（支払いはカード決済です）"
       ]
+    },
+    "capture": {
+      "src": "/images/store-captures/personalland.webp",
+      "width": 2560,
+      "height": 1600,
+      "siteLabel": "PERSONALLAND",
+      "pageUrl": "https://www.personalland.site/",
+      "takenAt": "2026年12月27日"
     }
   },
   "/gyms/highlight/sendai": {
@@ -675,6 +691,14 @@
         "1回30分など短い時間で通いたい人（月額プランは1回60分です）"
       ]
     },
-    "accessNote": "公式サイトでの店名は「小田原本店」です。"
+    "accessNote": "公式サイトでの店名は「小田原本店」です。",
+    "capture": {
+      "src": "/images/store-captures/highlight-odawara.webp",
+      "width": 2560,
+      "height": 1600,
+      "siteLabel": "ハイライト仙台",
+      "pageUrl": "https://highlight-sendai.com/access/odawara/",
+      "takenAt": "2026年12月27日"
+    }
   }
 }

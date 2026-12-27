@@ -6,6 +6,7 @@ import Link from "next/link";
 export type StoreV2 = {
   checkedAt: string;
   sourceLabel: string;
+  capture?: { src: string; width: number; height: number; siteLabel: string; pageUrl: string; takenAt: string };
   glance: {
     cheapest: { label: string; price: number; unit: string; condition: string };
     startCost?: { price: number; breakdown: string; condition: string };
@@ -96,6 +97,16 @@ export default function StoreDetailV2({
           <p className="text-xs font-semibold mb-2" style={{ color: accent }}>パーソナルジム｜{brandName}</p>
           <h1 className="text-2xl md:text-3xl font-extrabold leading-snug mb-3">{title}</h1>
           {catchcopy && <p className="text-base font-semibold mb-4" style={{ color: sub }}>{catchcopy}</p>}
+          {v2.capture && (
+            <figure className="-mx-4 sm:mx-0 mb-5">
+              <img src={v2.capture.src} width={v2.capture.width} height={v2.capture.height} alt={`${v2.capture.siteLabel} 公式サイトの画面`}
+                className="block w-full h-auto sm:rounded-lg" style={{ border: `1px solid ${line}` }} decoding="async" />
+              <figcaption className="px-4 sm:px-0 mt-2 text-xs" style={{ color: sub }}>
+                画像：{v2.capture.siteLabel}公式サイトより（{v2.capture.takenAt} 撮影）{" "}
+                <a href={v2.capture.pageUrl} target="_blank" rel="noopener" className="underline">公式ページを見る</a>
+              </figcaption>
+            </figure>
+          )}
           {lead && <p className="text-sm leading-7 whitespace-pre-line">{lead}</p>}
         </header>
 
