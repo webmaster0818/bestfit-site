@@ -81,7 +81,7 @@ export default function StoreDetailV2({
   let headNo = 0;
   const no = () => String(++headNo).padStart(2, "0");
   return (
-    <article style={{ color: ink, background: "#fff" }}>
+    <article style={{ color: ink }}>
       <div className="max-w-3xl mx-auto px-4 pt-6 md:pt-10 pb-12">
         <nav className="text-xs mb-6" style={{ color: sub }} aria-label="パンくずリスト">
           {crumbs.map((c, i) => (
