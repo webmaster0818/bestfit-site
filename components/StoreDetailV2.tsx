@@ -234,7 +234,7 @@ export default function StoreDetailV2({
             <Head no={no()}>近隣ジムとの料金比較</Head>
             {v2.compare.note && <p className="text-sm leading-7 mb-3 rounded-lg px-4 py-3" style={{ background: "#fff8e6" }}>{v2.compare.note}</p>}
             <div className="overflow-x-auto -mx-4 px-4">
-              <table className="w-full text-xs md:text-sm border-collapse" style={{ minWidth: 600 }}>
+              <table className="w-full text-xs md:text-sm border-collapse" style={{ minWidth: 560 }}>
                 <thead>
                   <tr style={{ background: "#f6f7f9", color: sub }}>
                     {["店舗", "3か月総額", "月の回数", "1回あたり", "時間", "距離", "確認日"].map((h) => <th key={h} className="text-left font-semibold px-2 py-2 whitespace-nowrap" style={{ borderBottom: `1px solid ${line}` }}>{h}</th>)}
