@@ -21,7 +21,8 @@ export type StoreV2 = {
   };
   compare?: {
     note: string | null;
-    rows: { name: string; km: number | null; course: string; total: number; perVisit: number | null; perVisitNote: string; visits: string; minutes: string; checkedAt: string; self: boolean; tilde: boolean }[];
+    rows: { name: string; km: number | null; course: string; total: number; perVisit: number | null; perVisitNote: string; visits: string; minutes: string; checkedAt: string; self: boolean; tilde: boolean; note?: string }[];
+    extraNote?: string;
   };
   fit?: { good: string[]; bad: string[] };
   courseNotes: string[];
@@ -32,6 +33,7 @@ export type StoreV2 = {
   hours?: string;
   closed?: string;
   openingHoursLd?: string;
+  accessNote?: string;
 };
 
 type LinkItem = { path: string; label: string; sub?: string };
@@ -75,6 +77,8 @@ export default function StoreDetailV2({
 }) {
   const yen = (n: number) => `${n.toLocaleString()}円`;
   const title = `${brandName} ${storeName}`.trim();
+  let headNo = 0;
+  const no = () => String(++headNo).padStart(2, "0");
   return (
     <article style={{ color: ink, background: "#fff" }}>
       <div className="max-w-3xl mx-auto px-4 pt-6 md:pt-10 pb-12">
@@ -132,7 +136,7 @@ export default function StoreDetailV2({
         {/* 3. はじめにかかるお金 */}
         {v2.startup.length > 0 && (
           <section className="mb-10">
-            <Head no="01">はじめにかかるお金</Head>
+            <Head no={no()}>はじめにかかるお金</Head>
             <ul className="space-y-3">
               {v2.startup.map((s) => (
                 <li key={s.item} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 pb-3" style={{ borderBottom: `1px dashed ${line}` }}>
@@ -148,7 +152,7 @@ export default function StoreDetailV2({
         {/* 4. 通うときの料金 */}
         {v2.courses.length > 0 && (
           <section className="mb-10">
-            <Head no="02">通うときの料金</Head>
+            <Head no={no()}>通うときの料金</Head>
             <div className="space-y-3">
               {v2.courses.map((c) => (
                 <div key={c.name} className="rounded-lg px-4 py-3" style={{ border: `1px solid ${line}` }}>
@@ -175,7 +179,7 @@ export default function StoreDetailV2({
         {/* 3か月の総額と1回あたり（2026-12-27 見本） */}
         {v2.total3 && (
           <section className="mb-10">
-            <Head no="03">3か月通うといくらかかるか</Head>
+            <Head no={no()}>3か月通うといくらかかるか</Head>
             <div className="space-y-4">
               {v2.total3.rows.map((r) => (
                 <div key={r.course} className="rounded-xl overflow-hidden" style={{ border: `1px solid ${line}` }}>
@@ -218,13 +222,13 @@ export default function StoreDetailV2({
         {/* 近くの店との比較（2026-12-27 見本） */}
         {v2.compare && v2.compare.rows.length > 1 && (
           <section className="mb-10">
-            <Head no="04">近くのジムと3か月の総額で比べる</Head>
+            <Head no={no()}>近くのジムと3か月の総額で比べる</Head>
             {v2.compare.note && <p className="text-sm leading-7 mb-3 rounded-lg px-4 py-3" style={{ background: "#fff8e6" }}>{v2.compare.note}</p>}
             <div className="overflow-x-auto -mx-4 px-4">
-              <table className="w-full text-xs md:text-sm border-collapse" style={{ minWidth: 640 }}>
+              <table className="w-full text-xs md:text-sm border-collapse" style={{ minWidth: 600 }}>
                 <thead>
                   <tr style={{ background: "#f6f7f9", color: sub }}>
-                    {["店名", "距離（直線）", "3か月総額", "1回あたり", "月の回数", "1回の時間", "公式の確認日"].map((h) => <th key={h} className="text-left font-semibold px-2 py-2 whitespace-nowrap" style={{ borderBottom: `1px solid ${line}` }}>{h}</th>)}
+                    {["店名", "3か月総額", "月の回数", "1回あたり", "1回の時間", "距離（直線）", "公式の確認日"].map((h) => <th key={h} className="text-left font-semibold px-2 py-2 whitespace-nowrap" style={{ borderBottom: `1px solid ${line}` }}>{h}</th>)}
                   </tr>
                 </thead>
                 <tbody>
@@ -232,12 +236,12 @@ export default function StoreDetailV2({
                     const odd = !/^月4回$|月4回相当|月4〜5回/.test(r.visits);
                     return (
                       <tr key={r.name + r.course + i} style={{ background: r.self ? accentSoft : undefined, borderBottom: `1px solid ${line}` }}>
-                        <td className="px-2 py-2 align-top"><span className="font-semibold">{r.name}</span>{r.self && <span className="ml-1 text-[10px] font-bold" style={{ color: accent }}>このページの店</span>}<span className="block text-[11px]" style={{ color: sub }}>{r.course}</span></td>
-                        <td className="px-2 py-2 align-top whitespace-nowrap">{r.km == null ? "—" : `約${r.km.toFixed(1)}km`}</td>
+                        <td className="px-2 py-2 align-top" style={{ width: "8.5em" }}><span className="font-semibold">{r.name}</span>{r.self && <span className="ml-1 text-[10px] font-bold" style={{ color: accent }}>このページの店</span>}<span className="block text-[11px]" style={{ color: sub }}>{r.course}</span>{r.note && <span className="block text-[10px] mt-0.5" style={{ color: "#b45309" }}>{r.note}</span>}</td>
                         <td className="px-2 py-2 align-top whitespace-nowrap font-bold">{yen(r.total)}{r.tilde ? "〜" : ""}</td>
+                        <td className="px-2 py-2 align-top" style={odd ? { color: "#b45309", fontWeight: 700, minWidth: "5em" } : { minWidth: "5em" }}>{r.visits}</td>
                         <td className="px-2 py-2 align-top whitespace-nowrap">{r.perVisit == null ? "—" : `${yen(r.perVisit)}${r.tilde ? "〜" : ""}`}{r.perVisitNote && <span className="block text-[10px]" style={{ color: sub }}>{r.perVisitNote}</span>}</td>
-                        <td className="px-2 py-2 align-top whitespace-nowrap" style={odd ? { color: "#b45309", fontWeight: 700 } : undefined}>{r.visits}</td>
                         <td className="px-2 py-2 align-top whitespace-nowrap">{r.minutes}</td>
+                        <td className="px-2 py-2 align-top whitespace-nowrap">{r.km == null ? "—" : `約${r.km.toFixed(1)}km`}</td>
                         <td className="px-2 py-2 align-top whitespace-nowrap">{jpDate(r.checkedAt)}</td>
                       </tr>
                     );
@@ -250,6 +254,7 @@ export default function StoreDetailV2({
               <li>条件をそろえるため、各店とも「月4回にいちばん近いコース」で計算しています。月4回と違う店は、月の回数を<span style={{ color: "#b45309", fontWeight: 700 }}>色つき</span>で示しています。</li>
               <li>3か月総額は、通常の入会金と必ずかかる費用、3か月分の料金（3か月のコースはその料金）を当サイトで足したものです。1回あたりは、月額（またはコース料金）を回数で割った金額で、入会金は含みません。金額はすべて税込です。</li>
               <li>総額を計算できない店（料金や回数が公式に無い店など）は載せていません。</li>
+              {v2.compare.extraNote && <li>{v2.compare.extraNote}</li>}
             </ul>
           </section>
         )}
@@ -257,7 +262,7 @@ export default function StoreDetailV2({
         {/* 向いている人・向いていない人（2026-12-27 見本） */}
         {v2.fit && (v2.fit.good.length > 0 || v2.fit.bad.length > 0) && (
           <section className="mb-10">
-            <Head no="05">向いている人・向いていない人</Head>
+            <Head no={no()}>向いている人・向いていない人</Head>
             <div className="grid sm:grid-cols-2 gap-3">
               <div className="rounded-lg px-4 py-3" style={{ border: `1px solid ${line}` }}>
                 <p className="text-sm font-bold mb-2" style={{ color: accent }}>向いている人</p>
@@ -275,7 +280,7 @@ export default function StoreDetailV2({
         {/* 5. 持ち物と貸し出し */}
         {v2.rental && (
           <section className="mb-10">
-            <Head no="06">持ち物と貸し出し</Head>
+            <Head no={no()}>持ち物と貸し出し</Head>
             <p className="text-sm leading-7">{v2.rental}</p>
           </section>
         )}
@@ -283,7 +288,7 @@ export default function StoreDetailV2({
         {/* 6. 支払い方法 */}
         {v2.payment && (
           <section className="mb-10">
-            <Head no="07">支払い方法</Head>
+            <Head no={no()}>支払い方法</Head>
             <p className="text-sm leading-7">{v2.payment}</p>
           </section>
         )}
@@ -291,7 +296,7 @@ export default function StoreDetailV2({
         {/* 7. 行き方と営業時間 */}
         {(v2.address || v2.station || v2.hours) && (
           <section className="mb-10">
-            <Head no="08">行き方と営業時間</Head>
+            <Head no={no()}>行き方と営業時間</Head>
             <dl className="text-sm">
               {([["住所", v2.address], ["最寄り駅", v2.station], ["営業時間", v2.hours], ["休み", v2.closed]] as [string, string | undefined][])
                 .filter(([, v]) => v)
@@ -302,6 +307,7 @@ export default function StoreDetailV2({
                   </div>
                 ))}
             </dl>
+            {v2.accessNote && <p className="text-xs mt-2" style={{ color: sub }}>{v2.accessNote}</p>}
           </section>
         )}
 
@@ -322,7 +328,7 @@ export default function StoreDetailV2({
         {/* 9. 近くの店・同じブランドの店・ブランドの解説記事 */}
         {nearby.length > 0 && (
           <section className="mb-8">
-            <Head no="09">近くのパーソナルジム</Head>
+            <Head no={no()}>近くのパーソナルジム</Head>
             <ul className="text-sm divide-y" style={{ borderColor: line }}>
               {nearby.map((n) => (
                 <li key={n.path} className="py-2"><Link href={n.path} className="hover:underline font-semibold" style={{ color: accent }}>{n.label}</Link>{n.sub && <span className="ml-2 text-xs" style={{ color: sub }}>{n.sub}</span>}</li>
@@ -332,7 +338,7 @@ export default function StoreDetailV2({
         )}
         {sameBrand.length > 0 && (
           <section className="mb-8">
-            <Head no="10">{brandName}のほかの店舗</Head>
+            <Head no={no()}>{brandName}のほかの店舗</Head>
             <ul className="text-sm flex flex-wrap gap-2">
               {sameBrand.map((n) => (
                 <li key={n.path}><Link href={n.path} className="inline-block rounded-full px-3 py-1 hover:underline" style={{ border: `1px solid ${line}`, color: accent }}>{n.label}</Link></li>
