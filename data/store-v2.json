@@ -125,7 +125,8 @@
           "minutes": "30分",
           "checkedAt": "2026-12-25",
           "self": true,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "DEED 練馬店",
@@ -139,7 +140,8 @@
           "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "税表記なし"
         },
         {
           "name": "ビヨンド 練馬江古田店",
@@ -162,8 +164,8 @@
           "course": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング",
           "total": 112900,
           "perVisit": 6200,
-          "perVisitNote": "",
-          "visits": "月4回",
+          "perVisitNote": "月4回で計算",
+          "visits": "月4〜5回",
           "minutes": "50分",
           "checkedAt": "2026-12-25",
           "self": false,
@@ -392,7 +394,8 @@
           "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": true,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "PERSONAL TRAINING STUDIO U 高田馬場店",
@@ -420,7 +423,8 @@
           "minutes": "30分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "かたぎり塾 下落合店",
@@ -852,7 +856,8 @@
           "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "ELEMENT 高田馬場店",
@@ -866,7 +871,8 @@
           "minutes": "30分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "かたぎり塾 下落合店",
@@ -1076,7 +1082,8 @@
           "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "PERSONAL TRAINING STUDIO U 高田馬場店",
@@ -1233,7 +1240,8 @@
           "minutes": "50分",
           "checkedAt": "2026-12-25",
           "self": true,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "ライザップ 四日市店",
@@ -1423,183 +1431,6 @@
       ]
     }
   },
-  "/gyms/brillio/tokorozawa": {
-    "sourceLabel": "BRILLIO公式サイト「所沢店」のページと料金ページ",
-    "glance": {
-      "cheapest": {
-        "label": "月2回コース",
-        "price": 19800,
-        "unit": "月額（税込）",
-        "condition": "月2回"
-      },
-      "startCost": {
-        "price": 38500,
-        "breakdown": "体験レッスン5,500円＋入会金33,000円",
-        "condition": ""
-      },
-      "access": "所沢駅西口から徒歩9分"
-    },
-    "startup": [
-      {
-        "item": "体験レッスン",
-        "price": "5,500円",
-        "note": "税込"
-      },
-      {
-        "item": "入会金",
-        "price": "33,000円",
-        "note": "税込"
-      }
-    ],
-    "courses": [
-      {
-        "name": "月2回コース",
-        "visits": "月2回",
-        "minutes": "公式に記載なし",
-        "price": 19800,
-        "unit": "月額（税込）"
-      },
-      {
-        "name": "月4回コース",
-        "visits": "月4回",
-        "minutes": "公式に記載なし",
-        "price": 37400,
-        "unit": "月額（税込）"
-      },
-      {
-        "name": "月6回コース",
-        "visits": "月6回",
-        "minutes": "公式に記載なし",
-        "price": 52800,
-        "unit": "月額（税込）"
-      },
-      {
-        "name": "月8回コース",
-        "visits": "月8回",
-        "minutes": "公式に記載なし",
-        "price": 66000,
-        "unit": "月額（税込）"
-      }
-    ],
-    "courseNotes": [
-      "金額は月額・税込（1回あたり：月2回9,900円／月4回9,350円／月6回8,800円／月8回8,250円）",
-      "1回の時間は公式サイトに記載なし"
-    ],
-    "total3": {
-      "rows": [
-        {
-          "course": "月4回コース",
-          "visits": "月4回",
-          "minutes": "公式に記載なし",
-          "tax": "税込",
-          "joinFee": 33000,
-          "extra": [],
-          "base": 37400,
-          "baseLabel": "月額 37,400円 × 3か月",
-          "total": 145200,
-          "perVisit": 9350,
-          "perVisitNote": ""
-        }
-      ],
-      "others": [
-        {
-          "course": "月2回コース",
-          "total": 92400,
-          "perVisit": 9900,
-          "note": ""
-        },
-        {
-          "course": "月6回コース",
-          "total": 191400,
-          "perVisit": 8800,
-          "note": ""
-        },
-        {
-          "course": "月8回コース",
-          "total": 231000,
-          "perVisit": 8250,
-          "note": ""
-        }
-      ],
-      "conditional": [],
-      "notes": []
-    },
-    "rental": "ウェア・ハーフパンツ・ソックス・シューズ・タオルの無料レンタルあり",
-    "payment": "クレジットカード／現金／口座振替",
-    "address": "埼玉県所沢市元町２１－１７ Ｈ－ＳＱＵＡＲＥ元町２０１",
-    "station": "所沢駅西口から徒歩9分",
-    "hours": "10:00〜22:00",
-    "closed": "不定休",
-    "openingHoursLd": "Mo-Su 10:00-22:00",
-    "fit": {
-      "good": [
-        "手ぶらで通いたい人（ウェア・ハーフパンツ・ソックス・シューズ・タオル無料レンタル）",
-        "月2〜8回から回数を選びたい人（月2・4・6・8回コース）",
-        "現金や口座振替で払いたい人（クレジットカード・現金・口座振替）"
-      ],
-      "bad": [
-        "月4回の総額を抑えたい人（月4回で3か月145,200円。比較表の24/7Workout所沢店は月4回で100,320円）",
-        "1回の時間を確かめてから選びたい人（1回の時間は公式サイトに記載なし）"
-      ]
-    },
-    "checkedAt": "2026-12-25",
-    "compare": {
-      "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
-      "rows": [
-        {
-          "name": "Brillio 所沢店",
-          "path": "/gyms/brillio/tokorozawa",
-          "km": null,
-          "course": "月4回コース",
-          "total": 145200,
-          "perVisit": 9350,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "公式に記載なし",
-          "checkedAt": "2026-12-25",
-          "self": true,
-          "tilde": false
-        },
-        {
-          "name": "ライザップ 所沢店",
-          "path": "/gyms/rizap/tokorozawa",
-          "km": 0.72,
-          "course": "BASICプラン 3ヶ月・24回",
-          "total": 546700,
-          "perVisit": 20488,
-          "perVisitNote": "",
-          "visits": "月8回相当",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "24/7Workout 所沢店",
-          "path": "/gyms/247workout/tokorozawa",
-          "km": 1.26,
-          "course": "固定プラン 月4回",
-          "total": 100320,
-          "perVisit": 8360,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false,
-          "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
-        }
-      ]
-    },
-    "capture": {
-      "src": "/images/store-captures/brillio-tokorozawa.webp",
-      "width": 2560,
-      "height": 1600,
-      "siteLabel": "Brillio（ブリリオ）",
-      "pageUrl": "https://brillio-gym.com/tokorozawa",
-      "takenAt": "2026年12月27日"
-    }
-  },
   "/gyms/chart/mejiro": {
     "sourceLabel": "CHART公式サイト「目白店」のページ",
     "glance": {
@@ -1779,7 +1610,8 @@
           "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "エクササイズコーチ(The Exercise Coach) 池袋西口店",
@@ -2153,7 +1985,8 @@
           "minutes": "公式に記載なし",
           "checkedAt": "2026-12-25",
           "self": true,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "税表記なし"
         },
         {
           "name": "24/7Workout 春日部店",
@@ -2188,8 +2021,8 @@
     },
     "capture": {
       "src": "/images/store-captures/exeed-kasukabe.webp",
-      "width": 2560,
-      "height": 1600,
+      "width": 1920,
+      "height": 1200,
       "siteLabel": "EXEED",
       "pageUrl": "https://exeed-yoyogi.jp/kasukabe/",
       "takenAt": "2026年12月27日"
@@ -2339,7 +2172,7 @@
     "openingHoursLd": "Mo-Fr 08:00-23:00, Sa-Su 08:00-20:00",
     "checkedAt": "2026-12-25",
     "compare": {
-      "note": null,
+      "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
         {
           "name": "EXEED 西新井店",
@@ -2353,7 +2186,8 @@
           "minutes": "公式に記載なし",
           "checkedAt": "2026-12-25",
           "self": true,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "税表記なし"
         },
         {
           "name": "GOODLIFE GYM 西新井大師店",
@@ -2362,8 +2196,8 @@
           "course": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング",
           "total": 112900,
           "perVisit": 6200,
-          "perVisitNote": "",
-          "visits": "月4回",
+          "perVisitNote": "月4回で計算",
+          "visits": "月4〜5回",
           "minutes": "50分",
           "checkedAt": "2026-12-25",
           "self": false,
@@ -2388,8 +2222,8 @@
     },
     "capture": {
       "src": "/images/store-captures/exeed-nishiarai.webp",
-      "width": 2560,
-      "height": 1600,
+      "width": 1920,
+      "height": 1200,
       "siteLabel": "EXEED",
       "pageUrl": "https://exeed-yoyogi.jp/nishiarai/",
       "takenAt": "2026年12月27日"
@@ -2598,14 +2432,6 @@
           "tilde": false
         }
       ]
-    },
-    "capture": {
-      "src": "/images/store-captures/peace-kurume.webp",
-      "width": 2560,
-      "height": 1600,
-      "siteLabel": "Body make Gym Peace",
-      "pageUrl": "https://www.bodymakegympeace.com/lp/",
-      "takenAt": "2026年12月27日"
     }
   },
   "/gyms/revina/ayase": {
@@ -2713,40 +2539,39 @@
     "total3": {
       "rows": [
         {
-          "course": "マンスリー・プラン ライト（40分）月4回",
+          "course": "マンスリー・プラン スタンダード（60分）月4回",
           "visits": "月4回",
-          "minutes": "40分",
+          "minutes": "60分",
           "tax": "税込",
           "joinFee": 22000,
           "extra": [],
-          "base": 28160,
-          "baseLabel": "月額 28,160円 × 3か月",
-          "total": 106480,
-          "perVisit": 7040,
+          "base": 38280,
+          "baseLabel": "月額 38,280円 × 3か月",
+          "total": 136840,
+          "perVisit": 9570,
           "perVisitNote": ""
         }
       ],
       "others": [
         {
-          "course": "マンスリー・プラン ライト 月8回",
+          "course": "マンスリー・プラン ライト（40分）月4回",
+          "total": 106480,
+          "perVisit": 7040
+        },
+        {
+          "course": "マンスリー・プラン スタンダード（60分）月8回",
+          "total": 219340,
+          "perVisit": 8222
+        },
+        {
+          "course": "マンスリー・プラン ライト（40分）月8回",
           "total": 167200,
           "perVisit": 6050
-        },
-        {
-          "course": "マンスリー・プラン スタンダード 月4回",
-          "total": 136840,
-          "perVisit": 9570
-        },
-        {
-          "course": "ダイエット・プラン 部分痩せコース（週1回）",
-          "total": 129800,
-          "perVisit": 9900,
-          "note": "週1回＝月4回で計算"
         }
       ],
       "conditional": [],
       "notes": [
-        "マンスリー・プラン ライト 月4回で計算"
+        "マンスリー・プラン スタンダード（60分）月4回で計算（時間を選べる店は60分でそろえています）"
       ]
     },
     "rental": "ウェア・タオルのレンタル 1回1,100円（税込）。シューズは公式サイトに記載なし",
@@ -2756,18 +2581,18 @@
     "hours": "9:00〜23:00",
     "checkedAt": "2026-12-25",
     "compare": {
-      "note": null,
+      "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
         {
           "name": "ReViNa 綾瀬店",
           "path": "/gyms/revina/ayase",
           "km": null,
-          "course": "マンスリー・プラン ライト（40分）月4回",
-          "total": 106480,
-          "perVisit": 7040,
+          "course": "マンスリー・プラン スタンダード（60分）月4回",
+          "total": 136840,
+          "perVisit": 9570,
           "perVisitNote": "",
           "visits": "月4回",
-          "minutes": "40分",
+          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": true,
           "tilde": false
@@ -2779,8 +2604,8 @@
           "course": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング",
           "total": 112900,
           "perVisit": 6200,
-          "perVisitNote": "",
-          "visits": "月4回",
+          "perVisitNote": "月4回で計算",
+          "visits": "月4〜5回",
           "minutes": "50分",
           "checkedAt": "2026-12-25",
           "self": false,
@@ -2816,14 +2641,6 @@
           "tilde": false
         }
       ]
-    },
-    "capture": {
-      "src": "/images/store-captures/revina-ayase.webp",
-      "width": 2560,
-      "height": 1600,
-      "siteLabel": "ReViNa（レビナ）",
-      "pageUrl": "https://revina-personalgym.com/ayase/",
-      "takenAt": "2026年12月27日"
     }
   },
   "/gyms/revina/hashimoto": {
@@ -2931,40 +2748,39 @@
     "total3": {
       "rows": [
         {
-          "course": "マンスリー・プラン ライト（40分）月4回",
+          "course": "マンスリー・プラン スタンダード（60分）月4回",
           "visits": "月4回",
-          "minutes": "40分",
+          "minutes": "60分",
           "tax": "税込",
           "joinFee": 22000,
           "extra": [],
-          "base": 28160,
-          "baseLabel": "月額 28,160円 × 3か月",
-          "total": 106480,
-          "perVisit": 7040,
+          "base": 38280,
+          "baseLabel": "月額 38,280円 × 3か月",
+          "total": 136840,
+          "perVisit": 9570,
           "perVisitNote": ""
         }
       ],
       "others": [
         {
-          "course": "マンスリー・プラン ライト 月8回",
+          "course": "マンスリー・プラン ライト（40分）月4回",
+          "total": 106480,
+          "perVisit": 7040
+        },
+        {
+          "course": "マンスリー・プラン スタンダード（60分）月8回",
+          "total": 219340,
+          "perVisit": 8222
+        },
+        {
+          "course": "マンスリー・プラン ライト（40分）月8回",
           "total": 167200,
           "perVisit": 6050
-        },
-        {
-          "course": "マンスリー・プラン スタンダード 月4回",
-          "total": 136840,
-          "perVisit": 9570
-        },
-        {
-          "course": "ダイエット・プラン 部分痩せコース（週1回）",
-          "total": 129800,
-          "perVisit": 9900,
-          "note": "週1回＝月4回で計算"
         }
       ],
       "conditional": [],
       "notes": [
-        "マンスリー・プラン ライト 月4回で計算"
+        "マンスリー・プラン スタンダード（60分）月4回で計算（時間を選べる店は60分でそろえています）"
       ]
     },
     "rental": "ウェア・タオルのレンタル 1回1,100円（税込）。シューズは公式サイトに記載なし",
@@ -2980,12 +2796,12 @@
           "name": "ReViNa 橋本店",
           "path": "/gyms/revina/hashimoto",
           "km": null,
-          "course": "マンスリー・プラン ライト（40分）月4回",
-          "total": 106480,
-          "perVisit": 7040,
+          "course": "マンスリー・プラン スタンダード（60分）月4回",
+          "total": 136840,
+          "perVisit": 9570,
           "perVisitNote": "",
           "visits": "月4回",
-          "minutes": "40分",
+          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": true,
           "tilde": false
@@ -3020,14 +2836,6 @@
           "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
         }
       ]
-    },
-    "capture": {
-      "src": "/images/store-captures/revina-hashimoto.webp",
-      "width": 2560,
-      "height": 1600,
-      "siteLabel": "ReViNa（レビナ）",
-      "pageUrl": "https://revina-personalgym.com/hashimoto/",
-      "takenAt": "2026年12月27日"
     }
   },
   "/gyms/revina/kokubunji": {
@@ -3135,40 +2943,39 @@
     "total3": {
       "rows": [
         {
-          "course": "マンスリー・プラン ライト（40分）月4回",
+          "course": "マンスリー・プラン スタンダード（60分）月4回",
           "visits": "月4回",
-          "minutes": "40分",
+          "minutes": "60分",
           "tax": "税込",
           "joinFee": 22000,
           "extra": [],
-          "base": 28160,
-          "baseLabel": "月額 28,160円 × 3か月",
-          "total": 106480,
-          "perVisit": 7040,
+          "base": 38280,
+          "baseLabel": "月額 38,280円 × 3か月",
+          "total": 136840,
+          "perVisit": 9570,
           "perVisitNote": ""
         }
       ],
       "others": [
         {
-          "course": "マンスリー・プラン ライト 月8回",
+          "course": "マンスリー・プラン ライト（40分）月4回",
+          "total": 106480,
+          "perVisit": 7040
+        },
+        {
+          "course": "マンスリー・プラン スタンダード（60分）月8回",
+          "total": 219340,
+          "perVisit": 8222
+        },
+        {
+          "course": "マンスリー・プラン ライト（40分）月8回",
           "total": 167200,
           "perVisit": 6050
-        },
-        {
-          "course": "マンスリー・プラン スタンダード 月4回",
-          "total": 136840,
-          "perVisit": 9570
-        },
-        {
-          "course": "ダイエット・プラン 部分痩せコース（週1回）",
-          "total": 129800,
-          "perVisit": 9900,
-          "note": "週1回＝月4回で計算"
         }
       ],
       "conditional": [],
       "notes": [
-        "マンスリー・プラン ライト 月4回で計算"
+        "マンスリー・プラン スタンダード（60分）月4回で計算（時間を選べる店は60分でそろえています）"
       ]
     },
     "rental": "ウェア・タオルのレンタル 1回1,100円（税込）。シューズは公式サイトに記載なし",
@@ -3184,12 +2991,12 @@
           "name": "ReViNa 国分寺店",
           "path": "/gyms/revina/kokubunji",
           "km": null,
-          "course": "マンスリー・プラン ライト（40分）月4回",
-          "total": 106480,
-          "perVisit": 7040,
+          "course": "マンスリー・プラン スタンダード（60分）月4回",
+          "total": 136840,
+          "perVisit": 9570,
           "perVisitNote": "",
           "visits": "月4回",
-          "minutes": "40分",
+          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": true,
           "tilde": false
@@ -3220,17 +3027,10 @@
           "minutes": "約60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "入会金は現在無料（公式）"
         }
       ]
-    },
-    "capture": {
-      "src": "/images/store-captures/revina-kokubunji.webp",
-      "width": 2560,
-      "height": 1600,
-      "siteLabel": "ReViNa（レビナ）",
-      "pageUrl": "https://revina-personalgym.com/kokubunji/",
-      "takenAt": "2026年12月27日"
     }
   },
   "/gyms/sante/numazu": {
@@ -3415,7 +3215,8 @@
           "minutes": "約50分",
           "checkedAt": "2026-12-25",
           "self": true,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "ビヨンド 沼津店",
@@ -3446,14 +3247,6 @@
           "tilde": false
         }
       ]
-    },
-    "capture": {
-      "src": "/images/store-captures/sante-numazu.webp",
-      "width": 2560,
-      "height": 1600,
-      "siteLabel": "SANTE（サンテ）",
-      "pageUrl": "https://santedasuke.com/store/",
-      "takenAt": "2026年12月27日"
     }
   },
   "/gyms/studioaunn/odawara": {
@@ -3568,7 +3361,8 @@
           "minutes": "公式に記載なし",
           "checkedAt": "2026-12-25",
           "self": true,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "ライザップ 小田原店",
@@ -3591,8 +3385,8 @@
           "course": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング",
           "total": 112900,
           "perVisit": 6200,
-          "perVisitNote": "",
-          "visits": "月4回",
+          "perVisitNote": "月4回で計算",
+          "visits": "月4〜5回",
           "minutes": "50分",
           "checkedAt": "2026-12-25",
           "self": false,
@@ -3769,7 +3563,8 @@
           "minutes": "30分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         }
       ]
     }
@@ -3979,7 +3774,8 @@
           "minutes": "30分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         }
       ]
     }
@@ -4194,197 +3990,6 @@
       ]
     }
   },
-  "/gyms/brillio/kawaguchi": {
-    "sourceLabel": "BRILLIO公式サイト「西川口店」のページと料金ページ",
-    "glance": {
-      "cheapest": {
-        "label": "月2回コース",
-        "price": 19800,
-        "unit": "月額（税込）",
-        "condition": "月2回"
-      },
-      "startCost": {
-        "price": 38500,
-        "breakdown": "体験レッスン5,500円＋入会金33,000円",
-        "condition": ""
-      },
-      "access": "西川口駅西口から徒歩3分"
-    },
-    "startup": [
-      {
-        "item": "体験レッスン",
-        "price": "5,500円",
-        "note": "税込"
-      },
-      {
-        "item": "入会金",
-        "price": "33,000円",
-        "note": "税込"
-      }
-    ],
-    "courses": [
-      {
-        "name": "月2回コース",
-        "visits": "月2回",
-        "minutes": "公式に記載なし",
-        "price": 19800,
-        "unit": "月額（税込）"
-      },
-      {
-        "name": "月4回コース",
-        "visits": "月4回",
-        "minutes": "公式に記載なし",
-        "price": 37400,
-        "unit": "月額（税込）"
-      },
-      {
-        "name": "月6回コース",
-        "visits": "月6回",
-        "minutes": "公式に記載なし",
-        "price": 52800,
-        "unit": "月額（税込）"
-      },
-      {
-        "name": "月8回コース",
-        "visits": "月8回",
-        "minutes": "公式に記載なし",
-        "price": 66000,
-        "unit": "月額（税込）"
-      }
-    ],
-    "courseNotes": [
-      "金額は月額・税込（1回あたり：月2回9,900円／月4回9,350円／月6回8,800円／月8回8,250円）",
-      "1回の時間は公式サイトに記載なし"
-    ],
-    "total3": {
-      "rows": [
-        {
-          "course": "月4回コース",
-          "visits": "月4回",
-          "minutes": "公式に記載なし",
-          "tax": "税込",
-          "joinFee": 33000,
-          "extra": [],
-          "base": 37400,
-          "baseLabel": "月額 37,400円 × 3か月",
-          "total": 145200,
-          "perVisit": 9350,
-          "perVisitNote": ""
-        }
-      ],
-      "others": [
-        {
-          "course": "月2回コース",
-          "total": 92400,
-          "perVisit": 9900,
-          "note": ""
-        },
-        {
-          "course": "月6回コース",
-          "total": 191400,
-          "perVisit": 8800,
-          "note": ""
-        },
-        {
-          "course": "月8回コース",
-          "total": 231000,
-          "perVisit": 8250,
-          "note": ""
-        }
-      ],
-      "conditional": [],
-      "notes": []
-    },
-    "rental": "ウェア・ハーフパンツ・ソックス・シューズ・タオルの無料レンタルあり",
-    "payment": "クレジットカード／現金／口座振替",
-    "address": "埼玉県川口市西川口1丁目20-21 西川口第一共同ビル2階一部",
-    "station": "西川口駅西口から徒歩3分",
-    "hours": "10:00〜22:00",
-    "closed": "不定休",
-    "openingHoursLd": "Mo-Su 10:00-22:00",
-    "fit": {
-      "good": [
-        "手ぶらで通いたい人（ウェア・ハーフパンツ・ソックス・シューズ・タオル無料レンタル）",
-        "月2〜8回から回数を選びたい人（月2・4・6・8回コース）",
-        "現金や口座振替で払いたい人（クレジットカード・現金・口座振替）"
-      ],
-      "bad": [
-        "月4回の総額を抑えたい人（月4回で3か月145,200円。比較表の24/7Workout戸田店は月4回で100,320円）",
-        "1回の時間を確かめてから選びたい人（1回の時間は公式サイトに記載なし）"
-      ]
-    },
-    "checkedAt": "2026-12-25",
-    "compare": {
-      "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
-      "rows": [
-        {
-          "name": "Brillio 西川口店",
-          "path": "/gyms/brillio/kawaguchi",
-          "km": null,
-          "course": "月4回コース",
-          "total": 145200,
-          "perVisit": 9350,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "公式に記載なし",
-          "checkedAt": "2026-12-25",
-          "self": true,
-          "tilde": false
-        },
-        {
-          "name": "ビヨンド 蕨店",
-          "path": "/gyms/beyond/warabi",
-          "km": 1.77,
-          "course": "ライフプランニング24",
-          "total": 435600,
-          "perVisit": 18150,
-          "perVisitNote": "",
-          "visits": "3か月24回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "ライザップ 川口店",
-          "path": "/gyms/rizap/kawaguchi",
-          "km": 1.84,
-          "course": "BASICプラン 3ヶ月・24回",
-          "total": 546700,
-          "perVisit": 20488,
-          "perVisitNote": "",
-          "visits": "月8回相当",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "24/7Workout 戸田店",
-          "path": "/gyms/247workout/toda",
-          "km": 1.92,
-          "course": "固定プラン 月4回",
-          "total": 100320,
-          "perVisit": 8360,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false,
-          "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
-        }
-      ]
-    },
-    "capture": {
-      "src": "/images/store-captures/brillio-kawaguchi.webp",
-      "width": 2560,
-      "height": 1600,
-      "siteLabel": "Brillio（ブリリオ）",
-      "pageUrl": "https://brillio-gym.com/nishikawaguchi",
-      "takenAt": "2026年12月27日"
-    }
-  },
   "/gyms/chart/nakaitabashi": {
     "sourceLabel": "CHART公式サイト「中板橋店」のページ",
     "glance": {
@@ -4549,7 +4154,8 @@
           "minutes": "約60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "入会金は現在無料（公式）"
         },
         {
           "name": "24/7Workout 池袋店",
@@ -4911,8 +4517,8 @@
           "course": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング",
           "total": 112900,
           "perVisit": 6200,
-          "perVisitNote": "",
-          "visits": "月4回",
+          "perVisitNote": "月4回で計算",
+          "visits": "月4〜5回",
           "minutes": "50分",
           "checkedAt": "2026-12-25",
           "self": false,
@@ -4930,7 +4536,8 @@
           "minutes": "30分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "ビヨンド 中野ANNEX店",
@@ -4972,7 +4579,8 @@
           "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         }
       ]
     }
@@ -5135,7 +4743,8 @@
           "minutes": "公式に記載なし",
           "checkedAt": "2026-12-25",
           "self": true,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "税表記なし"
         },
         {
           "name": "24/7Workout 南越谷店",
@@ -5184,8 +4793,8 @@
     },
     "capture": {
       "src": "/images/store-captures/exeed-shinkoshigaya.webp",
-      "width": 2560,
-      "height": 1600,
+      "width": 1920,
+      "height": 1200,
       "siteLabel": "EXEED",
       "pageUrl": "https://exeed-yoyogi.jp/shinkoshigaya/",
       "takenAt": "2026年12月27日"
@@ -5384,7 +4993,8 @@
           "minutes": "約60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "入会金は現在無料（公式）"
         },
         {
           "name": "24/7Workout 八王子店",
@@ -6099,14 +5709,6 @@
           "tilde": false
         }
       ]
-    },
-    "capture": {
-      "src": "/images/store-captures/peace-tenjin.webp",
-      "width": 2560,
-      "height": 1600,
-      "siteLabel": "Body make Gym Peace",
-      "pageUrl": "https://www.bodymakegympeace.com/lp/",
-      "takenAt": "2026年12月27日"
     }
   },
   "/gyms/revina/suita": {
@@ -6214,40 +5816,39 @@
     "total3": {
       "rows": [
         {
-          "course": "マンスリー・プラン ライト（40分）月4回",
+          "course": "マンスリー・プラン スタンダード（60分）月4回",
           "visits": "月4回",
-          "minutes": "40分",
+          "minutes": "60分",
           "tax": "税込",
           "joinFee": 22000,
           "extra": [],
-          "base": 28160,
-          "baseLabel": "月額 28,160円 × 3か月",
-          "total": 106480,
-          "perVisit": 7040,
+          "base": 38280,
+          "baseLabel": "月額 38,280円 × 3か月",
+          "total": 136840,
+          "perVisit": 9570,
           "perVisitNote": ""
         }
       ],
       "others": [
         {
-          "course": "マンスリー・プラン ライト 月8回",
+          "course": "マンスリー・プラン ライト（40分）月4回",
+          "total": 106480,
+          "perVisit": 7040
+        },
+        {
+          "course": "マンスリー・プラン スタンダード（60分）月8回",
+          "total": 219340,
+          "perVisit": 8222
+        },
+        {
+          "course": "マンスリー・プラン ライト（40分）月8回",
           "total": 167200,
           "perVisit": 6050
-        },
-        {
-          "course": "マンスリー・プラン スタンダード 月4回",
-          "total": 136840,
-          "perVisit": 9570
-        },
-        {
-          "course": "ダイエット・プラン 部分痩せコース（週1回）",
-          "total": 129800,
-          "perVisit": 9900,
-          "note": "週1回＝月4回で計算"
         }
       ],
       "conditional": [],
       "notes": [
-        "マンスリー・プラン ライト 月4回で計算"
+        "マンスリー・プラン スタンダード（60分）月4回で計算（時間を選べる店は60分でそろえています）"
       ]
     },
     "rental": "ウェア・タオルのレンタル 1回1,100円（税込）。シューズは公式サイトに記載なし",
@@ -6263,12 +5864,12 @@
           "name": "ReViNa 吹田店",
           "path": "/gyms/revina/suita",
           "km": null,
-          "course": "マンスリー・プラン ライト（40分）月4回",
-          "total": 106480,
-          "perVisit": 7040,
+          "course": "マンスリー・プラン スタンダード（60分）月4回",
+          "total": 136840,
+          "perVisit": 9570,
           "perVisitNote": "",
           "visits": "月4回",
-          "minutes": "40分",
+          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": true,
           "tilde": false
@@ -6316,14 +5917,6 @@
           "tilde": false
         }
       ]
-    },
-    "capture": {
-      "src": "/images/store-captures/revina-suita.webp",
-      "width": 2560,
-      "height": 1600,
-      "siteLabel": "ReViNa（レビナ）",
-      "pageUrl": "https://revina-personalgym.com/suita/",
-      "takenAt": "2026年12月27日"
     }
   },
   "/gyms/switchibody/okayama": {
@@ -6699,7 +6292,8 @@
           "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": true,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "24/7Workout 千葉店",
@@ -6748,12 +6342,12 @@
           "name": "ReViNa 西千葉店",
           "path": "/gyms/revina/nishichiba",
           "km": 2.2,
-          "course": "マンスリー・プラン ライト（40分）月4回",
-          "total": 106480,
-          "perVisit": 7040,
+          "course": "マンスリー・プラン スタンダード（60分）月4回",
+          "total": 136840,
+          "perVisit": 9570,
           "perVisitNote": "",
           "visits": "月4回",
-          "minutes": "40分",
+          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
@@ -6866,40 +6460,39 @@
     "total3": {
       "rows": [
         {
-          "course": "マンスリー・プラン ライト（40分）月4回",
+          "course": "マンスリー・プラン スタンダード（60分）月4回",
           "visits": "月4回",
-          "minutes": "40分",
+          "minutes": "60分",
           "tax": "税込",
           "joinFee": 22000,
           "extra": [],
-          "base": 28160,
-          "baseLabel": "月額 28,160円 × 3か月",
-          "total": 106480,
-          "perVisit": 7040,
+          "base": 38280,
+          "baseLabel": "月額 38,280円 × 3か月",
+          "total": 136840,
+          "perVisit": 9570,
           "perVisitNote": ""
         }
       ],
       "others": [
         {
-          "course": "マンスリー・プラン ライト 月8回",
+          "course": "マンスリー・プラン ライト（40分）月4回",
+          "total": 106480,
+          "perVisit": 7040
+        },
+        {
+          "course": "マンスリー・プラン スタンダード（60分）月8回",
+          "total": 219340,
+          "perVisit": 8222
+        },
+        {
+          "course": "マンスリー・プラン ライト（40分）月8回",
           "total": 167200,
           "perVisit": 6050
-        },
-        {
-          "course": "マンスリー・プラン スタンダード 月4回",
-          "total": 136840,
-          "perVisit": 9570
-        },
-        {
-          "course": "ダイエット・プラン 部分痩せコース（週1回）",
-          "total": 129800,
-          "perVisit": 9900,
-          "note": "週1回＝月4回で計算"
         }
       ],
       "conditional": [],
       "notes": [
-        "マンスリー・プラン ライト 月4回で計算"
+        "マンスリー・プラン スタンダード（60分）月4回で計算（時間を選べる店は60分でそろえています）"
       ]
     },
     "rental": "ウェア・タオルのレンタル 1回1,100円（税込）。シューズは公式サイトに記載なし",
@@ -6915,12 +6508,12 @@
           "name": "ReViNa 西千葉店",
           "path": "/gyms/revina/nishichiba",
           "km": null,
-          "course": "マンスリー・プラン ライト（40分）月4回",
-          "total": 106480,
-          "perVisit": 7040,
+          "course": "マンスリー・プラン スタンダード（60分）月4回",
+          "total": 136840,
+          "perVisit": 9570,
           "perVisitNote": "",
           "visits": "月4回",
-          "minutes": "40分",
+          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": true,
           "tilde": false
@@ -6980,7 +6573,8 @@
           "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "ライザップ 千葉店",
@@ -6997,14 +6591,6 @@
           "tilde": false
         }
       ]
-    },
-    "capture": {
-      "src": "/images/store-captures/revina-nishichiba.webp",
-      "width": 2560,
-      "height": 1600,
-      "siteLabel": "ReViNa（レビナ）",
-      "pageUrl": "https://revina-personalgym.com/nishichiba/",
-      "takenAt": "2026年12月27日"
     }
   },
   "/gyms/peace/hakata": {
@@ -7239,14 +6825,6 @@
           "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
         }
       ]
-    },
-    "capture": {
-      "src": "/images/store-captures/peace-hakata.webp",
-      "width": 2560,
-      "height": 1600,
-      "siteLabel": "Body make Gym Peace",
-      "pageUrl": "https://www.bodymakegympeace.com/lp/",
-      "takenAt": "2026年12月27日"
     }
   },
   "/gyms/inrc/oji": {
@@ -7390,24 +6968,24 @@
     "total3": {
       "rows": [
         {
-          "course": "月額プラン ショートコーディネーション（45分）月4回コース",
+          "course": "月額プラン スタンダード（60分）月4回コース",
           "visits": "月4回",
-          "minutes": "45分",
+          "minutes": "60分",
           "tax": "税込",
           "joinFee": 11000,
           "extra": [],
-          "base": 22800,
-          "baseLabel": "月額 22,800円 × 3か月",
-          "total": 79400,
-          "perVisit": 5700,
+          "base": 30000,
+          "baseLabel": "月額 30,000円 × 3か月",
+          "total": 101000,
+          "perVisit": 7500,
           "perVisitNote": ""
         }
       ],
       "others": [
         {
-          "course": "月額プラン スタンダード（60分）月4回コース",
-          "total": 101000,
-          "perVisit": 7500
+          "course": "月額プラン ショートコーディネーション（45分）月4回コース",
+          "total": 79400,
+          "perVisit": 5700
         },
         {
           "course": "月額プラン プレミアム（90分）月4回コース",
@@ -7415,23 +6993,23 @@
           "perVisit": 10300
         },
         {
-          "course": "月額プラン ショートコーディネーション（45分）月6回コース",
-          "total": 108200,
-          "perVisit": 5400
+          "course": "月額プラン スタンダード（60分）月6回コース",
+          "total": 137000,
+          "perVisit": 7000
         }
       ],
       "conditional": [
         "無料カウンセリングまたは無料体験当日の入会で入会金（11,000円）無料（公式サイト限定）"
       ],
       "notes": [
-        "月額プラン ショートコーディネーション（45分）月4回コースで計算"
+        "月額プラン スタンダード（60分）月4回コースで計算（時間を選べる店は60分でそろえています）"
       ]
     },
     "payment": "現金・クレジットカード（回数券プランの5万円以上のコースはクレジットカード不可）",
     "station": "王子駅から徒歩3分",
     "fit": {
       "good": [
-        "月4回の総額を抑えたい人（45分月4回で3か月79,400円。比較表の月4回の店舗は99,000〜154,000円）",
+        "60分で月4回通いたい人（スタンダード月4回：月額30,000円・1回7,500円）",
         "1回の時間を45・60・90分から選びたい人（ショート・スタンダード・プレミアム）",
         "入会金を抑えたい人（入会金11,000円）"
       ],
@@ -7448,12 +7026,12 @@
           "name": "INRC 王子店",
           "path": "/gyms/inrc/oji",
           "km": null,
-          "course": "月額プラン ショートコーディネーション（45分）月4回コース",
-          "total": 79400,
-          "perVisit": 5700,
+          "course": "月額プラン スタンダード（60分）月4回コース",
+          "total": 101000,
+          "perVisit": 7500,
           "perVisitNote": "",
           "visits": "月4回",
-          "minutes": "45分",
+          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": true,
           "tilde": false
@@ -7484,7 +7062,8 @@
           "minutes": "約60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "入会金は現在無料（公式）"
         },
         {
           "name": "ELEMENT 駒込店",
@@ -7498,7 +7077,8 @@
           "minutes": "30分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "EAGLE BASE 駒込店",
@@ -7673,7 +7253,8 @@
           "minutes": "公式に記載なし",
           "checkedAt": "2026-12-25",
           "self": true,
-          "tilde": false
+          "tilde": false,
+          "note": "セミパーソナル"
         },
         {
           "name": "DEED 若松河田・早稲田店",
@@ -7687,21 +7268,23 @@
           "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "税表記なし"
         },
         {
           "name": "B-BODY ビーボディ",
           "path": "/gyms/bbody/shinjuku",
           "km": 0.76,
-          "course": "月会費コース 月4回コース（45分）",
-          "total": 114280,
-          "perVisit": 8690,
+          "course": "月会費コース 月4回コース（60分）",
+          "total": 122200,
+          "perVisit": 9350,
           "perVisitNote": "",
           "visits": "月4回",
-          "minutes": "45分",
+          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "24/7Workout 神楽坂店",
@@ -7879,40 +7462,40 @@
     "total3": {
       "rows": [
         {
-          "course": "月会費コース 月4回コース（45分）",
+          "course": "月会費コース 月4回コース（60分）",
           "visits": "月4回",
-          "minutes": "45分",
+          "minutes": "60分",
           "tax": "税込",
           "joinFee": 10000,
           "extra": [],
-          "base": 34760,
-          "baseLabel": "月額 34,760円 × 3か月",
-          "total": 114280,
-          "perVisit": 8690,
+          "base": 37400,
+          "baseLabel": "月額 37,400円 × 3か月",
+          "total": 122200,
+          "perVisit": 9350,
           "perVisitNote": ""
         }
       ],
       "others": [
         {
-          "course": "月会費コース 月4回コース（60分）",
-          "total": 122200,
-          "perVisit": 9350
-        },
-        {
-          "course": "月会費コース 月8回コース（45分）",
-          "total": 197704,
-          "perVisit": 7821
+          "course": "月会費コース 月4回コース（45分）",
+          "total": 114280,
+          "perVisit": 8690
         },
         {
           "course": "月会費コース 月8回コース（60分）",
           "total": 211960,
           "perVisit": 8415
+        },
+        {
+          "course": "月会費コース 月8回コース（45分）",
+          "total": 197704,
+          "perVisit": 7821
         }
       ],
       "conditional": [],
       "notes": [
-        "月会費コース 月4回コース（45分）で計算",
-        "入会金は税込・税抜の表記なし"
+        "入会金は税込・税抜の表記なし",
+        "月会費コース 月4回コース（60分）で計算（時間を選べる店は60分でそろえています）"
       ]
     },
     "payment": "VISA・マスター・アメックス・JCB。月会費コースはクレジットカードのみ。その他のコースは現金またはクレジットカード（一括払いのみ）",
@@ -7925,7 +7508,7 @@
         "1回45分か60分かを選びたい人（各回数で45分・60分）"
       ],
       "bad": [
-        "月4回の総額を抑えたい人（45分月4回で3か月114,280円。比較表のQUALITAS早稲田店は89,100円・24/7Workout牛込神楽坂店は100,320円）",
+        "月4回の総額を抑えたい人（60分月4回で3か月122,200円。比較表のQUALITAS 早稲田店は89,100円・24/7Workout 牛込神楽坂店は100,320円）",
         "現金で月払いしたい人（月会費コースはクレジットカードのみ）"
       ]
     },
@@ -7937,15 +7520,16 @@
           "name": "B-BODY ビーボディ",
           "path": "/gyms/bbody/shinjuku",
           "km": null,
-          "course": "月会費コース 月4回コース（45分）",
-          "total": 114280,
-          "perVisit": 8690,
+          "course": "月会費コース 月4回コース（60分）",
+          "total": 122200,
+          "perVisit": 9350,
           "perVisitNote": "",
           "visits": "月4回",
-          "minutes": "45分",
+          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": true,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "DEED 若松河田・早稲田店",
@@ -7959,7 +7543,8 @@
           "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "税表記なし"
         },
         {
           "name": "QUALITAS 早稲田店",
@@ -7973,7 +7558,8 @@
           "minutes": "公式に記載なし",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "セミパーソナル"
         },
         {
           "name": "24/7Workout 牛込神楽坂店",
@@ -8247,7 +7833,8 @@
           "minutes": "30分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
         },
         {
           "name": "ビヨンド 飯田橋神楽坂店",
@@ -8472,7 +8059,8 @@
           "minutes": "約60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "入会金は現在無料（公式）"
         },
         {
           "name": "エクササイズコーチ(The Exercise Coach) 東京駅店",
