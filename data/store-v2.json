@@ -161,7 +161,7 @@
         {
           "name": "GOODLIFE GYM 中野野方店",
           "path": "/gyms/goodlife/nogata",
-          "km": 2.67,
+          "km": 2.39,
           "course": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング",
           "total": 112900,
           "perVisit": 6200,
@@ -2814,7 +2814,7 @@
         {
           "name": "ビヨンド 橋本店",
           "path": "/gyms/beyond/hashimoto",
-          "km": 0.23,
+          "km": 0.18,
           "course": "ライフプランニング24",
           "total": 435600,
           "perVisit": 18150,
@@ -2828,7 +2828,7 @@
         {
           "name": "24/7Workout 橋本店",
           "path": "/gyms/247workout/hashimoto",
-          "km": 0.73,
+          "km": 0.78,
           "course": "固定プラン 月4回",
           "total": 100320,
           "perVisit": 8360,
@@ -3756,20 +3756,6 @@
           "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
         },
         {
-          "name": "ライザップ 西宮北口店",
-          "path": "/gyms/rizap/ashiya",
-          "km": 2.61,
-          "course": "BASICプラン 3ヶ月・24回",
-          "total": 546700,
-          "perVisit": 20488,
-          "perVisitNote": "",
-          "visits": "月8回相当",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "ELEMENT 芦屋店",
           "path": "/gyms/element/ashiya",
           "km": 2.71,
@@ -3783,6 +3769,20 @@
           "self": false,
           "tilde": false,
           "taxNote": "入会金は税表記なし"
+        },
+        {
+          "name": "ライザップ 西宮北口店",
+          "path": "/gyms/rizap/ashiya",
+          "km": 2.72,
+          "course": "BASICプラン 3ヶ月・24回",
+          "total": 546700,
+          "perVisit": 20488,
+          "perVisitNote": "",
+          "visits": "月8回相当",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
         }
       ]
     }
@@ -3954,7 +3954,7 @@
         {
           "name": "ライザップ 西宮北口店",
           "path": "/gyms/rizap/ashiya",
-          "km": 0.93,
+          "km": 0.97,
           "course": "BASICプラン 3ヶ月・24回",
           "total": 546700,
           "perVisit": 20488,
@@ -4122,20 +4122,6 @@
           "tilde": false
         },
         {
-          "name": "ビヨンド 板橋店",
-          "path": "/gyms/beyond/itabashi",
-          "km": 1.26,
-          "course": "ライフプランニング24",
-          "total": 435600,
-          "perVisit": 18150,
-          "perVisitNote": "",
-          "visits": "3か月24回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "かたぎり塾 板橋店",
           "path": "/gyms/katagiri/itabashi",
           "km": 2.12,
@@ -4145,6 +4131,20 @@
           "perVisitNote": "",
           "visits": "月4回",
           "minutes": "60分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "ビヨンド 板橋店",
+          "path": "/gyms/beyond/itabashi",
+          "km": 2.28,
+          "course": "ライフプランニング24",
+          "total": 435600,
+          "perVisit": 18150,
+          "perVisitNote": "",
+          "visits": "3か月24回",
+          "minutes": "50分",
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
@@ -4321,20 +4321,6 @@
           "tilde": false
         },
         {
-          "name": "ビヨンド 板橋店",
-          "path": "/gyms/beyond/itabashi",
-          "km": 1.4,
-          "course": "ライフプランニング24",
-          "total": 435600,
-          "perVisit": 18150,
-          "perVisitNote": "",
-          "visits": "3か月24回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "24/7Workout 池袋店",
           "path": "/gyms/247workout/ikebukuro",
           "km": 2.15,
@@ -4387,6 +4373,20 @@
           "perVisitNote": "",
           "visits": "月4回",
           "minutes": "公式に記載なし",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "ビヨンド 板橋店",
+          "path": "/gyms/beyond/itabashi",
+          "km": 2.27,
+          "course": "ライフプランニング24",
+          "total": 435600,
+          "perVisit": 18150,
+          "perVisitNote": "",
+          "visits": "3か月24回",
+          "minutes": "50分",
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
@@ -6050,7 +6050,7 @@
         {
           "name": "ビヨンド 岡山店",
           "path": "/gyms/beyond/okayama",
-          "km": 0.69,
+          "km": 0.64,
           "course": "ライフプランニング24",
           "total": 435600,
           "perVisit": 18150,
@@ -6064,7 +6064,7 @@
         {
           "name": "ライザップ 岡山店",
           "path": "/gyms/rizap/okayama",
-          "km": 0.71,
+          "km": 0.66,
           "course": "BASICプラン 3ヶ月・24回",
           "total": 546700,
           "perVisit": 20488,
@@ -6078,7 +6078,7 @@
         {
           "name": "24/7Workout 岡山店",
           "path": "/gyms/247workout/okayama",
-          "km": 0.82,
+          "km": 0.76,
           "course": "固定プラン 月4回",
           "total": 100320,
           "perVisit": 8360,
@@ -6777,37 +6777,9 @@
           "tilde": false
         },
         {
-          "name": "ビヨンド 博多店",
-          "path": "/gyms/beyond/hakata",
-          "km": 0.16,
-          "course": "ライフプランニング24",
-          "total": 435600,
-          "perVisit": 18150,
-          "perVisitNote": "",
-          "visits": "3か月24回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "エクササイズコーチ(The Exercise Coach) 博多マルイ店",
-          "path": "/gyms/exercisecoach/hakata",
-          "km": 0.52,
-          "course": "パーソナル（コーチと1対1）スタンダード（全営業時間） 月4回",
-          "total": 72600,
-          "perVisit": 4400,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "公式に記載なし",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "ライザップ 博多店",
           "path": "/gyms/rizap/hakata",
-          "km": 0.88,
+          "km": 0.16,
           "course": "BASICプラン 3ヶ月・24回",
           "total": 546700,
           "perVisit": 20488,
@@ -6821,7 +6793,7 @@
         {
           "name": "24/7Workout 博多店",
           "path": "/gyms/247workout/hakata",
-          "km": 0.93,
+          "km": 0.19,
           "course": "固定プラン 月4回",
           "total": 100320,
           "perVisit": 8360,
@@ -6832,6 +6804,34 @@
           "self": false,
           "tilde": false,
           "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
+        },
+        {
+          "name": "エクササイズコーチ(The Exercise Coach) 博多マルイ店",
+          "path": "/gyms/exercisecoach/hakata",
+          "km": 0.51,
+          "course": "パーソナル（コーチと1対1）スタンダード（全営業時間） 月4回",
+          "total": 72600,
+          "perVisit": 4400,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "公式に記載なし",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "ビヨンド 博多店",
+          "path": "/gyms/beyond/hakata",
+          "km": 0.86,
+          "course": "ライフプランニング24",
+          "total": 435600,
+          "perVisit": 18150,
+          "perVisitNote": "",
+          "visits": "3か月24回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
         }
       ]
     }
@@ -7075,6 +7075,20 @@
           "note": "入会金は現在無料（公式）"
         },
         {
+          "name": "ビヨンド 板橋店",
+          "path": "/gyms/beyond/itabashi",
+          "km": 2.14,
+          "course": "ライフプランニング24",
+          "total": 435600,
+          "perVisit": 18150,
+          "perVisitNote": "",
+          "visits": "3か月24回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
           "name": "ELEMENT 駒込店",
           "path": "/gyms/element/komagome",
           "km": 2.17,
@@ -7102,20 +7116,6 @@
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": true
-        },
-        {
-          "name": "ビヨンド 巣鴨店",
-          "path": "/gyms/beyond/sugamo",
-          "km": 2.42,
-          "course": "ライフプランニング24",
-          "total": 435600,
-          "perVisit": 18150,
-          "perVisitNote": "",
-          "visits": "3か月24回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
         }
       ]
     },
@@ -7524,7 +7524,7 @@
     },
     "checkedAt": "2026-12-25",
     "compare": {
-      "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
+      "note": null,
       "rows": [
         {
           "name": "B-BODY ビーボディ",
@@ -7601,15 +7601,15 @@
           "tilde": false
         },
         {
-          "name": "ビヨンド 四谷三丁目新宿御苑店",
-          "path": "/gyms/beyond/yotsuyasanchome",
-          "km": 1.44,
-          "course": "ライフプランニング24",
-          "total": 435600,
-          "perVisit": 18150,
+          "name": "パーソナルジムMyno 神楽坂店",
+          "path": "/gyms/myno/kagurazaka",
+          "km": 1.25,
+          "course": "週1回",
+          "total": 80740,
+          "perVisit": 4895,
           "perVisitNote": "",
-          "visits": "3か月24回",
-          "minutes": "50分",
+          "visits": "月4回",
+          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
@@ -7765,7 +7765,7 @@
         "回数券で通いたい人（5・10・15回券）"
       ],
       "bad": [
-        "月4回の総額を抑えたい人（1回90分・月4回で3か月181,500円。比較表の月4回の店舗は60分以下で80,740〜154,000円）",
+        "月4回の総額を抑えたい人（1回90分・月4回で3か月181,500円。比較表の月4回の店舗は60分以下で80,740〜100,320円）",
         "カード以外で払いたい人（クレジットカードのみ）",
         "夜遅くに通いたい人（20:00最終受付）"
       ]
@@ -7789,52 +7789,9 @@
           "tilde": false
         },
         {
-          "name": "24/7Workout 牛込神楽坂店",
-          "path": "/gyms/247workout/ushigomek",
-          "km": 0.28,
-          "course": "固定プラン 月4回",
-          "total": 100320,
-          "perVisit": 8360,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false,
-          "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
-        },
-        {
-          "name": "かたぎり塾 江戸川橋店",
-          "path": "/gyms/katagiri/edogawabashi",
-          "km": 0.62,
-          "course": "月4プラン",
-          "total": 154000,
-          "perVisit": 8250,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "パーソナルジムMyno 神楽坂店",
-          "path": "/gyms/myno/kagurazaka",
-          "km": 0.66,
-          "course": "週1回",
-          "total": 80740,
-          "perVisit": 4895,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "ELEMENT 神楽坂・飯田橋店",
           "path": "/gyms/element/kagurazaka",
-          "km": 0.68,
+          "km": 0.28,
           "course": "月8回プラン",
           "total": 126600,
           "perVisit": 3900,
@@ -7849,7 +7806,7 @@
         {
           "name": "ビヨンド 飯田橋神楽坂店",
           "path": "/gyms/beyond/iidabashi",
-          "km": 0.77,
+          "km": 0.38,
           "course": "ライフプランニング24",
           "total": 435600,
           "perVisit": 18150,
@@ -7859,6 +7816,49 @@
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
+        },
+        {
+          "name": "パーソナルジムMyno 神楽坂店",
+          "path": "/gyms/myno/kagurazaka",
+          "km": 0.49,
+          "course": "週1回",
+          "total": 80740,
+          "perVisit": 4895,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "60分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "REP UP GYM 飯田橋・市ヶ谷店",
+          "path": "/gyms/repupgym/iidabashi",
+          "km": 0.68,
+          "course": "フルコミットプラスコース（24回/3ヶ月）",
+          "total": 385400,
+          "perVisit": 14400,
+          "perVisitNote": "",
+          "visits": "3ヶ月24回",
+          "minutes": "公式内で食い違い（コース表50分／注記60分）",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "24/7Workout 牛込神楽坂店",
+          "path": "/gyms/247workout/ushigomek",
+          "km": 0.81,
+          "course": "固定プラン 月4回",
+          "total": 100320,
+          "perVisit": 8360,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false,
+          "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
         }
       ]
     },
@@ -8279,14 +8279,14 @@
         {
           "name": "ライザップ 西宮北口店",
           "path": "/gyms/rizap/ashiya",
-          "km": 0.48,
+          "km": 0.59,
           "course": "BASICプラン 3ヶ月・24回",
           "total": 546700,
           "perVisit": 20488,
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -8533,7 +8533,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -8998,6 +8998,20 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
+          "checkedAt": "2026-12-28",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "BodymakeGym Peace 博多店",
+          "path": "/gyms/peace/hakata",
+          "km": 0.19,
+          "course": "ライトプラン（週1回50分）12回（3ヶ月）",
+          "total": 201960,
+          "perVisit": 14080,
+          "perVisitNote": "週1回＝月4回で計算",
+          "visits": "週1回（3か月12回）",
+          "minutes": "50分",
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
@@ -9025,20 +9039,6 @@
           "perVisit": 18150,
           "perVisitNote": "",
           "visits": "3か月24回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "BodymakeGym Peace 博多店",
-          "path": "/gyms/peace/hakata",
-          "km": 0.93,
-          "course": "ライトプラン（週1回50分）12回（3ヶ月）",
-          "total": 201960,
-          "perVisit": 14080,
-          "perVisitNote": "週1回＝月4回で計算",
-          "visits": "週1回（3か月12回）",
           "minutes": "50分",
           "checkedAt": "2026-12-25",
           "self": false,
@@ -9237,7 +9237,7 @@
         {
           "name": "ReViNa 橋本店",
           "path": "/gyms/revina/hashimoto",
-          "km": 0.73,
+          "km": 0.78,
           "course": "マンスリー・プラン スタンダード（60分）月4回",
           "total": 136840,
           "perVisit": 9570,
@@ -9642,7 +9642,6 @@
     "fit": {
       "good": [
         "朝早くや夜遅くに通いたい人（7:00〜24:00対応。トレーナーの勤務時間により変動あり）",
-        "月4回の総額を抑えたい人（入会金不要の場合、月4回で3か月100,320円。比較表の月4回・1回60分の店舗は122,200〜154,000円）",
         "月に多く通いたい人（月4・8・12・16回の月額プラン）"
       ],
       "bad": [
@@ -9685,15 +9684,15 @@
           "tilde": false
         },
         {
-          "name": "QUALITAS 神楽坂店",
-          "path": "/gyms/qualitas/kagurazaka",
-          "km": 0.48,
-          "course": "月額プラン 90分 / 月4回",
-          "total": 181500,
-          "perVisit": 13750,
+          "name": "パーソナルジムMyno 神楽坂店",
+          "path": "/gyms/myno/kagurazaka",
+          "km": 0.47,
+          "course": "週1回",
+          "total": 80740,
+          "perVisit": 4895,
           "perVisitNote": "",
           "visits": "月4回",
-          "minutes": "90分",
+          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
@@ -9714,6 +9713,20 @@
           "taxNote": "入会金は税表記なし"
         },
         {
+          "name": "QUALITAS 神楽坂店",
+          "path": "/gyms/qualitas/kagurazaka",
+          "km": 0.94,
+          "course": "月額プラン 90分 / 月4回",
+          "total": 181500,
+          "perVisit": 13750,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "90分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
           "name": "ビヨンド 飯田橋神楽坂店",
           "path": "/gyms/beyond/iidabashi",
           "km": 0.94,
@@ -9726,21 +9739,6 @@
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
-        },
-        {
-          "name": "B-BODY ビーボディ",
-          "path": "/gyms/bbody/shinjuku",
-          "km": 0.95,
-          "course": "月会費コース 月4回コース（60分）",
-          "total": 122200,
-          "perVisit": 9350,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false,
-          "taxNote": "入会金は税表記なし"
         }
       ]
     },
@@ -10176,7 +10174,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -10394,7 +10392,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -10627,7 +10625,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -10648,7 +10646,7 @@
         {
           "name": "SWITCH BODY 岡山駅前店",
           "path": "/gyms/switchibody/okayama",
-          "km": 0.82,
+          "km": 0.76,
           "course": "シェイプアップコース 24回・3ヶ月間",
           "total": 255552,
           "perVisit": 10648,
@@ -10915,7 +10913,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         }
@@ -11328,20 +11326,6 @@
           "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
         },
         {
-          "name": "QUALITAS 神楽坂店",
-          "path": "/gyms/qualitas/kagurazaka",
-          "km": 0.28,
-          "course": "月額プラン 90分 / 月4回",
-          "total": 181500,
-          "perVisit": 13750,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "90分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "かたぎり塾 江戸川橋店",
           "path": "/gyms/katagiri/edogawabashi",
           "km": 0.37,
@@ -11351,6 +11335,34 @@
           "perVisitNote": "",
           "visits": "月4回",
           "minutes": "60分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "パーソナルジムMyno 神楽坂店",
+          "path": "/gyms/myno/kagurazaka",
+          "km": 0.41,
+          "course": "週1回",
+          "total": 80740,
+          "perVisit": 4895,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "60分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "QUALITAS 神楽坂店",
+          "path": "/gyms/qualitas/kagurazaka",
+          "km": 0.81,
+          "course": "月額プラン 90分 / 月4回",
+          "total": 181500,
+          "perVisit": 13750,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "90分",
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
@@ -11384,20 +11396,6 @@
           "self": false,
           "tilde": false,
           "taxNote": "入会金は税表記なし"
-        },
-        {
-          "name": "パーソナルジムMyno 神楽坂店",
-          "path": "/gyms/myno/kagurazaka",
-          "km": 0.88,
-          "course": "週1回",
-          "total": 80740,
-          "perVisit": 4895,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
         }
       ]
     },
@@ -11521,7 +11519,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "千葉県千葉市中央区新田町１１－１　小川第２ビル 1階",
     "station": "京成千葉線 京成千葉駅 京成東口より徒歩6分／JR総武線 千葉駅 南口より徒歩7分",
     "hours": "毎日 10:00〜22:00",
@@ -11596,7 +11594,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -11736,7 +11734,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都練馬区豊玉上１丁目8番地15号 グランディオ豊玉 1階",
     "station": "西武池袋線江古田駅から徒歩3分／都営大江戸線新江古田駅から徒歩7分",
     "hours": "毎日 10:00〜22:00",
@@ -11952,7 +11950,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "大阪府吹田市江坂町１丁目２３−３３ 第7マイダビル ６F",
     "station": "御堂筋線江坂駅6番出口から徒歩1分",
     "hours": "毎日 10:00〜22:00",
@@ -11997,7 +11995,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -12151,7 +12149,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都八王子市中町8-1 MBS 5th BLDG 3階",
     "station": "JR中央線八王子駅北口より徒歩4分／京王線京王八王子駅出入口より徒歩8分",
     "hours": "毎日 10:00〜22:00",
@@ -12352,7 +12350,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "福岡県福岡市博多区博多駅前３丁目２７−２３ 博多みやじまビル 2F・3F",
     "station": "JR九州博多駅博多口から徒歩5分",
     "hours": "毎日 10:00〜22:00",
@@ -12388,20 +12386,6 @@
           "tilde": false
         },
         {
-          "name": "BodymakeGym Peace 博多店",
-          "path": "/gyms/peace/hakata",
-          "km": 0.16,
-          "course": "ライトプラン（週1回50分）12回（3ヶ月）",
-          "total": 201960,
-          "perVisit": 14080,
-          "perVisitNote": "週1回＝月4回で計算",
-          "visits": "週1回（3か月12回）",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "エクササイズコーチ(The Exercise Coach) 博多マルイ店",
           "path": "/gyms/exercisecoach/hakata",
           "km": 0.4,
@@ -12425,7 +12409,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -12443,6 +12427,20 @@
           "self": false,
           "tilde": false,
           "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
+        },
+        {
+          "name": "BodymakeGym Peace 博多店",
+          "path": "/gyms/peace/hakata",
+          "km": 0.86,
+          "course": "ライトプラン（週1回50分）12回（3ヶ月）",
+          "total": 201960,
+          "perVisit": 14080,
+          "perVisitNote": "週1回＝月4回で計算",
+          "visits": "週1回（3か月12回）",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
         }
       ]
     },
@@ -12566,7 +12564,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "神奈川県相模原市緑区橋本4丁目16-19",
     "station": "JR 橋本駅より徒歩5分",
     "hours": "毎日 07:00〜24:00",
@@ -12604,7 +12602,7 @@
         {
           "name": "ReViNa 橋本店",
           "path": "/gyms/revina/hashimoto",
-          "km": 0.23,
+          "km": 0.18,
           "course": "マンスリー・プラン スタンダード（60分）月4回",
           "total": 136840,
           "perVisit": 9570,
@@ -12752,7 +12750,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都新宿区筑土八幡町2-20 荒井屋ビル 2階",
     "station": "飯田橋駅C1出口 徒歩3分／牛込神楽坂駅A3出口 徒歩6分／神楽坂駅1A出口 徒歩8分",
     "hours": "毎日 10:00〜22:00",
@@ -12803,29 +12801,29 @@
           "taxNote": "入会金は税表記なし"
         },
         {
-          "name": "パーソナルジムMyno 神楽坂店",
-          "path": "/gyms/myno/kagurazaka",
-          "km": 0.31,
-          "course": "週1回",
-          "total": 80740,
-          "perVisit": 4895,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "QUALITAS 神楽坂店",
           "path": "/gyms/qualitas/kagurazaka",
-          "km": 0.77,
+          "km": 0.38,
           "course": "月額プラン 90分 / 月4回",
           "total": 181500,
           "perVisit": 13750,
           "perVisitNote": "",
           "visits": "月4回",
           "minutes": "90分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "パーソナルジムMyno 神楽坂店",
+          "path": "/gyms/myno/kagurazaka",
+          "km": 0.49,
+          "course": "週1回",
+          "total": 80740,
+          "perVisit": 4895,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
@@ -12981,7 +12979,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都板橋区板橋1-13-8 協立コーポレーション 第3ビル 301",
     "station": "JR埼京線 板橋駅徒歩1分／都営三田線 新板橋駅徒歩4分／東武東上線 下板橋駅徒歩6分",
     "hours": "毎日 10:00〜22:00",
@@ -13017,23 +13015,9 @@
           "tilde": false
         },
         {
-          "name": "かたぎり塾 板橋店",
-          "path": "/gyms/katagiri/itabashi",
-          "km": 0.86,
-          "course": "月4プラン",
-          "total": 154000,
-          "perVisit": 8250,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "THE PERSONAL GYM 板橋店",
           "path": "/gyms/tpg/itabashi",
-          "km": 1.2,
+          "km": 0.18,
           "course": "月額コース 月額4回",
           "total": 99000,
           "perVisit": 8250,
@@ -13046,12 +13030,40 @@
           "note": "入会金は現在無料（公式）"
         },
         {
-          "name": "CHART 中板橋店",
-          "path": "/gyms/chart/nakaitabashi",
-          "km": 1.26,
-          "course": "整体×トレーニング 月4回",
-          "total": 143000,
+          "name": "かたぎり塾 板橋店",
+          "path": "/gyms/katagiri/itabashi",
+          "km": 0.2,
+          "course": "月4プラン",
+          "total": 154000,
           "perVisit": 8250,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "60分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "ライザップ 池袋西口店",
+          "path": "/gyms/rizap/ikebukurowest",
+          "km": 1.69,
+          "course": "BASICプラン 3ヶ月・24回",
+          "total": 546700,
+          "perVisit": 20488,
+          "perVisitNote": "",
+          "visits": "月8回相当",
+          "minutes": "50分",
+          "checkedAt": "2026-12-28",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "エクササイズコーチ(The Exercise Coach) 池袋西口店",
+          "path": "/gyms/exercisecoach/ikebukuro",
+          "km": 1.73,
+          "course": "パーソナル（コーチと1対1）スタンダード（全営業時間） 月4回",
+          "total": 72600,
+          "perVisit": 4400,
           "perVisitNote": "",
           "visits": "月4回",
           "minutes": "公式に記載なし",
@@ -13060,23 +13072,9 @@
           "tilde": false
         },
         {
-          "name": "ライザップ 池袋西口店",
-          "path": "/gyms/rizap/ikebukurowest",
-          "km": 1.98,
-          "course": "BASICプラン 3ヶ月・24回",
-          "total": 546700,
-          "perVisit": 20488,
-          "perVisitNote": "",
-          "visits": "月8回相当",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "24/7Workout 池袋店",
           "path": "/gyms/247workout/ikebukuro",
-          "km": 2.03,
+          "km": 1.79,
           "course": "固定プラン 月4回",
           "total": 100320,
           "perVisit": 8360,
@@ -13210,7 +13208,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "埼玉県春日部市中央1-16-1 MKビルV 202号室",
     "station": "東武スカイツリーライン春日部駅西口より徒歩5分／東武野田線春日部駅西口より徒歩5分",
     "hours": "毎日 8:00〜22:00",
@@ -13397,7 +13395,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都国分寺市本町2-9-14 ワイエスビル3Ｆ",
     "station": "JR中央線国分寺駅北口から徒歩2分／西武国分寺線国分寺駅北口から徒歩2分",
     "hours": "毎日 10:00〜22:00",
@@ -13583,7 +13581,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "福岡県久留米市東町３０−４ MYM45BLD 2F",
     "station": "西鉄天神大牟田線 西鉄久留米駅西口出口から徒歩5分",
     "hours": "毎日 7:00〜23:00",
@@ -13628,7 +13626,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -13768,7 +13766,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "埼玉県越谷市南越谷４丁目５−１ Ko'z Due 4F ‐ H",
     "station": "東武伊勢崎線 / 新越谷駅 徒歩3分／JR武蔵野線 / 南越谷駅 徒歩5分",
     "hours": "毎日 10:00〜22:00",
@@ -13843,7 +13841,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         }
@@ -13969,7 +13967,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "兵庫県西宮市長田町１番27号",
     "station": "阪急西宮北口駅徒歩5分",
     "hours": "毎日 10:00〜22:00",
@@ -14007,14 +14005,14 @@
         {
           "name": "ライザップ 西宮北口店",
           "path": "/gyms/rizap/ashiya",
-          "km": 0.92,
+          "km": 0.81,
           "course": "BASICプラン 3ヶ月・24回",
           "total": 546700,
           "perVisit": 20488,
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -14169,7 +14167,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "静岡県沼津市大手町５丁目９−２１ 3F",
     "station": "沼津駅 南口から徒歩3分",
     "hours": "毎日 10:00〜22:00",
@@ -14214,7 +14212,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -14355,7 +14353,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "宮城県仙台市青葉区中央３丁目３−１８ 新庄ビル 5F",
     "station": "JR仙台駅北出口2から徒歩3分／JR仙石線あおば通駅出入口2から徒歩1分",
     "hours": "毎日 10:00〜22:00",
@@ -14400,7 +14398,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -14556,7 +14554,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "神奈川県横浜市港北区新横浜２丁目4−４ ウィズ新横浜ビル 9F",
     "station": "JR新横浜駅より徒歩2分／ブルーライン新横浜駅より徒歩2分",
     "hours": "毎日 7:00〜24:00",
@@ -14743,7 +14741,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "福岡県福岡市中央区天神２丁目３−２９ 天神ハイム 501号",
     "station": "西鉄福岡(天神)駅から徒歩2分／地下鉄天神駅から徒歩5分／地下鉄天神南駅から徒歩5分",
     "hours": "毎日 10:00〜22:00",
@@ -14846,7 +14844,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         }
@@ -14972,7 +14970,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "三重県四日市市新正４丁目１−１ Antina 1F",
     "station": "近鉄名古屋線 新正駅から徒歩4分／近鉄名古屋線 四日市駅から徒歩15分／四日市あすなろう鉄道内部線 赤堀駅から徒歩8分",
     "hours": "毎日 10:00〜22:00",
@@ -15018,7 +15016,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -15068,7 +15066,7 @@
       {
         "item": "初回トライアル（体験トレーニング）",
         "price": "3,000円",
-        "note": "税込。60〜75分"
+        "note": "税込。60〜75分。公式サイト内に5,500円の記載もあるため、店舗にご確認ください"
       },
       {
         "item": "入会金",
@@ -15255,7 +15253,7 @@
         {
           "name": "GOODLIFE GYM 中野野方店",
           "path": "/gyms/goodlife/nogata",
-          "km": 2.84,
+          "km": 2.56,
           "course": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング",
           "total": 112900,
           "perVisit": 6200,
@@ -15447,29 +15445,29 @@
           "tilde": false
         },
         {
-          "name": "パーソナルジムMyno 神楽坂店",
-          "path": "/gyms/myno/kagurazaka",
-          "km": 0.22,
-          "course": "週1回",
-          "total": 80740,
-          "perVisit": 4895,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "QUALITAS 神楽坂店",
           "path": "/gyms/qualitas/kagurazaka",
-          "km": 0.68,
+          "km": 0.28,
           "course": "月額プラン 90分 / 月4回",
           "total": 181500,
           "perVisit": 13750,
           "perVisitNote": "",
           "visits": "月4回",
           "minutes": "90分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "パーソナルジムMyno 神楽坂店",
+          "path": "/gyms/myno/kagurazaka",
+          "km": 0.43,
+          "course": "週1回",
+          "total": 80740,
+          "perVisit": 4895,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
@@ -16131,7 +16129,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -16167,7 +16165,7 @@
         {
           "name": "BodymakeGym Peace 博多店",
           "path": "/gyms/peace/hakata",
-          "km": 0.52,
+          "km": 0.51,
           "course": "ライトプラン（週1回50分）12回（3ヶ月）",
           "total": 201960,
           "perVisit": 14080,
@@ -16319,18 +16317,33 @@
           "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
         },
         {
-          "name": "QUALITAS 神楽坂店",
-          "path": "/gyms/qualitas/kagurazaka",
-          "km": 0.62,
-          "course": "月額プラン 90分 / 月4回",
-          "total": 181500,
-          "perVisit": 13750,
+          "name": "パーソナルジムMyno 神楽坂店",
+          "path": "/gyms/myno/kagurazaka",
+          "km": 0.53,
+          "course": "週1回",
+          "total": 80740,
+          "perVisit": 4895,
           "perVisitNote": "",
           "visits": "月4回",
-          "minutes": "90分",
+          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
+        },
+        {
+          "name": "QUALITAS 早稲田店",
+          "path": "/gyms/qualitas/waseda",
+          "km": 0.94,
+          "course": "月４回プラン",
+          "total": 89100,
+          "perVisit": 6050,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "公式に記載なし",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false,
+          "note": "セミパーソナル"
         },
         {
           "name": "ELEMENT 神楽坂・飯田橋店",
@@ -16357,20 +16370,6 @@
           "perVisitNote": "",
           "visits": "3か月24回",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "パーソナルジムMyno 神楽坂店",
-          "path": "/gyms/myno/kagurazaka",
-          "km": 1.06,
-          "course": "週1回",
-          "total": 80740,
-          "perVisit": 4895,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
@@ -16510,7 +16509,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -16824,6 +16823,20 @@
           "tilde": false
         },
         {
+          "name": "ビヨンド 板橋店",
+          "path": "/gyms/beyond/itabashi",
+          "km": 0.2,
+          "course": "ライフプランニング24",
+          "total": 435600,
+          "perVisit": 18150,
+          "perVisitNote": "",
+          "visits": "3か月24回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
           "name": "THE PERSONAL GYM 板橋店",
           "path": "/gyms/tpg/itabashi",
           "km": 0.34,
@@ -16839,20 +16852,6 @@
           "note": "入会金は現在無料（公式）"
         },
         {
-          "name": "ビヨンド 板橋店",
-          "path": "/gyms/beyond/itabashi",
-          "km": 0.86,
-          "course": "ライフプランニング24",
-          "total": 435600,
-          "perVisit": 18150,
-          "perVisitNote": "",
-          "visits": "3か月24回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "ライザップ 池袋西口店",
           "path": "/gyms/rizap/ikebukurowest",
           "km": 1.8,
@@ -16862,7 +16861,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -16991,7 +16990,7 @@
       ],
       "notes": []
     },
-    "join_fee_url": "https://katagirijuku.jp/gyms/minowa",
+    "join_fee_url": "https://katagirijuku.jp/gyms/oji",
     "fit": {
       "good": [
         "1回60分のマンツーマンを受けたい人（全プラン1回60分・マンツーマン指導）",
@@ -17003,7 +17002,8 @@
         "1回30分など短時間で通いたい人（全プラン1回60分）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "join_fee_text": "料金プラン欄「さらに体験当日の入会で... 入会金を20,000円(税込22,000円)お値引き!!!! 通常50,000円（税込55,000円）→ 30,000円（税込33,000円） ※ 割引額は店舗ごとに異なります。」／プラン表「入会金 50,000円（税込55,000円）」",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -17017,7 +17017,7 @@
           "perVisitNote": "",
           "visits": "月4回",
           "minutes": "60分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
@@ -17051,6 +17051,20 @@
           "note": "入会金は現在無料（公式）"
         },
         {
+          "name": "ビヨンド 板橋店",
+          "path": "/gyms/beyond/itabashi",
+          "km": 2.04,
+          "course": "ライフプランニング24",
+          "total": 435600,
+          "perVisit": 18150,
+          "perVisitNote": "",
+          "visits": "3か月24回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
           "name": "ELEMENT 駒込店",
           "path": "/gyms/element/komagome",
           "km": 2.27,
@@ -17078,20 +17092,6 @@
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": true
-        },
-        {
-          "name": "ビヨンド 巣鴨店",
-          "path": "/gyms/beyond/sugamo",
-          "km": 2.47,
-          "course": "ライフプランニング24",
-          "total": 435600,
-          "perVisit": 18150,
-          "perVisitNote": "",
-          "visits": "3か月24回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
         }
       ]
     }
@@ -17743,7 +17743,12 @@
         "3か月24回の総額を抑えたい人（入会金込み546,700円。比較表のビヨンド 西宮店は435,600円）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "store_url": "https://www.rizap.jp/studios/studio095",
+    "address_official": "兵庫県西宮市芦原町9-33 西宮北口プライマリーワン ガーデンテラス1F",
+    "address_ours": "兵庫県西宮市芦原町9-33 西宮北口プライマリーワン ガーデンテラス1F",
+    "match": true,
+    "note": "公式ページの店名「西宮北口店(西宮市)」・〒662-0842。一字ずつ一致（全角/半角・空白含む）。パス名は ashiya だが店は西宮北口店（selfC の name も「RIZAP 西宮北口店」で一致）",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -17757,14 +17762,14 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
         {
           "name": "24/7Workout 西宮店",
           "path": "/gyms/247workout/ashiya",
-          "km": 0.48,
+          "km": 0.59,
           "course": "固定プラン 月4回",
           "total": 100320,
           "perVisit": 8360,
@@ -17779,7 +17784,7 @@
         {
           "name": "ビヨンド 西宮店",
           "path": "/gyms/beyond/nishinomiya",
-          "km": 0.92,
+          "km": 0.81,
           "course": "ライフプランニング24",
           "total": 435600,
           "perVisit": 18150,
@@ -17793,7 +17798,7 @@
         {
           "name": "ReXeR 西宮店",
           "path": "/gyms/rexer/nishimiya",
-          "km": 0.93,
+          "km": 0.97,
           "course": "月額コース",
           "total": 128700,
           "perVisit": 7975,
@@ -17972,7 +17977,12 @@
         "3か月24回の総額を抑えたい人（入会金込み546,700円。比較表のビヨンド 江坂店は435,600円）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "store_url": "https://www.rizap.jp/studios/studio068",
+    "address_official": "大阪府吹田市広芝町11-41-1 パーカ江坂ビル2F",
+    "address_ours": "大阪府吹田市広芝町11-41-1 パーカ江坂ビル2F",
+    "match": true,
+    "note": "公式ページの店名「江坂店(吹田市)」・〒564-0052。一字ずつ一致（全角/半角・空白含む）",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -17986,7 +17996,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
@@ -18200,7 +18210,12 @@
         "3か月24回の総額を抑えたい人（入会金込み546,700円。比較表のビヨンド 博多店は435,600円）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "store_url": "https://www.rizap.jp/studios/studio037",
+    "address_official": "福岡県福岡市博多区博多駅南1-8-34 FRビル(受付4F)",
+    "address_ours": "福岡県福岡市博多区博多駅南1-8-34 FRビル(受付4F)",
+    "match": true,
+    "note": "公式ページの店名「博多店(福岡市)」・〒812-0016。一字ずつ一致（全角/半角・空白含む）",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -18214,7 +18229,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
@@ -18232,6 +18247,20 @@
           "self": false,
           "tilde": false,
           "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
+        },
+        {
+          "name": "BodymakeGym Peace 博多店",
+          "path": "/gyms/peace/hakata",
+          "km": 0.16,
+          "course": "ライトプラン（週1回50分）12回（3ヶ月）",
+          "total": 201960,
+          "perVisit": 14080,
+          "perVisitNote": "週1回＝月4回で計算",
+          "visits": "週1回（3か月12回）",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
         },
         {
           "name": "エクササイズコーチ(The Exercise Coach) 博多マルイ店",
@@ -18256,20 +18285,6 @@
           "perVisit": 18150,
           "perVisitNote": "",
           "visits": "3か月24回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "BodymakeGym Peace 博多店",
-          "path": "/gyms/peace/hakata",
-          "km": 0.88,
-          "course": "ライトプラン（週1回50分）12回（3ヶ月）",
-          "total": 201960,
-          "perVisit": 14080,
-          "perVisitNote": "週1回＝月4回で計算",
-          "visits": "週1回（3か月12回）",
           "minutes": "50分",
           "checkedAt": "2026-12-25",
           "self": false,
@@ -18443,7 +18458,12 @@
         "3か月24回の総額を抑えたい人（入会金込み546,700円。比較表のビヨンド 久留米店は435,600円）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "store_url": "https://www.rizap.jp/studios/studio080",
+    "address_official": "福岡県久留米市六ツ門町10-16 トリアンビル1F/2F",
+    "address_ours": "福岡県久留米市六ツ門町10-16 トリアンビル1F/2F",
+    "match": true,
+    "note": "公式ページの店名「久留米店(久留米市)」・〒830-0031。一字ずつ一致（全角/半角・空白含む）",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -18457,7 +18477,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
@@ -18657,7 +18677,12 @@
         "3か月24回の総額を抑えたい人（入会金込み546,700円。比較表のAlesco 四日市店は287,600円・ビヨンド 四日市店は435,600円）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "store_url": "https://www.rizap.jp/studios/studio078",
+    "address_official": "三重県四日市市鵜の森1-3-20 萩ビル 9F",
+    "address_ours": "三重県四日市市鵜の森1-3-20 萩ビル 9F",
+    "match": true,
+    "note": "公式ページの店名「四日市店(四日市市)」・〒510-0074。一字ずつ一致（全角/半角・空白含む）",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -18671,7 +18696,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
@@ -18872,7 +18897,12 @@
         "3か月24回の総額を抑えたい人（入会金込み546,700円。比較表のビヨンド 南越谷店は435,600円）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "store_url": "https://www.rizap.jp/studios/studio108",
+    "address_official": "埼玉県越谷市南越谷1-17-7 アクロスキューブ南越谷 4/5F",
+    "address_ours": "埼玉県越谷市南越谷1-17-7 アクロスキューブ南越谷 4/5F",
+    "match": true,
+    "note": "公式ページの店名「南越谷店(越谷市)」・〒343-0845。一字ずつ一致（全角/半角・空白含む）",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -18886,7 +18916,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
@@ -19102,7 +19132,12 @@
         "3か月24回の総額を抑えたい人（入会金込み546,700円。比較表のビヨンド 仙台店は435,600円）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "store_url": "https://www.rizap.jp/studios/studio010",
+    "address_official": "宮城県仙台市青葉区中央3-6-8 JTB仙台ビル4F・5F",
+    "address_ours": "宮城県仙台市青葉区中央3-6-8 JTB仙台ビル4F・5F",
+    "match": true,
+    "note": "公式ページの店名「仙台店(仙台市)」・〒980-0021。一字ずつ一致（全角/半角・空白含む）",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -19116,7 +19151,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
@@ -19332,7 +19367,12 @@
         "3か月24回の総額を抑えたい人（入会金込み546,700円。比較表のビヨンド 沼津店は435,600円）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "store_url": "https://www.rizap.jp/studios/studio084",
+    "address_official": "静岡県沼津市添地町183 フロンティア沼津ビル 6F",
+    "address_ours": "静岡県沼津市添地町183 フロンティア沼津ビル 6F",
+    "match": true,
+    "note": "公式ページの店名「沼津店(沼津市)」・〒410-0803。一字ずつ一致（全角/半角・空白含む）",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -19346,7 +19386,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
@@ -19547,7 +19587,12 @@
         "週1回程度で通いたい人（BASICプランは2ヶ月16回からで月8回ペース）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "store_url": "https://www.rizap.jp/studios/studio105",
+    "address_official": "神奈川県小田原市栄町3-10-36 アルフレスコ401",
+    "address_ours": "神奈川県小田原市栄町3-10-36 アルフレスコ401",
+    "match": true,
+    "note": "公式ページの店名「小田原店(小田原市)」・〒250-0011。一字ずつ一致（全角/半角・空白含む）",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -19561,7 +19606,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
@@ -19763,7 +19808,12 @@
         "3か月24回の総額を抑えたい人（入会金込み546,700円。比較表のSWITCH BODY 岡山駅前店は255,552円・ビヨンド 岡山店は435,600円）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "store_url": "https://www.rizap.jp/studios/studio027",
+    "address_official": "岡山県岡山市北区表町1-3-50 岡山県薬業会館ビル1F",
+    "address_ours": "岡山県岡山市北区表町1-3-50 岡山県薬業会館ビル1F",
+    "match": true,
+    "note": "公式ページの店名「岡山店(岡山市)」・〒700-0822。一字ずつ一致（全角/半角・空白含む）",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -19777,7 +19827,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
@@ -19813,7 +19863,7 @@
         {
           "name": "SWITCH BODY 岡山駅前店",
           "path": "/gyms/switchibody/okayama",
-          "km": 0.71,
+          "km": 0.66,
           "course": "シェイプアップコース 24回・3ヶ月間",
           "total": 255552,
           "perVisit": 10648,
@@ -19949,7 +19999,8 @@
           "baseLabel": "月額 33,000円 × 3か月",
           "total": 99000,
           "perVisit": 8250,
-          "perVisitNote": ""
+          "perVisitNote": "",
+          "joinFeeLabel": "入会金（現在無料）"
         }
       ],
       "others": [
@@ -20180,7 +20231,8 @@
           "baseLabel": "月額 33,000円 × 3か月",
           "total": 99000,
           "perVisit": 8250,
-          "perVisitNote": ""
+          "perVisitNote": "",
+          "joinFeeLabel": "入会金（現在無料）"
         }
       ],
       "others": [
@@ -20243,6 +20295,20 @@
           "note": "入会金は現在無料（公式）"
         },
         {
+          "name": "ビヨンド 板橋店",
+          "path": "/gyms/beyond/itabashi",
+          "km": 0.18,
+          "course": "ライフプランニング24",
+          "total": 435600,
+          "perVisit": 18150,
+          "perVisitNote": "",
+          "visits": "3か月24回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
           "name": "かたぎり塾 板橋店",
           "path": "/gyms/katagiri/itabashi",
           "km": 0.34,
@@ -20257,20 +20323,6 @@
           "tilde": false
         },
         {
-          "name": "ビヨンド 板橋店",
-          "path": "/gyms/beyond/itabashi",
-          "km": 1.2,
-          "course": "ライフプランニング24",
-          "total": 435600,
-          "perVisit": 18150,
-          "perVisitNote": "",
-          "visits": "3か月24回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "ライザップ 池袋西口店",
           "path": "/gyms/rizap/ikebukurowest",
           "km": 1.77,
@@ -20280,7 +20332,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -20519,7 +20571,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -20793,7 +20845,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -21019,7 +21071,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -21219,7 +21271,12 @@
         "3か月24回の総額を抑えたい人（入会金込み546,700円。比較表のビヨンド 池袋店は435,600円）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "store_url": "https://www.rizap.jp/studios/studio005",
+    "address_official": "東京都豊島区池袋2-40-13 デュープレックスビズ 3F",
+    "address_ours": "東京都豊島区池袋2-40-13 デュープレックスビズ 3F",
+    "match": true,
+    "note": "公式ページの店名「池袋西口店(豊島区)」・〒171-0014。一字ずつ一致（全角/半角・空白含む）",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -21233,7 +21290,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
@@ -21656,7 +21713,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都中野区新井１丁目９−４ 3F",
     "station": "JR中野駅 徒歩5分／東京メトロ東西線中野駅徒歩5分",
     "hours": "毎日 10:00〜22:30",
@@ -22079,7 +22136,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "岡山県岡山市北区中山下２丁目１−２２",
     "station": "ＪＲ岡山駅より徒歩15分／岡山電軌清輝橋線郵便局前駅より徒歩2分／岡山電軌東山線県庁通り駅より徒歩5分",
     "hours": "毎日 10:00〜22:00",
@@ -22140,14 +22197,14 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
         {
           "name": "SWITCH BODY 岡山駅前店",
           "path": "/gyms/switchibody/okayama",
-          "km": 0.69,
+          "km": 0.64,
           "course": "シェイプアップコース 24回・3ヶ月間",
           "total": 255552,
           "perVisit": 10648,
@@ -22292,7 +22349,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都豊島区巣鴨１丁目１４−３ 藤ビル B１F",
     "station": "JR山手線巣鴨駅 南口より徒歩1分／都営地下鉄三田線巣鴨駅より徒歩2分",
     "hours": "毎日 09:00〜22:00",
@@ -22817,7 +22874,7 @@
           "tilde": false
         },
         {
-          "name": "DEED 池袋・目白店",
+          "name": "DEED 目白・雑司が谷店",
           "path": "/gyms/deed/ikebukuro",
           "km": 1.15,
           "course": "定額プラン 4回コース",
@@ -22855,7 +22912,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         }
@@ -22981,7 +23038,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都豊島区東池袋4-8-8 東池袋パークビル 1F",
     "station": "JR山手線 池袋駅東口徒歩7分／有楽町線 東池袋駅 7番出口より徒歩1分",
     "hours": "毎日 10:00〜22:00",
@@ -23060,7 +23117,7 @@
           "tilde": false
         },
         {
-          "name": "DEED 池袋・目白店",
+          "name": "DEED 目白・雑司が谷店",
           "path": "/gyms/deed/ikebukuro",
           "km": 1.06,
           "course": "定額プラン 4回コース",
@@ -23084,7 +23141,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         }
@@ -23210,7 +23267,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都新宿区高田馬場２丁目８−２ コレタス高田馬場 5F",
     "station": "東京メトロ東西線「高田馬場駅」6番出口から徒歩3分／JR山手線「高田馬場駅」早稲田口から徒歩5分／西武新宿線「高田馬場駅」早稲田口から徒歩5分／東京メトロ副都心線「西早稲田駅」1番出口から徒歩5分",
     "hours": "毎日 10:00〜22:00",
@@ -23275,7 +23332,7 @@
           "tilde": false
         },
         {
-          "name": "DEED 池袋・目白店",
+          "name": "DEED 目白・雑司が谷店",
           "path": "/gyms/deed/ikebukuro",
           "km": 0.89,
           "course": "定額プラン 4回コース",
@@ -23350,7 +23407,7 @@
       {
         "item": "初回トライアル（体験トレーニング）",
         "price": "3,000円",
-        "note": "税込。60〜75分"
+        "note": "税込。60〜75分。公式サイト内に5,500円の記載もあるため、店舗にご確認ください"
       },
       {
         "item": "入会金",
@@ -23491,7 +23548,7 @@
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
         {
-          "name": "DEED 池袋・目白店",
+          "name": "DEED 目白・雑司が谷店",
           "path": "/gyms/deed/ikebukuro",
           "km": null,
           "course": "定額プラン 4回コース",
@@ -23787,7 +23844,7 @@
           "tilde": false
         },
         {
-          "name": "DEED 池袋・目白店",
+          "name": "DEED 目白・雑司が谷店",
           "path": "/gyms/deed/ikebukuro",
           "km": 1.12,
           "course": "定額プラン 4回コース",
@@ -23923,7 +23980,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都豊島区東池袋4-3-3 東池袋ビル 6F",
     "station": "JR山手線 池袋駅東口徒歩10分／有楽町線 東池袋駅 4番・7番出口より徒歩1分",
     "hours": "毎日 10:00〜22:00",
@@ -23974,7 +24031,7 @@
           "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
         },
         {
-          "name": "DEED 池袋・目白店",
+          "name": "DEED 目白・雑司が谷店",
           "path": "/gyms/deed/ikebukuro",
           "km": 0.95,
           "course": "定額プラン 4回コース",
@@ -24026,19 +24083,11 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         }
       ]
-    },
-    "capture": {
-      "src": "/images/store-captures/beyond-ikebukuroanex.webp",
-      "width": 2560,
-      "height": 1600,
-      "siteLabel": "BEYOND（ビヨンド）",
-      "pageUrl": "https://beyond-gym.com/gym/gym-ikebukuro-annex/",
-      "takenAt": "2026年12月28日"
     }
   },
   "/gyms/deed/wakamatsukawada": {
@@ -24061,7 +24110,7 @@
       {
         "item": "初回トライアル（体験トレーニング）",
         "price": "3,000円",
-        "note": "税込。60〜75分"
+        "note": "税込。60〜75分。公式サイト内に5,500円の記載もあるため、店舗にご確認ください"
       },
       {
         "item": "入会金",
@@ -24614,23 +24663,9 @@
           "tilde": false
         },
         {
-          "name": "パーソナルジムMyno 神楽坂店",
-          "path": "/gyms/myno/kagurazaka",
-          "km": 0.75,
-          "course": "週1回",
-          "total": 80740,
-          "perVisit": 4895,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "QUALITAS 神楽坂店",
           "path": "/gyms/qualitas/kagurazaka",
-          "km": 0.83,
+          "km": 0.68,
           "course": "月額プラン 90分 / 月4回",
           "total": 181500,
           "perVisit": 13750,
@@ -24669,6 +24704,20 @@
           "self": false,
           "tilde": false,
           "taxNote": "入会金は税表記なし"
+        },
+        {
+          "name": "パーソナルジムMyno 神楽坂店",
+          "path": "/gyms/myno/kagurazaka",
+          "km": 1.01,
+          "course": "週1回",
+          "total": 80740,
+          "perVisit": 4895,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "60分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
         },
         {
           "name": "24/7Workout 牛込神楽坂店",
@@ -24807,7 +24856,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都千代田区六番町３−１ 協和ビル 3F/4F",
     "station": "有楽町線  麹町駅6番出口から徒歩1分／中央・総武線  四ツ谷駅麹町出口から徒歩6分／中央・総武線  市ヶ谷駅より徒歩4分／丸の内線 四ツ谷駅麹町出口から徒歩6分／半蔵門線  半蔵門駅より徒歩8分",
     "hours": "毎日 10:00〜22:00",
@@ -24886,20 +24935,6 @@
           "tilde": false
         },
         {
-          "name": "パーソナルジムMyno 神楽坂店",
-          "path": "/gyms/myno/kagurazaka",
-          "km": 1.6,
-          "course": "週1回",
-          "total": 80740,
-          "perVisit": 4895,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
           "name": "B-BODY ビーボディ",
           "path": "/gyms/bbody/shinjuku",
           "km": 1.74,
@@ -24913,6 +24948,21 @@
           "self": false,
           "tilde": false,
           "taxNote": "入会金は税表記なし"
+        },
+        {
+          "name": "24/7Workout 牛込神楽坂店",
+          "path": "/gyms/247workout/ushigomek",
+          "km": 1.78,
+          "course": "固定プラン 月4回",
+          "total": 100320,
+          "perVisit": 8360,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false,
+          "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
         }
       ]
     },
@@ -25087,10 +25137,15 @@
       "bad": [
         "入会金をかけずに始めたい人（入会金55,000円）",
         "クレジットカードでコース料金を払いたい人（クレジットカードは物販・トレーニングオプションのみ）",
-        "3か月24回の総額を抑えたい人（入会金込み546,700円。比較表のビヨンド 木更津店は435,600円）"
+        "3か月24回の総額を抑えたい人（入会金込み546,700円。比較表のビヨンド 千葉駅前店は435,600円）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "store_url": "https://www.rizap.jp/studios/studio016",
+    "address_official": "千葉県千葉市中央区中央3-5-1 千葉中央トーセイビル 3F・4F",
+    "address_ours": "千葉県千葉市中央区中央3-5-1 千葉中央トーセイビル 3F・4F",
+    "match": true,
+    "note": "公式ページの店名「千葉店(千葉市)」・〒260-0013。一字ずつ一致（全角/半角・空白含む）",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -25104,7 +25159,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
@@ -25139,9 +25194,9 @@
           "taxNote": "入会金は税表記なし"
         },
         {
-          "name": "ビヨンド 木更津店",
-          "path": "/gyms/beyond/kisarazu",
-          "km": 0.51,
+          "name": "ビヨンド 千葉駅前店",
+          "path": "/gyms/beyond/chibaekimae",
+          "km": 0.77,
           "course": "ライフプランニング24",
           "total": 435600,
           "perVisit": 18150,
@@ -25167,221 +25222,6 @@
           "tilde": false
         }
       ]
-    }
-  },
-  "/gyms/beyond/kisarazu": {
-    "sourceLabel": "BEYOND公式サイト「木更津店」のページ",
-    "glance": {
-      "cheapest": {
-        "label": "回数券 STANDARD 10",
-        "price": 102300,
-        "unit": "10回（税込）",
-        "condition": "1回50分・10回"
-      },
-      "startCost": {
-        "price": 0,
-        "breakdown": "体験トレーニング0円＋入会金0円",
-        "condition": "体験は初回のみ"
-      },
-      "access": "木更津駅から徒歩5分"
-    },
-    "startup": [
-      {
-        "item": "カウンセリング＋体験トレーニング",
-        "price": "0円",
-        "note": "初回のみ。体験トレーニング50分"
-      },
-      {
-        "item": "入会金",
-        "price": "0円",
-        "note": "全コース入会金無料"
-      }
-    ],
-    "courses": [
-      {
-        "name": "回数券 STANDARD 10",
-        "visits": "10回",
-        "minutes": "50分",
-        "price": 102300,
-        "unit": "総額（税込）"
-      },
-      {
-        "name": "回数券 ACHIEVE 20",
-        "visits": "20回",
-        "minutes": "50分",
-        "price": 187000,
-        "unit": "総額（税込）"
-      },
-      {
-        "name": "回数券 BEYOND 30",
-        "visits": "30回",
-        "minutes": "50分",
-        "price": 264000,
-        "unit": "総額（税込）"
-      },
-      {
-        "name": "ライフプランニング16",
-        "visits": "2か月16回",
-        "minutes": "50分",
-        "price": 290400,
-        "unit": "総額（税込）"
-      },
-      {
-        "name": "ライフプランニング24",
-        "visits": "3か月24回",
-        "minutes": "50分",
-        "price": 435600,
-        "unit": "総額（税込）"
-      }
-    ],
-    "courseNotes": [
-      "金額は総額・税込",
-      "ライフプランニングはパーソナル食事管理つき（16は2か月、24は3か月）",
-      "マンスリー2・4・8（月額）は回数券・ライフプランニング終了後の継続コース"
-    ],
-    "total3": {
-      "rows": [
-        {
-          "course": "ライフプランニング24",
-          "visits": "3か月24回",
-          "minutes": "50分",
-          "tax": "税込",
-          "joinFee": 0,
-          "extra": [],
-          "base": 435600,
-          "baseLabel": "コース料金 435,600円（3か月・24回）",
-          "total": 435600,
-          "perVisit": 18150,
-          "perVisitNote": "月8回相当"
-        }
-      ],
-      "others": [
-        {
-          "course": "回数券 STANDARD 10",
-          "total": 102300,
-          "note": "10回・1回あたり10,230円"
-        },
-        {
-          "course": "回数券 ACHIEVE 20",
-          "total": 187000,
-          "note": "20回・1回あたり9,350円"
-        },
-        {
-          "course": "回数券 BEYOND 30",
-          "total": 264000,
-          "note": "30回・1回あたり8,800円"
-        }
-      ],
-      "conditional": [],
-      "notes": [
-        "月4回のコースがないため、ライフプランニング24（3か月24回）で計算",
-        "入会金は全コース0円",
-        "マンスリー（月額）は継続コースのため計算に含めない"
-      ]
-    },
-    "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
-    "address": "千葉県木更津市大和２丁目１２−１３ 富士サニーフローラ 4階402号室",
-    "station": "JR内房線　木更津駅東口より徒歩5分",
-    "hours": "毎日 10:00〜22:00",
-    "closed": "年中無休",
-    "openingHoursLd": "Mo-Su 10:00-22:00",
-    "fit": {
-      "good": [
-        "駅の近くで通いたい人（木更津駅東口徒歩5分）",
-        "入会金をかけずに始めたい人（全コース入会金0円・初回の体験トレーニング50分0円）",
-        "3か月24回の総額を抑えたい人（3か月24回で435,600円。比較表のライザップ 千葉店は入会金込み546,700円）"
-      ],
-      "bad": [
-        "月額で始めたい人（月額のマンスリーは回数券・ライフプランニング終了後の継続コース）",
-        "1回60分以上受けたい人（全コース1回50分）"
-      ]
-    },
-    "checkedAt": "2026-12-25",
-    "compare": {
-      "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
-      "rows": [
-        {
-          "name": "ビヨンド 木更津店",
-          "path": "/gyms/beyond/kisarazu",
-          "km": null,
-          "course": "ライフプランニング24",
-          "total": 435600,
-          "perVisit": 18150,
-          "perVisitNote": "",
-          "visits": "3か月24回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": true,
-          "tilde": false
-        },
-        {
-          "name": "ライザップ 千葉店",
-          "path": "/gyms/rizap/chibashi",
-          "km": 0.51,
-          "course": "BASICプラン 3ヶ月・24回",
-          "total": 546700,
-          "perVisit": 20488,
-          "perVisitNote": "",
-          "visits": "月8回相当",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "24/7Workout 千葉店",
-          "path": "/gyms/247workout/chibashi",
-          "km": 0.71,
-          "course": "固定プラン 月4回",
-          "total": 100320,
-          "perVisit": 8360,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false,
-          "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
-        },
-        {
-          "name": "QUICK PERSONAL 千葉駅前店",
-          "path": "/gyms/quickpersonal/chiba",
-          "km": 0.81,
-          "course": "サブスク 60分 月4回",
-          "total": 133320,
-          "perVisit": 8360,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false,
-          "taxNote": "入会金は税表記なし"
-        },
-        {
-          "name": "ReViNa 蘇我店",
-          "path": "/gyms/revina/soga",
-          "km": 2.64,
-          "course": "マンスリー・プラン スタンダード（60分）月4回",
-          "total": 136840,
-          "perVisit": 9570,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        }
-      ]
-    },
-    "capture": {
-      "src": "/images/store-captures/beyond-kisarazu.webp",
-      "width": 2560,
-      "height": 1600,
-      "siteLabel": "BEYOND（ビヨンド）",
-      "pageUrl": "https://beyond-gym.com/gym/gym-kisarazu/",
-      "takenAt": "2026年12月28日"
     }
   },
   "/gyms/tpg/akiba": {
@@ -25506,7 +25346,8 @@
           "baseLabel": "月額 33,000円 × 3か月",
           "total": 99000,
           "perVisit": 8250,
-          "perVisitNote": ""
+          "perVisitNote": "",
+          "joinFeeLabel": "入会金（現在無料）"
         }
       ],
       "others": [
@@ -25766,7 +25607,8 @@
           "baseLabel": "月額 33,000円 × 3か月",
           "total": 99000,
           "perVisit": 8250,
-          "perVisitNote": ""
+          "perVisitNote": "",
+          "joinFeeLabel": "入会金（現在無料）"
         }
       ],
       "others": [
@@ -26247,7 +26089,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都千代田区外神田４丁目４−３ 小木曽ビル 7階",
     "station": "東京メトロ銀座線 末広町駅より徒歩1分／JR山手線 秋葉原駅 電気街口より徒歩5分／JR総武線 秋葉原駅 電気街口より徒歩5分",
     "hours": "毎日 10:00〜23:00",
@@ -26336,7 +26178,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -26555,7 +26397,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -26794,7 +26636,12 @@
         "3か月24回の総額を抑えたい人（入会金込み546,700円。比較表のビヨンド 秋葉原店は435,600円）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "store_url": "https://www.rizap.jp/studios/studio104",
+    "address_official": "東京都台東区上野2-12-20 NDKロータスビル B1F",
+    "address_ours": "東京都台東区上野2-12-20 NDKロータスビル B1F",
+    "match": true,
+    "note": "公式ページの店名「上野店(台東区)」・〒110-0005。一字ずつ一致（全角/半角・空白含む）。前回記録なしのため追加確認：ページ内の住所表記3か所（店舗情報欄・構造化データ・道順案内「NDKロータスビルの地下1階」）がすべて同じ。selfC の最寄り駅（上野駅 不忍口・京成上野駅 正面口 ほか）とも同じ店。閉店・移転の表記なし。ストアURLは /studios/studio104（店名「上野店(台東区)」）",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -26808,7 +26655,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
@@ -27000,7 +26847,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都文京区本郷4丁目25-8 レッチフィールド本郷4丁目8階",
     "station": "都営三田線/都営大江戸線 春日駅 A6出口から徒歩1分／南北線/丸の内線 後楽園駅 8番出口から徒歩4分",
     "hours": "毎日 10:00〜22:00",
@@ -27051,15 +26898,15 @@
           "taxNote": "入会金は税表記なし"
         },
         {
-          "name": "パーソナルジムMyno 神楽坂店",
-          "path": "/gyms/myno/kagurazaka",
-          "km": 1.57,
-          "course": "週1回",
-          "total": 80740,
-          "perVisit": 4895,
+          "name": "QUALITAS 神楽坂店",
+          "path": "/gyms/qualitas/kagurazaka",
+          "km": 1.66,
+          "course": "月額プラン 90分 / 月4回",
+          "total": 181500,
+          "perVisit": 13750,
           "perVisitNote": "",
           "visits": "月4回",
-          "minutes": "60分",
+          "minutes": "90分",
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
@@ -27089,17 +26936,17 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
         {
-          "name": "かたぎり塾 江戸川橋店",
-          "path": "/gyms/katagiri/edogawabashi",
-          "km": 2.09,
-          "course": "月4プラン",
-          "total": 154000,
-          "perVisit": 8250,
+          "name": "パーソナルジムMyno 神楽坂店",
+          "path": "/gyms/myno/kagurazaka",
+          "km": 1.78,
+          "course": "週1回",
+          "total": 80740,
+          "perVisit": 4895,
           "perVisitNote": "",
           "visits": "月4回",
           "minutes": "60分",
@@ -27283,7 +27130,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -27452,7 +27299,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都中野区中野５丁目６５−３ ホワイトハウスビル 4F",
     "station": "JR中野駅北口徒歩1分／東京メトロ東西線中野駅北口徒歩1分",
     "hours": "毎日 10:00〜22:30",
@@ -27490,7 +27337,7 @@
         {
           "name": "ELEMENT 中野店",
           "path": "/gyms/element/nakano",
-          "km": 0.51,
+          "km": 0.53,
           "course": "月8回プラン",
           "total": 126600,
           "perVisit": 3900,
@@ -27505,7 +27352,7 @@
         {
           "name": "GOODLIFE GYM 中野店",
           "path": "/gyms/goodlife/nakano",
-          "km": 0.64,
+          "km": 0.66,
           "course": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング",
           "total": 112900,
           "perVisit": 6200,
@@ -27520,7 +27367,7 @@
         {
           "name": "かたぎり塾 東高円寺店",
           "path": "/gyms/katagiri/higashikoenji",
-          "km": 1.22,
+          "km": 1.2,
           "course": "月4プラン",
           "total": 154000,
           "perVisit": 8250,
@@ -27534,7 +27381,7 @@
         {
           "name": "CHART 西落合店",
           "path": "/gyms/chart/nishiochiai",
-          "km": 1.91,
+          "km": 1.93,
           "course": "整体×トレーニング 月4回",
           "total": 156200,
           "perVisit": 9350,
@@ -27548,7 +27395,7 @@
         {
           "name": "DEED 西新宿店",
           "path": "/gyms/deed/nishishinjyuku",
-          "km": 2.85,
+          "km": 2.84,
           "course": "定額プラン 4回コース",
           "total": 102000,
           "perVisit": 8500,
@@ -27697,7 +27544,7 @@
         {
           "name": "ビヨンド 中野店",
           "path": "/gyms/beyond/nakano",
-          "km": 1.22,
+          "km": 1.2,
           "course": "ライフプランニング24",
           "total": 435600,
           "perVisit": 18150,
@@ -27724,9 +27571,9 @@
           "taxNote": "入会金は税表記なし"
         },
         {
-          "name": "GOODLIFE GYM 中野野方店",
-          "path": "/gyms/goodlife/nogata",
-          "km": 1.69,
+          "name": "GOODLIFE GYM 中野店",
+          "path": "/gyms/goodlife/nakano",
+          "km": 1.86,
           "course": "週1回コース（月4～5回分） マンツーマンパーソナルトレーニング",
           "total": 112900,
           "perVisit": 6200,
@@ -27940,7 +27787,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -28155,7 +28002,12 @@
         "3か月24回の総額を抑えたい人（入会金込み546,700円。比較表のビヨンド 天王寺店は435,600円）"
       ]
     },
-    "checkedAt": "2026-12-25",
+    "store_url": "https://www.rizap.jp/studios/studio039",
+    "address_official": "大阪府大阪市阿倍野区阿倍野筋1-3-21 岸本ビル9F",
+    "address_ours": "大阪府大阪市阿倍野区阿倍野筋1-3-21 岸本ビル9F",
+    "match": true,
+    "note": "公式ページの店名「天王寺店(大阪市)」・〒545-0052。一字ずつ一致（全角/半角・空白含む）",
+    "checkedAt": "2026-12-28",
     "compare": {
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
@@ -28169,7 +28021,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": true,
           "tilde": false
         },
@@ -28451,7 +28303,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -28620,7 +28472,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "大阪府大阪市阿倍野区旭町１丁目１−１５ 2階",
     "station": "阪堺電気軌道上町線 / 天王寺駅前駅 徒歩5分／JR大阪環状線 / 天王寺駅 徒歩5分／Osaka Metro御堂筋線 / 天王寺駅 徒歩5分",
     "hours": "毎日 10:00〜22:00",
@@ -28680,7 +28532,7 @@
           "perVisitNote": "",
           "visits": "月8回相当",
           "minutes": "50分",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2026-12-28",
           "self": false,
           "tilde": false
         },
@@ -29471,7 +29323,7 @@
       ]
     },
     "rental": "ウェア・タオルは無料レンタルあり。シューズは公式サイト内で記載が食い違うため店舗に要確認",
-    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。月額制コースは分割払い不可",
+    "payment": "クレジットカード（VISA・Mastercard・JCB・American Express・Diners Club）。カード分割払い（一括〜26回・当社指定の信販会社）に対応。カード払いは1か月以内に回数を終えるコースに限る。3か月コースの支払い方法は店舗にご確認ください。月額制コースは分割払い不可",
     "address": "東京都中央区日本橋人形町3-11-7THE CORNER日本橋人形町(旧山西ビル)地下1階",
     "station": "日比谷線人形町駅A4出口から徒歩2分／都営浅草線人形町駅A4出口から徒歩2分",
     "hours": "毎日 10:00〜22:00",
@@ -29985,6 +29837,20 @@
           "tilde": false
         },
         {
+          "name": "かたぎり塾 茅場町店",
+          "path": "/gyms/katagiri/kayabacho",
+          "km": 1.07,
+          "course": "月4プラン",
+          "total": 154000,
+          "perVisit": 8250,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "60分",
+          "checkedAt": "2026-12-28",
+          "self": false,
+          "tilde": false
+        },
+        {
           "name": "GOODLIFE GYM 東日本橋店",
           "path": "/gyms/goodlife/higashinihonbashi",
           "km": 1.22,
@@ -30009,20 +29875,6 @@
           "perVisitNote": "",
           "visits": "3ヶ月24回",
           "minutes": "公式内で食い違い（コース表50分／注記60分）",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "かたぎり塾 浅草橋店",
-          "path": "/gyms/katagiri/asakusabashi",
-          "km": 1.57,
-          "course": "月4プラン",
-          "total": 154000,
-          "perVisit": 8250,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false

@@ -16,7 +16,7 @@ export type StoreV2 = {
   startup: { item: string; price: string; note: string }[];
   courses: { name: string; visits: string; hours: string; minutes: string; price: number; unit?: string }[];
   total3?: {
-    rows: { course: string; visits: string; minutes: string; tax: string; joinFee: number; extra: { item: string; price: number }[]; base: number; baseLabel: string; total: number; perVisit: number | null; perVisitNote: string; feeTaxUnstated?: boolean }[];
+    rows: { course: string; visits: string; minutes: string; tax: string; joinFee: number; extra: { item: string; price: number }[]; base: number; baseLabel: string; total: number; perVisit: number | null; perVisitNote: string; feeTaxUnstated?: boolean; joinFeeLabel?: string }[];
     others: { course: string; total: number; perVisit?: number; note: string }[];
     conditional: string[];
     notes: string[];
@@ -197,7 +197,7 @@ export default function StoreDetailV2({
                   <div className="px-4 py-3">
                     <p className="text-xs mb-2" style={{ color: sub }}>回数：{r.visits}／時間：{r.minutes}／{r.tax === "税込" || r.tax === "税抜" ? r.tax : "税表記なし"}</p>
                     <dl className="text-sm">
-                      <div className="flex justify-between py-1"><dt>入会金（通常）</dt><dd>{yen(r.joinFee)}</dd></div>
+                      <div className="flex justify-between py-1"><dt>{r.joinFeeLabel ?? "入会金（通常）"}</dt><dd>{yen(r.joinFee)}</dd></div>
                       {r.extra.map((x) => <div key={x.item} className="flex justify-between py-1"><dt>{x.item}</dt><dd>{yen(x.price)}</dd></div>)}
                       <div className="flex justify-between py-1"><dt>{r.baseLabel}</dt><dd>{yen(r.baseLabel.includes("× 3") ? r.base * 3 : r.base)}</dd></div>
                       <div className="flex justify-between py-2 mt-1 font-extrabold text-base" style={{ borderTop: `1px solid ${line}` }}><dt>3か月の総額</dt><dd>{yen(r.total)}</dd></div>
