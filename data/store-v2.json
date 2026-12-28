@@ -7115,7 +7115,8 @@
           "self": false,
           "tilde": true
         }
-      ]
+      ],
+      "extraNote": "公式サイトの住所が番地まで載っていないため、距離は目安です。"
     },
     "capture": {
       "src": "/images/store-captures/inrc-oji.webp",
@@ -7279,7 +7280,7 @@
           "taxNote": "税表記なし"
         },
         {
-          "name": "B-BODY ビーボディ",
+          "name": "B-BODY 新宿店",
           "path": "/gyms/bbody/shinjuku",
           "km": 0.76,
           "course": "月会費コース 月4回コース（60分）",
@@ -7525,7 +7526,7 @@
       "note": null,
       "rows": [
         {
-          "name": "B-BODY ビーボディ",
+          "name": "B-BODY 新宿店",
           "path": "/gyms/bbody/shinjuku",
           "km": null,
           "course": "月会費コース 月4回コース（60分）",
@@ -11381,7 +11382,7 @@
           "taxNote": "入会金は税表記なし"
         },
         {
-          "name": "B-BODY ビーボディ",
+          "name": "B-BODY 新宿店",
           "path": "/gyms/bbody/shinjuku",
           "km": 0.86,
           "course": "月会費コース 月4回コース（60分）",
@@ -15715,7 +15716,8 @@
           "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "距離は目安（公式の住所に番地なし）"
         }
       ]
     },
@@ -17026,7 +17028,8 @@
           "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "距離は目安（公式の住所に番地なし）"
         },
         {
           "name": "THE PERSONAL GYM 板橋店",
@@ -24200,7 +24203,7 @@
           "taxNote": "税表記なし"
         },
         {
-          "name": "B-BODY ビーボディ",
+          "name": "B-BODY 新宿店",
           "path": "/gyms/bbody/shinjuku",
           "km": 0.55,
           "course": "月会費コース 月4回コース（60分）",
@@ -24868,7 +24871,7 @@
           "tilde": false
         },
         {
-          "name": "B-BODY ビーボディ",
+          "name": "B-BODY 新宿店",
           "path": "/gyms/bbody/shinjuku",
           "km": 1.74,
           "course": "月会費コース 月4回コース（60分）",
@@ -39012,7 +39015,7 @@
           "note": "入会金は現在無料（公式）"
         },
         {
-          "name": "B-BODY ビーボディ",
+          "name": "B-BODY 新宿店",
           "path": "/gyms/bbody/shinjuku",
           "km": 1.44,
           "course": "月会費コース 月4回コース（60分）",
@@ -39847,7 +39850,8 @@
           "minutes": "公式内で食い違い（コース表50分／注記60分）",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "距離は目安（公式の住所が丁目まで）"
         }
       ]
     },
@@ -40065,7 +40069,8 @@
           "minutes": "公式内で食い違い（コース表50分／注記60分）",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "距離は目安（公式の住所が丁目まで）"
         },
         {
           "name": "CHANCEGYM 新宿店",
@@ -40343,7 +40348,8 @@
           "minutes": "公式内で食い違い（コース表50分／注記60分）",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "距離は目安（公式の住所が丁目まで）"
         },
         {
           "name": "ビヨンド 新宿店",
@@ -40543,7 +40549,8 @@
           "minutes": "公式内で食い違い（コース表50分／注記60分）",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "距離は目安（公式の住所が丁目まで）"
         },
         {
           "name": "エクササイズコーチ(The Exercise Coach) 新宿西口店",
@@ -40797,7 +40804,8 @@
           "minutes": "公式内で食い違い（コース表50分／注記60分）",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "距離は目安（公式の住所が丁目まで）"
         },
         {
           "name": "ライザップ 新宿店",
@@ -41029,7 +41037,8 @@
           "self": false,
           "tilde": false
         }
-      ]
+      ],
+      "extraNote": "公式サイトの住所が西新宿7丁目までのため、距離は目安です。"
     },
     "capture": {
       "src": "/images/store-captures/repupgym-shinjuku.webp",
@@ -41235,7 +41244,8 @@
           "minutes": "公式内で食い違い（コース表50分／注記60分）",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "距離は目安（公式の住所が丁目まで）"
         },
         {
           "name": "ビヨンド 新宿店",
@@ -41527,7 +41537,8 @@
           "minutes": "公式内で食い違い（コース表50分／注記60分）",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "距離は目安（公式の住所が丁目まで）"
         },
         {
           "name": "ビヨンド 新宿店",
@@ -48577,7 +48588,7 @@
           "tilde": false
         },
         {
-          "name": "B-BODY ビーボディ",
+          "name": "B-BODY 田町芝浦店",
           "path": "/gyms/bbody/tamachisibaura",
           "km": 1.54,
           "course": "月会費コース 月4回コース（60分）",
@@ -48752,7 +48763,8 @@
           "minutes": "60分",
           "checkedAt": "2026-12-25",
           "self": false,
-          "tilde": false
+          "tilde": false,
+          "note": "距離は目安（公式の住所に番地なし）"
         },
         {
           "name": "THE PERSONAL GYM 板橋店",
