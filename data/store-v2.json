@@ -97251,5 +97251,617 @@
         "水曜・土曜に通いたい人（スタンダードは水曜・土曜を除く週5日予約可）"
       ]
     }
+  },
+  "/gyms/brillio/tokorozawa": {
+    "sourceLabel": "BRILLIO公式サイト「所沢店」のページと料金ページ",
+    "glance": {
+      "cheapest": {
+        "label": "月2回コース",
+        "price": 19800,
+        "unit": "月額（税込）",
+        "condition": "月2回"
+      },
+      "startCost": {
+        "price": 38500,
+        "breakdown": "体験レッスン5,500円＋入会金33,000円",
+        "condition": ""
+      },
+      "access": "所沢駅西口から徒歩9分"
+    },
+    "startup": [
+      {
+        "item": "体験レッスン",
+        "price": "5,500円",
+        "note": "税込"
+      },
+      {
+        "item": "入会金",
+        "price": "33,000円",
+        "note": "税込"
+      }
+    ],
+    "courses": [
+      {
+        "name": "月2回コース",
+        "visits": "月2回",
+        "minutes": "50分",
+        "price": 19800,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "月4回コース",
+        "visits": "月4回",
+        "minutes": "50分",
+        "price": 37400,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "月6回コース",
+        "visits": "月6回",
+        "minutes": "50分",
+        "price": 52800,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "月8回コース",
+        "visits": "月8回",
+        "minutes": "50分",
+        "price": 66000,
+        "unit": "月額（税込）"
+      }
+    ],
+    "courseNotes": [
+      "金額は月額・税込（1回あたり：月2回9,900円／月4回9,350円／月6回8,800円／月8回8,250円）",
+      "1回50分"
+    ],
+    "total3": {
+      "rows": [
+        {
+          "course": "月4回コース",
+          "visits": "月4回",
+          "minutes": "50分",
+          "tax": "税込",
+          "joinFee": 33000,
+          "extra": [],
+          "base": 37400,
+          "baseLabel": "月額 37,400円 × 3か月",
+          "total": 145200,
+          "perVisit": 9350,
+          "perVisitNote": ""
+        }
+      ],
+      "others": [
+        {
+          "course": "月2回コース",
+          "total": 92400,
+          "perVisit": 9900,
+          "note": ""
+        },
+        {
+          "course": "月6回コース",
+          "total": 191400,
+          "perVisit": 8800,
+          "note": ""
+        },
+        {
+          "course": "月8回コース",
+          "total": 231000,
+          "perVisit": 8250,
+          "note": ""
+        }
+      ],
+      "conditional": [],
+      "notes": []
+    },
+    "rental": "トレーニングウェア・シューズ・タオル・水などの無料レンタルあり",
+    "payment": "クレジットカード／現金／口座振替",
+    "address": "埼玉県所沢市元町２１－１７ Ｈ－ＳＱＵＡＲＥ元町２０１",
+    "station": "所沢駅西口から徒歩9分",
+    "hours": "10:00〜22:00",
+    "closed": "木曜日",
+    "openingHoursLd": "Mo-We,Fr-Su 10:00-22:00",
+    "fit": {
+      "good": [
+        "手ぶらで通いたい人（トレーニングウェア・シューズ・タオル・水などの無料レンタル）",
+        "月2〜8回から回数を選びたい人（月2・4・6・8回コース）",
+        "現金や口座振替で払いたい人（クレジットカード・現金・口座振替）"
+      ],
+      "bad": [
+        "月4回の総額を抑えたい人（月4回で3か月145,200円。比較表の24/7Workout 所沢店は月4回で100,320円）",
+        "木曜に通いたい人（木曜定休）",
+        "駅から近い店を探す人（所沢駅西口から徒歩9分）"
+      ]
+    },
+    "checkedAt": "2026-12-29",
+    "compare": {
+      "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
+      "rows": [
+        {
+          "name": "Brillio 所沢店",
+          "path": "/gyms/brillio/tokorozawa",
+          "km": null,
+          "course": "月4回コース",
+          "total": 145200,
+          "perVisit": 9350,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-29",
+          "self": true,
+          "tilde": false
+        },
+        {
+          "name": "ライザップ 所沢店",
+          "path": "/gyms/rizap/tokorozawa",
+          "km": 0.72,
+          "course": "BASICプラン 3ヶ月・24回",
+          "total": 546700,
+          "perVisit": 20488,
+          "perVisitNote": "",
+          "visits": "月8回相当",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "24/7Workout 所沢店",
+          "path": "/gyms/247workout/tokorozawa",
+          "km": 1.26,
+          "course": "固定プラン 月4回",
+          "total": 100320,
+          "perVisit": 8360,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false,
+          "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算／距離は目安（位置が丁目単位）"
+        }
+      ]
+    },
+    "capture": {
+      "src": "/images/store-captures/brillio-tokorozawa.webp",
+      "width": 2560,
+      "height": 1600,
+      "siteLabel": "Brillio（ブリリオ）",
+      "pageUrl": "https://brillio-gym.com/tokorozawa",
+      "takenAt": "2026年12月29日"
+    }
+  },
+  "/gyms/rizap/tokorozawa": {
+    "sourceLabel": "RIZAP公式サイトの料金ページと「所沢店」の店舗ページ",
+    "glance": {
+      "cheapest": {
+        "label": "BASICプラン 2ヶ月・16回",
+        "price": 327800,
+        "unit": "コース料金（税込）",
+        "condition": "2ヶ月・16回・1回50分"
+      },
+      "access": "所沢駅から徒歩5分"
+    },
+    "startup": [
+      {
+        "item": "無料カウンセリング",
+        "price": "無料",
+        "note": "約60〜90分"
+      },
+      {
+        "item": "入会金",
+        "price": "55,000円",
+        "note": ""
+      }
+    ],
+    "courses": [
+      {
+        "name": "BASICプラン 2ヶ月・16回",
+        "visits": "2ヶ月・16回",
+        "minutes": "50分",
+        "price": 327800,
+        "unit": "コース料金（税込）"
+      },
+      {
+        "name": "BASICプラン 3ヶ月・24回",
+        "visits": "3ヶ月・24回",
+        "minutes": "50分",
+        "price": 491700,
+        "unit": "コース料金（税込）"
+      },
+      {
+        "name": "BASICプラン 4ヶ月・32回",
+        "visits": "4ヶ月・32回",
+        "minutes": "50分",
+        "price": 655600,
+        "unit": "コース料金（税込）"
+      },
+      {
+        "name": "BASICプラン 5ヶ月・40回",
+        "visits": "5ヶ月・40回",
+        "minutes": "50分",
+        "price": 819500,
+        "unit": "コース料金（税込）"
+      },
+      {
+        "name": "BASICプラン 6ヶ月・48回",
+        "visits": "6ヶ月・48回",
+        "minutes": "50分",
+        "price": 983400,
+        "unit": "コース料金（税込）"
+      },
+      {
+        "name": "BASICプラン 7ヶ月・56回",
+        "visits": "7ヶ月・56回",
+        "minutes": "50分",
+        "price": 1147300,
+        "unit": "コース料金（税込）"
+      },
+      {
+        "name": "BASICプラン 8ヶ月・64回",
+        "visits": "8ヶ月・64回",
+        "minutes": "50分",
+        "price": 1311200,
+        "unit": "コース料金（税込）"
+      },
+      {
+        "name": "BASICプラン 9ヶ月・72回",
+        "visits": "9ヶ月・72回",
+        "minutes": "50分",
+        "price": 1475100,
+        "unit": "コース料金（税込）"
+      },
+      {
+        "name": "BASICプラン 10ヶ月・80回",
+        "visits": "10ヶ月・80回",
+        "minutes": "50分",
+        "price": 1639000,
+        "unit": "コース料金（税込）"
+      },
+      {
+        "name": "BASICプラン 11ヶ月・88回",
+        "visits": "11ヶ月・88回",
+        "minutes": "50分",
+        "price": 1802900,
+        "unit": "コース料金（税込）"
+      },
+      {
+        "name": "BASICプラン 12ヶ月・96回",
+        "visits": "12ヶ月・96回",
+        "minutes": "50分",
+        "price": 1966800,
+        "unit": "コース料金（税込）"
+      }
+    ],
+    "courseNotes": [
+      "金額はコース料金・税込",
+      "1回50分",
+      "入会金55,000円（税込）が別途必要"
+    ],
+    "total3": {
+      "rows": [
+        {
+          "course": "BASICプラン 3ヶ月・24回",
+          "visits": "3ヶ月・24回（月8回相当）",
+          "minutes": "50分",
+          "tax": "税込",
+          "joinFee": 55000,
+          "extra": [],
+          "base": 491700,
+          "baseLabel": "コース料金 491,700円（3ヶ月・24回）",
+          "total": 546700,
+          "perVisit": 20488,
+          "perVisitNote": ""
+        }
+      ],
+      "others": [
+        {
+          "course": "BASICプラン 2ヶ月・16回",
+          "total": 382800,
+          "perVisit": 20488,
+          "note": ""
+        },
+        {
+          "course": "BASICプラン 4ヶ月・32回",
+          "total": 710600,
+          "perVisit": 20488,
+          "note": ""
+        },
+        {
+          "course": "BASICプラン 6ヶ月・48回",
+          "total": 1038400,
+          "perVisit": 20488,
+          "note": ""
+        }
+      ],
+      "conditional": [],
+      "notes": [
+        "月4回のコースがないため、BASICプラン 3ヶ月・24回（月8回相当）で計算"
+      ]
+    },
+    "rental": "トレーニングウェア・タオルの貸出は料金に含まれる",
+    "payment": "一括：銀行振込（前払い）・デビットカード（J-Debitのみ）／分割：最大60回・口座引落とし・デビットカード（J-Debitのみ）。クレジットカードは物販・トレーニングオプションのみ",
+    "address": "359-1123 埼玉県所沢市日吉町4-2 所沢サンプラザ 2F",
+    "station": "西武新宿線 所沢駅 西口 徒歩5分／西武池袋線 所沢駅 西口 徒歩5分",
+    "hours": "7:00〜23:00",
+    "fit": {
+      "good": [
+        "駅の近くで通いたい人（所沢駅西口徒歩5分）",
+        "朝早くや夜遅くに通いたい人（7:00〜23:00営業）",
+        "分割で払いたい人（分割払い最大60回）"
+      ],
+      "bad": [
+        "入会金をかけずに始めたい人（入会金55,000円）",
+        "クレジットカードでコース料金を払いたい人（クレジットカードは物販・トレーニングオプションのみ）",
+        "1回あたりの料金を抑えたい人（BASICプラン 3ヶ月・24回で1回20,488円。比較表の24/7Workout 所沢店は8,360円・Brillio 所沢店は9,350円）"
+      ]
+    },
+    "checkedAt": "2026-12-25",
+    "compare": {
+      "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
+      "rows": [
+        {
+          "name": "ライザップ 所沢店",
+          "path": "/gyms/rizap/tokorozawa",
+          "km": null,
+          "course": "BASICプラン 3ヶ月・24回",
+          "total": 546700,
+          "perVisit": 20488,
+          "perVisitNote": "",
+          "visits": "月8回相当",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": true,
+          "tilde": false
+        },
+        {
+          "name": "24/7Workout 所沢店",
+          "path": "/gyms/247workout/tokorozawa",
+          "km": 0.55,
+          "course": "固定プラン 月4回",
+          "total": 100320,
+          "perVisit": 8360,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false,
+          "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算／距離は目安（位置が丁目単位）"
+        },
+        {
+          "name": "Brillio 所沢店",
+          "path": "/gyms/brillio/tokorozawa",
+          "km": 0.72,
+          "course": "月4回コース",
+          "total": 145200,
+          "perVisit": 9350,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-29",
+          "self": false,
+          "tilde": false
+        }
+      ]
+    }
+  },
+  "/gyms/247workout/tokorozawa": {
+    "sourceLabel": "24/7Workout公式サイトの料金ページ・「所沢店」のページ",
+    "glance": {
+      "cheapest": {
+        "label": "固定プラン 月4回",
+        "price": 33440,
+        "unit": "月額（税込）",
+        "condition": "1回50分・月4回"
+      },
+      "access": "所沢駅から徒歩4分"
+    },
+    "startup": [
+      {
+        "item": "カウンセリング",
+        "price": "無料",
+        "note": "体験トレーニングは公式サイトに記載なし"
+      },
+      {
+        "item": "入会金",
+        "price": "不要",
+        "note": "公式に「※一部店舗で異なる」の注記あり"
+      }
+    ],
+    "courses": [
+      {
+        "name": "固定プラン 月4回",
+        "visits": "月4回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 33440,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "固定プラン 月8回",
+        "visits": "月8回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 65120,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "固定プラン 月12回",
+        "visits": "月12回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 95040,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "固定プラン 月16回",
+        "visits": "月16回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 123200,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "フリープラン 月4回",
+        "visits": "月4回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 36784,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "フリープラン 月8回",
+        "visits": "月8回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 71632,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "フリープラン 月12回",
+        "visits": "月12回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 104544,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "フリープラン 月16回",
+        "visits": "月16回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 135520,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "一括プラン",
+        "visits": "月1〜100枚から選択",
+        "hours": "",
+        "minutes": "50分",
+        "price": 10450,
+        "unit": "1回あたり（税込）〜"
+      }
+    ],
+    "courseNotes": [
+      "金額は月額・税込（一括プランは1回あたり・税込）",
+      "全プラン1回50分",
+      "一括プランは1回10,450円〜。枚数は月1〜100枚から選択"
+    ],
+    "total3": {
+      "rows": [
+        {
+          "course": "固定プラン 月4回",
+          "visits": "月4回",
+          "minutes": "50分",
+          "tax": "税込",
+          "joinFee": 0,
+          "extra": [],
+          "base": 33440,
+          "baseLabel": "月額 33,440円 × 3か月",
+          "total": 100320,
+          "perVisit": 8360,
+          "perVisitNote": ""
+        }
+      ],
+      "others": [
+        {
+          "course": "固定プラン 月8回",
+          "total": 195360,
+          "perVisit": 8140,
+          "note": ""
+        },
+        {
+          "course": "フリープラン 月4回",
+          "total": 110352,
+          "perVisit": 9196,
+          "note": ""
+        },
+        {
+          "course": "固定プラン 月12回",
+          "total": 285120,
+          "perVisit": 7920,
+          "note": ""
+        }
+      ],
+      "conditional": [],
+      "notes": [
+        "入会金は公式に「不要（※一部店舗で異なる）」と記載"
+      ]
+    },
+    "rental": "ウェア・タオル・靴下・シューズは有料レンタル（月8回以上のコースは無料）。個室シャワー・水素水は無料。",
+    "payment": "クレジットカード／口座振替／銀行振込。月払い・一括払い。分割払いなし。",
+    "hours": "7:00〜24:00（対応時間。トレーナーの勤務時間により変動あり）",
+    "address": "埼玉県所沢市くすのき台３丁目15-3 コレクトT 4F",
+    "station": "所沢駅 徒歩4分",
+    "fit": {
+      "good": [
+        "駅の近くで通いたい人（所沢駅徒歩4分）",
+        "朝早くや夜遅くに通いたい人（7:00〜24:00対応。トレーナーの勤務時間により変動あり）",
+        "1回あたりの料金を抑えたい人（固定プラン 月4回で1回8,360円。比較表のBrillio 所沢店は9,350円・ライザップ 所沢店は20,488円）"
+      ],
+      "bad": [
+        "月4回を手ぶらで通いたい人（月4回のコースはウェア・タオル・靴下・シューズが有料レンタル）",
+        "分割で払いたい人（分割払いなし）",
+        "1回60分以上受けたい人（全プラン1回50分）"
+      ]
+    },
+    "checkedAt": "2026-12-25",
+    "compare": {
+      "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
+      "rows": [
+        {
+          "name": "24/7Workout 所沢店",
+          "path": "/gyms/247workout/tokorozawa",
+          "km": null,
+          "course": "固定プラン 月4回",
+          "total": 100320,
+          "perVisit": 8360,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": true,
+          "tilde": false,
+          "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
+        },
+        {
+          "name": "ライザップ 所沢店",
+          "path": "/gyms/rizap/tokorozawa",
+          "km": 0.55,
+          "course": "BASICプラン 3ヶ月・24回",
+          "total": 546700,
+          "perVisit": 20488,
+          "perVisitNote": "",
+          "visits": "月8回相当",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "Brillio 所沢店",
+          "path": "/gyms/brillio/tokorozawa",
+          "km": 1.26,
+          "course": "月4回コース",
+          "total": 145200,
+          "perVisit": 9350,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-29",
+          "self": false,
+          "tilde": false
+        }
+      ],
+      "extraNote": "国土地理院の住所検索で番地の位置まで特定できなかったため、距離は目安です。"
+    },
+    "capture": {
+      "src": "/images/store-captures/247workout-tokorozawa.webp",
+      "width": 2560,
+      "height": 720,
+      "siteLabel": "24/7ワークアウト",
+      "pageUrl": "https://247-sports.jp/workout/gym/kantou/saitama/tokorozawa.html",
+      "takenAt": "2026年12月29日"
+    }
   }
 }
