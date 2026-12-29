@@ -78207,7 +78207,7 @@
           "tilde": false
         },
         {
-          "name": "Functional trainig gym NEXUS 横浜店",
+          "name": "Functional trainig gym NEXUS 横浜元町店",
           "path": "/gyms/nexus/yokohama",
           "km": 1.31,
           "course": "マンツーマン指導コース【ベーシックプラン】60分 月4回",
@@ -78444,7 +78444,7 @@
           "taxNote": "税表記なし"
         },
         {
-          "name": "Functional trainig gym NEXUS 横浜店",
+          "name": "Functional trainig gym NEXUS 横浜元町店",
           "path": "/gyms/nexus/yokohama",
           "km": 1.0,
           "course": "マンツーマン指導コース【ベーシックプラン】60分 月4回",
@@ -78636,7 +78636,7 @@
           "tilde": false
         },
         {
-          "name": "Functional trainig gym NEXUS 横浜店",
+          "name": "Functional trainig gym NEXUS 横浜元町店",
           "path": "/gyms/nexus/yokohama",
           "km": 0.93,
           "course": "マンツーマン指導コース【ベーシックプラン】60分 月4回",
@@ -78910,7 +78910,7 @@
           "taxNote": "税表記なし"
         },
         {
-          "name": "Functional trainig gym NEXUS 横浜店",
+          "name": "Functional trainig gym NEXUS 横浜元町店",
           "path": "/gyms/nexus/yokohama",
           "km": 1.07,
           "course": "マンツーマン指導コース【ベーシックプラン】60分 月4回",
@@ -78925,276 +78925,6 @@
           "taxNote": "入会金は税表記なし"
         }
       ]
-    }
-  },
-  "/gyms/adjust/sakuragicho": {
-    "sourceLabel": "ADJUST公式サイトの料金ページ・店舗案内のページ",
-    "glance": {
-      "cheapest": {
-        "label": "トレーニングコース 8回",
-        "price": 69800,
-        "unit": "コース料金",
-        "condition": "全8回・目安期間2ヶ月（有効期限4ヶ月）"
-      },
-      "startCost": {
-        "price": 38500,
-        "breakdown": "体験トレーニング＋カウンセリング5,500円＋入会金33,000円",
-        "condition": ""
-      },
-      "access": "日ノ出町駅から徒歩1分"
-    },
-    "startup": [
-      {
-        "item": "カウンセリング",
-        "price": "無料",
-        "note": ""
-      },
-      {
-        "item": "体験トレーニング＋カウンセリング",
-        "price": "5,500円",
-        "note": ""
-      },
-      {
-        "item": "入会金",
-        "price": "33,000円",
-        "note": "税込・税抜の表記なし"
-      }
-    ],
-    "courses": [
-      {
-        "name": "トレーニングコース 8回",
-        "visits": "全8回（目安期間2ヶ月（有効期限4ヶ月））",
-        "hours": "",
-        "minutes": "公式に記載なし",
-        "price": 69800,
-        "unit": "コース料金"
-      },
-      {
-        "name": "トレーニングコース 16回",
-        "visits": "全16回（目安期間2ヶ月（有効期限4ヶ月））",
-        "hours": "",
-        "minutes": "公式に記載なし",
-        "price": 134800,
-        "unit": "コース料金"
-      },
-      {
-        "name": "トレーニングコース 24回",
-        "visits": "全24回（目安期間3ヶ月（有効期限6ヶ月））",
-        "hours": "",
-        "minutes": "公式に記載なし",
-        "price": 191800,
-        "unit": "コース料金"
-      },
-      {
-        "name": "トレーニングコース 32回",
-        "visits": "全32回（目安期間4ヶ月（有効期限8ヶ月））",
-        "hours": "",
-        "minutes": "公式に記載なし",
-        "price": 239800,
-        "unit": "コース料金"
-      },
-      {
-        "name": "ダイエットボディメイクコース（食事指導付） 8回",
-        "visits": "全8回（目安期間2ヶ月（有効期限4ヶ月））",
-        "hours": "",
-        "minutes": "公式に記載なし",
-        "price": 79800,
-        "unit": "コース料金"
-      },
-      {
-        "name": "ダイエットボディメイクコース（食事指導付） 16回",
-        "visits": "全16回（目安期間2ヶ月（有効期限4ヶ月））",
-        "hours": "",
-        "minutes": "公式に記載なし",
-        "price": 149800,
-        "unit": "コース料金"
-      },
-      {
-        "name": "ダイエットボディメイクコース（食事指導付） 24回",
-        "visits": "全24回（目安期間3ヶ月（有効期限6ヶ月））",
-        "hours": "",
-        "minutes": "公式に記載なし",
-        "price": 211800,
-        "unit": "コース料金"
-      },
-      {
-        "name": "ダイエットボディメイクコース（食事指導付） 32回",
-        "visits": "全32回（目安期間4ヶ月（有効期限8ヶ月））",
-        "hours": "",
-        "minutes": "公式に記載なし",
-        "price": 265800,
-        "unit": "コース料金"
-      }
-    ],
-    "courseNotes": [
-      "金額はコース総額。税の表記は公式サイトに記載なし",
-      "1回の時間は公式サイトに記載なし",
-      "デイタイム割（平日12〜17時限定）は各コース10%引き",
-      "ダイエットボディメイクコースは食事指導付き"
-    ],
-    "total3": {
-      "rows": [
-        {
-          "course": "トレーニングコース 24回",
-          "visits": "3か月24回",
-          "minutes": "公式に記載なし",
-          "tax": "記載なし",
-          "joinFee": 33000,
-          "extra": [],
-          "base": 191800,
-          "baseLabel": "コース料金 191,800円",
-          "total": 224800,
-          "perVisit": 7992,
-          "perVisitNote": "月8回相当",
-          "feeTaxUnstated": true
-        }
-      ],
-      "others": [
-        {
-          "course": "トレーニングコース 16回",
-          "total": 167800,
-          "perVisit": 8425,
-          "note": "目安期間2ヶ月"
-        },
-        {
-          "course": "ダイエットボディメイクコース（食事指導付） 24回",
-          "total": 244800,
-          "perVisit": 8825,
-          "note": "目安期間3ヶ月"
-        },
-        {
-          "course": "トレーニングコース 32回",
-          "total": 272800,
-          "perVisit": 7494,
-          "note": "目安期間4ヶ月"
-        }
-      ],
-      "conditional": [
-        "デイタイム割（平日12〜17時の予約限定）でトレーニングコース24回は172,620円",
-        "学生割・ペア割・乗り換え割でコースの契約金額から10%引き"
-      ],
-      "notes": [
-        "月額プランがないため、トレーニングコース24回（目安期間3ヶ月）で計算"
-      ]
-    },
-    "rental": "ウェア・シューズ・タオルの無料レンタルあり。シャワー完備",
-    "address": "〒231-0066 神奈川県横浜市中区日ノ出町1-27 VACATION INN YOKOHAMA KANNAI 601",
-    "station": "京急本線 日ノ出町駅 徒歩1分／JR京浜東北線 桜木町駅 徒歩6分／横浜市営地下鉄 桜木町駅 徒歩6分／JR京浜東北線・横浜市営地下鉄 関内駅 徒歩8分",
-    "hours": "月〜土 9:00〜22:00／日 9:00〜13:00",
-    "closed": "なし",
-    "openingHoursLd": "Mo-Sa 09:00-22:00, Su 09:00-13:00",
-    "fit": {
-      "good": [
-        "駅のすぐ近くで通いたい人（日ノ出町駅徒歩1分）",
-        "手ぶらで通いたい人（ウェア・シューズ・タオルの無料レンタルあり。シャワー完備）",
-        "自分のペースで回数を消化したい人（トレーニングコース24回は目安期間3ヶ月・有効期限6ヶ月）"
-      ],
-      "bad": [
-        "入会金をかけずに始めたい人（入会金33,000円）",
-        "日曜の午後に通いたい人（日曜は9:00〜13:00）",
-        "1回の時間を確かめてから選びたい人（1回の時間は公式サイトに記載なし）"
-      ]
-    },
-    "checkedAt": "2026-12-25",
-    "compare": {
-      "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
-      "rows": [
-        {
-          "name": "ADJUST 横浜桜木町店",
-          "path": "/gyms/adjust/sakuragicho",
-          "km": null,
-          "course": "トレーニングコース 24回",
-          "total": 224800,
-          "perVisit": 7992,
-          "perVisitNote": "",
-          "visits": "3か月24回",
-          "minutes": "公式に記載なし",
-          "checkedAt": "2026-12-25",
-          "self": true,
-          "tilde": false,
-          "taxNote": "税表記なし"
-        },
-        {
-          "name": "24/7Workout 関内店",
-          "path": "/gyms/247workout/kannai",
-          "km": 0.57,
-          "course": "固定プラン 月4回",
-          "total": 100320,
-          "perVisit": 8360,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false,
-          "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
-        },
-        {
-          "name": "パーソナルジムビーユー 関内女性専門店",
-          "path": "/gyms/beu/kannai",
-          "km": 0.88,
-          "course": "月4回",
-          "total": 105000,
-          "perVisit": 8750,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "かたぎり塾 関内店",
-          "path": "/gyms/katagiri/kannai",
-          "km": 0.94,
-          "course": "月4プラン",
-          "total": 154000,
-          "perVisit": 8250,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "ライザップ 関内店",
-          "path": "/gyms/rizap/kannai",
-          "km": 1.01,
-          "course": "BASICプラン 3ヶ月・24回",
-          "total": 546700,
-          "perVisit": 20488,
-          "perVisitNote": "",
-          "visits": "月8回相当",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "ELEMENT 横浜店",
-          "path": "/gyms/element/yokohama",
-          "km": 1.73,
-          "course": "月8回プラン",
-          "total": 126600,
-          "perVisit": 3900,
-          "perVisitNote": "月4回のプランなし。月8回で計算",
-          "visits": "月8回",
-          "minutes": "30分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false,
-          "taxNote": "入会金は税表記なし"
-        }
-      ]
-    },
-    "capture": {
-      "src": "/images/store-captures/adjust-sakuragicho.webp",
-      "width": 2560,
-      "height": 1600,
-      "siteLabel": "パーソナルジムADJUST",
-      "pageUrl": "https://adjust-gym.com/access/",
-      "takenAt": "2026年12月29日"
     }
   },
   "/gyms/beyond/motomachi": {
@@ -79344,7 +79074,7 @@
           "tilde": false
         },
         {
-          "name": "Functional trainig gym NEXUS 横浜店",
+          "name": "Functional trainig gym NEXUS 横浜元町店",
           "path": "/gyms/nexus/yokohama",
           "km": 0.67,
           "course": "マンツーマン指導コース【ベーシックプラン】60分 月4回",
@@ -79618,7 +79348,7 @@
       "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
       "rows": [
         {
-          "name": "Functional trainig gym NEXUS 横浜店",
+          "name": "Functional trainig gym NEXUS 横浜元町店",
           "path": "/gyms/nexus/yokohama",
           "km": null,
           "course": "マンツーマン指導コース【ベーシックプラン】60分 月4回",
@@ -84654,201 +84384,6 @@
           "checkedAt": "2026-12-25",
           "self": false,
           "tilde": false
-        }
-      ]
-    }
-  },
-  "/gyms/arisanfit/shibuya": {
-    "sourceLabel": "ARISAN FIT公式サイト「渋谷店」のページ",
-    "glance": {
-      "cheapest": {
-        "label": "週1回（月4回）プラン",
-        "price": 50000,
-        "unit": "月額（税抜）",
-        "condition": "1回60分・月4回・食事指導込み"
-      },
-      "startCost": {
-        "price": 60000,
-        "breakdown": "体験セッション10,000円＋入会金50,000円",
-        "condition": ""
-      },
-      "access": "JR渋谷駅から徒歩4分"
-    },
-    "startup": [
-      {
-        "item": "体験セッション",
-        "price": "10,000円",
-        "note": "通常10,000円相当の表記"
-      },
-      {
-        "item": "入会金",
-        "price": "50,000円",
-        "note": "税込・税抜の表記なし"
-      }
-    ],
-    "courses": [
-      {
-        "name": "週1回（月4回）プラン",
-        "visits": "月4回",
-        "hours": "",
-        "minutes": "60分",
-        "price": 50000,
-        "unit": "月額（税抜）"
-      },
-      {
-        "name": "週2回（月8回）プラン",
-        "visits": "月8回",
-        "hours": "",
-        "minutes": "60分",
-        "price": 100000,
-        "unit": "月額（税抜）"
-      }
-    ],
-    "courseNotes": [
-      "金額は月額・税抜（通常価格）",
-      "全プラン1回60分・食事指導込み",
-      "入会金以外の追加料金なし（公式の記載）"
-    ],
-    "total3": {
-      "rows": [
-        {
-          "course": "週1回（月4回）プラン",
-          "visits": "月4回",
-          "minutes": "60分",
-          "tax": "税抜",
-          "joinFee": 50000,
-          "extra": [],
-          "base": 50000,
-          "baseLabel": "月額 50,000円 × 3か月",
-          "total": 200000,
-          "perVisit": 12500,
-          "perVisitNote": "",
-          "feeTaxUnstated": true
-        }
-      ],
-      "others": [
-        {
-          "course": "週2回（月8回）プラン",
-          "total": 350000,
-          "perVisit": 12500,
-          "note": ""
-        }
-      ],
-      "conditional": [],
-      "notes": [
-        "月額は税抜表記（税込の記載なし）"
-      ]
-    },
-    "rental": "ウェア・シューズのレンタルなし（衛生面の理由）",
-    "payment": "クレジットカード／デビットカード（入会金・月額とも）。分割はカード会社のサービスを利用",
-    "address": "東京都渋谷区道玄坂1丁目15-3 プリメーラ道玄坂612号室",
-    "station": "JR渋谷駅 徒歩4分／渋谷マークシティ 徒歩30秒",
-    "hours": "9:00〜22:00",
-    "closed": "木曜",
-    "openingHoursLd": "Mo-We 09:00-22:00, Fr-Su 09:00-22:00",
-    "fit": {
-      "good": [
-        "駅の近くで通いたい人（JR渋谷駅徒歩4分）",
-        "1回60分で食事指導も受けたい人（全プラン1回60分・食事指導込み）",
-        "追加料金を気にせず通いたい人（入会金以外の追加料金なし・公式の記載）"
-      ],
-      "bad": [
-        "手ぶらで通いたい人（ウェア・シューズのレンタルなし）",
-        "木曜に通いたい人（木曜定休）",
-        "入会金をかけずに始めたい人（入会金50,000円）"
-      ]
-    },
-    "checkedAt": "2026-12-25",
-    "compare": {
-      "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
-      "rows": [
-        {
-          "name": "ARISAN FIT 渋谷店",
-          "path": "/gyms/arisanfit/shibuya",
-          "km": null,
-          "course": "週1回（月4回）プラン",
-          "total": 200000,
-          "perVisit": 12500,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": true,
-          "tilde": false,
-          "taxNote": "入会金は税表記なし"
-        },
-        {
-          "name": "REP UP GYM 渋谷店",
-          "path": "/gyms/repupgym/shibuya",
-          "km": 0.51,
-          "course": "フルコミットプラスコース（24回/3ヶ月）",
-          "total": 385400,
-          "perVisit": 14400,
-          "perVisitNote": "",
-          "visits": "3ヶ月24回",
-          "minutes": "公式内で食い違い（コース表50分／注記60分）",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "Rife gym 渋谷店",
-          "path": "/gyms/rifegym/yoyogi",
-          "km": 0.82,
-          "course": "週1コース",
-          "total": 177000,
-          "perVisit": 12000,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "60分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false,
-          "taxNote": "税表記なし"
-        },
-        {
-          "name": "ビヨンド 渋谷表参道店",
-          "path": "/gyms/beyond/omotesando",
-          "km": 0.83,
-          "course": "ライフプランニング24",
-          "total": 435600,
-          "perVisit": 18150,
-          "perVisitNote": "",
-          "visits": "3か月24回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false
-        },
-        {
-          "name": "ELEMENT 池尻大橋店",
-          "path": "/gyms/element/ikejiriohashi",
-          "km": 0.88,
-          "course": "月8回プラン",
-          "total": 126600,
-          "perVisit": 3900,
-          "perVisitNote": "月4回のプランなし。月8回で計算",
-          "visits": "月8回",
-          "minutes": "30分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false,
-          "taxNote": "入会金は税表記なし"
-        },
-        {
-          "name": "24/7Workout 渋谷・南青山店",
-          "path": "/gyms/247workout/shibuya",
-          "km": 0.96,
-          "course": "固定プラン 月4回",
-          "total": 100320,
-          "perVisit": 8360,
-          "perVisitNote": "",
-          "visits": "月4回",
-          "minutes": "50分",
-          "checkedAt": "2026-12-25",
-          "self": false,
-          "tilde": false,
-          "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
         }
       ]
     }
