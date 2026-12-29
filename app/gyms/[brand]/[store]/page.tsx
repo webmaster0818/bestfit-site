@@ -99,10 +99,14 @@ function HiddenStorePage() {
   );
 }
 
+// 2026-12-30: ページ側の openGraph は layout の openGraph を丸ごと置き換えるため、images を明示しないと og:image が消える（433店すべてで欠落・tomomi-2 指摘）。
+// 店の公式画像は使わない（画像を載せられない店があるため）。サイト共通の画像に揃える。
+const STORE_OG_IMAGE = "https://fit-best.com/og.jpg";
+
 export async function generateMetadata({ params }: { params: Promise<{ brand: string; store: string }> }): Promise<Metadata> {
   const prm = await params;
   if (isStoreHidden(pagePath(prm))) {
-    return { title: HIDDEN_TITLE, description: "このページは、掲載内容の確認のため、現在非公開にしています。", robots: { index: false, follow: true }, openGraph: { title: HIDDEN_TITLE, description: "このページは、掲載内容の確認のため、現在非公開にしています。" } };
+    return { title: HIDDEN_TITLE, description: "このページは、掲載内容の確認のため、現在非公開にしています。", robots: { index: false, follow: true }, openGraph: { title: HIDDEN_TITLE, description: "このページは、掲載内容の確認のため、現在非公開にしています。", images: [STORE_OG_IMAGE] }, twitter: { card: "summary_large_image", images: [STORE_OG_IMAGE] } };
   }
   const p = pagePath(prm);
   const m = metaFor(p);
@@ -119,7 +123,8 @@ export async function generateMetadata({ params }: { params: Promise<{ brand: st
       description: desc,
       robots: { index: true, follow: true },
       alternates: { canonical: `https://fit-best.com${p}` },
-      openGraph: { title: `${nm}の料金・体験・行き方`, description: desc },
+      openGraph: { title: `${nm}の料金・体験・行き方`, description: desc, images: [STORE_OG_IMAGE] },
+      twitter: { card: "summary_large_image", images: [STORE_OG_IMAGE] },
     };
   }
   // 試験導入店（lib/store-seo.ts）：title に読みを入れ、取得30日以内の Google 評点がある店だけ「口コミ・評判」を入れる
