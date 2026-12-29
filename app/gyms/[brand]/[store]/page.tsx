@@ -113,7 +113,9 @@ export async function generateMetadata({ params }: { params: Promise<{ brand: st
     const brand = Object.values(brands()).find((b) => b.slug.toLowerCase() === prm.brand.toLowerCase());
     const nm = `${brand?.name || ""} ${s?.name || ""}`.trim();
     const unit = /月額/.test(v2m.glance.cheapest.unit) ? "月額" : "";
-    const desc = `${nm}の料金（${v2m.glance.cheapest.label} ${unit}${v2m.glance.cheapest.price.toLocaleString()}円〜）、3か月の総額、近隣ジムとの料金比較、体験・入会金、アクセス・営業時間を掲載しています。`;
+    // 総額・比較表が無い店（見本）は、その語を説明文に入れない。両方ある店は従来と同じ文
+    const parts = [v2m.total3 ? "3か月の総額" : "", v2m.compare && v2m.compare.rows.length > 1 ? "近隣ジムとの料金比較" : "", "体験・入会金", "アクセス・営業時間"].filter(Boolean).join("、");
+    const desc = `${nm}の料金（${v2m.glance.cheapest.label} ${unit}${v2m.glance.cheapest.price.toLocaleString()}円〜）、${parts}を掲載しています。`;
     return {
       title: { absolute: `${nm}の料金・体験・行き方｜BEST-FIT` },
       description: desc,
