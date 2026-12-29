@@ -96485,5 +96485,454 @@
         }
       ]
     }
+  },
+  "/gyms/247workout/tennozu": {
+    "sourceLabel": "24/7Workout公式サイトの料金ページ・「天王洲アイル店」のページ",
+    "glance": {
+      "cheapest": {
+        "label": "固定プラン 月4回",
+        "price": 33440,
+        "unit": "月額（税込）",
+        "condition": "1回50分・月4回"
+      },
+      "access": "東京モノレール「天王洲アイル駅」から徒歩2分"
+    },
+    "startup": [
+      {
+        "item": "カウンセリング",
+        "price": "無料",
+        "note": "体験トレーニングは公式サイトに記載なし"
+      },
+      {
+        "item": "入会金",
+        "price": "不要",
+        "note": "公式に「※一部店舗で異なる」の注記あり"
+      }
+    ],
+    "courses": [
+      {
+        "name": "固定プラン 月4回",
+        "visits": "月4回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 33440,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "固定プラン 月8回",
+        "visits": "月8回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 65120,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "固定プラン 月12回",
+        "visits": "月12回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 95040,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "固定プラン 月16回",
+        "visits": "月16回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 123200,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "フリープラン 月4回",
+        "visits": "月4回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 36784,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "フリープラン 月8回",
+        "visits": "月8回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 71632,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "フリープラン 月12回",
+        "visits": "月12回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 104544,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "フリープラン 月16回",
+        "visits": "月16回",
+        "hours": "",
+        "minutes": "50分",
+        "price": 135520,
+        "unit": "月額（税込）"
+      },
+      {
+        "name": "一括プラン",
+        "visits": "月1〜100枚から選択",
+        "hours": "",
+        "minutes": "50分",
+        "price": 10450,
+        "unit": "1回あたり（税込）〜"
+      }
+    ],
+    "courseNotes": [
+      "金額は月額・税込（一括プランは1回あたり・税込）",
+      "全プラン1回50分",
+      "一括プランは1回10,450円〜。枚数は月1〜100枚から選択"
+    ],
+    "total3": {
+      "rows": [
+        {
+          "course": "固定プラン 月4回",
+          "visits": "月4回",
+          "minutes": "50分",
+          "tax": "税込",
+          "joinFee": 0,
+          "extra": [],
+          "base": 33440,
+          "baseLabel": "月額 33,440円 × 3か月",
+          "total": 100320,
+          "perVisit": 8360,
+          "perVisitNote": ""
+        }
+      ],
+      "others": [
+        {
+          "course": "固定プラン 月8回",
+          "total": 195360,
+          "perVisit": 8140,
+          "note": ""
+        },
+        {
+          "course": "フリープラン 月4回",
+          "total": 110352,
+          "perVisit": 9196,
+          "note": ""
+        },
+        {
+          "course": "固定プラン 月12回",
+          "total": 285120,
+          "perVisit": 7920,
+          "note": ""
+        }
+      ],
+      "conditional": [],
+      "notes": [
+        "入会金は公式に「不要（※一部店舗で異なる）」と記載"
+      ]
+    },
+    "rental": "ウェア・タオル・靴下・シューズは有料レンタル（月8回以上のコースは無料）。個室シャワー・水素水は無料。",
+    "payment": "クレジットカード／口座振替／銀行振込。月払い・一括払い。分割払いなし。",
+    "hours": "7:00〜23:00（対応時間。トレーナーの勤務時間により変動あり）",
+    "address": "東京都品川区東品川2-3-12シーフォートスクエア1F",
+    "station": "東京モノレール「天王洲アイル駅」徒歩2分",
+    "fit": {
+      "good": [
+        "駅のすぐ近くで通いたい人（天王洲アイル駅徒歩2分）",
+        "朝早くや夜遅くに通いたい人（7:00〜23:00対応。トレーナーの勤務時間により変動あり）",
+        "月に多く通いたい人（月4・8・12・16回の月額プラン）"
+      ],
+      "bad": [
+        "月4回を手ぶらで通いたい人（月4回のコースはウェア・タオル・靴下・シューズが有料レンタル）",
+        "分割で払いたい人（分割払いなし）",
+        "月4回の総額をもっと抑えたい人（入会金不要の場合、月4回で3か月100,320円。比較表のエクササイズコーチ(The Exercise Coach) 品川店は72,600円）"
+      ]
+    },
+    "checkedAt": "2026-12-25",
+    "compare": {
+      "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
+      "rows": [
+        {
+          "name": "24/7Workout 天王洲アイル店",
+          "path": "/gyms/247workout/tennozu",
+          "km": null,
+          "course": "固定プラン 月4回",
+          "total": 100320,
+          "perVisit": 8360,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": true,
+          "tilde": false,
+          "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
+        },
+        {
+          "name": "エクササイズコーチ(The Exercise Coach) 品川店",
+          "path": "/gyms/exercisecoach/shinagawa",
+          "km": 1.4,
+          "course": "パーソナル（コーチと1対1）スタンダード（全営業時間） 月4回",
+          "total": 72600,
+          "perVisit": 4400,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "公式に記載なし",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "パーソナルジムビーユー 田町芝浦店",
+          "path": "/gyms/beu/tamachi",
+          "km": 2.16,
+          "course": "月4回",
+          "total": 105000,
+          "perVisit": 8750,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "60分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "ビヨンド 五反田店",
+          "path": "/gyms/beyond/gotanda",
+          "km": 2.22,
+          "course": "ライフプランニング24",
+          "total": 435600,
+          "perVisit": 18150,
+          "perVisitNote": "",
+          "visits": "3か月24回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "B-BODY 田町芝浦店",
+          "path": "/gyms/bbody/tamachisibaura",
+          "km": 2.3,
+          "course": "月会費コース 月4回コース（60分）",
+          "total": 122200,
+          "perVisit": 9350,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "60分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
+        },
+        {
+          "name": "ReXeR 五反田店",
+          "path": "/gyms/rexer/gotanda",
+          "km": 2.32,
+          "course": "月額コース",
+          "total": 128700,
+          "perVisit": 7975,
+          "perVisitNote": "月額9,900円＋都度5,500円×4回で計算",
+          "visits": "月4回",
+          "minutes": "約55分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        }
+      ]
+    }
+  },
+  "/gyms/repupgym/shibuya": {
+    "address": "東京都渋谷区宇田川町36",
+    "sourceLabel": "REP UP GYM公式サイトのトップページ（料金）と「渋谷店」のページ",
+    "glance": {
+      "cheapest": {
+        "label": "コミットプラスコース（16回/2ヶ月）",
+        "price": 281600,
+        "unit": "コース料金（税込）",
+        "condition": "2ヶ月16回"
+      },
+      "startCost": {
+        "price": 39800,
+        "breakdown": "体験0円（初回無料）＋入会金39,800円",
+        "condition": ""
+      }
+    },
+    "startup": [
+      {
+        "item": "体験",
+        "price": "0円",
+        "note": "初回無料"
+      },
+      {
+        "item": "入会金",
+        "price": "39,800円",
+        "note": ""
+      }
+    ],
+    "courses": [
+      {
+        "name": "コミットプラスコース",
+        "visits": "16回/2ヶ月",
+        "hours": "",
+        "minutes": "公式内で食い違い（コース表50分／注記60分）",
+        "price": 281600,
+        "unit": "コース料金"
+      },
+      {
+        "name": "フルコミットプラスコース",
+        "visits": "24回/3ヶ月",
+        "hours": "",
+        "minutes": "公式内で食い違い（コース表50分／注記60分）",
+        "price": 345600,
+        "unit": "コース料金"
+      }
+    ],
+    "courseNotes": [
+      "金額は税込",
+      "3ヶ月目以降はコース加入者限定のサブスク4・6・8コースあり（金額は公式サイトに記載なし）"
+    ],
+    "rental": "コース特典としてウェア・タオルのレンタルとシャワーあり（シューズは公式サイトに記載なし）",
+    "payment": "分割払い可。支払い手段は公式サイトに記載なし",
+    "hours": "9:00〜24:00",
+    "closed": "年中無休",
+    "openingHoursLd": "Mo-Su 09:00-24:00",
+    "total3": {
+      "rows": [
+        {
+          "course": "フルコミットプラスコース（24回/3ヶ月）",
+          "visits": "3ヶ月24回",
+          "minutes": "公式内で食い違い（コース表50分／注記60分）",
+          "tax": "税込",
+          "joinFee": 39800,
+          "extra": [],
+          "base": 345600,
+          "baseLabel": "コース料金 345,600円（3ヶ月24回）",
+          "total": 385400,
+          "perVisit": 14400,
+          "perVisitNote": ""
+        }
+      ],
+      "others": [
+        {
+          "course": "コミットプラスコース（16回/2ヶ月）",
+          "total": 321400,
+          "perVisit": 17600,
+          "note": "2ヶ月コース"
+        }
+      ],
+      "conditional": [],
+      "notes": [
+        "月額プランがないため、3ヶ月24回のコースで計算"
+      ]
+    },
+    "fit": {
+      "good": [
+        "夜遅くに通いたい人（9:00〜24:00・年中無休）",
+        "3か月24回のコースで通いたい人（3ヶ月24回コース：入会金込み385,400円）"
+      ],
+      "bad": [
+        "入会金をかけずに始めたい人（入会金39,800円）",
+        "最初から月額で通いたい人（サブスクは3ヶ月目以降のコース加入者限定）"
+      ]
+    },
+    "checkedAt": "2026-12-25",
+    "compare": {
+      "note": "店舗によって月の回数が異なります。総額だけでなく、1回あたりの料金と回数もあわせて比較してください。",
+      "rows": [
+        {
+          "name": "REP UP GYM 渋谷店",
+          "path": "/gyms/repupgym/shibuya",
+          "km": null,
+          "course": "フルコミットプラスコース（24回/3ヶ月）",
+          "total": 385400,
+          "perVisit": 14400,
+          "perVisitNote": "",
+          "visits": "3ヶ月24回",
+          "minutes": "公式内で食い違い（コース表50分／注記60分）",
+          "checkedAt": "2026-12-25",
+          "self": true,
+          "tilde": false
+        },
+        {
+          "name": "Rife gym 渋谷店",
+          "path": "/gyms/rifegym/yoyogi",
+          "km": 0.56,
+          "course": "週1コース",
+          "total": 177000,
+          "perVisit": 12000,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "60分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false,
+          "taxNote": "税表記なし"
+        },
+        {
+          "name": "ビヨンド 渋谷表参道店",
+          "path": "/gyms/beyond/omotesando",
+          "km": 0.88,
+          "course": "ライフプランニング24",
+          "total": 435600,
+          "perVisit": 18150,
+          "perVisitNote": "",
+          "visits": "3か月24回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "24/7Workout 渋谷・南青山店",
+          "path": "/gyms/247workout/shibuya",
+          "km": 1.01,
+          "course": "固定プラン 月4回",
+          "total": 100320,
+          "perVisit": 8360,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "50分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false,
+          "note": "入会金は公式で「不要（一部店舗で異なる）」のため0円で計算"
+        },
+        {
+          "name": "パーソナルジムビーユー 代々木上原店",
+          "path": "/gyms/beu/uehara",
+          "km": 1.15,
+          "course": "月4回",
+          "total": 105000,
+          "perVisit": 8750,
+          "perVisitNote": "",
+          "visits": "月4回",
+          "minutes": "60分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false
+        },
+        {
+          "name": "ELEMENT 池尻大橋店",
+          "path": "/gyms/element/ikejiriohashi",
+          "km": 1.26,
+          "course": "月8回プラン",
+          "total": 126600,
+          "perVisit": 3900,
+          "perVisitNote": "月4回のプランなし。月8回で計算",
+          "visits": "月8回",
+          "minutes": "30分",
+          "checkedAt": "2026-12-25",
+          "self": false,
+          "tilde": false,
+          "taxNote": "入会金は税表記なし"
+        }
+      ]
+    },
+    "capture": {
+      "src": "/images/store-captures/repupgym-shibuya.webp",
+      "width": 1280,
+      "height": 800,
+      "siteLabel": "REP UP GYM",
+      "pageUrl": "https://www.repgym.jp/shibuya/",
+      "takenAt": "2026年12月29日"
+    }
   }
 }
