@@ -426,7 +426,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ type: 
     "/articles/brand/base-body": "2026-12-15",
     "/articles/brand/fis-ladys": "2026-12-15",
     // 2026-12-15: ASP make_page の CLOUD GYM の記事を新設（公式確認）
-    "/articles/brand/cloud-gym": "2026-12-15",
+    "/articles/brand/cloud-gym": "2026-12-30",
     "/articles/brand/rizapwoman": "2026-12-15",
     "/articles/brand/rebornmyself": "2026-12-15",
     "/articles/brand/exercisecoach": "2026-12-15",
