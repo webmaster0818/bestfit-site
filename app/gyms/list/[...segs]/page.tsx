@@ -185,23 +185,38 @@ export default async function ListPage({ params }: { params: Promise<{ segs: str
       })()}
 
       {(() => {
-        // 2026-12-31 公開前チェック [14]（tomomi-2 fit-best 1587987963932057612）：区の一覧どうしをつなぐ「同じ市のほかの区」。
-        // リンク先は sitemap に載る区の一覧だけ（掲載5件以上・親と同じ中身でない・canonical を寄せていない＝app/sitemap.ts と同じ条件）
-        if (!labels.ward || segs.length !== 3) return null;
-        const [prefSeg, citySeg] = segs;
+        // 2026-12-31 公開前チェック [14]（tomomi-2 fit-best 1587987963932057612・1587994622242586736）：
+        // 区の一覧 →「同じ市のほかの区」。出せる区が無い区の一覧と、市の一覧 →「同じ都道府県のほかの市区町村」。1ページに両方は出さない。
+        // リンク先は sitemap に載る一覧だけ（掲載5件以上・親と同じ中身でない・canonical を寄せていない＝app/sitemap.ts と同じ条件）。
+        // チップの文字は見出しに出す県名・市名を省く（既存の「エリアでさらに絞り込む」は変えない）
+        const isWard = !!labels.ward && segs.length === 3 && segs[2].startsWith("ward-");
+        const isCity = !labels.ward && !!labels.city && segs.length === 2 && segs[1].startsWith("city-");
+        if (!isWard && !isCity) return null;
         const tax = taxonomiesForList();
-        const sibs = listPaths()
-          .filter((q) => q !== p)
-          .map((q) => ({ q, ps: q.replace("/gyms/list/", "").split("/") }))
-          .filter(({ ps }) => ps.length === 3 && ps[0] === prefSeg && ps[1] === citySeg && ps[2].startsWith("ward-"))
-          .filter(({ q, ps }) => resolveListPage(ps).stores.length >= WARD_LINK_MIN && !listSameAsParent(ps) && !listCanonicalMap()[q])
-          .map(({ q, ps }) => ({ href: q, label: tax.ward[ps[2].slice(5)] || "" }))
-          .filter((x) => x.label)
-          .sort((a, b) => a.label.localeCompare(b.label, "ja"));
+        const eligible = (q: string, ps: string[]) => resolveListPage(ps).stores.length >= WARD_LINK_MIN && !listSameAsParent(ps) && !listCanonicalMap()[q];
+        const strip = (label: string, head: string) => (head && label.startsWith(head) && label.length > head.length ? label.slice(head.length) : label);
+        const all = listPaths().filter((q) => q !== p).map((q) => ({ q, ps: q.replace("/gyms/list/", "").split("/") }));
+        let heading = "";
+        let sibs: { href: string; label: string }[] = [];
+        if (isWard) {
+          sibs = all
+            .filter(({ ps }) => ps.length === 3 && ps[0] === segs[0] && ps[1] === segs[1] && ps[2].startsWith("ward-"))
+            .filter(({ q, ps }) => eligible(q, ps))
+            .map(({ q, ps }) => ({ href: q, label: strip(tax.ward[ps[2].slice(5)] || "", labels.city || "") }));
+          heading = `同じ市のほかの区（${labels.city || ""}）`;
+        }
+        if (!sibs.length) {
+          sibs = all
+            .filter(({ ps }) => ps.length === 2 && ps[0] === segs[0] && ps[1].startsWith("city-") && ps[1] !== segs[1])
+            .filter(({ q, ps }) => eligible(q, ps))
+            .map(({ q, ps }) => ({ href: q, label: strip(tax.city[ps[1].slice(5)] || "", labels.pref || "") }));
+          heading = `同じ都道府県のほかの市区町村（${labels.pref || ""}）`;
+        }
+        sibs = sibs.filter((x) => x.label).sort((a, b) => a.label.localeCompare(b.label, "ja"));
         if (!sibs.length) return null;
         return (
           <div className="bf-card p-4 mb-8">
-            <p className="text-xs font-extrabold mb-2" style={{ color: "var(--bf-ink)" }}>{`同じ市のほかの区（${labels.city || ""}）`}</p>
+            <p className="text-xs font-extrabold mb-2" style={{ color: "var(--bf-ink)" }}>{heading}</p>
             <div className="flex flex-wrap gap-1.5">
               {sibs.map((r) => (
                 <Link key={r.href} href={r.href} className="bf-chip-link">{r.label}</Link>
