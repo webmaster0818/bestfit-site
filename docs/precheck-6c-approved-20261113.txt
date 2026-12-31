@@ -6507,3 +6507,11 @@
 /gyms/list/pref-130001/city-131164/feature-Uf5IgeJ23zTSyQUi
 # 2026-12-10 Rat 心斎橋店の掲載終了で掲載4件以下になった特徴別一覧（11/13 回答B）
 /gyms/list/pref-270008/feature-vvlAReyeCjuE8LLS
+# 2026-12-31 追加: 12/25 の G-PRIME 札幌・MORE FIT 練馬の掲載終了（84e23b9・MediaXAI 12/25 指示）で掲載5件→4件になり、11/8 の基準（掲載4件以下は sitemap 外）で外れた7件。札幌の4件は G-PRIME 札幌の設備（子連れOK・有酸素マシン。札幌市と北海道の2件ずつ）、練馬の3件は MORE FIT 練馬の設備（姿勢改善・施設・食事報告自由）と一致（84e23b9^ の stores.json で確認）。12/1・12/7・12/10 と同じ扱い（11/13 回答B・tomomi-2 12/31 fit-best 1587987963932057612）
+/gyms/list/pref-010006/city-011002/feature-BFC4ZaxemKF5aWTo
+/gyms/list/pref-010006/city-011002/feature-HSeX50Qlr0q6aAyz
+/gyms/list/pref-010006/feature-BFC4ZaxemKF5aWTo
+/gyms/list/pref-010006/feature-HSeX50Qlr0q6aAyz
+/gyms/list/pref-130001/city-131202/feature-403vA5xN3ljygtXt
+/gyms/list/pref-130001/city-131202/feature-j2ceJHDYVIJAMV13
+/gyms/list/pref-130001/city-131202/feature-owcdygZEPEGSEvOQ

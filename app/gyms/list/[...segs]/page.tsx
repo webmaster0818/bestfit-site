@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import StoreLink from "@/components/StoreLink";
 import { isStoreHidden } from "@/lib/store-visibility";
-import { listPaths, metaFor, resolveListPage, brands, refineLinks, listCanonicalMap, storeReviews, listSameAsParent, LIST_PAGE_UPDATED } from "@/lib/data";
+import { listPaths, metaFor, resolveListPage, brands, refineLinks, listCanonicalMap, storeReviews, listSameAsParent, LIST_PAGE_UPDATED, taxonomies as taxonomiesForList } from "@/lib/data";
 import { IcoSprite } from "@/components/Ico";
 import PageHero from "@/components/PageHero";
 import DistanceSort from "@/components/DistanceSort";
@@ -13,6 +13,8 @@ const PLACE_REVIEWS_FETCHED = "2026年7月8日";
 const LIST_PAGE_UPDATED_JA = LIST_PAGE_UPDATED.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, "$1年$2月$3日");
 // sitemap に載せる一覧(掲載5件以上)のうち、条件を1つ外した一覧と並ぶ店舗がまったく同じものは noindex,follow(MediaXAI 12/7 承認 A)
 const LIST_INDEX_MIN = 5;
+// 「同じ市のほかの区」のリンク先にする区の一覧の最小件数（sitemap に載る条件 app/sitemap.ts SITEMAP_MIN_LIST_STORES と同じ）
+const WARD_LINK_MIN = 5;
 
 export const dynamicParams = false;
 
@@ -178,6 +180,33 @@ export default async function ListPage({ params }: { params: Promise<{ segs: str
                 </div>
               </div>
             )}
+          </div>
+        );
+      })()}
+
+      {(() => {
+        // 2026-12-31 公開前チェック [14]（tomomi-2 fit-best 1587987963932057612）：区の一覧どうしをつなぐ「同じ市のほかの区」。
+        // リンク先は sitemap に載る区の一覧だけ（掲載5件以上・親と同じ中身でない・canonical を寄せていない＝app/sitemap.ts と同じ条件）
+        if (!labels.ward || segs.length !== 3) return null;
+        const [prefSeg, citySeg] = segs;
+        const tax = taxonomiesForList();
+        const sibs = listPaths()
+          .filter((q) => q !== p)
+          .map((q) => ({ q, ps: q.replace("/gyms/list/", "").split("/") }))
+          .filter(({ ps }) => ps.length === 3 && ps[0] === prefSeg && ps[1] === citySeg && ps[2].startsWith("ward-"))
+          .filter(({ q, ps }) => resolveListPage(ps).stores.length >= WARD_LINK_MIN && !listSameAsParent(ps) && !listCanonicalMap()[q])
+          .map(({ q, ps }) => ({ href: q, label: tax.ward[ps[2].slice(5)] || "" }))
+          .filter((x) => x.label)
+          .sort((a, b) => a.label.localeCompare(b.label, "ja"));
+        if (!sibs.length) return null;
+        return (
+          <div className="bf-card p-4 mb-8">
+            <p className="text-xs font-extrabold mb-2" style={{ color: "var(--bf-ink)" }}>{`同じ市のほかの区（${labels.city || ""}）`}</p>
+            <div className="flex flex-wrap gap-1.5">
+              {sibs.map((r) => (
+                <Link key={r.href} href={r.href} className="bf-chip-link">{r.label}</Link>
+              ))}
+            </div>
           </div>
         );
       })()}

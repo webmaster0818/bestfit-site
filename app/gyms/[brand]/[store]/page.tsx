@@ -106,7 +106,11 @@ const STORE_OG_IMAGE = "https://fit-best.com/og.jpg";
 export async function generateMetadata({ params }: { params: Promise<{ brand: string; store: string }> }): Promise<Metadata> {
   const prm = await params;
   if (isStoreHidden(pagePath(prm))) {
-    return { title: HIDDEN_TITLE, description: "このページは、掲載内容の確認のため、現在非公開にしています。", robots: { index: false, follow: true }, openGraph: { title: HIDDEN_TITLE, description: "このページは、掲載内容の確認のため、現在非公開にしています。", images: [STORE_OG_IMAGE] }, twitter: { card: "summary_large_image", images: [STORE_OG_IMAGE] } };
+    // 2026-12-31 公開前チェック [1a]・[10]（tomomi-2 fit-best 1587987963932057612）：
+    // canonical は自分のURL。title は URL のパスだけで一つずつ別にする（店名・住所などの店舗データは出さない）。og の title も同じ。noindex, follow はそのまま
+    const hp = pagePath(prm);
+    const ht = `非公開のページ（${hp}）`;
+    return { title: { absolute: `${ht}｜BEST-FIT` }, description: "このページは、掲載内容の確認のため、現在非公開にしています。", robots: { index: false, follow: true }, alternates: { canonical: `https://fit-best.com${hp}` }, openGraph: { title: ht, description: "このページは、掲載内容の確認のため、現在非公開にしています。", images: [STORE_OG_IMAGE] }, twitter: { card: "summary_large_image", images: [STORE_OG_IMAGE] } };
   }
   const p = pagePath(prm);
   const m = metaFor(p);
